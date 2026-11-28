@@ -94,6 +94,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/baltimore-md.html',
+    '/markets/milwaukee-wi.html',
+    '/markets/albuquerque-nm.html',
+    '/markets/fresno-ca.html',
+    '/markets/tucson-az.html',
+    '/markets/sacramento-ca.html',
+    '/markets/atlanta-ga.html',
+    '/markets/kansas-city-mo.html',
     '/compare/belo-home-styling-pricing/',
     '/compare/designed-by-ash-pricing/',
     '/compare/joseph-ellen-designs-pricing/',
