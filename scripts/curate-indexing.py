@@ -94,6 +94,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/resources/guides/studio-airbnb-furnishing-package/',
     '/resources/guides/four-bedroom-airbnb-furnishing-package/',
     '/resources/guides/two-bedroom-airbnb-furnishing-package/',
     '/resources/guides/three-bedroom-airbnb-furnishing-package/',
