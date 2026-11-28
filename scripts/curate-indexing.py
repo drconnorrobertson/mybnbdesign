@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/navilize-pricing/',
+    '/compare/foundhomeco-pricing/',
+    '/compare/yellowwood-atelier-pricing/',
     '/compare/selah-collective-pricing/',
     '/compare/upliving-design-pricing/',
     '/compare/sol-vibe-design-pricing/',
