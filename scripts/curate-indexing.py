@@ -94,6 +94,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/bakersfield-ca.html',
+    '/markets/tulsa-ok.html',
+    '/markets/tampa-fl.html',
+    '/markets/aurora-co.html',
+    '/markets/arlington-tx.html',
+    '/markets/wichita-ks.html',
+    '/markets/cleveland-oh.html',
+    '/markets/henderson-nv.html',
     '/markets/lake-worth-beach-fl.html',
     '/markets/mesa-az.html',
     '/markets/raleigh-nc.html',
