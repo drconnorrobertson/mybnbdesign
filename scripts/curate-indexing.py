@@ -93,6 +93,27 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/compare/companies/str-cribs-vs-toile-oak-interiors/',
     '/reviews/strcribs-reviews/',
 )})
+new_market_paths = (
+    '/markets/san-jose-ca.html',
+    '/markets/charlotte-nc.html',
+    '/markets/columbus-oh.html',
+    '/markets/indianapolis-in.html',
+    '/markets/san-francisco-ca.html',
+    '/markets/oklahoma-city-ok.html',
+    '/markets/washington-dc.html',
+)
+primary_sitemap = OUT / 'sitemap.xml'
+tree = ET.parse(primary_sitemap)
+existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
+for path in new_market_paths:
+    assert (OUT / path.lstrip('/')).is_file(), f'Missing market page: {path}'
+    if ORIGIN + path not in existing_urls:
+        row = ET.SubElement(tree.getroot(), f'{{{NS}}}url')
+        ET.SubElement(row, f'{{{NS}}}loc').text = ORIGIN + path
+        ET.SubElement(row, f'{{{NS}}}lastmod').text = '2026-11-28'
+ET.indent(tree)
+tree.write(primary_sitemap, encoding='utf-8', xml_declaration=True)
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
