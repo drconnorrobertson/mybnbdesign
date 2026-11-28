@@ -94,6 +94,10 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/amenistays-pricing/',
+    '/compare/str-refresh-pricing/',
+    '/compare/happy-place-interiors-pricing/',
+    '/compare/fulhaus-pricing/',
     '/compare/hostgpo-pricing/',
     '/compare/minoan-pricing/',
     '/compare/magic-interiors-pricing/',
