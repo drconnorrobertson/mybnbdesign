@@ -94,6 +94,8 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/furlow-stays-pricing/',
+    '/compare/chill-hut-design-pricing/',
     '/compare/anna-le-pley-taylor-pricing/',
     '/compare/blue-olive-property-pricing/',
     '/compare/hayes-and-co-interiors-pricing/',
