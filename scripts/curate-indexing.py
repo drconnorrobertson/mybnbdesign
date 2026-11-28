@@ -93,7 +93,11 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/compare/companies/str-cribs-vs-toile-oak-interiors/',
     '/reviews/strcribs-reviews/',
 )})
-new_market_paths = (
+new_canonical_paths = (
+    '/compare/hostgpo-pricing/',
+    '/compare/minoan-pricing/',
+    '/compare/magic-interiors-pricing/',
+    '/compare/vacay-rental-design-pricing/',
     '/markets/el-paso-tx.html',
     '/markets/las-vegas-nv.html',
     '/markets/boston-ma.html',
@@ -112,8 +116,8 @@ new_market_paths = (
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
-for path in new_market_paths:
-    assert (OUT / path.lstrip('/')).is_file(), f'Missing market page: {path}'
+for path in new_canonical_paths:
+    assert (OUT / path.lstrip('/')).is_file(), f'Missing canonical page: {path}'
     if ORIGIN + path not in existing_urls:
         row = ET.SubElement(tree.getroot(), f'{{{NS}}}url')
         ET.SubElement(row, f'{{{NS}}}loc').text = ORIGIN + path
