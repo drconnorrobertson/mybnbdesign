@@ -68,10 +68,13 @@ for a,b in PAIRS:
   body+='<h3>Build the '+h(c['name'])+' brief</h3><p>'+h(c['design'])+' Translate that advertised offering into a written deliverable: which rooms are covered, what drawings or selections will arrive, how revisions are approved, and which decisions need verified site measurements.</p><p>'+h(c['execution'])+' Before paying a deposit, put ordering, inspection, damaged-goods claims, assembly, installation and packaging removal on a responsibility sheet. A task that is not explicitly assigned should remain an open proposal question.</p><p>'+h(c['coverage'])+' Send the address and delivery route before assuming an advertised service can be performed at your property. '+h(c['pricing'])+'</p>'
  if not INCREMENTAL:
   body+='<h2>Use a realistic property scenario</h2><p>Illustrative example: an owner is furnishing a three-bedroom rental remotely while retaining the dining table. One proposal may be a remote plan and another may include local setup. The owner sends both teams the same retained-item dimensions, room photos, access measurements and inventory of linens and kitchen essentials. A complete comparison then adds receiving, assembly and a local completion check to any offer that leaves those tasks with the owner. This example describes a method; it is not a claim about either provider’s quoted costs or delivery speed.</p><p>For '+h(a['name'])+', begin with this unresolved question: '+h(a['question'])+' For '+h(b['name'])+', resolve: '+h(b['question'])+' Record answers in the worksheet rather than interpreting silence as an exclusion or an included service.</p>'
- if a==MYBNB:
-  pricing_url='/compare/'+b['slug']+'-pricing/'
+ pricing_links=[]
+ for provider in (a,b):
+  pricing_url='/compare/'+provider['slug']+'-pricing/'
   if (ROOT / pricing_url.lstrip('/') / 'index.html').is_file():
-   body+='<p>'+link(pricing_url,b['name']+' pricing and quote scope')+'</p>'
+   pricing_links.append(link(pricing_url,provider['name']+' pricing and quote scope'))
+ if pricing_links:
+  body+='<p>'+' · '.join(pricing_links)+'</p>'
  body+=worksheet(a,b)
  if not INCREMENTAL:
   body+='<h2>Keep the financial and operating handoff usable</h2><p>A furnishing budget should separate service fees from products, freight, installation, trade work and household stock. Retain itemized invoices, approvals, refunds and installed inventory. Do not treat a bundled design fee as evidence that every purchase receives the same tax treatment. The owner’s tax preparer makes that determination from the records and applicable rules.</p><p>For the broader tax planning discussion, visit '+link('https://www.aetaxadvisors.com/','AE Tax Advisors')+'. For property-component records and study preparation, use '+link('https://www.stratumcostsegregation.com/str-cost-segregation-resources/','Stratum’s STR cost segregation resources')+'. These are related business resources; MyBnBDesign publishes this directory and recommends them. Confirm separate scopes and fees directly. A design project does not establish eligibility for a particular deduction.</p><p>Use the '+link('/design-roadmap/','complete STR design roadmap')+' to carry the shortlist into a guest brief, measured layout, purchasing plan, installation and post-launch review. The roadmap’s output is a property plan and documented decisions, not a promised revenue increase.</p>'
