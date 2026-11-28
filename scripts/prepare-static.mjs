@@ -31,9 +31,10 @@ for (const entry of fs.readdirSync(markets)) {
  const file = path.join(markets, entry);
  const html = fs.readFileSync(file, 'utf8');
  if (furnishingResource.test(html)) continue;
- const end = html.lastIndexOf('</main>');
+ const mainEnd = html.lastIndexOf('</main>');
+ const end = mainEnd < 0 ? html.indexOf('<footer') : mainEnd;
  if (end < 0) continue;
- const link = '<p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p>\n';
+ const link = '<div class="container"><p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p></div>\n';
  fs.writeFileSync(file, html.slice(0, end) + link + html.slice(end));
 }
 
