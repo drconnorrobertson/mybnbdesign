@@ -68,6 +68,8 @@ NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', NS)
 reviewed_dates = {ORIGIN + '/learn/reference/' + key + '/': '2026-10-19' for key in EDITORIAL}
 reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
+    '/markets/nashville-tn.html',
+    '/markets/scottsdale-az.html',
     '/services.html',
     '/blog/how-to-refresh-airbnb-without-full-redesign/',
     '/contact.html',
