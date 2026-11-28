@@ -117,7 +117,10 @@ primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
 for path in new_canonical_paths:
-    assert (OUT / path.lstrip('/')).is_file(), f'Missing canonical page: {path}'
+    page_file = OUT / path.lstrip('/')
+    if path.endswith('/'):
+        page_file /= 'index.html'
+    assert page_file.is_file(), f'Missing canonical page: {path}'
     if ORIGIN + path not in existing_urls:
         row = ET.SubElement(tree.getroot(), f'{{{NS}}}url')
         ET.SubElement(row, f'{{{NS}}}loc').text = ORIGIN + path
