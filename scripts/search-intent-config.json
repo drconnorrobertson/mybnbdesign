@@ -98,5 +98,9 @@
   "alternatives/str-design-companies/index.html": {
     "heading": "Compare furnishing company pricing",
     "body": "<p>Once you have a shortlist, use the <a href=\"/compare/furnishing-provider-pricing/\">Airbnb furnishing company pricing guide</a> to find each provider’s published pricing or quote requirements. Ask each finalist to price the same rooms, delivery, receiving and installation before comparing totals.</p>"
+  },
+  "compare/companies/showplace-vs-vacay-rental-design/index.html": {
+    "heading": "Compare Showplace and Vacay Rental Design pricing",
+    "body": "<p>Use the <a href=\"/compare/showplace-pricing/\">Showplace pricing guide</a> and <a href=\"/compare/vacay-rental-design-pricing/\">Vacay Rental Design pricing guide</a> to check what each provider publishes and what requires a written quote. Send both providers the same room inventory and ask who pays for freight, receiving, assembly and a return visit if items arrive late.</p>"
   }
 }
