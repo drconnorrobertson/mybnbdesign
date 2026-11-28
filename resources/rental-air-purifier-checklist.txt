@@ -18,3 +18,13 @@ Replacement assumptions and annual allowance:
 Cleaning and replacement manual link:
 Staff role / spare filter location:
 Open items / next inspection:
+
+TWO-YEAR COST COMPARISON (repeat for each room-fit option)
+Device delivered cost:
+Included filter and its expected service interval:
+Year 1 replacements x delivered cost per filter:
+Year 2 replacements x delivered cost per filter:
+Two-year electricity / staff time estimates:
+Two-year total (device + replacements + operating costs):
+Two-year total if one additional filter is needed:
+Confirmed supplier / spare storage location:
