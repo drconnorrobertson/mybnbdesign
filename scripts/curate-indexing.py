@@ -94,6 +94,16 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/winston-salem-nc.html',
+    '/markets/irving-tx.html',
+    '/markets/chesapeake-va.html',
+    '/markets/garland-tx.html',
+    '/markets/boise-id.html',
+    '/markets/richmond-va.html',
+    '/markets/frisco-tx.html',
+    '/markets/cape-coral-fl.html',
+    '/markets/mckinney-tx.html',
+    '/markets/huntsville-al.html',
     '/markets/fort-wayne-in.html',
     '/markets/buffalo-ny.html',
     '/markets/lubbock-tx.html',
