@@ -94,6 +94,8 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/michael-interieurs-pricing/',
+    '/compare/maukaa-interior-design-studio-pricing/',
     '/compare/navilize-pricing/',
     '/compare/foundhomeco-pricing/',
     '/compare/yellowwood-atelier-pricing/',
