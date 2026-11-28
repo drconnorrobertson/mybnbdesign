@@ -53,7 +53,7 @@ if INCREMENTAL:
  DATE='2026-11-28'
 
 for a,b in PAIRS:
- if INCREMENTAL and (a==MYBNB or not {a['slug'],b['slug']} & RECENT_SLUGS or existing_pair(a,b)):
+ if INCREMENTAL and (not {a['slug'],b['slug']} & RECENT_SLUGS or existing_pair(a,b)):
   continue
  url=route(a,b);name=a['name']+' vs '+b['name'];title=name+' | STR design comparison'
  description='Compare '+a['name']+' and '+b['name']+': published STR services, execution, coverage, costs and questions for your proposals.'
@@ -80,6 +80,17 @@ for a,b in PAIRS:
  evidence='Provider service scopes verified; pair-specific demand unmeasured' if INCREMENTAL else 'Direct brand comparison; commercial intent inferred; demand unmeasured'
  if {a['slug'],b['slug']}=={'showplace','somerled-designs'}:evidence='Provider-published comparison observed in public search; volume and ranking unmeasured'
  write(url,page(title,description,url,body,[('Home','/'),('Company comparisons','/compare/companies/'),(name,url)]),'company comparison',name.lower(), 'first wave' if primary else 'candidate',evidence)
+for c in COMPANIES:
+ if INCREMENTAL and (c['slug'] not in RECENT_SLUGS or (ROOT / alt(c).lstrip('/') / 'index.html').is_file()):
+  continue
+ url=alt(c);name=c['name']+' alternatives for STR design'
+ # Deliberately shortlist a few distinct service models, rather than repeating all providers.
+ recommendations=[MYBNB]+[x for x in COMPANIES if x!=c and x['slug'] in ('showplace','somerled-designs','str-cribs','amenistays')][:3]
+ body='<p class="label">Researched provider directory</p><h1>'+h(name)+'</h1><p>Build an alternative shortlist around the work you want to hand off. '+h(c['name'])+' describes its offering as a '+h(c['kind'].lower())+'. Review its published deliverables before comparing it with a remote plan, procurement program or complete installation engagement.</p><h2>What '+h(c['name'])+' publishes</h2>'+facts(c)+'<h2>The question to clarify first</h2><p>'+h(c['question'])+'</p><p>Give each candidate the same room inventory, measurements, retained items and desired launch window. A provider may be appropriate for one service tier and a poor match for another, so obtain the exact package and location eligibility before making a decision.</p><h2>Alternatives to include in your shortlist</h2><div class="cards">'+''.join('<article><h3>'+h(x['name'])+'</h3><p>'+h(x['kind'])+'. '+h(x['design'])+'</p><p>'+link(route(MYBNB,c) if x==MYBNB else pair_url(*next((a,b) for a,b in PAIRS if {a['slug'],b['slug']}=={c['slug'],x['slug']})),x['name']+' vs '+c['name'])+'</p></article>' for x in recommendations)+'</div><h2>Compare a complete proposal</h2><ul><li>Separate design fees, furnishing purchases, freight, receiving, installation and travel.</li><li>Ask who approves substitutions and what happens when an item is damaged or delayed.</li><li>Clarify how design revisions, site visits, photo staging and handoff are billed.</li><li>Confirm whether the offered scope includes your property type and market.</li></ul><p>Published starting fees are useful for an initial conversation but are not a complete property budget. Compare written deliverables rather than expecting all providers to price the same scope. Use '+link('/resources/guides/quote-scope-comparison/','the quote scope worksheet')+' to keep responsibilities and exclusions visible.</p><h2>Explore all comparisons involving '+h(c['name'])+'</h2><ul>'+''.join('<li>'+link(pair_url(a,b),a['name']+' vs '+b['name'])+'</li>' for a,b in PAIRS if c in (a,b))+'</ul><h2>How we selected these alternatives</h2><p>The listed services have public STR or furnishing offerings reviewed for this directory. This is a service-scope shortlist, not a rating, independent review or assertion that one company is best. MyBnBDesign publishes the directory and is included as a candidate. Provider offers and coverage can change; confirm current terms directly.</p><p>'+link('/alternatives/str-design-companies/','Browse researched STR design companies')+' · '+link('/book/','Request a MyBnBDesign proposal')+'</p>'
+ pricing_url='/compare/'+c['slug']+'-pricing/'
+ if (ROOT / pricing_url.lstrip('/') / 'index.html').is_file():
+  body+='<p>'+link(pricing_url,c['name']+' pricing and quote scope')+'</p>'
+ write(url,page(name+' | MyBnBDesign','Compare '+c['name']+' alternatives using official service information, execution responsibilities and proposal questions for rental owners.',url,body,[('Home','/'),('STR design companies','/alternatives/str-design-companies/'),(c['name']+' alternatives',url)]),'alternatives',c['name'].lower()+' alternatives','first wave')
 if INCREMENTAL:
  if ROUTES:
   ns='http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -101,7 +112,7 @@ if INCREMENTAL:
   hub=ROOT/'compare/companies/index.html'
   page_html=hub.read_text()
   pair_names={route(a,b):a['name']+' vs '+b['name'] for a,b in PAIRS}
-  cards=''.join('<article data-comparison><h3>'+link(entry['route'],pair_names[entry['route']])+'</h3></article>' for entry in MANIFEST)
+  cards=''.join('<article data-comparison><h3>'+link(entry['route'],pair_names[entry['route']])+'</h3></article>' for entry in MANIFEST if entry['type']=='company comparison')
   page_html=page_html.replace('id="comparison-results" class="cards">','id="comparison-results" class="cards">'+cards,1)
   count=page_html.count(' data-comparison>')
   page_html=re.sub(r'(id="search-count"[^>]*>)\d[\d,]* comparisons',lambda match:match[1]+f'{count:,} comparisons',page_html,count=1)
@@ -110,12 +121,6 @@ if INCREMENTAL:
  print('Added',len(ROUTES),'missing competitor comparisons')
  sys.exit(0)
 
-for c in COMPANIES:
- url=alt(c);name=c['name']+' alternatives for STR design'
- # Deliberately shortlist a few distinct service models, rather than repeating all providers.
- recommendations=[MYBNB]+[x for x in COMPANIES if x!=c and x['slug'] in ('showplace','somerled-designs','str-cribs','amenistays')][:3]
- body='<p class="label">Researched provider directory · Updated October 13, 2026</p><h1>'+h(name)+'</h1><p>Build an alternative shortlist around the work you want to hand off. '+h(c['name'])+' describes its offering as a '+h(c['kind'].lower())+'. Review its published deliverables before comparing it with a remote plan, procurement program or complete installation engagement.</p><h2>What '+h(c['name'])+' publishes</h2>'+facts(c)+'<h2>The question to clarify first</h2><p>'+h(c['question'])+'</p><p>Give each candidate the same room inventory, measurements, retained items and desired launch window. A provider may be appropriate for one service tier and a poor match for another, so obtain the exact package and location eligibility before making a decision.</p><h2>Alternatives to include in your shortlist</h2><div class="cards">'+''.join('<article><h3>'+h(x['name'])+'</h3><p>'+h(x['kind'])+'. '+h(x['design'])+'</p><p>'+link(route(MYBNB,c) if x==MYBNB else route(*next((a,b) for a,b in PAIRS if {a['slug'],b['slug']}=={c['slug'],x['slug']})),x['name']+' vs '+c['name'])+'</p></article>' for x in recommendations)+'</div><h2>Compare a complete proposal</h2><ul><li>Separate design fees, furnishing purchases, freight, receiving, installation and travel.</li><li>Ask who approves substitutions and what happens when an item is damaged or delayed.</li><li>Clarify how design revisions, site visits, photo staging and handoff are billed.</li><li>Confirm whether the offered scope includes your property type and market.</li></ul><p>Published starting fees are useful for an initial conversation but are not a complete property budget. Compare written deliverables rather than expecting all providers to price the same scope. Use '+link('/resources/guides/quote-scope-comparison/','the quote scope worksheet')+' to keep responsibilities and exclusions visible.</p><h2>Explore all comparisons involving '+h(c['name'])+'</h2><ul>'+''.join('<li>'+link(route(a,b),a['name']+' vs '+b['name'])+'</li>' for a,b in PAIRS if c in (a,b))+'</ul><h2>How we selected these alternatives</h2><p>The listed services have public STR or furnishing offerings reviewed for this directory. This is a service-scope shortlist, not a rating, independent review or assertion that one company is best. MyBnBDesign publishes the directory and is included as a candidate. Provider offers and coverage can change; confirm current terms directly.</p><p>'+link('/alternatives/str-design-companies/','Browse researched STR design companies')+' · '+link('/book/','Request a MyBnBDesign proposal')+'</p>'
- write(url,page(name+' | MyBnBDesign','Compare '+c['name']+' alternatives using official service information, execution responsibilities and proposal questions for rental owners.',url,body,[('Home','/'),('STR design companies','/alternatives/str-design-companies/'),(c['name']+' alternatives',url)]),'alternatives',c['name'].lower()+' alternatives','first wave')
 # Directory and intent hubs provide clean discovery and keep platforms distinguished.
 company_cards=''.join('<article data-company><h2>'+link(alt(c),c['name'])+'</h2><p>'+h(c['kind'])+'</p><p>'+h(c['design'])+'</p><p>'+link(route(MYBNB,c),'Compare with MyBnBDesign')+' · '+source(c)+'</p></article>' for c in COMPANIES)
 url='/alternatives/str-design-companies/'
