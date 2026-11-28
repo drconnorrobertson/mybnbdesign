@@ -13,7 +13,11 @@ function copy(dir,dest) {
   const from=path.join(dir,entry.name),to=path.join(dest,entry.name);
   if(excludedPaths.has(path.relative(repo,from).split(path.sep).join('/'))) continue;
   if(entry.isDirectory()) {fs.mkdirSync(to,{recursive:true});copy(from,to);}
-  else if(extensions.has(path.extname(entry.name))) fs.copyFileSync(from,to);
+  else if (path.extname(entry.name) === '.html') {
+   const html = fs.readFileSync(from, 'utf8');
+   const nestedMain = /(<main id="main" class="library">)\s*<main id="main" class="host-library reviewed-design">([\s\S]*?)<\/main>/;
+   fs.writeFileSync(to, html.replace(nestedMain, '$1<div class="host-library reviewed-design">$2</div>'));
+  } else if (extensions.has(path.extname(entry.name))) fs.copyFileSync(from, to);
  }
 }
 copy(repo,out);
