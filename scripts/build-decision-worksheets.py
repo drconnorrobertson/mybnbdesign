@@ -338,10 +338,22 @@ def add_sitemap(output, urls):
         target = main
     else:
         raise ValueError(f"Unexpected sitemap format in {main}")
-    known = {node.text for node in root.iter(tag("loc"))}
+    revised_urls = {
+        ORIGIN + f"/{SECTION}/procurement-{slug}/"
+        for slug in ("new-construction", "suburban-home", "lake-house", "ski-condo", "beach-house", "urban-condo", "a-frame", "tiny-home", "barn-conversion", "canal-home")
+    }
+    entries = {node.findtext(tag("loc")): node for node in root.findall(tag("url"))}
     for url in urls:
-        if url not in known:
-            ET.SubElement(ET.SubElement(root, tag("url")), tag("loc")).text = url
+        entry = entries.get(url)
+        if entry is None:
+            entry = ET.SubElement(root, tag("url"))
+            ET.SubElement(entry, tag("loc")).text = url
+            entries[url] = entry
+        if url in revised_urls:
+            lastmod = entry.find(tag("lastmod"))
+            if lastmod is None:
+                lastmod = ET.SubElement(entry, tag("lastmod"))
+            lastmod.text = "2026-11-28"
     tree.write(target, encoding="utf-8", xml_declaration=True)
 
 
