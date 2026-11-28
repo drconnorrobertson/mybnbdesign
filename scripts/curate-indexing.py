@@ -94,6 +94,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/plano-tx.html',
+    '/markets/gilbert-az.html',
+    '/markets/anchorage-ak.html',
+    '/markets/madison-wi.html',
+    '/markets/reno-nv.html',
+    '/markets/chandler-az.html',
+    '/markets/st-louis-mo.html',
+    '/markets/chula-vista-ca.html',
     '/markets/santa-ana-ca.html',
     '/markets/cincinnati-oh.html',
     '/markets/greensboro-nc.html',
