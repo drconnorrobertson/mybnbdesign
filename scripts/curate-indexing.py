@@ -94,6 +94,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/fort-wayne-in.html',
+    '/markets/buffalo-ny.html',
+    '/markets/lubbock-tx.html',
+    '/markets/laredo-tx.html',
+    '/markets/port-st-lucie-fl.html',
+    '/markets/st-petersburg-fl.html',
+    '/markets/toledo-oh.html',
+    '/markets/glendale-az.html',
     '/markets/plano-tx.html',
     '/markets/gilbert-az.html',
     '/markets/anchorage-ak.html',
