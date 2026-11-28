@@ -94,6 +94,13 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_market_paths = (
+    '/markets/el-paso-tx.html',
+    '/markets/las-vegas-nv.html',
+    '/markets/boston-ma.html',
+    '/markets/detroit-mi.html',
+    '/markets/louisville-ky.html',
+    '/markets/portland-or.html',
+    '/markets/memphis-tn.html',
     '/markets/san-jose-ca.html',
     '/markets/charlotte-nc.html',
     '/markets/columbus-oh.html',
