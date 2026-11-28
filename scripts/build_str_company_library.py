@@ -6,7 +6,7 @@ from itertools import combinations
 from html import escape as h
 import json,re,sys,xml.etree.ElementTree as E
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
-from content.str_design_companies import COMPANIES,MYBNB
+from content.str_design_companies import COMPANIES,MYBNB,RECENT_PROVIDERS
 BASE='https://www.mybnbdesign.com';DATE='2026-10-13';ROUTES=[];MANIFEST=[]
 ALT_EXISTING={'str-cribs':'strcribs-alternative','showplace':'showplace-alternative','somerled-designs':'somerled-alternative','bee-setups':'bee-setups-alternative','vacay-rental-design':'vacay-rental-design-alternative'}
 def alt(c):return '/alternatives/'+ALT_EXISTING.get(c['slug'],c['slug']+'-alternative')+'/'
@@ -34,30 +34,82 @@ def worksheet(a,b):
   out+='<p><strong>Entered total: <output id="total-'+key+'">0.00</output></strong></p><label for="notes-'+key+'">Proposal link, exclusions and unresolved items</label><textarea id="notes-'+key+'" rows="3"></textarea></fieldset>'
  return out+'</div><p id="cost-result" role="status" aria-live="polite">Enter complete quoted costs to compare.</p><button type="button" id="print-comparison">Print comparison and notes</button></section>'
 PROVIDERS=[MYBNB]+COMPANIES;PAIRS=list(combinations(PROVIDERS,2))
+INCREMENTAL = '--missing-pairs' in sys.argv
+RECENT_SLUGS = {provider[0] for provider in RECENT_PROVIDERS}
+
+def existing_pair(a,b):
+ for url in (route(a,b),route(b,a)):
+  file = ROOT / url.lstrip('/')
+  if (file / 'index.html' if url.endswith('/') else file).is_file():
+   return url
+ return None
+
+def pair_url(a,b):
+ if INCREMENTAL:
+  return existing_pair(a,b) or route(a,b)
+ return route(a,b)
+
+if INCREMENTAL:
+ DATE='2026-11-28'
+
 for a,b in PAIRS:
+ if INCREMENTAL and (a==MYBNB or not {a['slug'],b['slug']} & RECENT_SLUGS or existing_pair(a,b)):
+  continue
  url=route(a,b);name=a['name']+' vs '+b['name'];title=name+' | STR design comparison'
  description='Compare '+a['name']+' and '+b['name']+': published STR services, execution, coverage, costs and questions for your proposals.'
  rows=''.join('<tr><th scope="row">'+lab+'</th><td>'+h(a[key])+'</td><td>'+h(b[key])+'</td></tr>' for key,lab in [('kind','Service model'),('design','Design'),('execution','Procurement and setup'),('coverage','Coverage to confirm'),('pricing','Cost information')])
  distinction='Compare the exact contracted package rather than choosing from the company name. The published service models are '+a['kind'].lower()+' and '+b['kind'].lower()+'.'
  if a['slug'] in ('hostgpo','minoan','fulhaus') or b['slug'] in ('hostgpo','minoan','fulhaus'):
   distinction+=' A purchasing platform or partner program can be used alongside an independent designer; it is not automatically a replacement for a design-and-installation contract.'
- body='<p class="label">STR design companies · Updated October 13, 2026 · Source review dates below</p><h1>'+h(name)+'</h1><p>Choosing between '+h(a['name'])+' and '+h(b['name'])+' for an Airbnb or vacation rental? '+h(distinction)+'</p><p>This comparison is published by MyBnBDesign. It reports advertised services, not independently tested performance or a universal winner.</p><h2>Published services at a glance</h2><div class="table-wrap" role="region" aria-label="Company comparison" tabindex="0"><table><caption>'+h(name)+' service scope</caption><thead><tr><th scope="col">Question</th><th scope="col">'+h(a['name'])+'</th><th scope="col">'+h(b['name'])+'</th></tr></thead><tbody>'+rows+'</tbody></table></div><p>Sources: '+source(a)+' · '+source(b)+'. Starting fees are snapshots of the cited offers, not complete furnishing budgets. An unspecified item is unconfirmed, not unavailable.</p>'
+ body='<p class="label">STR design companies · Source review dates below</p><h1>'+h(name)+'</h1><p>Choosing between '+h(a['name'])+' and '+h(b['name'])+' for an Airbnb or vacation rental? '+h(distinction)+'</p><p>This comparison is published by MyBnBDesign. It reports advertised services, not independently tested performance or a universal winner.</p><h2>Published services at a glance</h2><div class="table-wrap" role="region" aria-label="Company comparison" tabindex="0"><table><caption>'+h(name)+' service scope</caption><thead><tr><th scope="col">Question</th><th scope="col">'+h(a['name'])+'</th><th scope="col">'+h(b['name'])+'</th></tr></thead><tbody>'+rows+'</tbody></table></div><p>Sources: '+source(a)+' · '+source(b)+'. Starting fees are snapshots of the cited offers, not complete furnishing budgets. An unspecified item is unconfirmed, not unavailable.</p>'
  body+='<h2>Resolve the questions that change this comparison</h2><h3>Ask '+h(a['name'])+'</h3><p>'+h(a['question'])+'</p><h3>Ask '+h(b['name'])+'</h3><p>'+h(b['question'])+'</p><p>Send the same property brief to both: address, floor plan, room list, intended guest capacity, existing furniture to retain and your desired completion window. Ask each team to identify what they need from your local contact before quoting. This makes differences in service scope visible before a design fee is compared with a complete installation budget.</p>'
  body+='<h2>What these two service scopes mean for your project</h2>'
  for c in (a,b):
   body+='<h3>Build the '+h(c['name'])+' brief</h3><p>'+h(c['design'])+' Translate that advertised offering into a written deliverable: which rooms are covered, what drawings or selections will arrive, how revisions are approved, and which decisions need verified site measurements.</p><p>'+h(c['execution'])+' Before paying a deposit, put ordering, inspection, damaged-goods claims, assembly, installation and packaging removal on a responsibility sheet. A task that is not explicitly assigned should remain an open proposal question.</p><p>'+h(c['coverage'])+' Send the address and delivery route before assuming an advertised service can be performed at your property. '+h(c['pricing'])+'</p>'
- body+='<h2>Use a realistic property scenario</h2><p>Illustrative example: an owner is furnishing a three-bedroom rental remotely while retaining the dining table. One proposal may be a remote plan and another may include local setup. The owner sends both teams the same retained-item dimensions, room photos, access measurements and inventory of linens and kitchen essentials. A complete comparison then adds receiving, assembly and a local completion check to any offer that leaves those tasks with the owner. This example describes a method; it is not a claim about either provider’s quoted costs or delivery speed.</p><p>For '+h(a['name'])+', begin with this unresolved question: '+h(a['question'])+' For '+h(b['name'])+', resolve: '+h(b['question'])+' Record answers in the worksheet rather than interpreting silence as an exclusion or an included service.</p>'
+ if not INCREMENTAL:
+  body+='<h2>Use a realistic property scenario</h2><p>Illustrative example: an owner is furnishing a three-bedroom rental remotely while retaining the dining table. One proposal may be a remote plan and another may include local setup. The owner sends both teams the same retained-item dimensions, room photos, access measurements and inventory of linens and kitchen essentials. A complete comparison then adds receiving, assembly and a local completion check to any offer that leaves those tasks with the owner. This example describes a method; it is not a claim about either provider’s quoted costs or delivery speed.</p><p>For '+h(a['name'])+', begin with this unresolved question: '+h(a['question'])+' For '+h(b['name'])+', resolve: '+h(b['question'])+' Record answers in the worksheet rather than interpreting silence as an exclusion or an included service.</p>'
  body+=worksheet(a,b)
- body+='<h2>Keep the financial and operating handoff usable</h2><p>A furnishing budget should separate service fees from products, freight, installation, trade work and household stock. Retain itemized invoices, approvals, refunds and installed inventory. Do not treat a bundled design fee as evidence that every purchase receives the same tax treatment. The owner’s tax preparer makes that determination from the records and applicable rules.</p><p>For the broader tax planning discussion, visit '+link('https://www.aetaxadvisors.com/','AE Tax Advisors')+'. For property-component records and study preparation, use '+link('https://www.stratumcostsegregation.com/str-cost-segregation-resources/','Stratum’s STR cost segregation resources')+'. These are related business resources; MyBnBDesign publishes this directory and recommends them. Confirm separate scopes and fees directly. A design project does not establish eligibility for a particular deduction.</p><p>Use the '+link('/design-roadmap/','complete STR design roadmap')+' to carry the shortlist into a guest brief, measured layout, purchasing plan, installation and post-launch review. The roadmap’s output is a property plan and documented decisions, not a promised revenue increase.</p>'
+ if not INCREMENTAL:
+  body+='<h2>Keep the financial and operating handoff usable</h2><p>A furnishing budget should separate service fees from products, freight, installation, trade work and household stock. Retain itemized invoices, approvals, refunds and installed inventory. Do not treat a bundled design fee as evidence that every purchase receives the same tax treatment. The owner’s tax preparer makes that determination from the records and applicable rules.</p><p>For the broader tax planning discussion, visit '+link('https://www.aetaxadvisors.com/','AE Tax Advisors')+'. For property-component records and study preparation, use '+link('https://www.stratumcostsegregation.com/str-cost-segregation-resources/','Stratum’s STR cost segregation resources')+'. These are related business resources; MyBnBDesign publishes this directory and recommends them. Confirm separate scopes and fees directly. A design project does not establish eligibility for a particular deduction.</p><p>Use the '+link('/design-roadmap/','complete STR design roadmap')+' to carry the shortlist into a guest brief, measured layout, purchasing plan, installation and post-launch review. The roadmap’s output is a property plan and documented decisions, not a promised revenue increase.</p>'
 
  body+='<h2>Decide from the written deliverables</h2><ol><li>Confirm property eligibility and whether the proposal is remote design, furnishing procurement or on-site delivery and setup.</li><li>Check the design handoff: scaled layouts, item specifications, revisions and approval steps. A shopping list and installed room are different deliverables.</li><li>Assign ordering, receiving, damage claims, substitutions, assembly and cleanup to a named person. Record travel, storage and additional visit costs.</li><li>Get a dated completion plan and a final punch-list process. Treat advertised timelines as estimates until the property scope and inventory are confirmed.</li></ol><p>Use '+link('/resources/guides/quote-scope-comparison/','the furnishing quote scope worksheet')+' for the shared brief and '+link('/compare/full-service-vs-design-only/','the full-service versus design-only guide')+' to clarify how much execution you want to manage.</p>'
  related=[(x,y) for x,y in PAIRS if (x==a or y==a or x==b or y==b) and (x,y)!=(a,b)][:4]
- body+='<h2>Related company comparisons</h2><ul>'+''.join('<li>'+link(route(x,y),x['name']+' vs '+y['name'])+'</li>' for x,y in related)+'</ul><p>'+link(alt(a),'Alternatives to '+a['name'])+' · '+link(alt(b),'Alternatives to '+b['name'])+'</p>' if a!=MYBNB else '<h2>Continue your shortlist</h2><p>'+link(alt(b),b['name']+' alternatives and service questions')+' · '+link('/compare/companies/','All STR company comparisons')+'</p>'
+ body+='<h2>Related company comparisons</h2><ul>'+''.join('<li>'+link(pair_url(x,y),x['name']+' vs '+y['name'])+'</li>' for x,y in related)+'</ul><p>'+link(alt(a),'Alternatives to '+a['name'])+' · '+link(alt(b),'Alternatives to '+b['name'])+'</p>' if a!=MYBNB else '<h2>Continue your shortlist</h2><p>'+link(alt(b),b['name']+' alternatives and service questions')+' · '+link('/compare/companies/','All STR company comparisons')+'</p>'
  body+='<h2>Include MyBnBDesign in your shortlist</h2><p>Review '+link('/services.html','our published service scope')+' and '+link('/portfolio.html','portfolio')+', then request an itemized proposal for the same property brief. Ask us the same coverage, cost and execution questions. Provider outcome claims and testimonials do not establish what your property will earn.</p><p><a class="cta" href="/book/">Discuss your STR design project</a></p>'
  primary=a==MYBNB or {a['slug'],b['slug']}=={'showplace','somerled-designs'}
- evidence='Direct brand comparison; commercial intent inferred; demand unmeasured'
+ evidence='Provider service scopes verified; pair-specific demand unmeasured' if INCREMENTAL else 'Direct brand comparison; commercial intent inferred; demand unmeasured'
  if {a['slug'],b['slug']}=={'showplace','somerled-designs'}:evidence='Provider-published comparison observed in public search; volume and ranking unmeasured'
  write(url,page(title,description,url,body,[('Home','/'),('Company comparisons','/compare/companies/'),(name,url)]),'company comparison',name.lower(), 'first wave' if primary else 'candidate',evidence)
+if INCREMENTAL:
+ if ROUTES:
+  ns='http://www.sitemaps.org/schemas/sitemap/0.9'
+  E.register_namespace('',ns)
+  sitemap=ROOT/'sitemap.xml'
+  tree=E.parse(sitemap)
+  known={row.findtext('{'+ns+'}loc') for row in tree.getroot()}
+  for url in ROUTES:
+   if BASE+url not in known:
+    row=E.SubElement(tree.getroot(),'{'+ns+'}url')
+    E.SubElement(row,'{'+ns+'}loc').text=BASE+url
+    E.SubElement(row,'{'+ns+'}lastmod').text=DATE
+  E.indent(tree)
+  tree.write(sitemap,encoding='utf-8',xml_declaration=True)
+  manifest=ROOT/'content/str_company_manifest.json'
+  entries={entry['route']:entry for entry in json.loads(manifest.read_text())}
+  entries.update({entry['route']:entry for entry in MANIFEST})
+  manifest.write_text(json.dumps(list(entries.values()),indent=2)+'\n')
+  hub=ROOT/'compare/companies/index.html'
+  page_html=hub.read_text()
+  pair_names={route(a,b):a['name']+' vs '+b['name'] for a,b in PAIRS}
+  cards=''.join('<article data-comparison><h3>'+link(entry['route'],pair_names[entry['route']])+'</h3></article>' for entry in MANIFEST)
+  page_html=page_html.replace('id="comparison-results" class="cards">','id="comparison-results" class="cards">'+cards,1)
+  count=page_html.count(' data-comparison>')
+  page_html=re.sub(r'(id="search-count"[^>]*>)\d[\d,]* comparisons',lambda match:match[1]+f'{count:,} comparisons',page_html,count=1)
+  page_html=re.sub(r'Compare [\d,]+ pairs involving MyBnBDesign and \d+ researched providers',f'Compare {count:,} pairs involving MyBnBDesign and {len(COMPANIES)} researched providers',page_html,count=1)
+  hub.write_text(page_html)
+ print('Added',len(ROUTES),'missing competitor comparisons')
+ sys.exit(0)
+
 for c in COMPANIES:
  url=alt(c);name=c['name']+' alternatives for STR design'
  # Deliberately shortlist a few distinct service models, rather than repeating all providers.
