@@ -94,6 +94,11 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/on-design-interiors-pricing/',
+    '/compare/rankin-design-pricing/',
+    '/compare/bella-palazzo-pricing/',
+    '/compare/milan-premier-realty-pricing/',
+    '/compare/the-design-bar-interiors-pricing/',
     '/compare/mg-interiors-pricing/',
     '/compare/design-vision-studio-pricing/',
     '/compare/plan-it-ink-style-pricing/',
