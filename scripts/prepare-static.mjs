@@ -23,5 +23,19 @@ console.log('Prepared static publish directory without build sources or brand po
 const {execFileSync}=await import('node:child_process');
 execFileSync(process.execPath,[path.join(repo,'scripts/search-intent.mjs'),'--write','--dist'],{cwd:repo,stdio:'inherit'});
 
+
+const markets = path.join(out, 'markets');
+const furnishingResource = /href="[^"]*\/(?:faq\/pricing\/|faq-pricing\.html|[^"]*furnishing-package\/|[^"]*landed-furnishing-cost\/|[^"]*furnishing-quotes[^"]*|[^"]*pricing\/)/i;
+for (const entry of fs.readdirSync(markets)) {
+ if (entry === 'index.html' || !entry.endsWith('.html')) continue;
+ const file = path.join(markets, entry);
+ const html = fs.readFileSync(file, 'utf8');
+ if (furnishingResource.test(html)) continue;
+ const end = html.lastIndexOf('</main>');
+ if (end < 0) continue;
+ const link = '<p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p>\n';
+ fs.writeFileSync(file, html.slice(0, end) + link + html.slice(end));
+}
+
 for(const file of excludedPaths){if(!fs.existsSync(path.join(repo,file)))throw new Error('Excluded source missing: '+file);if(fs.existsSync(path.join(out,file)))throw new Error('Test stub leaked into output: '+file);}
 console.log('Publication boundary: '+excludedPaths.size+' test stubs retained in source and excluded from output.');
