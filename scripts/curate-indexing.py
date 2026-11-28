@@ -94,6 +94,12 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/santa-clarita-ca.html',
+    '/markets/fremont-ca.html',
+    '/markets/baton-rouge-la.html',
+    '/markets/san-bernardino-ca.html',
+    '/markets/fontana-ca.html',
+    '/markets/modesto-ca.html',
     '/markets/norfolk-va.html',
     '/markets/hialeah-fl.html',
     '/markets/spokane-wa.html',
