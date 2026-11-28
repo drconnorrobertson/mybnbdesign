@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/madisyn-b-interior-design-pricing/',
+    '/compare/fl-vacation-interiors-pricing/',
+    '/compare/euphoria-interiors-pricing/',
     '/compare/erica-ooh-designs-pricing/',
     '/compare/envision-staging-design-pricing/',
     '/compare/enchanted-home-studio-pricing/',
