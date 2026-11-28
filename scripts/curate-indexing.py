@@ -84,6 +84,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/airbnb-furnishing-quotes-comparison-checklist.html',
     '/resources/guides/landed-furnishing-cost/',
     '/blog/airbnb-guest-bedroom-ideas-2026/',
+    '/bedroom-photography-angles.html',
     '/blog/airbnb-balcony-ideas-2026/',
     '/alternatives/showplace-alternative/',
     '/compare/',
