@@ -7,6 +7,7 @@ const stages = [
   ['python3',['scripts/refresh_reviewed_buying_guides.py']],
   ['python3',['scripts/refresh-owner-use-guides.py']],
   [process.execPath,['scripts/decision-guides.cjs']],
+  ['python3',['scripts/build_str_company_library.py','--missing-pairs']],
   [process.execPath,['scripts/prepare-static.mjs']],
   ['python3',['scripts/commercial-comparisons.py','dist']],
   [process.execPath,['scripts/instrument-conversions.mjs','dist']],
