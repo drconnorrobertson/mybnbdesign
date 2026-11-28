@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/well-hosted-design-pricing/',
+    '/compare/becky-jones-pricing/',
+    '/compare/acm-interiors-pricing/',
     '/compare/staystyled-pricing/',
     '/compare/turnkey-bnb-design-pricing/',
     '/compare/rae-rockwell-studio-pricing/',
