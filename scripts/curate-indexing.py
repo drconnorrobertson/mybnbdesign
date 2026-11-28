@@ -94,6 +94,10 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/furnish4stay-pricing/',
+    '/compare/interiors-by-studio-a-pricing/',
+    '/compare/studio-melencion-pricing/',
+    '/compare/sensible-redesign-pricing/',
     '/markets/south-florida.html',
     '/resources/guides/studio-airbnb-furnishing-package/',
     '/resources/guides/four-bedroom-airbnb-furnishing-package/',
