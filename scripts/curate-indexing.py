@@ -94,6 +94,10 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/norfolk-va.html',
+    '/markets/hialeah-fl.html',
+    '/markets/spokane-wa.html',
+    '/markets/tacoma-wa.html',
     '/resources/guides/five-bedroom-airbnb-furnishing-package/',
     '/markets/bradenton-fl.html',
     '/markets/anna-maria-island-fl.html',
