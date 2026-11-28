@@ -94,6 +94,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/paper-and-onyx-pricing/',
     '/compare/toscano-interiors-pricing/',
     '/compare/studio-host-pricing/',
     '/markets/salt-lake-city-ut.html',
