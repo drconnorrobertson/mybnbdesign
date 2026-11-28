@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/str-launch-pricing/',
+    '/compare/lush-living-designs-pricing/',
+    '/compare/drift-interiors-pricing/',
     '/compare/bell-jar-designs-pricing/',
     '/compare/paper-and-onyx-pricing/',
     '/compare/toscano-interiors-pricing/',
