@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/belo-home-styling-pricing/',
+    '/compare/designed-by-ash-pricing/',
+    '/compare/joseph-ellen-designs-pricing/',
     '/compare/amenistays-pricing/',
     '/compare/str-refresh-pricing/',
     '/compare/happy-place-interiors-pricing/',
