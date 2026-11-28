@@ -94,6 +94,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/santa-ana-ca.html',
+    '/markets/cincinnati-oh.html',
+    '/markets/greensboro-nc.html',
+    '/markets/st-paul-mn.html',
+    '/markets/durham-nc.html',
+    '/markets/jersey-city-nj.html',
+    '/markets/lincoln-ne.html',
+    '/markets/north-las-vegas-nv.html',
     '/markets/honolulu-hi.html',
     '/markets/anaheim-ca.html',
     '/markets/lexington-ky.html',
