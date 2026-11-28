@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/moxie-and-co-pricing/',
+    '/compare/extra-nest-pricing/',
+    '/compare/toile-oak-interiors-pricing/',
     '/markets/winston-salem-nc.html',
     '/markets/irving-tx.html',
     '/markets/chesapeake-va.html',
