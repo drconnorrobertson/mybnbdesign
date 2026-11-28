@@ -16,7 +16,10 @@ function copy(dir,dest) {
   else if (path.extname(entry.name) === '.html') {
    const html = fs.readFileSync(from, 'utf8');
    const nestedMain = /(<main id="main" class="library">)\s*<main id="main" class="host-library reviewed-design">([\s\S]*?)<\/main>/;
-   fs.writeFileSync(to, html.replace(nestedMain, '$1<div class="host-library reviewed-design">$2</div>'));
+   const normalized = html.replace(nestedMain, '$1<div class="host-library reviewed-design">$2</div>');
+   const isLegacyBlogArticle = path.dirname(from) === path.join(repo, 'blog') && entry.name !== 'index.html';
+   const linked = isLegacyBlogArticle ? normalized.replaceAll('href="../#blog"', 'href="/blog/"') : normalized;
+   fs.writeFileSync(to, linked);
   } else if (extensions.has(path.extname(entry.name))) fs.copyFileSync(from, to);
  }
 }
