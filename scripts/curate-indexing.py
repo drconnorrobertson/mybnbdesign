@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/erica-ooh-designs-pricing/',
+    '/compare/envision-staging-design-pricing/',
+    '/compare/enchanted-home-studio-pricing/',
     '/compare/chady-property-management-pricing/',
     '/compare/designs-to-amaze-pricing/',
     '/compare/pineapple-coast-pricing/',
