@@ -94,6 +94,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/markets/davenport-fl.html',
     '/compare/azure-design-studio-pricing/',
     '/compare/designs-by-lren-pricing/',
     '/compare/furnish4stay-pricing/',
