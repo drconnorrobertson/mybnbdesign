@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/the-nested-company-pricing/',
+    '/compare/curated-designs-studio-pricing/',
+    '/compare/j-squared-home-designs-pricing/',
     '/compare/colormybnb-pricing/',
     '/compare/gio-design-company-pricing/',
     '/compare/laurie-mattson-interiors-pricing/',
