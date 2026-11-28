@@ -171,6 +171,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     priorities = scenario.priorities.rsplit(" and ", 1)[0].split(", ", 1) + [scenario.priorities.rsplit(" and ", 1)[-1]]
     checks = "".join(f"<li>{html.escape(item.capitalize())}</li>" for item in priorities)
     response, review = notes
+    if decision.slug == "procurement":
+        response = {
+            "new-construction": "Ask the builder for a written release date for each room. If the truck arrives before the finished floors can take delivery, get the warehouse holding charge and a new dispatch date in writing. Compare those costs with rescheduling the supplier before the order leaves. Tell the installer which rooms are released and who can accept the shipment.",
+            "suburban-home": "Match the packing list to the garage staging plan before delivery. If the dining table arrives with a crushed corner, photograph it and ask the supplier for a claim number and replacement date. Keep that item out of the installer’s completed count. Confirm whether the installer can finish the other rooms on the first visit and get a separate quote for the return.",
+        }.get(scenario.slug, response)
     if decision.slug == "furnishing-quote":
         response = {
             "lake-house": "Ask both bidders to price the same entry setup, including a washable mat, a place to hang wet towels, and storage sized for the equipment guests bring inside. If a $14,000 proposal omits a separately quoted $600 entry setup, compare its $14,600 total with the other bid only after checking both cover delivery and installation. The numbers are illustrative.",
