@@ -94,6 +94,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 new_canonical_paths = (
+    '/compare/chady-property-management-pricing/',
+    '/compare/designs-to-amaze-pricing/',
+    '/compare/pineapple-coast-pricing/',
     '/compare/well-hosted-design-pricing/',
     '/compare/becky-jones-pricing/',
     '/compare/acm-interiors-pricing/',
