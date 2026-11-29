@@ -192,6 +192,10 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         ))
     if decision.slug == "designer-scope" and scenario.slug == "lake-house":
         other.append(link("/blog/lake-house-airbnb-interior-design.html", "Lake-house Airbnb interior design guide"))
+    if decision.slug == "design-cost" and scenario.slug == "lake-house":
+        other.append(link("/blog/lake-house-airbnb-interior-design.html", "Lake-house materials and room layout planning"))
+    if decision.slug == "design-cost" and scenario.slug == "beach-house":
+        other.append(link("/blog/beach-house-airbnb-interior-design.html", "Beach-house materials and room layout planning"))
     if decision.slug == "design-cost" and scenario.slug == "a-frame":
         other.append(link(
             "/blog/a-frame-airbnb-interior-design.html#a-frame-installed-furnishing-budget",
