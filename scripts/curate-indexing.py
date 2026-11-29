@@ -135,6 +135,7 @@ new_canonical_paths = (
     '/markets/worcester-ma.html',
     '/markets/sioux-falls-sd.html',
     '/markets/yonkers-ny.html',
+    '/markets/des-moines-ia.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
