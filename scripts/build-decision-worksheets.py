@@ -168,6 +168,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         link(route(decision, next_scenario), title(decision, next_scenario)),
         link(reference, decision.title + " guide"),
     ]
+    if decision.slug == "design-cost":
+        other.append(link(
+            "/resources/guides/landed-furnishing-cost/",
+            "Calculate installed furnishing costs, including owner-paid work",
+        ))
     if decision.slug == "furnishing-quote":
         other.append(link(
             "/resources/guides/quote-scope-comparison/#itemized-quote-matrix",
