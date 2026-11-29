@@ -37,6 +37,25 @@ print(f"Added pricing links to {updated} provider comparisons.")
 
 quote_route = "/contact.html#furnishing-quote-before-closing"
 checklist_route = "/airbnb-furnishing-quotes-comparison-checklist.html"
+comparison_root = dist / "compare"
+direct_comparisons = sorted(
+    list(comparison_root.glob("companies/mybnbdesign-vs-*/index.html"))
+    + list(comparison_root.glob("mybnbdesign-vs-*.html"))
+)
+for page in direct_comparisons:
+    html = page.read_text(encoding="utf-8")
+    if f'href="{checklist_route}"' in html:
+        continue
+    before, end, after = html.partition("</main>")
+    if not end:
+        raise ValueError(f"No comparison content boundary in {page}")
+    paragraph = (
+        f'<p>Ready to request proposals? Use the <a href="{checklist_route}">'
+        'furnishing quote comparison checklist</a> to ask both teams to price the same room '
+        'inventory, delivery and installation scope.</p>'
+    )
+    page.write_text(before + paragraph + end + after, encoding="utf-8")
+
 for page in sorted((dist / "compare").glob("*-pricing/index.html")):
     if page.parent.name == "furnishing-provider-pricing":
         continue
