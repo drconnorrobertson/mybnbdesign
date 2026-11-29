@@ -349,6 +349,12 @@ new_canonical_paths = (
 reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/',
     '/markets/austin-tx.html',
+    '/markets/buckeye-az.html',
+    '/markets/goodyear-az.html',
+    '/markets/broken-arrow-ok.html',
+    '/markets/simi-valley-ca.html',
+    '/markets/rochester-mn.html',
+    '/markets/lafayette-la.html',
     '/markets/scottsdale-az.html',
     '/markets/fort-lauderdale-fl.html',
     '/markets/lake-worth-beach-fl.html',
