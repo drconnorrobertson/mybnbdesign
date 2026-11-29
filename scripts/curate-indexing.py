@@ -361,6 +361,10 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/odessa-tx.html',
     '/markets/cambridge-ma.html',
     '/markets/new-braunfels-tx.html',
+    '/markets/fairfield-ca.html',
+    '/markets/ann-arbor-mi.html',
+    '/markets/thousand-oaks-ca.html',
+    '/markets/hartford-ct.html',
     '/markets/scottsdale-az.html',
     '/markets/fort-lauderdale-fl.html',
     '/markets/lake-worth-beach-fl.html',
@@ -404,6 +408,7 @@ new_canonical_paths += ('/markets/buckeye-az.html', '/markets/goodyear-az.html')
 new_canonical_paths += ('/markets/broken-arrow-ok.html', '/markets/simi-valley-ca.html', '/markets/rochester-mn.html', '/markets/lafayette-la.html')
 new_canonical_paths += ('/markets/vallejo-ca.html', '/markets/concord-ca.html', '/markets/arvada-co.html', '/markets/odessa-tx.html')
 new_canonical_paths += ('/markets/cambridge-ma.html', '/markets/new-braunfels-tx.html')
+new_canonical_paths += ('/markets/fairfield-ca.html', '/markets/ann-arbor-mi.html', '/markets/thousand-oaks-ca.html', '/markets/hartford-ct.html')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
