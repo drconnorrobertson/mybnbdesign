@@ -5,6 +5,7 @@ import json
 import re
 import sys
 import xml.etree.ElementTree as ET
+from urllib.parse import urljoin, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -531,6 +532,34 @@ for path in new_canonical_paths:
         ET.SubElement(row, f'{{{NS}}}lastmod').text = '2026-11-28'
 ET.indent(tree)
 tree.write(primary_sitemap, encoding='utf-8', xml_declaration=True)
+
+quote_checklist = '/airbnb-furnishing-quotes-comparison-checklist.html'
+quote_paths = {
+    quote_checklist,
+    '/resources/guides/quote-scope-comparison/',
+    '/resources/rental-furnishing-quote-normalization/',
+}
+assert (OUT / quote_checklist.lstrip('/')).is_file()
+quote_section = (
+    '<section aria-label="Compare furnishing bids" style="max-width:800px;margin:40px auto;padding:0 20px;">'
+    '<h2>Compare furnishing bids before you hire</h2>'
+    '<p>Give each provider the same room list, retained furniture inventory and target install date. '
+    'Use the <a href="' + quote_checklist + '">furnishing quote checklist</a> to compare what each bid '
+    'includes for furniture, delivery, assembly and removal of packaging.</p></section>'
+)
+for url in sorted(existing_urls | {ORIGIN + path for path in new_canonical_paths}):
+    if not re.fullmatch(re.escape(ORIGIN) + r'/markets/[^/]+\.html', url or ''):
+        continue
+    path = OUT / url.removeprefix(ORIGIN + '/')
+    page = path.read_text(encoding='utf-8')
+    links = re.findall(r"""\bhref\s*=\s*["']([^"']+)["']""", page)
+    targets = {urlsplit(urljoin(url, href)).path for href in links}
+    if targets & quote_paths or any(href.startswith('/decision-worksheets/furnishing-quote-') for href in targets):
+        continue
+    page, count = re.subn(r'</main>|<footer\b', lambda match: quote_section + match.group(), page, count=1)
+    assert count, f'No insertion point for city guide: {url}'
+    path.write_text(page, encoding='utf-8')
+    reviewed_dates[url] = '2026-11-29'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
