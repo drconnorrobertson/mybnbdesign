@@ -133,6 +133,7 @@ new_canonical_paths = (
     '/markets/salt-lake-city-ut.html',
     '/markets/moreno-valley-ca.html',
     '/markets/worcester-ma.html',
+    '/markets/sioux-falls-sd.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
