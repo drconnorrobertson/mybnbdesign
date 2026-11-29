@@ -75,7 +75,10 @@
     ],
     "workbook_id": 942,
     "workbook_topic": "Design and installation services",
-    "long_form": true
+    "long_form": true,
+    "related_questions": [
+      "best-angle-for-front-porch-listing-photo"
+    ]
   },
   {
     "slug": "organize-an-airbnb-entry-closet",
