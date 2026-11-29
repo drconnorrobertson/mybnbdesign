@@ -2,11 +2,12 @@
 const search = document.getElementById('comparison-search');
 if (search) {
   const cards = [...document.querySelectorAll('#comparison-results [data-comparison]')];
+  const normalize = value => value.toLowerCase().replace(/\bmy\s*bnb\s*design\b/g, 'mybnbdesign').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   search.addEventListener('input', () => {
-    const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const words = normalize(search.value).split(/\s+/).filter(word => word && word !== 'vs' && word !== 'versus');
     let count = 0;
     cards.forEach(card => {
-      card.hidden = !words.every(word => card.textContent.toLowerCase().includes(word));
+      card.hidden = !words.every(word => normalize(card.textContent).includes(word));
       if (!card.hidden) count++;
     });
     document.getElementById('search-count').textContent = `${count} comparison${count === 1 ? '' : 's'}`;
