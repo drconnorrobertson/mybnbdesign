@@ -147,6 +147,7 @@ new_canonical_paths = (
     '/compare/doorstep-furnishing-pricing/',
     '/alternatives/doorstep-furnishing-alternative/',
     '/compare/bnbready-rooms-pricing/',
+    '/alternatives/bnbready-rooms-alternative/',
     '/compare/mayker-interiors-pricing/',
     '/alternatives/mayker-interiors-alternative/',
     '/compare/companies/mybnbdesign-vs-mayker-interiors/',
