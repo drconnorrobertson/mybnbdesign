@@ -463,6 +463,8 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 )})
 new_canonical_paths += ('/markets/delray-beach-fl.html', '/markets/west-palm-beach-fl.html', '/markets/boca-raton-fl.html', '/markets/pompano-beach-fl.html', '/markets/round-rock-tx.html', '/markets/jackson-ms.html', '/markets/stamford-ct.html', '/markets/lewisville-tx.html', '/markets/coral-springs-fl.html', '/markets/new-haven-ct.html', '/markets/fullerton-ca.html', '/markets/orange-ca.html', '/markets/torrance-ca.html', '/markets/cedar-rapids-ia.html', '/markets/west-valley-city-ut.html', '/markets/hampton-va.html', '/markets/dayton-oh.html')
 reviewed_dates[ORIGIN + '/markets/delray-beach-fl.html'] = '2026-11-29'
+new_canonical_paths += ('/markets/palm-beach-gardens-fl.html',)
+reviewed_dates[ORIGIN + '/markets/palm-beach-gardens-fl.html'] = '2026-11-29'
 new_canonical_paths += ('/markets/fargo-nd.html',)
 new_canonical_paths += ('/markets/warren-mi.html', '/markets/pasadena-ca.html')
 new_canonical_paths += ('/markets/kent-wa.html', '/markets/carrollton-tx.html')

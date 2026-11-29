@@ -145,51 +145,10 @@
     },
     {
       "slug": "airbnb-designer-vs-furniture-package-vs-local-installer",
-      "title": "Airbnb Designer vs Furniture Package vs Installer",
-      "description": "Compare three rental furnishing approaches by layout responsibility, purchasing, receiving, assembly, styling and ongoing replacement needs.",
-      "intro": "A designer, a furniture package and a local installation team can each solve part of a rental furnishing project. The right choice depends on who will make decisions and coordinate the remaining work. Use this comparison to assign responsibilities before buying overlapping services or leaving a task unowned.",
-      "items": [
-        [
-          "Choose a designer when the plan is unresolved",
-          "A design engagement can address room layouts, selections and visual coordination, but implementation varies by contract. Ask whether measurements, revisions and purchasing are included. If you need someone to manage delivery and installation, confirm those tasks explicitly rather than inferring them from the word design."
-        ],
-        [
-          "Choose a package when its inventory fits",
-          "A defined package can simplify selection when its dimensions, quantities and specifications fit the property. Request the actual item list and substitution terms. Check that dining, storage and living-room use support the intended guest group; bedroom count alone is an incomplete specification."
-        ],
-        [
-          "Choose an installer when decisions are already made",
-          "A local team can execute an approved inventory and layout when materials, access and assembly instructions are ready. Confirm whether it also handles receiving and claims. Do not assume the team is responsible for redesigning a room if purchased pieces do not fit."
-        ],
-        [
-          "Identify the project coordinator",
-          "Someone must reconcile the plan, purchase orders, deliveries and installed result. In a combined approach, write down who owns that coordination. If you retain it as the owner, plan for approvals and exceptions instead of treating separate vendors as a turnkey service."
-        ],
-        [
-          "Compare the exceptions process",
-          "Ask who responds to damage, backorders, incorrect quantities and measurements that change after possession. The value of a service often becomes clearer when something goes wrong. Require a path for approvals and credits that does not depend on verbal messages between several teams."
-        ],
-        [
-          "Connect installation to turnover",
-          "The final setup must be maintainable by the operating team. Request product identifiers, spare-parts information and care instructions regardless of purchasing method. Ask the cleaner to review storage and access before final approval, especially when a package introduces unfamiliar materials or mechanisms."
-        ],
-        [
-          "Price the complete combination",
-          "Build one responsibility table for every proposed approach and add the work you still need to arrange. Include your coordination obligations as a practical consideration without assigning an invented hourly value. Compare bids only after the missing delivery, receiving and installation scopes have been quoted."
-        ]
-      ],
-      "example": "Illustrative combination: an owner hires a designer for layouts and selections, purchases approved goods directly and contracts a local team for receiving and installation. This can be workable when one person controls revisions and resolves exceptions. Without that owner, each vendor may finish its narrow task while the property remains incomplete.",
-      "action": "Ask every provider to mark each task as included, optional or excluded. Name the coordinator and approval contact on the same sheet. Then use the design roadmap to check the sequence from measured brief through the installed inventory and operating handoff.",
-      "faq": [
-        [
-          "Is a furniture package always cheaper?",
-          "No universal comparison is reliable. Compare the actual goods, fees and remaining local work in written proposals for your property."
-        ],
-        [
-          "Can an owner coordinate the project remotely?",
-          "Yes, if local measurements, receiving, access and inspection responsibilities are assigned. Remote coordination still needs someone who can verify the installed result."
-        ]
-      ]
+      "title": "Airbnb Designer vs. Furniture Package vs. Local Installer",
+      "description": "Compare designer-led, furniture-package and local installer bids using the same inventory and scope. Assign ordering, receiving, damage claims and final acceptance before hiring.",
+      "intro": "Compare designer-led, furniture-package and local installer bids using the same inventory and scope. Assign ordering, receiving, damage claims and final acceptance before hiring.",
+      "editorialFile": "scripts/designer-package-installer.fragment"
     }
   ]
 }

@@ -49,7 +49,7 @@ LINK_MAP = {
     "coastal style": "/blog/coastal-style-airbnb-design.html",
     "bohemian style": "/blog/bohemian-airbnb-interior-design.html",
     "minimalist design": "/blog/minimalist-airbnb-interior-design.html",
-    "mid-century modern": "/blog/mid-century-modern-airbnb-design.html",
+    "mid-century modern": "/blog/mid-century-modern-airbnb-design/",
     "industrial style": "/blog/industrial-airbnb-interior-design.html",
     "Scandinavian design": "/blog/scandinavian-airbnb-interior-design.html",
     "Art Deco": "/blog/art-deco-airbnb-interior-design.html",
