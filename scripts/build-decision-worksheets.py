@@ -319,7 +319,7 @@ def add_reference_links(output, decision, scenarios, reference):
     items = "".join(f"<li>{link(route(decision, scenario), title(decision, scenario))}</li>" for scenario in scenarios)
     block = (
         start + '<section class="section" style="max-width:52rem;margin:auto;padding:1.5rem">'
-        f"<h2>{html.escape(decision.title)} worksheets by property type</h2>"
+        f'<h2 id="{decision.slug}-worksheets">{html.escape(decision.title)} worksheets by property type</h2>'
         f"<details><summary>Browse property-specific worksheets</summary><ul>{items}</ul></details></section>" + end
     )
     if start in existing:
