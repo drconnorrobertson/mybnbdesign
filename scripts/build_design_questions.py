@@ -41,18 +41,52 @@ def add_section(root, route, kind, section):
 
 
 def render_answer(entry):
-    sections = "".join(
-        f"<section><h2>{ui.esc(heading)}</h2>{ui.paragraphs(prose)}</section>"
-        for heading, prose in entry["sections"]
-    )
+    summary = ui.paragraphs(entry["answer"])
+    if examples := entry.get("budget_examples"):
+        labels = ("Property", "Merchandise", "Freight and placement", "Taxes and fees", "Design", "Reserve", "Total")
+        headings = "".join(f'<th scope="col">{label}</th>' for label in labels)
+        rows = []
+        for property_type, *amounts in examples:
+            values = "".join(f"<td>${amount:,}</td>" for amount in [*amounts, sum(amounts)])
+            rows.append(f'<tr><th scope="row">{ui.esc(property_type)}</th>{values}</tr>')
+        summary += (
+            '<div class="artifact-table-wrap" role="region" aria-label="Illustrative furnishing budgets" tabindex="0">'
+            '<table class="artifact-table"><caption>Hypothetical U.S. furnishing budgets. Project scopes differ.</caption>'
+            f'<thead><tr>{headings}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+        )
+    figure = entry.get("figure")
+    if figure:
+        summary += (
+            '<figure class="guide-figure">'
+            f'<img src="{ui.esc(figure["src"])}" alt="{ui.esc(figure["alt"])}" '
+            f'width="{figure["width"]}" height="{figure["height"]}" loading="lazy" decoding="async">'
+            f'<figcaption>{ui.esc(figure["caption"])}</figcaption></figure>'
+        )
+    sections = list(enumerate(entry["sections"], 1))
+    if entry.get("long_form"):
+        summary += (
+            '<nav class="guide-contents" aria-label="On this page"><h2>On this page</h2>'
+            + links_markup((f"#section-{index}", heading) for index, (heading, _) in sections)
+            + '</nav>'
+        )
+        body = "".join(
+            f'<section aria-labelledby="section-{index}"><h2 id="section-{index}">{ui.esc(heading)}</h2>'
+            f'{ui.paragraphs(prose)}</section>'
+            for index, (heading, prose) in sections
+        )
+    else:
+        body = "".join(
+            f"<section><h2>{ui.esc(heading)}</h2>{ui.paragraphs(prose)}</section>"
+            for _, (heading, prose) in sections
+        )
     sources = entry.get("sources", [])
     if sources:
         for url, label in sources:
             address = urlsplit(url)
             if address.scheme != "https" or not address.hostname or not label.strip():
                 raise ValueError(f"Invalid source for {entry['slug']}")
-        sections += f'<section class="guide-sources"><h2>Sources</h2>{links_markup(sources)}</section>'
-    return ui.paragraphs(entry["answer"]) + sections
+        body += f'<section class="guide-sources"><h2>Sources</h2>{links_markup(sources)}</section>'
+    return summary + body
 
 
 def links_markup(links):
@@ -91,8 +125,18 @@ def build(root, entries):
         if len(sections) < 3 or any(not heading.strip() or not prose.strip() for heading, prose in sections):
             raise ValueError(f"Question needs actionable sections: {slug}")
         words = len(entry["answer"].split()) + sum(len(prose.split()) for _, prose in sections)
-        if words < 150:
+        if words < (2001 if entry.get("long_form") else 150):
             raise ValueError(f"Question needs a developed answer: {slug}")
+        if figure := entry.get("figure"):
+            path = figure["src"]
+            if not (
+                re.fullmatch(r"/assets/images/(?:[a-z0-9-]+/)*[a-z0-9-]+\.(?:avif|webp|png|jpe?g)", path)
+                and (root / path.lstrip("/")).is_file()
+                and figure["alt"].strip()
+                and figure["caption"].strip()
+                and all(type(figure[axis]) is int and figure[axis] > 0 for axis in ("width", "height"))
+            ):
+                raise ValueError(f"Question has an invalid figure: {slug}")
         entry["route"] = entry.get("owner", HUB + slug + "/")
         dates[entry["route"]] = entry.get("published", DATE)
         by_topic[entry["topic"]].append(entry)
