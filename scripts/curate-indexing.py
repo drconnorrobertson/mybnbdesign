@@ -158,6 +158,8 @@ new_canonical_paths = (
     '/markets/brownsville-tx.html',
     '/markets/huntington-beach-ca.html',
     '/markets/tempe-az.html',
+    '/markets/akron-oh.html',
+    '/markets/clarksville-tn.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
