@@ -369,6 +369,7 @@ reviewed_dates[ORIGIN + '/markets/delray-beach-fl.html'] = '2026-11-29'
 new_canonical_paths += ('/markets/fargo-nd.html',)
 new_canonical_paths += ('/markets/warren-mi.html', '/markets/pasadena-ca.html')
 new_canonical_paths += ('/markets/kent-wa.html', '/markets/carrollton-tx.html')
+new_canonical_paths += ('/markets/sterling-heights-mi.html', '/markets/santa-clara-ca.html')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
