@@ -68,6 +68,23 @@ NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', NS)
 reviewed_dates = {ORIGIN + '/learn/reference/' + key + '/': '2026-10-19' for key in EDITORIAL}
 reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
+    '/blog/airbnb-guests-pay-more-design-than-hotels/',
+    '/blog/airbnb-listing-photos-design-guide/',
+    '/blog/airbnb-vs-hotel-design-what-guests-expect/',
+    '/blog/color-psychology-airbnb-drive-bookings/',
+    '/blog/creating-boutique-hotel-vibes-airbnb/',
+    '/blog/design-mistakes-costing-bookings/',
+    '/blog/design-upgrades-pay-themselves-90-days/',
+    '/blog/free-low-cost-design-tools-airbnb-hosts/',
+    '/blog/guest-experience-design-beyond-furniture/',
+    '/blog/hotel-amenities-every-airbnb-should-copy/',
+    '/blog/increase-airbnb-revenue-interior-design/',
+    '/blog/price-airbnb-higher-better-design/',
+    '/blog/professional-airbnb-design-worth-investment/',
+    '/blog/roi-professional-airbnb-design/',
+    '/blog/seasonal-design-updates-bookings-year-round/',
+    '/blog/staging-airbnb-increases-bookings/',
+    '/blog/what-hotels-get-wrong-airbnbs-get-right/',
     '/markets/nashville-tn.html',
     '/markets/scottsdale-az.html',
     '/services.html',
