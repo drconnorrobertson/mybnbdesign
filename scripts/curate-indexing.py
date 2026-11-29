@@ -345,6 +345,11 @@ new_canonical_paths = (
     '/markets/oklahoma-city-ok.html',
     '/markets/washington-dc.html',
 )
+reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
+    '/markets/',
+    '/markets/austin-tx.html',
+    '/markets/scottsdale-az.html',
+)})
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
