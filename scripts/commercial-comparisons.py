@@ -88,6 +88,8 @@ print(DATA['brand']+': updated '+str(2*len(DATA['providers']))+' comparison/alte
 
 
 # Use the provider-specific quote question already published on each directory page.
+revised_alternative_urls = set()
+alternative_revision_date = "2026-11-28"
 for page in sorted((ROOT / "alternatives").glob("*-alternative/index.html")):
     markup = page.read_text(encoding="utf-8")
     generic = re.search(
@@ -107,4 +109,30 @@ for page in sorted((ROOT / "alternatives").glob("*-alternative/index.html")):
     description = unescape(generic.group(1)) + ". " + unescape(question.group(1))
     markup = markup.replace(e(old_description, quote=True), e(description, quote=True))
     markup = markup.replace(json.dumps(old_description), json.dumps(description))
+    def update_alternative_schema(match):
+        data = json.loads(match[2])
+        for item in data if isinstance(data, list) else [data]:
+            if item.get("@type") == "WebPage":
+                item["dateModified"] = alternative_revision_date
+        return match[1] + json.dumps(data, ensure_ascii=False) + match[3]
+
+    markup = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)',
+                    update_alternative_schema, markup, flags=re.S)
     page.write_text(markup, encoding="utf-8")
+    revised_alternative_urls.add(DATA["origin"] + "/" + str(page.parent.relative_to(ROOT)) + "/")
+
+for sitemap in ROOT.glob("sitemap*.xml"):
+    xml = sitemap.read_text(encoding="utf-8")
+    def update_alternative_date(match):
+        entry = match[0]
+        location = re.search(r"<loc>(.*?)</loc>", entry)
+        if not location or location[1] not in revised_alternative_urls:
+            return entry
+        lastmod = f"<lastmod>{alternative_revision_date}</lastmod>"
+        if "<lastmod>" in entry:
+            return re.sub(r"<lastmod>.*?</lastmod>", lastmod, entry)
+        return entry.replace("</url>", lastmod + "</url>")
+
+    revised = re.sub(r"<url>.*?</url>", update_alternative_date, xml, flags=re.S)
+    if revised != xml:
+        sitemap.write_text(revised, encoding="utf-8")
