@@ -35,11 +35,33 @@ for name,title,body in parents:
  else:text=re.sub(r'<footer\b',lambda m:block+m[0],text,count=1)
  p.write_text(text)
  changed['https://www.mybnbdesign.com/'+name.replace('index.html','')]='2026-11-21'
+# Buyer guide repairs in PRs 639, 641 and 642.
+for slug in (
+ 'best-rug-for-vacation-rental',
+ 'best-desk-for-airbnb-remote-workers',
+ 'best-washer-dryer-for-airbnb',
+ 'best-fire-pit-for-vacation-rental',
+ 'best-pillows-for-airbnb',
+ 'best-duvet-for-vacation-rental',
+ 'best-bar-cart-for-airbnb',
+ 'best-plants-for-airbnb',
+ 'best-wifi-router-for-airbnb',
+ 'best-shower-head-for-vacation-rental',
+ 'best-hangers-for-airbnb-closet',
+ 'best-luggage-rack-for-airbnb',
+ 'best-doormat-for-vacation-rental',
+ 'best-bath-mat-for-vacation-rental',
+ 'best-cleaning-supplies-for-airbnb',
+ 'best-patio-furniture-for-vacation-rental',
+):
+ changed['https://www.mybnbdesign.com/blog/'+slug+'/']='2026-11-29'
 for p in ROOT.glob('sitemap*.xml'):
  text=p.read_text()
  def date(m):
   block=m[0];url=re.search(r'<loc>(.*?)</loc>',block)[1]
   if url not in changed:return block
+  existing=re.search(r'<lastmod>(.*?)</lastmod>',block)
+  if existing and existing[1] >= changed[url]:return block
   tag='<lastmod>'+changed[url]+'</lastmod>'
   return re.sub(r'<lastmod>.*?</lastmod>',tag,block) if '<lastmod>' in block else block.replace('</loc>','</loc>'+tag)
  text=re.sub(r'<url>.*?</url>',date,text,flags=re.S);p.write_text(text)
