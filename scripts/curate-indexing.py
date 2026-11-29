@@ -141,6 +141,7 @@ new_canonical_paths = (
     '/blog/airbnb-bedroom-setup-checklist/',
     '/compare/furlow-stays-pricing/',
     '/compare/chill-hut-design-pricing/',
+    '/compare/rank-one-stays-pricing/',
     '/compare/anna-le-pley-taylor-pricing/',
     '/compare/blue-olive-property-pricing/',
     '/compare/hayes-and-co-interiors-pricing/',
