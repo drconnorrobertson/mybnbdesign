@@ -152,6 +152,8 @@ new_canonical_paths = (
     '/markets/vancouver-wa.html',
     '/markets/oxnard-ca.html',
     '/markets/birmingham-al.html',
+    '/markets/providence-ri.html',
+    '/markets/montgomery-al.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
