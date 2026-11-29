@@ -91,6 +91,9 @@
     },
     {
       "slug": "airbnb-full-redesign-vs-targeted-refresh",
+      "related": [
+        ["/faq/pricing/#refresh-versus-full-redesign-cost", "Compare an itemized refresh and full redesign budget"]
+      ],
       "title": "Airbnb Full Redesign vs Targeted Refresh",
       "description": "Decide whether your rental needs a full redesign or a focused refresh using layout, condition, cleaning, photography and procurement evidence.",
       "intro": "Choose the size of a rental design project by the problem you can document. A full redesign may be appropriate when the layout and inventory no longer fit the intended guest group. A targeted refresh can be more practical when the underlying setup works and a few specific components need attention.",
