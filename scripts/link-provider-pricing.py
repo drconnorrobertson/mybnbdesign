@@ -36,19 +36,25 @@ for page in sorted((dist / "compare" / "companies").glob("*-vs-*/index.html")):
 print(f"Added pricing links to {updated} provider comparisons.")
 
 quote_route = "/contact.html#furnishing-quote-before-closing"
-quote_section = (
-    '<section aria-label="Compare a furnishing quote"><h2>Get a comparable furnishing quote</h2>'
-    '<p>Use the same room inventory and scope when you request estimates. Ask each provider '
-    'to itemize design, furnishings, freight and installation so you can compare the total.</p>'
-    f'<p><a href="{quote_route}">Discuss a furnishing quote with My BNB Design</a></p></section>'
-)
+checklist_route = "/airbnb-furnishing-quotes-comparison-checklist.html"
 for page in sorted((dist / "compare").glob("*-pricing/index.html")):
     if page.parent.name == "furnishing-provider-pricing":
         continue
     html = page.read_text(encoding="utf-8")
-    if f'href="{quote_route}"' in html or 'href="/contact.html"' in html:
+    paragraphs = []
+    if f'href="{checklist_route}"' not in html:
+        paragraphs.append(
+            f'<p>Use the <a href="{checklist_route}">furnishing quote comparison checklist</a> '
+            'to give each provider the same room inventory and track what they include.</p>'
+        )
+    if f'href="{quote_route}"' not in html and 'href="/contact.html"' not in html:
+        paragraphs.append(
+            f'<p><a href="{quote_route}">Discuss a furnishing quote with My BNB Design</a></p>'
+        )
+    if not paragraphs:
         continue
     before, end, after = html.partition("</main>")
     if not end:
         raise ValueError(f"No pricing content boundary in {page}")
-    page.write_text(before + quote_section + end + after, encoding="utf-8")
+    section = '<section><h2>Compare furnishing quotes</h2>' + "".join(paragraphs) + '</section>'
+    page.write_text(before + section + end + after, encoding="utf-8")
