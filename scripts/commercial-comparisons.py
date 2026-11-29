@@ -59,12 +59,14 @@ alternative_descriptions = {
     "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
 }
 alternative_revision_dates = {
+    '/alternatives/bee-setups-alternative/': '2026-11-29',
     '/alternatives/showplace-alternative/': '2026-11-29',
     '/alternatives/fulhaus-alternative/': '2026-11-29',
     '/alternatives/hostgpo-alternative/': '2026-11-29',
     '/alternatives/minoan-alternative/': '2026-11-29',
 }
 buyer_alternative_titles = {
+    'Bee Setups': 'Bee Setups Alternatives: Compare Rental Furnishing & Setup',
     'Fülhaus': 'Fülhaus Alternatives: AI Design, Sourcing & Setup',
     'Minoan': 'Minoan Alternatives: Compare Furniture Sourcing & Setup',
     'HostGPO': 'HostGPO Alternatives: Compare Memberships & Purchasing',
