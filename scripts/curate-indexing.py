@@ -463,6 +463,7 @@ new_canonical_paths += ('/markets/tyler-tx.html', '/markets/miami-gardens-fl.htm
 new_canonical_paths += ('/markets/allen-tx.html', '/markets/springfield-il.html', '/markets/beaumont-tx.html')
 new_canonical_paths += ('/markets/south-fulton-ga.html', '/markets/carlsbad-ca.html', '/markets/sparks-nv.html', '/markets/gresham-or.html')
 new_canonical_paths += ('/markets/santa-maria-ca.html', '/markets/hillsboro-or.html', '/markets/peoria-il.html', '/markets/davie-fl.html')
+new_canonical_paths += ('/markets/edinburg-tx.html', '/markets/pueblo-co.html', '/markets/ventura-ca.html', '/markets/palm-coast-fl.html')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
