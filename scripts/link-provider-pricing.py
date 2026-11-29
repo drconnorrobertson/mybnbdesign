@@ -65,7 +65,8 @@ for page in direct_comparisons:
 for page in sorted((dist / "compare").glob("*-pricing/index.html")):
     if page.parent.name == "furnishing-provider-pricing":
         continue
-    html = page.read_text(encoding="utf-8")
+    original = page.read_text(encoding="utf-8")
+    html = original
     paragraphs = []
     directory_route = "/compare/furnishing-provider-pricing/"
     if f'href="{directory_route}"' not in html:
@@ -79,7 +80,11 @@ for page in sorted((dist / "compare").glob("*-pricing/index.html")):
         paragraphs.append(
             f'<p><a href="{quote_route}">Discuss a furnishing quote with My BNB Design</a></p>'
         )
+    for label in ("Request a MyBnBDesign quote", "Request a MyBnBDesign proposal"):
+        html = html.replace(f'href="/contact.html">{label}</a>', f'href="{quote_route}">{label}</a>')
     if not paragraphs:
+        if html != original:
+            page.write_text(html, encoding="utf-8")
         continue
     before, end, after = html.partition("</main>")
     if not end:
