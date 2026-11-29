@@ -9,6 +9,7 @@ const stages = [
   [process.execPath,['scripts/decision-guides.cjs']],
   ['python3',['scripts/build_str_company_library.py','--missing-pairs']],
   [process.execPath,['scripts/prepare-static.mjs']],
+  ['python3',['scripts/build_design_questions.py','dist']],
   ['python3',['scripts/commercial-comparisons.py','dist']],
   ['python3',['scripts/link-provider-pricing.py','dist']],
   [process.execPath,['scripts/instrument-conversions.mjs','dist']],

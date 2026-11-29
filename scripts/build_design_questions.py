@@ -1,0 +1,145 @@
+"""Render reviewed rental design answers and connect them to their guide owners."""
+
+import argparse
+import json
+import re
+import xml.etree.ElementTree as ET
+from collections import Counter, defaultdict
+from pathlib import Path
+
+import build_host_library as ui
+
+HUB = "/resources/design-questions/"
+DATE = "2026-11-29"
+MARKER = "design-question-library"
+TOPICS = {
+    "Budget and sourcing": "/resources/planning/",
+    "Rooms and furnishings": "/resources/comfort/",
+    "Design and staging": "/resources/layouts/",
+}
+
+
+def write_page(root, route, markup):
+    path = ui.target(root, route)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(markup, encoding="utf-8")
+
+
+def add_section(root, route, kind, section):
+    path = ui.target(root, route)
+    markup = path.read_text(encoding="utf-8")
+    marker = f"<!-- {MARKER}-{kind} -->"
+    if marker in markup:
+        raise ValueError(f"Duplicate design question section in {route}")
+    end = markup.rfind("</main>")
+    if end < 0:
+        end = markup.rfind("<footer")
+    if end < 0:
+        raise ValueError(f"No content insertion point in {route}")
+    write_page(root, route, markup[:end] + marker + section + "\n" + markup[end:])
+
+
+def render_answer(entry):
+    sections = "".join(
+        f"<section><h2>{ui.esc(heading)}</h2>{ui.paragraphs(prose)}</section>"
+        for heading, prose in entry["sections"]
+    )
+    return ui.paragraphs(entry["answer"]) + sections
+
+
+def links_markup(links):
+    return "<ul>" + "".join(f"<li>{ui.link(route, label)}</li>" for route, label in links) + "</ul>"
+
+
+def update_sitemap(root, routes):
+    sitemap = root / "sitemap.xml"
+    tree = ET.parse(sitemap)
+    tag = lambda name: f"{{{ui.NS}}}{name}"
+    entries = {row.findtext(tag("loc")): row for row in tree.getroot()}
+    for route in sorted(routes):
+        url = ui.ORIGIN + route
+        row = entries.get(url)
+        if row is None:
+            row = ET.SubElement(tree.getroot(), tag("url"))
+            ET.SubElement(row, tag("loc")).text = url
+        lastmod = row.find(tag("lastmod"))
+        if lastmod is None:
+            lastmod = ET.SubElement(row, tag("lastmod"))
+        lastmod.text = DATE
+    ET.indent(tree)
+    tree.write(sitemap, encoding="utf-8", xml_declaration=True)
+
+
+def build(root, entries):
+    by_topic = defaultdict(list)
+    root_links = defaultdict(list)
+    ui.DATE = DATE
+    for entry in entries:
+        slug = entry["slug"]
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            raise ValueError(f"Invalid question slug: {slug}")
+        if len(entry["sections"]) < 3 or len(render_answer(entry).split()) < 190:
+            raise ValueError(f"Question needs a developed answer: {slug}")
+        entry["route"] = entry.get("owner", HUB + slug + "/")
+        by_topic[entry["topic"]].append(entry)
+
+    questions = Counter(entry["question"].casefold() for entry in entries)
+    routes = Counter(entry["route"] for entry in entries)
+    slugs = {entry["slug"]: entry for entry in entries}
+    if not entries or len(questions) != len(entries) or len(routes) != len(entries) or len(slugs) != len(entries):
+        raise ValueError("Each published question needs a unique question and route")
+
+    cards = []
+    hub_crumbs = [("/", "Home"), ("/resources/", "Resources"), (HUB, "Design questions")]
+    for topic, topic_entries in by_topic.items():
+        topic_slug = topic.lower().replace(" ", "-")
+        cards.append(f'<section class="guide-content"><h2 id="{topic_slug}">{ui.esc(topic)}</h2>')
+        cards.append(links_markup((item["route"], item["question"]) for item in topic_entries))
+        cards.append("</section>")
+        root_links[TOPICS[topic]].append((HUB + "#" + topic_slug, topic + " questions"))
+        for entry in topic_entries:
+            route = entry["route"]
+            title = entry["question"]
+            authored = render_answer(entry)
+            related = [tuple(pair) for pair in entry["related"]]
+            for target, _ in related:
+                if not ui.target(root, target).is_file() or target == route:
+                    raise ValueError(f"Invalid related route: {route} → {target}")
+                root_links[target].append((route, title))
+            more_answers = [
+                (slugs[slug]["route"], slugs[slug]["question"])
+                for slug in entry.get("related_questions", [])
+            ]
+            extra = links_markup(list(dict(related + more_answers).items()) + [(HUB, "Browse rental design questions")])
+            if "owner" in entry:
+                add_section(root, route, "answer", f'<section class="container guide-content"><h2>{ui.esc(title)}</h2>{authored}<h2>Related design guidance</h2>{extra}</section>')
+                continue
+            crumbs = hub_crumbs + [(route, title)]
+            description = entry["description"]
+            main = (
+                f'<header class="library-header">{ui.breadcrumbs(crumbs)}<h1>{ui.esc(title)}</h1></header>'
+                f'<article class="guide-content">{authored}'
+                f'<section class="guide-related"><h2>Related design guidance</h2>{extra}</section></article>'
+            )
+            write_page(root, route, ui.shell(title, description, route, main, crumbs, article=True))
+
+    title = "Short-term rental design and furnishing questions"
+    summary = "Practical answers for planning, furnishing, styling and photographing a short-term rental."
+    intro = f'<header class="library-header">{ui.breadcrumbs(hub_crumbs)}<h1>{title}</h1><p class="lead">{summary}</p></header>'
+    write_page(root, HUB, ui.shell(title, summary, HUB, intro + "".join(cards), hub_crumbs))
+    for parent in ("/resources/", "/faq/"):
+        root_links[parent].append((HUB, title))
+    for target, links in root_links.items():
+        add_section(root, target, "links", '<section class="library-resource-panel" aria-label="Related rental design answers"><h2>Related rental design answers</h2>' + links_markup(links) + '</section>')
+
+    update_sitemap(root, {*routes, HUB, *root_links})
+    return len(entries), sum("owner" not in item for item in entries), len(root_links)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    content = Path(__file__).with_name("design-questions.json").read_text(encoding="utf-8")
+    answers, new, parents = build(args.output, json.loads(content))
+    print(f"Published {answers} reviewed rental design answers ({new} new routes) with links from {parents} existing pages.")
