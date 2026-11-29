@@ -1,0 +1,495 @@
+[
+  {
+    "slug": "reduce-trip-hazards-in-a-vacation-rental-living-room",
+    "answer": "Clear the path between seating and connecting rooms, then address loose rugs, cords, and furniture edges. Match the layout people actually use rather than the arrangement that looks clearest before they sit down.",
+    "sections": [
+      [
+        "Find what moves under ordinary use",
+        "Pull out ottomans, recline chairs if available, and place tables where people reach them. Look for furniture that drifts into the route or has sharp corners at main turns. Move movable pieces to marked reset positions. Consider removing a rug that cannot remain stable and flat in the location."
+      ],
+      [
+        "Manage cords and lighting",
+        "Route cables away from the path and make switches easy to locate. Check visibility near the edge of the rug and across flooring changes. Arrange qualified help for unsafe electrical or fixed surface work. Improve visibility from the entry so guests see the path before walking into it."
+      ],
+      [
+        "Add a short reset check",
+        "From the main entry, carry a drink to a chair and walk onward to the dining area. Check the floor with furniture in its expected position, and report damage or movement before the next guest uses it."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the living room in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Clear the path between seating and connecting rooms, then address loose rugs, cords, and furniture edges.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 841,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-dining-area"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-dining-area",
+    "answer": "Improve wheelchair access by providing an open, integrated place at the table and a route guests can use with the other seats occupied. Check useful clearance beneath the table as well as space beside it.",
+    "sections": [
+      [
+        "Measure the seating position in use",
+        "Record actual clear opening beneath the table, how far supports extend, and what width and depth are clear at the proposed position. Check the approach and nearby turns and account for someone seated on either side. Look for a base or table apron that changes the available space."
+      ],
+      [
+        "Plan the normal arrangement",
+        "Leave a useful dining position open by default or put the removable chair where it can be relocated easily. Check that the route from the kitchen stays open and a guest can reach the tabletop. Ask an accessibility professional for site-specific advice if fixed barriers or new construction are involved."
+      ],
+      [
+        "Explain the setup accurately",
+        "Photograph the usable position and record the clear dimensions and all connecting steps or thresholds. Explain when the table is adjustable or the setup changes, and invite guests to compare the details with their needs."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the dining area in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve wheelchair access by providing an open, integrated place at the table and a route guests can use with the other seats occupied.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 842,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "reduce-trip-hazards-in-a-vacation-rental-living-room",
+      "dining-area-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "dining-area-layout-changes-for-a-short-term-rental",
+    "answer": "Arrange the dining area so seated guests and people carrying plates can use it at the same time. Place the table to preserve the most important route and check how chairs, benches, and nearby doors interact.",
+    "sections": [
+      [
+        "Measure the occupied area",
+        "Tape out several table sizes and pull out sample chairs. Check room to sit and stand and how much space remains between occupied seats and walls. Open any cabinet, patio, or refrigerator doors that can affect the route. Ask someone to carry a tray between the kitchen and table during the test."
+      ],
+      [
+        "Choose seating that clears the route",
+        "Compare chairs that tuck in and benches that are easy to approach for your guests. Test a table base under the proposed setting and provide enough room for occupants to change places. Move sideboards or extra furniture if they only leave paths around the room when seats are empty."
+      ],
+      [
+        "Record the finished layout",
+        "Photograph the normal table position, chairs, and open side to use at every turnover. Repeat the test for an extendable table in its largest advertised configuration."
+      ]
+    ],
+    "question": "What layout changes would make the dining area easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Arrange the dining area so seated guests and people carrying plates can use it at the same time.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 843,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-dining-area",
+      "lighting-upgrades-for-an-airbnb-dining-area"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-dining-area",
+    "answer": "Use dining lighting that lets guests see food, faces, and the route around occupied chairs. Check lighting from seated positions and add practical light near service surfaces, rather than lighting only the center of the table.",
+    "sections": [
+      [
+        "Find the visual gaps",
+        "Turn on the normal lighting and place settings at each seat. Check deep shadows across faces or plates, reflections from glossy finishes, and glare from bare lamps. Walk from the kitchen carrying dishes and check transitions in brightness. Look at the tabletop from both ends of the room."
+      ],
+      [
+        "Match light to use and controls",
+        "Choose fixture coverage for the full table, including any extensions guests use. Provide a light level suitable for preparing or cleaning up and a comfortable option for eating if the setup permits. Consult qualified help for installation or wiring and use compatible fixtures and controls."
+      ],
+      [
+        "Run a real meal test",
+        "Sit in different positions after dark. Confirm people can see the menu or a simple game, find nearby paths and switches, and carry hot dishes without stepping into a darker obstruction."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the dining area of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Use dining lighting that lets guests see food, faces, and the route around occupied chairs.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 844,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "dining-area-layout-changes-for-a-short-term-rental",
+      "photograph-dining-area-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-dining-area-accessibility-for-a-vacation-rental",
+    "answer": "Show the dining route, table base, chair positions, and usable open space from several viewpoints. Add measured details, since a single photo can make a narrow or obstructed spot look more open than it is.",
+    "sections": [
+      [
+        "Document the entire approach",
+        "Start where guests enter the dining area and show any turns, doorway transitions, or steps. Photograph furniture with chairs in their ordinary positions and show the table from a low view that reveals its supports. Include any available open seating position and how it connects to the main route."
+      ],
+      [
+        "Caption measurable facts",
+        "Record applicable clear doorway measurements and useful space beneath and beside the table. Note where a measurement is taken and whether a chair was moved. Describe limitations plainly. Refresh the photos and dimensions after replacing chairs, moving the table, or adding rugs."
+      ],
+      [
+        "Check whether a guest can tell what is provided",
+        "Ask someone outside the project to identify an open dining spot and any features that constrain it. If the table photo shows a bench you remove between stays, replace the image with the real guest setup."
+      ]
+    ],
+    "question": "What accessibility features of the dining area should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Show the dining route, table base, chair positions, and usable open space from several viewpoints.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 845,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-dining-area",
+      "reduce-trip-hazards-in-a-vacation-rental-dining-area"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-in-a-vacation-rental-dining-area",
+    "answer": "Reduce dining trip hazards by protecting the routes around pulled-out chairs, fixing loose surfaces, and giving any extra seats a stable place to go. Test the room during a full meal setup rather than when it is empty.",
+    "sections": [
+      [
+        "Look for changes during use",
+        "Pull every chair out and have someone carry a plate to each seat. Find legs extending into paths, a rug too small for chair movement, or a nearby cabinet opening over a walkway. Move extra furniture out of the route. Check that no lighting or electronics cords cross the path."
+      ],
+      [
+        "Resolve visibility and floor issues",
+        "Check the space in evening lighting and at connected doorway thresholds. Consider removing a rug or choosing a stable suitable arrangement if it curls or catches feet. Flag damaged flooring or loose transitions for qualified assessment and follow instructions when changing installed pieces or lights."
+      ],
+      [
+        "Make the reset predictable",
+        "Take a photo of the normal chair and rug placement. Have the cleaner verify that the floor and expected paths are clear after wiping down and putting away spare seating."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the dining area in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Reduce dining trip hazards by protecting the routes around pulled-out chairs, fixing loose surfaces, and giving any extra seats a stable place to go.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 846,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-dining-area-accessibility-for-a-vacation-rental",
+      "wheelchair-access-to-a-vacation-rental-kitchen"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-kitchen",
+    "answer": "Improve kitchen wheelchair access by assessing a continuous route to useful work, storage, and appliance positions. Focus on the tasks guests can actually do, and use qualified assessment before structural, plumbing, or electrical changes.",
+    "sections": [
+      [
+        "Trace an ordinary kitchen task",
+        "Map a route from entry to the space where guests store food, prepare a meal, and clean up. Measure with drawers, doors, and the refrigerator in use. Record turn locations, reachable controls, useful worktop positions, and any clearance beneath a surface. Show these measurements in the room rather than relying on overall dimensions."
+      ],
+      [
+        "Improve reach and circulation",
+        "Move bins and freestanding pieces off the main approach and put everyday goods at reachable locations where practical. Confirm that supports and appliance doors do not obstruct the approach. Ask a qualified accessibility professional to review any fixed layouts or substantial changes."
+      ],
+      [
+        "Show which activities work",
+        "Use clear photos and exact measurements for the areas guests can use. Explain limitations such as an inaccessible upper shelf or a tight appliance turn, so users can evaluate the kitchen before booking."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the kitchen in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve kitchen wheelchair access by assessing a continuous route to useful work, storage, and appliance positions.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 847,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "reduce-trip-hazards-in-a-vacation-rental-dining-area",
+      "kitchen-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "kitchen-layout-changes-for-a-short-term-rental",
+    "answer": "Improve kitchen navigation by keeping paths to the fridge, sink, and meal preparation clear while doors and drawers are in use. Move freestanding furniture and stock to fit the everyday cooking sequence.",
+    "sections": [
+      [
+        "Start with overlapping movements",
+        "Open the refrigerator, dishwasher, lower drawers, and adjacent room door in turn. Check whether a person can pass during ordinary use. Move bins, bar stools, and movable carts if they obstruct travel. Decide where someone carrying groceries can set them down without blocking the door."
+      ],
+      [
+        "Locate work supplies by task",
+        "Place frequently used cooking utensils and kitchenware near the task where they are needed. Make a separate space for hot food, dishes that need washing, and supplied goods. Give guests a useful section of empty storage, so bags and groceries do not migrate into circulation space."
+      ],
+      [
+        "Run the meal route",
+        "Have two people cook a simple meal and bring it to the dining area. Note awkward reaches and spots where both people cannot complete a task. Change one placement at a time, and record the arrangement for turnover."
+      ]
+    ],
+    "question": "What layout changes would make the kitchen easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve kitchen navigation by keeping paths to the fridge, sink, and meal preparation clear while doors and drawers are in use.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 848,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-kitchen",
+      "lighting-upgrades-for-an-airbnb-kitchen"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-kitchen",
+    "answer": "Improve kitchen visibility by lighting food preparation, appliance controls, and walking routes without glare. Test at the position where guests stand or sit, since overhead lighting can leave the work itself in shadow.",
+    "sections": [
+      [
+        "Check each kitchen task",
+        "Stand at the sink, cutting area, and stove and look at the surface from the normal working position. Open cupboard doors and see what disappears in shadow. Check reflections from glossy counters and appliances, and check visibility in the entry while other parts of the room are lit."
+      ],
+      [
+        "Make the improvements useful",
+        "Provide suitable task lighting where people work, with controls guests can find. Confirm that any installed products are intended for the specific location and get qualified help for wiring or installation. Keep portable cords and equipment off routes and away from inappropriate areas. Balance the task light with the general room light."
+      ],
+      [
+        "Run a low-light walkthrough",
+        "Use the kitchen at night to get a glass of water, read a control, and set something on a counter. Have someone unfamiliar with the space repeat it and note controls or surfaces they cannot find."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the kitchen of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve kitchen visibility by lighting food preparation, appliance controls, and walking routes without glare.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 849,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "kitchen-layout-changes-for-a-short-term-rental",
+      "photograph-kitchen-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-kitchen-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the kitchen approach, working spaces, appliance and storage access, and any turns or obstructions. Add measured information about clear openings and usable positions where those details affect a guest’s decision.",
+    "sections": [
+      [
+        "Show doors and work positions",
+        "Take a wide view from the entrance and closer views of the sink, work areas, and applicable appliance controls. Show selected doors or drawers open where their position changes passage. Include any approach to an open work surface and one image showing support or clearance below it."
+      ],
+      [
+        "Give the photos useful details",
+        "Measure the narrowest clear passages and note where they occur. Record the height or knee clearance of a work position when relevant and show any floor transition. State limitations and show furnishings in their usual position. Avoid broad claims based on a photo that shows only one part of the room."
+      ],
+      [
+        "Verify after a reset",
+        "Confirm the photos match the final kitchen, including bins, stools, and small appliances that affect space. Take new photos or update captions when the arrangement or equipment changes."
+      ]
+    ],
+    "question": "What accessibility features of the kitchen should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the kitchen approach, working spaces, appliance and storage access, and any turns or obstructions.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 850,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-kitchen",
+      "wheelchair-access-to-a-vacation-rental-bedroom"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-bedroom",
+    "answer": "Improve bedroom wheelchair access by keeping a usable route from the door to the bed, everyday controls, and a place to unpack. Measure the room as it will be delivered to guests and document any fixed limits.",
+    "sections": [
+      [
+        "Evaluate the full approach to the bed",
+        "Check the doorway’s clear opening, turns, and space beside and at the foot of the bed. Include bed support, nightstands, and a closet door in the measurements. Record bed height and approach options as applicable. Do not assume a bed that fits the room leaves an approach suitable for a particular person."
+      ],
+      [
+        "Change furniture that controls access",
+        "Assess whether a slimmer bedside surface or relocated luggage rack improves circulation and usable reach. Keep the accepted setup as the default. Ask a qualified accessibility professional about fixed openings, structural modifications, or site-specific transfer considerations."
+      ],
+      [
+        "Provide measurable information",
+        "Show the path, placement around all usable sides, door and closet mechanisms, and any steps. Give clear measurements and a way for guests to ask whether the layout can be adjusted before their stay."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the bedroom in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve bedroom wheelchair access by keeping a usable route from the door to the bed, everyday controls, and a place to unpack.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 851,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-kitchen-accessibility-for-a-vacation-rental",
+      "bedroom-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "bedroom-layout-changes-for-a-short-term-rental",
+    "answer": "Make the bedroom easier to navigate by protecting the route between the door, bed, luggage spot, and storage. Measure the real space after opening doors and pulling drawers, and put everyday surfaces within useful reach.",
+    "sections": [
+      [
+        "Measure around the bed",
+        "Check clearance at the foot and at any side guests will use, including the bedding and frame edges. Open the closet and dresser and mark the space they need. Relocate chairs or decorative pieces if they narrow the path. Choose furnishings that can be used without rearranging the room."
+      ],
+      [
+        "Put things where the guest needs them",
+        "Make the light and a small useful surface easy to reach from the bed. Assign luggage a position away from entry routes and door openings. Give guests a place to charge a device without stretching a cord across a path. Preserve an unobstructed route from the entrance to the bathroom."
+      ],
+      [
+        "Test with a suitcase",
+        "Enter after dark with one bag, find the light, set the bag down, and open the storage. Adjust the layout if the luggage rack or a drawer interrupts the intended route."
+      ]
+    ],
+    "question": "What layout changes would make the bedroom easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Make the bedroom easier to navigate by protecting the route between the door, bed, luggage spot, and storage.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 852,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-bedroom",
+      "lighting-upgrades-for-an-airbnb-bedroom"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-bedroom",
+    "answer": "A bedroom needs visible controls at entry, useful bedside light, and a well-lit route for getting up. Check glare and shadows from sitting, lying down, and walking, then make the controls simple to understand.",
+    "sections": [
+      [
+        "Check lighting for specific tasks",
+        "Try unpacking, reading, finding a charging point, and walking to the door in the evening. Note where the user’s body blocks the light or where a bulb shines directly into their eyes. Check the route to the bathroom after the rest of the room is dark."
+      ],
+      [
+        "Make controls useful and predictable",
+        "Use reachable, plainly identified bedside controls when practical and leave the entry switch easy to find. Select fixtures intended for their location and use qualified help for wiring. Route cords safely and verify the light complements any shade or privacy treatment."
+      ],
+      [
+        "Save a normal setup",
+        "Choose how the room will be lit on arrival and write it into the turnover photo or instructions. Test the setup with a visitor who does not already know which switch controls each lamp."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the bedroom of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "A bedroom needs visible controls at entry, useful bedside light, and a well-lit route for getting up.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 853,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "bedroom-layout-changes-for-a-short-term-rental",
+      "photograph-bedroom-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-bedroom-accessibility-for-a-vacation-rental",
+    "answer": "Show the bedroom as a route from its door to the bed and storage. Photograph the actual opening, floor transitions, accessible sides of the bed, and any room features that affect the approach.",
+    "sections": [
+      [
+        "Take several useful viewpoints",
+        "Photograph from the corridor and from inside the doorway. Include the foot and relevant sides of the bed with nightstands, luggage racks, and other furniture in normal positions. Show closet and dresser openings where those positions affect the passage. Include lights, switches, or other controls when useful."
+      ],
+      [
+        "Add facts the picture cannot show reliably",
+        "Give clear door opening, bed height, and measured approach space where relevant. Note what is fixed and whether items are routinely movable. Identify the location of any lip or step. Do not suggest there is more usable route space by moving furniture for the photo."
+      ],
+      [
+        "Verify on a regular basis",
+        "After replacing a frame or adding a rug, retake the affected images and remeasure. Ask someone new to the listing to identify which side of the bed they could approach."
+      ]
+    ],
+    "question": "What accessibility features of the bedroom should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Show the bedroom as a route from its door to the bed and storage.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 854,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-bedroom",
+      "reduce-trip-hazards-in-a-vacation-rental-bedroom"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-in-a-vacation-rental-bedroom",
+    "answer": "Clear and light the route between the door, each usable side of the bed, and the bathroom. Address loose rugs, cords, drawers that catch the path, and bags with no obvious place to go.",
+    "sections": [
+      [
+        "Examine the room at night",
+        "Enter with the normal light setting and try reaching the bed, charging a device, and opening the closet. Look for cords hanging over the route, coverings near the floor, and a bedside rug that can shift. Note bedframe projections and whether furniture can be seen clearly in low light."
+      ],
+      [
+        "Give everyday items a place off the floor",
+        "Move charging and luggage to assigned positions away from the route. Check that furniture still works with drawers and doors open. Remove or replace unsecured pieces that do not serve the room. Arrange qualified help for fixed hazards such as damaged flooring or unstable hardware."
+      ],
+      [
+        "Add a turnover check",
+        "Have each cleaner reset bags stands, rugs, and cords according to the agreed setup. Walk the room after cleaning with the lights in their arrival state and report unresolved problems before guest use."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the bedroom in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Clear and light the route between the door, each usable side of the bed, and the bathroom.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 855,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-bedroom-accessibility-for-a-vacation-rental"
+    ]
+  }
+]
