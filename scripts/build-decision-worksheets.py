@@ -170,6 +170,10 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     ]
     if decision.slug == "design-cost":
         other.append(link(
+            "/faq/pricing/",
+            "See an itemized Airbnb interior design cost example",
+        ))
+        other.append(link(
             "/resources/guides/landed-furnishing-cost/",
             "Calculate installed furnishing costs, including owner-paid work",
         ))
