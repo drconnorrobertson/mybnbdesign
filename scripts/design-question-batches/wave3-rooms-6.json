@@ -1,0 +1,489 @@
+[
+  {
+    "question": "How much should I spend on a sofa for a vacation rental?",
+    "slug": "sofa-budget-vacation-rental",
+    "sections": [
+      [
+        "Write a specification first",
+        "List the usable seat count, size you can deliver, manufacturer’s care instructions, and whether a sleeper matters. For a living room where the sofa is the only place to seat three adults together, compare options on those requirements before looking at decorative upgrades."
+      ],
+      [
+        "Compare ownership costs",
+        "Include tax, delivery, assembly and old-furniture removal in each quote. Ask whether covers, cushions, or modular parts are sold separately. A higher purchase price can make sense if it buys a serviceable feature you actually need."
+      ],
+      [
+        "Protect the rest of the setup",
+        "Confirm the sofa fits beside its tables and chairs and leave room in the budget for a suitable configuration. A less expensive sofa may work better if it preserves both seating and circulation."
+      ]
+    ],
+    "answer": "Set the sofa budget after deciding what it must do and comparing the total delivered price of a few workable options. A sofa that supplies most of the usable seating deserves priority. Set aside part of the room budget for other seats, lighting, and an eventual repair or replacement.",
+    "topic": "Rooms and furnishings",
+    "description": "Set the sofa budget after deciding what it must do and comparing the total delivered price of a few workable options.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 254,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "area-rug-budget-vacation-rental"
+    ]
+  },
+  {
+    "question": "How much should I spend on an area rug for a vacation rental?",
+    "slug": "area-rug-budget-vacation-rental",
+    "sections": [
+      [
+        "Price a complete setup",
+        "Measure the seating group and compare a few suitable sizes. Include delivery, a pad where needed, and any cleaning or installation costs. A rug that needs drop-off cleaning may require a temporary replacement as well as the cleaning charge."
+      ],
+      [
+        "Choose a service standard",
+        "In a property with sandy entrances or pets, review the soil staff actually find. Compare the carpet-care options that are compatible with the rug and floor. Ask about lead times for a replacement in the same useful size."
+      ],
+      [
+        "Record the replacement trigger",
+        "Keep the dimensions, brand, cleaning method, and purchase price in the inventory. Replace a rug when wear or damaged edges make it unreliable. Price an equivalent replacement before the room depends on a discontinued design."
+      ]
+    ],
+    "answer": "Set a rug budget from the true size you need, the compatible pad if required, and how the rug will be cleaned. A high-traffic room may justify paying for material your team can maintain. Avoid buying a small decorative rug simply because it fits a purchase-price cap.",
+    "topic": "Rooms and furnishings",
+    "description": "Set a rug budget from the true size you need, the compatible pad if required, and how the rug will be cleaned.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 288,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sofa-budget-vacation-rental",
+      "ottoman-size-airbnb-living-room"
+    ]
+  },
+  {
+    "question": "What size ottoman should I get for an Airbnb living room?",
+    "slug": "ottoman-size-airbnb-living-room",
+    "sections": [
+      [
+        "Try reaching it from the sofa",
+        "Sit with a cardboard mock-up at several distances and see where guests can rest their feet comfortably. Check that another person can still walk from the kitchen to the living room. Mark the widest edge if the ottoman has a rounded or tapered shape."
+      ],
+      [
+        "Check any second purpose",
+        "If an approved model will double as guest seating, place it at the angle and distance needed for conversation. If it holds a tray, test a tray of the intended size and leave space to set drinks down securely."
+      ],
+      [
+        "Make it easy to shift",
+        "In a living room that becomes a sleeping area, check where guests can put the ottoman while opening the bed. Keep that storage position clear of the door and bedroom route."
+      ]
+    ],
+    "answer": "Size an ottoman from its intended role and the space available with seats occupied. A small footrest needs less surface than a shared ottoman. If guests will sit on it, verify its intended load and test whether the height makes it useful.",
+    "topic": "Rooms and furnishings",
+    "description": "Size an ottoman from its intended role and the space available with seats occupied.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 281,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "area-rug-budget-vacation-rental"
+    ]
+  },
+  {
+    "question": "Can I skip a bed frame in a small vacation rental bedroom?",
+    "slug": "skip-bed-frame-small-vacation-rental",
+    "sections": [
+      [
+        "Compare the occupied height",
+        "Measure the top of the assembled mattress relative to the floor and bedside surface. Sit on the edge and get up as a guest would. A low mattress can cost more usable comfort than it saves in furnishing space, especially if the room serves a range of guests."
+      ],
+      [
+        "Check what the support requires",
+        "Read the instructions for ventilation, mattress support, and warranty terms. Confirm the approved base fits the room and can be assembled there. A wall-to-wall mattress may be difficult to remake and inspect regardless of the base."
+      ],
+      [
+        "Try a narrower frame first",
+        "Tape out the installed dimensions of a compact platform and compare them with your existing frame. Omitting a footboard can recover useful space while preserving a normal bed height and cleaning access."
+      ]
+    ],
+    "answer": "Use a proper support system specified by the mattress manufacturer. You may be able to skip a bulky standalone frame by using a compatible low-profile foundation or compact platform. Verify the manufacturer permits the arrangement before relying on it for a guest bed.",
+    "topic": "Rooms and furnishings",
+    "description": "Use a proper support system specified by the mattress manufacturer.",
+    "related": [
+      [
+        "/resources/guides/delivery-route-fit-survey/",
+        "Check the delivery route"
+      ]
+    ],
+    "workbook_id": 292,
+    "workbook_topic": "Bedroom furniture",
+    "related_questions": [
+      "luggage-rack-placement-compact-airbnb"
+    ]
+  },
+  {
+    "question": "Where should a luggage rack go in a compact Airbnb bedroom?",
+    "slug": "luggage-rack-placement-compact-airbnb",
+    "sections": [
+      [
+        "Test it with the bag open",
+        "Set the rack near the closet and open a carry-on and a larger suitcase in turn. Measure the extra space the lid needs. Have a second person pass while the suitcase is open and try opening the closet door without closing the bag."
+      ],
+      [
+        "Compare the foot and side of the bed",
+        "In a narrow room, a rack at the foot may block the only route when someone unpacks. Along a wall, check whether bedding or curtains catch on it and keep any outlets reachable."
+      ],
+      [
+        "Leave a clear storage location",
+        "Have staff fold and return the rack as directed. Do not bury it under spare bedding. Include its place in the arrival setup so guests can recognize what it is."
+      ]
+    ],
+    "answer": "Put a luggage rack where someone can open a full suitcase without blocking the bedroom door, closet, or main route next to the bed. A folding rack can live inside a closet if guests can pull it out and use it without dragging other items away.",
+    "topic": "Rooms and furnishings",
+    "description": "Put a luggage rack where someone can open a full suitcase without blocking the bedroom door, closet, or main route next to the bed.",
+    "related": [
+      [
+        "/resources/guides/delivery-route-fit-survey/",
+        "Check the delivery route"
+      ]
+    ],
+    "workbook_id": 312,
+    "workbook_topic": "Bedroom furniture",
+    "related_questions": [
+      "skip-bed-frame-small-vacation-rental",
+      "skip-bedside-lamp-small-vacation-rental"
+    ]
+  },
+  {
+    "question": "Can I skip a bedside lamp in a small vacation rental bedroom?",
+    "slug": "skip-bedside-lamp-small-vacation-rental",
+    "sections": [
+      [
+        "Test after the sun goes down",
+        "Turn off the room lights and see whether someone can find a switch from the pillow. Try reading for a few minutes. If a guest must cross the room to turn off a bright overhead light, look for a different control or a suitable fixture."
+      ],
+      [
+        "Keep surfaces functional",
+        "Where the nightstand is already needed for glasses or a phone, a wall-mounted fixture can clear usable space. Ask a qualified installer to confirm mounting and electrical requirements and check that bedding and curtains remain clear as instructed."
+      ],
+      [
+        "Confirm the light can be maintained",
+        "Show where spare compatible bulbs or approved parts are kept. Identify controls when several look alike so guests can operate the room without waking someone on the other side."
+      ]
+    ],
+    "answer": "You can skip the freestanding lamp if guests still have reachable, useful lighting at the bed. A properly installed wall light or an overhead light with a convenient control may work. Check the actual nighttime routine from both sides of the bed.",
+    "topic": "Rooms and furnishings",
+    "description": "You can skip the freestanding lamp if guests still have reachable, useful lighting at the bed.",
+    "related": [
+      [
+        "/resources/guides/delivery-route-fit-survey/",
+        "Check the delivery route"
+      ]
+    ],
+    "workbook_id": 325,
+    "workbook_topic": "Bedroom furniture",
+    "related_questions": [
+      "luggage-rack-placement-compact-airbnb"
+    ]
+  },
+  {
+    "question": "What mattress should I buy for a bunk bed in an Airbnb?",
+    "slug": "bunk-bed-mattress-airbnb",
+    "sections": [
+      [
+        "Find the model and instructions",
+        "Locate the bunk’s model number or identify the seller. Read the requirements for mattress length, width, thickness, and support. Also follow any limits or other use instructions for the bed itself. If the model cannot be verified, resolve that before ordering a mattress or listing the bunk."
+      ],
+      [
+        "Measure the current setup",
+        "Compare the mattress label with installed dimensions. Include any bedding layer or approved protector if the manufacturer’s instructions account for the total height. Reject a setup that leaves gaps or exceeds the stated limits."
+      ],
+      [
+        "Check the reset",
+        "Test the intended sheets and protector without moving rails or other hardware. Record the approved configuration and keep the manual where staff can confirm an appropriate replacement later. Keep upper and lower bunk details separate if the model specifies different mattress requirements."
+      ]
+    ],
+    "answer": "Buy the exact mattress size and stay within the mattress-thickness limits specified by the bunk bed manufacturer. Read instructions for each level. On the upper bunk, even a comfortable mattress can be unsuitable if it changes the usable guardrail height.",
+    "topic": "Rooms and furnishings",
+    "description": "Buy the exact mattress size and stay within the mattress-thickness limits specified by the bunk bed manufacturer.",
+    "related": [
+      [
+        "/resources/guides/pillow-options-storage/",
+        "Plan guest pillow options and storage"
+      ]
+    ],
+    "workbook_id": 348,
+    "workbook_topic": "Beds and mattresses",
+    "related_questions": [
+      "bedding-full-bed-short-term-rental"
+    ]
+  },
+  {
+    "question": "What bedding do I need for a full bed in a short-term rental?",
+    "slug": "bedding-full-bed-short-term-rental",
+    "sections": [
+      [
+        "Measure mattress and protector together",
+        "Read the label and measure the sleep surface. Try the fitted sheet over the allowed protector or topper, then sit and move normally on the bed. A loose fitted corner or a too-tight pocket can make the bed difficult to reset."
+      ],
+      [
+        "Check how many guests share it",
+        "If two people are likely to use the full bed, test how much usable width the top cover provides once the bed is made. Leave a suitable extra blanket where guests can reach it if room temperatures vary."
+      ],
+      [
+        "Give linens a separate shelf",
+        "Label the spare full fitted sheets clearly if the rental also uses queen beds. Put the right pillowcases and covers with the fitted set so cleaners can pull a complete change."
+      ]
+    ],
+    "answer": "Stock a fitted full-size sheet that matches the actual mattress depth, a suitable protective layer, pillowcases to match the pillows, and a top cover with comfortable overhang. Check the installed size before ordering linen that looks similar to what you use on a queen.",
+    "topic": "Rooms and furnishings",
+    "description": "Stock a fitted full-size sheet that matches the actual mattress depth, a suitable protective layer, pillowcases to match the pillows, and a top cover with…",
+    "related": [
+      [
+        "/resources/guides/pillow-options-storage/",
+        "Plan guest pillow options and storage"
+      ]
+    ],
+    "workbook_id": 336,
+    "workbook_topic": "Beds and mattresses",
+    "related_questions": [
+      "bunk-bed-mattress-airbnb",
+      "space-around-king-bed-vacation-rental"
+    ]
+  },
+  {
+    "question": "How much room should I leave around a king bed in a vacation rental?",
+    "slug": "space-around-king-bed-vacation-rental",
+    "sections": [
+      [
+        "Map both paths",
+        "Tape the external frame dimensions and place mock nightstands beside it. Walk from the doorway to each pillow side. Open the closet and windows as usual and check access to switches and outlets. A broad decorative headboard can extend beyond the sleep surface."
+      ],
+      [
+        "Try the full nightly use",
+        "Get into and out of both sides in normal lighting. Open luggage at the intended spot and carry a laundry basket to the foot. If either task requires stepping around the room awkwardly, compare a shallower frame or different bedside pieces."
+      ],
+      [
+        "Verify any advertised access claim",
+        "Measure the finished room and confirm any applicable accessibility requirements rather than assuming that a large room qualifies. Photograph the layout after furniture is installed."
+      ]
+    ],
+    "answer": "Measure the outside of the king frame and leave a workable route from both sides of the bed to the door. Check the most constrained point with nightstands, bedding, and an open suitcase in place. A bare-room measurement often makes the available space look better than it is.",
+    "topic": "Rooms and furnishings",
+    "description": "Measure the outside of the king frame and leave a workable route from both sides of the bed to the door.",
+    "related": [
+      [
+        "/resources/guides/pillow-options-storage/",
+        "Plan guest pillow options and storage"
+      ]
+    ],
+    "workbook_id": 345,
+    "workbook_topic": "Beds and mattresses",
+    "related_questions": [
+      "bedding-full-bed-short-term-rental",
+      "space-around-murphy-bed-vacation-rental"
+    ]
+  },
+  {
+    "question": "How much room should I leave around a Murphy bed in a vacation rental?",
+    "slug": "space-around-murphy-bed-vacation-rental",
+    "sections": [
+      [
+        "Measure the full movement",
+        "Use the manufacturer’s diagrams for open depth and the space needed during operation. Tape the full envelope on the floor and mark where someone stands to follow the instructions. Have any required installation and wall support verified as specified."
+      ],
+      [
+        "Find a reliable furniture position",
+        "If a chair or coffee table must move, choose an obvious place where it will fit without blocking a door. In a small studio, test whether guests can reach their luggage and bathroom with the bed down before assuming daytime space solves the layout."
+      ],
+      [
+        "Document both arrangements",
+        "Take reference photos from the same position. Show staff how to reset the room and include manufacturer instructions where guests can find them."
+      ]
+    ],
+    "answer": "Plan the room around the bed fully open, then verify space to lower and raise it according to its instructions. Leave an unobstructed route to the exit and the surfaces people need at night. The cabinet dimensions alone leave out much of its working footprint.",
+    "topic": "Rooms and furnishings",
+    "description": "Plan the room around the bed fully open, then verify space to lower and raise it according to its instructions.",
+    "related": [
+      [
+        "/resources/guides/pillow-options-storage/",
+        "Plan guest pillow options and storage"
+      ]
+    ],
+    "workbook_id": 359,
+    "workbook_topic": "Beds and mattresses",
+    "related_questions": [
+      "space-around-king-bed-vacation-rental"
+    ]
+  },
+  {
+    "question": "How many sets of pool towels should I buy for an Airbnb?",
+    "slug": "pool-towel-count-airbnb",
+    "sections": [
+      [
+        "Estimate when towels are reused",
+        "If groups swim several times and towels can dry between visits, a single guest stack may work during a stay. Check whether guests have reachable hooks or racks and a separate place for wet laundry. Longer stays may need more towels or an easy laundering routine."
+      ],
+      [
+        "Keep the reserve separate",
+        "Store guest towels near the route to the pool and staff reserve towels in a clean, dry cabinet. Make the distinction visible with color or labels. Do not count towels still in the wash as ready for check-in."
+      ],
+      [
+        "Review turnover records",
+        "Ask staff to count missing, damp, and damaged towels. If bathroom towels keep appearing outdoors, review where the pool towels are kept and whether the count serves the full guest group."
+      ]
+    ],
+    "answer": "Start with one pool towel per expected outdoor user and keep enough clean stock for the next arrival while used towels are being washed. For a property that hosts eight people, eight towels in the guest stack and a complete clean turnover reserve make a practical starting point.",
+    "topic": "Rooms and furnishings",
+    "description": "Start with one pool towel per expected outdoor user and keep enough clean stock for the next arrival while used towels are being washed.",
+    "related": [
+      [
+        "/resources/guides/laundry-turnover-capacity/",
+        "Plan laundry capacity"
+      ]
+    ],
+    "workbook_id": 400,
+    "workbook_topic": "Linens",
+    "related_questions": [
+      "duvet-cover-material-vacation-rental"
+    ]
+  },
+  {
+    "question": "What material works best for vacation rental duvet covers?",
+    "slug": "duvet-cover-material-vacation-rental",
+    "sections": [
+      [
+        "Wash before scaling",
+        "Use the manufacturer’s directions to wash and dry one cover. Compare dimensions afterward and try loading the actual insert. Note how easily the seams lie flat and whether the closure still works. A fabric that is difficult to keep smooth may increase turnaround time."
+      ],
+      [
+        "Check an occupied bed",
+        "Use the cover with the full sheet setup, then see whether it twists or allows the insert to bunch with normal movement. Compare the sleeper’s experience and the time staff need to remake it."
+      ],
+      [
+        "Buy for replacement",
+        "Record the cover’s dimensions, fiber content, and compatible insert. Buy a clean spare and confirm staff know which cycle suits the fabric and closure."
+      ]
+    ],
+    "answer": "Choose a duvet cover fabric that feels comfortable, holds up under the intended laundry routine, and is easy to align with the insert. Cotton can be a good candidate if it dries within your service window. A blend can suit the property if a washed sample meets the same guest standard.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a duvet cover fabric that feels comfortable, holds up under the intended laundry routine, and is easy to align with the insert.",
+    "related": [
+      [
+        "/resources/guides/laundry-turnover-capacity/",
+        "Plan laundry capacity"
+      ]
+    ],
+    "workbook_id": 377,
+    "workbook_topic": "Linens",
+    "related_questions": [
+      "pool-towel-count-airbnb",
+      "store-spare-duvet-covers-vacation-rental"
+    ]
+  },
+  {
+    "question": "How can I store spare duvet covers in a vacation rental?",
+    "slug": "store-spare-duvet-covers-vacation-rental",
+    "sections": [
+      [
+        "Label by fit",
+        "Measure the insert and cover before selecting a label. Two items sold as the same bed size may have different finished dimensions. In a property with several beds, add the bedroom name if the covers only fit particular inserts or closures."
+      ],
+      [
+        "Fold for a quick change",
+        "Keep the closure end identifiable so staff can open it without unfolding every piece. Put matched pieces such as shams together only if that makes the intended reset easier. Keep shelves low enough for people to take a cover without pulling down a stack."
+      ],
+      [
+        "Check the reserve after use",
+        "During periodic inventory, confirm there is a clean cover ready for each insert type. Replace torn or unusable spares before a laundry delay makes them necessary."
+      ]
+    ],
+    "answer": "Store clean, fully dry duvet covers folded by insert size in an accessible linen cabinet. Put a spare close to the bed it matches or use clear labels in shared stock. Keep covers separate from dirty linen and from tools or products that might soil them.",
+    "topic": "Rooms and furnishings",
+    "description": "Store clean, fully dry duvet covers folded by insert size in an accessible linen cabinet.",
+    "related": [
+      [
+        "/resources/guides/laundry-turnover-capacity/",
+        "Plan laundry capacity"
+      ]
+    ],
+    "workbook_id": 379,
+    "workbook_topic": "Linens",
+    "related_questions": [
+      "duvet-cover-material-vacation-rental",
+      "store-spare-pool-towels-vacation-rental"
+    ]
+  },
+  {
+    "question": "How can I store spare pool towels in a vacation rental?",
+    "slug": "store-spare-pool-towels-vacation-rental",
+    "sections": [
+      [
+        "Choose a reachable dry location",
+        "Near a pool entry, look for an indoor cabinet or an outdoor storage option specifically suited to the weather conditions. Check whether wind, splash, or humidity can reach the towels. Keep the stack accessible when another person is leaving through the same door."
+      ],
+      [
+        "Send wet towels somewhere else",
+        "Make the intended bin or drying area visible near the pool exit. Check that wet towels can stay out of the main walking path and away from clean supplies. Follow the property’s outdoor rules and materials guidance for any rack or cabinet you install."
+      ],
+      [
+        "Build a checkout count",
+        "Record the working guest count and staff reserve separately. Check the guest stack after departures and only put towels back in storage once they have been cleaned and completely dried."
+      ]
+    ],
+    "answer": "Keep clean pool towels in a dry guest-ready stack near the route outdoors. Store the turnover reserve somewhere separate and protected. Give wet towels a different collection or drying location so guests never need to guess which stack is clean.",
+    "topic": "Rooms and furnishings",
+    "description": "Keep clean pool towels in a dry guest-ready stack near the route outdoors.",
+    "related": [
+      [
+        "/resources/guides/laundry-turnover-capacity/",
+        "Plan laundry capacity"
+      ]
+    ],
+    "workbook_id": 403,
+    "workbook_topic": "Linens",
+    "related_questions": [
+      "store-spare-duvet-covers-vacation-rental",
+      "when-replace-pool-towels-airbnb"
+    ]
+  },
+  {
+    "question": "What signs tell me it is time to replace pool towels in an Airbnb?",
+    "slug": "when-replace-pool-towels-airbnb",
+    "sections": [
+      [
+        "Inspect at the folding station",
+        "Open towels fully after they dry. Check hems, thin spots, persistent stains, and rough texture. If several towels develop the same problem, ask whether the wash or storage routine changed. Review the manufacturer’s care directions before attributing it to age."
+      ],
+      [
+        "Check the outdoor setup",
+        "If clean towels become damp before guests use them, inspect the storage location. If towels wear heavily in one area, see how guests carry or dry them. A separate hamper or more appropriate drying setup can protect the replacement stock."
+      ],
+      [
+        "Keep replacement stock identifiable",
+        "Order sizes that fit the existing shelves and hooks. Keep outdoor towels visually distinct from indoor towels and remove worn pieces from guest storage promptly."
+      ]
+    ],
+    "answer": "Replace pool towels when they no longer absorb or feel comfortable, have damage that is likely to worsen, or smell after the approved laundry process. A faded color alone may be an appearance decision, but mismatched or visibly damaged inventory can make a clean towel look neglected.",
+    "topic": "Rooms and furnishings",
+    "description": "Replace pool towels when they no longer absorb or feel comfortable, have damage that is likely to worsen, or smell after the approved laundry process.",
+    "related": [
+      [
+        "/resources/guides/laundry-turnover-capacity/",
+        "Plan laundry capacity"
+      ]
+    ],
+    "workbook_id": 404,
+    "workbook_topic": "Linens",
+    "related_questions": [
+      "store-spare-pool-towels-vacation-rental"
+    ]
+  }
+]
