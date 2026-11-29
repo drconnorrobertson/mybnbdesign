@@ -353,6 +353,12 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/fort-lauderdale-fl.html',
     '/markets/lake-worth-beach-fl.html',
     '/markets/south-florida.html',
+    '/compare/',
+    '/faq/pricing/',
+    '/services.html',
+    '/resources/guides/landed-furnishing-cost/',
+    '/resources/guides/studio-airbnb-furnishing-package/',
+    '/resources/guides/three-bedroom-airbnb-furnishing-package/',
 )})
 new_canonical_paths += ('/markets/delray-beach-fl.html',)
 reviewed_dates[ORIGIN + '/markets/delray-beach-fl.html'] = '2026-11-29'
