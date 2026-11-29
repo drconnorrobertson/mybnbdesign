@@ -156,6 +156,8 @@ new_canonical_paths = (
     '/markets/montgomery-al.html',
     '/markets/chattanooga-tn.html',
     '/markets/brownsville-tx.html',
+    '/markets/huntington-beach-ca.html',
+    '/markets/tempe-az.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
