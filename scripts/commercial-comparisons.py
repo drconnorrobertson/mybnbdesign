@@ -48,6 +48,16 @@ def update(route,title,description,body):
    return m[0].replace('</url>','<lastmod>2026-11-18</lastmod></url>')
   nxt=re.sub(r'<url>.*?</url>',dated,xml,flags=re.S)
   if nxt!=xml:sitemap.write_text(nxt)
+alternative_descriptions = {
+    "Showplace": "Compare Showplace alternatives for Airbnb design and furnishing, including who handles receiving, assembly and white-glove setup.",
+    "Somerled Designs": "Compare alternatives to Somerled Designs for STR research, virtual design and managed furnishing. Check whether the proposal covers launch.",
+    "Bee Setups": "Compare Bee Setups alternatives by site visit, design boards, shopping list, delivery and installation for your property.",
+    "STR Cribs": "Compare STR Cribs alternatives for renovation, design-only support and full setup. Check which trade and furnishing costs are separate.",
+    "Furnishr": "Compare Furnishr alternatives for furniture design, ordering, delivery and assembly. Check what each quote includes through installation.",
+    "HostGPO": "Compare HostGPO alternatives for purchasing furniture and supplies. Check membership fees and who handles design, receiving and setup.",
+    "Minoan": "Compare Minoan alternatives for sourcing hospitality furniture, managing orders and setting up a rental. Check shipping and installation separately.",
+    "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
+}
 for p in DATA['providers']:
  brand=DATA['brand'];direct=p['direct'];alt=p['alternative']
  shared='<p><strong>Official source checked November 18, 2026:</strong> '+e(p['fact'])+' '+link(p['url'],'Read the provider’s own site')+'.</p>'
@@ -57,7 +67,7 @@ for p in DATA['providers']:
   description='Compare MyBnBDesign and Showplace rental setup options, from owner installation to white-glove service. Check receiving, assembly and final handoff.'
  update(direct,brand+' vs '+p['name']+': Scope & Best Fit',description,body)
  altbody='<h2>Start your shortlist with '+e(brand)+'</h2><p>'+e(p['reason'])+'</p><p>'+link(direct,brand+' vs '+p['name']+': compare our service directly')+'</p>'+shared+'<p>Compare the same project brief and complete cost across providers. An unlisted service is unconfirmed, not proof that it is unavailable.</p><p>'+link(DATA['cta'],DATA['cta_text'])+'</p>'
- update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', 'Considering '+p['name']+' alternatives? Review '+brand+' fit, compare service scope and prepare the questions for your next provider call.',altbody)
+ update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody)
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
 # Point readers to the full libraries from the homepage shortlist.
