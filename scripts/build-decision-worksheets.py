@@ -188,6 +188,10 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         ))
     if decision.slug == "furnishing-quote":
         other.append(link(
+            f"/{SECTION}/design-cost-{scenario.slug}/",
+            "Review the design and furnishing budget for " + scenario.description,
+        ))
+        other.append(link(
             "/resources/guides/quote-scope-comparison/#itemized-quote-matrix",
             "Compare two itemized furnishing bids",
         ))
