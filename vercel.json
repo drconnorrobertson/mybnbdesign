@@ -205,6 +205,15 @@
   "buildCommand": "node scripts/build-release.cjs",
   "headers": [
     {
+      "source": "/assets/education-next-worksheets/(.*\\.csv)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/assets/images/(.*\\.[a-f0-9]{12}\\.webp)",
       "headers": [
         {
