@@ -1,0 +1,491 @@
+[
+  {
+    "question": "What features matter when choosing a coffee maker for a vacation rental?",
+    "slug": "coffee-maker-features-vacation-rental",
+    "sections": [
+      [
+        "Test the serving count",
+        "Use the actual mugs you provide. Fill and brew a normal batch according to the instructions and count the cups it serves. Compare a larger carafe with individual brewing if several adults typically want coffee at the same time."
+      ],
+      [
+        "Check placement and controls",
+        "Try filling the reservoir from your sink and removing the carafe where the unit will sit. Ask someone to start a brew without explaining the controls. Check whether filters, pods, or removable baskets are easy to identify."
+      ],
+      [
+        "Check upkeep before checkout",
+        "Find the maker’s descaling instructions and the cost to replace items a guest might damage. Keep the written model and supplies list where staff can see it. Set a reminder for periodic inspection."
+      ]
+    ],
+    "answer": "Choose a coffee maker by the number of mugs guests pour at once, how readily they can buy compatible supplies, and whether cleaners can reset it. A few obvious controls and a visible water level can matter more than a long list of brewing programs.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a coffee maker by the number of mugs guests pour at once, how readily they can buy compatible supplies, and whether cleaners can reset it.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 406,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "microwave-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a microwave in a small short-term rental kitchen?",
+    "slug": "microwave-placement-small-rental",
+    "sections": [
+      [
+        "Use the actual door dimensions",
+        "Tape out the appliance and mock up the door’s swing. Check whether the refrigerator or an adjacent cabinet can open while a guest stands in front. Include the front control area and any clearance the manufacturer requires."
+      ],
+      [
+        "Try moving a hot dish",
+        "Carry a full plate from the cold microwave to the proposed landing area during a practice run. Avoid a route across a stove or around stools. Check whether the intended height is comfortable for the guests you can reasonably expect."
+      ],
+      [
+        "Keep access for cleaning",
+        "Verify staff can reach removable parts and the back corners. Leave enough room to switch off or service the unit as the instructions specify. Save an installation photo for staff."
+      ]
+    ],
+    "answer": "Put the microwave close to a clear place to set hot dishes and where guests can open the door without interrupting the busiest kitchen route. Follow its placement, ventilation, and electrical instructions. If you are considering a built-in unit, have the installation reviewed by a qualified professional.",
+    "topic": "Rooms and furnishings",
+    "description": "Put the microwave close to a clear place to set hot dishes and where guests can open the door without interrupting the busiest kitchen route.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 412,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "coffee-maker-features-vacation-rental",
+      "toaster-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the toaster in an Airbnb?",
+    "slug": "toaster-accessories-airbnb",
+    "sections": [
+      [
+        "Assemble the breakfast setup",
+        "Try making toast using only the kitchen items you plan to provide. Check whether guests can reach a plate, knife, and a suitable place to handle crumbs without pulling everything out of a drawer. Place optional packaged breakfast supplies in a dry area."
+      ],
+      [
+        "Protect the operating space",
+        "Check the manufacturer’s instructions, including which accessories are permitted. Do not suggest putting loose implements into the slots or storing items against the appliance. Leave the cord in its intended position and keep the surface clear."
+      ],
+      [
+        "Document checkout tasks",
+        "Ask staff to empty the crumb tray only as directed after the unit has cooled and is unplugged. Have a spare supply of clean plates readily available."
+      ]
+    ],
+    "answer": "Leave a clean plate and nearby bread or spreading tools guests can find easily. Keep supplies away from the toaster’s required clearances. The area should give someone room to place finished toast without setting food against the warm appliance or reaching across the sink.",
+    "topic": "Rooms and furnishings",
+    "description": "Leave a clean plate and nearby bread or spreading tools guests can find easily.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 418,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "microwave-placement-small-rental",
+      "blender-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the blender in an Airbnb?",
+    "slug": "blender-accessories-airbnb",
+    "sections": [
+      [
+        "Check the supplied components",
+        "Identify which cap, gasket, or container the manufacturer intends for the model. Do not mix parts from different products. If the machine has optional attachments, include only those that make sense for the rental and can be cleaned and stored together."
+      ],
+      [
+        "Try a typical preparation",
+        "Set the blender on its intended counter and test a permitted recipe. Check whether there is room for people to measure ingredients, pour, and carry the jar to the sink. Keep the operating space free of extra dishes."
+      ],
+      [
+        "Provide a clear reset",
+        "Follow the manual for handling and cleaning, especially around the blade assembly. Put the dry jar and each approved component back in the same location after checkout. Check the lid and seal for wear."
+      ]
+    ],
+    "answer": "Leave the blender’s matching lid, jar, and approved parts together with a measuring cup and appropriate serving glasses nearby. Put operating instructions where guests can see them. Keep accessory choices simple so guests recognize the correct setup and staff can count the pieces.",
+    "topic": "Rooms and furnishings",
+    "description": "Leave the blender’s matching lid, jar, and approved parts together with a measuring cup and appropriate serving glasses nearby.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 422,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "toaster-accessories-airbnb",
+      "air-fryer-features-vacation-rental"
+    ]
+  },
+  {
+    "question": "What features matter when choosing an air fryer for a vacation rental?",
+    "slug": "air-fryer-features-vacation-rental",
+    "sections": [
+      [
+        "Compare capacity in portions",
+        "Choose a meal guests are likely to make and use the maker’s recommended fill. Decide how many portions fit without grouping items too tightly. A specification in quarts may not tell you how much flat cooking surface the basket offers."
+      ],
+      [
+        "Check counter use",
+        "Measure the front work area, including space for the basket handle and a surface for serving. At a small rental, verify there is still enough room for food prep. Look for straightforward start, stop, time, and temperature controls."
+      ],
+      [
+        "Ask the cleaners to try it",
+        "Wash the cooled components following the maker’s guidance. Check if the basket and insert fit your sink or approved dishwasher arrangement. Record the model and compatible replacement parts."
+      ]
+    ],
+    "answer": "Focus on usable capacity, clear controls, and parts your staff can clean as directed. Measure the space with the basket or door open, then check the instructions for ventilation and electrical use. Several functions do not help if guests cannot recognize the basic cooking controls.",
+    "topic": "Rooms and furnishings",
+    "description": "Focus on usable capacity, clear controls, and parts your staff can clean as directed.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 425,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "blender-accessories-airbnb",
+      "air-fryer-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the air fryer in an Airbnb?",
+    "slug": "air-fryer-accessories-airbnb",
+    "sections": [
+      [
+        "Test the serving sequence",
+        "Use the cooking appliance according to its directions. After cooking, check where a guest can place a hot dish and which approved tool is appropriate for handling it. Leave the surface clear of other supplies and within a comfortable reach."
+      ],
+      [
+        "Keep instructions model-specific",
+        "Give the actual labels on the controls and make the manufacturer directions available. Make sure any added item can tolerate the temperatures and contact conditions specified for its intended use. Avoid trying to generalize accessories across products."
+      ],
+      [
+        "Set a staff check after checkout",
+        "Inspect the cooled basket, insert, and serving tools using their care instructions. Store replacements and loose approved parts where they are easy to identify. Never return a damp removable component to enclosed storage."
+      ]
+    ],
+    "answer": "Provide the manufacturer-approved basket and insert, appropriate heat protection, and an easy place to set cooked food. Avoid optional liners or trays unless the appliance manufacturer allows them and guests can follow their directions. Put a basic quick-start note near the appliance.",
+    "topic": "Rooms and furnishings",
+    "description": "Provide the manufacturer-approved basket and insert, appropriate heat protection, and an easy place to set cooked food.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 427,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "air-fryer-features-vacation-rental",
+      "electric-kettle-in-airbnb-kitchen"
+    ]
+  },
+  {
+    "question": "Should I provide an electric kettle in an Airbnb kitchen?",
+    "slug": "electric-kettle-in-airbnb-kitchen",
+    "sections": [
+      [
+        "Decide who is likely to use it",
+        "At a longer-stay property or a rental marketed to families, a kettle may serve more people than a narrowly specialized breakfast device. Check whether the property already offers a practical way to heat water and whether the additional appliance improves the morning setup."
+      ],
+      [
+        "Try filling and serving",
+        "Set the kettle near its operating spot, then fill it as a guest would. Check it can fit under the faucet, or leave an appropriate pitcher if needed. Confirm there is enough room for a mug and for the kettle to pour comfortably."
+      ],
+      [
+        "Plan for mineral buildup",
+        "Review how the manufacturer instructs staff to descale and clean the model. Record the directions and choose where dry tea supplies belong."
+      ]
+    ],
+    "answer": "An electric kettle is useful for guests who make tea or need hot water independently of the coffee machine. Add one if it has a suitable outlet and somewhere guests can fill, use, and pour it. Prioritize an uncomplicated model over specialty settings.",
+    "topic": "Rooms and furnishings",
+    "description": "An electric kettle is useful for guests who make tea or need hot water independently of the coffee machine.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 429,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "air-fryer-accessories-airbnb",
+      "electric-kettle-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put an electric kettle in a small short-term rental kitchen?",
+    "slug": "electric-kettle-placement-small-rental",
+    "sections": [
+      [
+        "Measure the full activity",
+        "Measure the height with the lid open and look where steam vents during use. Check the faucet clearance and where a full kettle can travel comfortably. Position the base where the cord does not cross the sink, stovetop, or walking route."
+      ],
+      [
+        "Check the tea station in use",
+        "Pour into a typical cup and allow a clear space to put it down. In a galley kitchen, try preparing a drink while a second person opens the refrigerator or dishwasher. Shift the kettle if the operations repeatedly compete."
+      ],
+      [
+        "Keep supplies clear",
+        "Place tea in a dry area and show where the base and cord belong after cleaning. Include the intended spot in the checkout reset photo."
+      ]
+    ],
+    "answer": "Put the kettle on a stable counter with a suitable outlet and enough space to fill and pour. Keep steam away from anything vulnerable to moisture according to the maker’s instructions. A position near cups and tea supplies can keep guests out of the main cooking area.",
+    "topic": "Rooms and furnishings",
+    "description": "Put the kettle on a stable counter with a suitable outlet and enough space to fill and pour.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 431,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "electric-kettle-in-airbnb-kitchen",
+      "easy-clean-electric-kettle-vacation-rental"
+    ]
+  },
+  {
+    "question": "What is an easy-to-clean electric kettle for a vacation rental?",
+    "slug": "easy-clean-electric-kettle-vacation-rental",
+    "sections": [
+      [
+        "Check access to mineral buildup",
+        "Look at the inner bottom, spout, and filter where buildup may show. Review the approved method and products for descaling before purchase. In a hard-water area, choose a design the turnover team can check without tools or unusual handling."
+      ],
+      [
+        "Test an exterior wipe-down",
+        "Follow the maker’s cleaning precautions. Check how the handle, controls, and base fit around the kettle and which surfaces are difficult to reach. Give the unit an operating location where staff can inspect it without clearing several appliances away."
+      ],
+      [
+        "Keep the manual available",
+        "Record the model and approved replacement parts. Note when staff last descaled it if mineral buildup commonly affects the property. Keep the exterior clear of clutter."
+      ]
+    ],
+    "answer": "Look for a kettle with an opening large enough to see inside, a filter you can access as directed, and a clear descaling process. A wide lid and straightforward base may be easier to inspect. Use the maker’s guidance for the exact water exposure its parts can handle.",
+    "topic": "Rooms and furnishings",
+    "description": "Look for a kettle with an opening large enough to see inside, a filter you can access as directed, and a clear descaling process.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 433,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "electric-kettle-placement-small-rental",
+      "rice-cooker-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a rice cooker in a small short-term rental kitchen?",
+    "slug": "rice-cooker-placement-small-rental",
+    "sections": [
+      [
+        "Check the overhead area",
+        "Measure with the lid fully open and verify where steam exits. Read the manufacturer’s clearance instructions and confirm the outlet and cord layout suit the operating spot. In a kitchen with low cupboards, choose a counter section with appropriate overhead room."
+      ],
+      [
+        "Try a shared meal",
+        "Set the cooker in place and put a cutting board and plates nearby. Simulate opening it while someone uses the sink or dishwasher. If the cooker takes away all preparation space, reserve a different compliant position or reconsider the appliance size."
+      ],
+      [
+        "Keep accessories with it",
+        "Put the bowl, measuring cup, and paddle where guests will find them together. Leave the use instructions accessible and ensure everything is dry before storage."
+      ]
+    ],
+    "answer": "Operate the rice cooker on a stable counter that meets its electrical and steam-clearance instructions. Leave room to open the lid, remove the bowl as instructed, and set a serving dish nearby. Use a reachable dry cupboard if it is only needed occasionally.",
+    "topic": "Rooms and furnishings",
+    "description": "Operate the rice cooker on a stable counter that meets its electrical and steam-clearance instructions.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 436,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "easy-clean-electric-kettle-vacation-rental",
+      "rice-cooker-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the rice cooker in an Airbnb?",
+    "slug": "rice-cooker-accessories-airbnb",
+    "sections": [
+      [
+        "Keep the measurements together",
+        "The cooker’s cup and bowl markings may differ from a standard kitchen cup. Label the matching cup or store it visibly with the cooker. Confirm the correct markings and fill limits before describing how the appliance works."
+      ],
+      [
+        "Check serving and space",
+        "Set a suitable bowl near the cooker and see where guests can stand to serve rice. Leave the lid’s operating space clear and use accessories approved for the bowl’s surface. Keep accessory storage separate from any heat or steam as directed."
+      ],
+      [
+        "Count parts at turnover",
+        "Ask staff to verify the required cup, paddle, lid pieces, and bowl are present and clean. Order only replacements intended for the exact model. Add a labeled shelf for dry storage."
+      ]
+    ],
+    "answer": "Provide the supplied measuring cup, a compatible rice paddle, and all required cooker components. Leave a brief operating note that explains how to find the original instructions. If the machine includes a steamer or other attachment, include it only with the appropriate manufacturer directions.",
+    "topic": "Rooms and furnishings",
+    "description": "Provide the supplied measuring cup, a compatible rice paddle, and all required cooker components.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 437,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "rice-cooker-placement-small-rental",
+      "easy-clean-rice-cooker-vacation-rental"
+    ]
+  },
+  {
+    "question": "What is an easy-to-clean rice cooker for a vacation rental?",
+    "slug": "easy-clean-rice-cooker-vacation-rental",
+    "sections": [
+      [
+        "Review both bowl and lid",
+        "Read the manufacturer’s instructions and locate the removable parts. Check where starch or moisture gathers. Compare the handling weight of the cooled bowl when wet and verify the right tools for cleaning the bowl’s finish."
+      ],
+      [
+        "Try a reset after a meal",
+        "Prepare a normal approved batch. Once cool as directed, follow the cleaning instructions and time the process. If the machine requires several disassembly steps, show staff exactly which pieces should be removed and how to put them back."
+      ],
+      [
+        "Plan for upkeep",
+        "Check whether a bowl, measuring cup, or seal can be ordered individually as appropriate. Store the components fully dry according to their instructions. Keep the maker’s directions with the model number."
+      ]
+    ],
+    "answer": "Choose a rice cooker with a bowl that lifts out easily when handled as directed and lid areas staff can inspect. Check what can go in the dishwasher, if anything, and how steam vents or condensation collectors should be cleaned. A few accessible parts can make the turnover consistent.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a rice cooker with a bowl that lifts out easily when handled as directed and lid areas staff can inspect.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 438,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "rice-cooker-accessories-airbnb",
+      "slow-cooker-features-vacation-rental"
+    ]
+  },
+  {
+    "question": "What features matter when choosing a slow cooker for a vacation rental?",
+    "slug": "slow-cooker-features-vacation-rental",
+    "sections": [
+      [
+        "Test the intended serving count",
+        "Review the product’s allowed fill range and use that to plan a sample meal. A large cooker may fit a group stay but be awkward to lift or wash. Check that the bowl fits the available sink and storage."
+      ],
+      [
+        "Try the controls before committing",
+        "Have someone read the labels and find the heat and timing settings from standing height. Verify that staff and guests can follow the official use instructions instead of relying on improvised directions."
+      ],
+      [
+        "Check service and parts",
+        "Ask about the compatibility and availability of a replacement lid or insert. Give staff a documented inspection routine and a clear record of where the correct parts belong. Record a safe storage position in the normal kitchen reset."
+      ]
+    ],
+    "answer": "Choose a slow cooker whose capacity suits typical meals and whose insert and lid staff can clean as specified. Look for clear controls and a comfortable operating position. Confirm the appliance instructions are easy for guests to find before adding it to the kitchen.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a slow cooker whose capacity suits typical meals and whose insert and lid staff can clean as specified.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 440,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "easy-clean-rice-cooker-vacation-rental",
+      "slow-cooker-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the slow cooker in an Airbnb?",
+    "slug": "slow-cooker-accessories-airbnb",
+    "sections": [
+      [
+        "Set up the serving station",
+        "Use the appliance manual to identify where the lid can be put down and how the insert is handled. Put a serving bowl and utensil nearby. Test how guests reach them without crossing the sink, a hot surface, or the main prep area."
+      ],
+      [
+        "Avoid confusing add-ons",
+        "If the rental has a rice cooker or other similar appliance, label which lid, bowl, or tools belong where. Keep a quick note with device directions if guests might confuse the controls. Do not suggest a liner or insert not approved for the model."
+      ],
+      [
+        "Check after use",
+        "Have staff look for damage once the equipment is cool and cleaned as directed. Store dry components together where guests can find them."
+      ]
+    ],
+    "answer": "Keep the matching lid and insert with the cooker, plus a serving utensil that suits the insert and a suitable resting surface. Leave official instructions accessible. Provide only accessories compatible with the manufacturer’s stated use and recognize that the cooker may need a clear area for normal operation.",
+    "topic": "Rooms and furnishings",
+    "description": "Keep the matching lid and insert with the cooker, plus a serving utensil that suits the insert and a suitable resting surface.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 442,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "slow-cooker-features-vacation-rental"
+    ]
+  },
+  {
+    "question": "What material works well for Airbnb wine glasses?",
+    "slug": "wine-glass-material-airbnb",
+    "sections": [
+      [
+        "Compare indoor shapes in use",
+        "Try the glasses at the table and put them in the dishwasher only if the manufacturer permits that use. Check whether long stems collide with other dishes when you load the full group’s place settings. A lower glass may fit a compact rack better."
+      ],
+      [
+        "Separate outdoor drinkware",
+        "If glass is unsuitable for the outdoor area, buy a separately recognizable alternative that works with the intended drink and follow its care instructions. Store it near the exit or with outdoor items rather than guessing whether guests will find it."
+      ],
+      [
+        "Buy a repeatable item",
+        "Make sure you can order the same size and material. Remove any item with a chipped rim or other damage during resets."
+      ]
+    ],
+    "answer": "Choose stemware that suits where guests will drink and how your turnover team will maintain it. Ordinary glass can work indoors if it fits the racks and is available in replacements. If the property has a pool or exposed patio, check which outdoor materials are allowed and make the appropriate set easy to identify.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose stemware that suits where guests will drink and how your turnover team will maintain it.",
+    "related": [
+      [
+        "/resources/guides/room-reset-photo-standard/",
+        "Build a room reset photo standard"
+      ]
+    ],
+    "workbook_id": 449,
+    "workbook_topic": "Stocking the kitchen"
+  }
+]

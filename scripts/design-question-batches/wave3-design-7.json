@@ -1,0 +1,495 @@
+[
+  {
+    "question": "Where should I install a pendant light in a vacation rental?",
+    "slug": "where-to-install-pendant-light-vacation-rental",
+    "answer": "Use a pendant above the activity it should serve, such as a fixed dining table or island. Center the fixture around the usable work or dining surface, and check its clearance with seated and standing guests. If the furniture moves or extends, test both positions before arranging installation.",
+    "sections": [
+      [
+        "Mock up the shade and drop",
+        "Cut a paper profile to its actual diameter and height. From the door and the seated positions, check what it blocks. On a narrow island, account for people crossing its ends. A broad pendant may look proportionate over a table but create more glare than expected."
+      ],
+      [
+        "Check light coverage where guests sit",
+        "Place plates or tasks along the full surface. If the ends will be in shadow, compare broader light distribution or suitable supplementary lighting. Do not count on one pendant to cover all adjoining activities."
+      ],
+      [
+        "Confirm mounting and controls",
+        "Verify the actual ceiling condition and use qualified help as appropriate. Choose a switch guests can recognize and test the installation after dark."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Use a pendant above the activity it should serve, such as a fixed dining table or island.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 559,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "pendant-light-color-temperature-airbnb"
+    ]
+  },
+  {
+    "question": "What color temperature should I choose for a pendant light in an Airbnb?",
+    "slug": "pendant-light-color-temperature-airbnb",
+    "answer": "Start with a warm appearance around 2700 K for a relaxed dining or living area. Compare a slightly whiter sample around 3000 K where the pendant serves prep or other tasks. Check how the fixture coordinates with nearby lights and how well people can see in its actual position.",
+    "sections": [
+      [
+        "Test under the real shade",
+        "Compare light sources in the fixture or a similar one rather than comparing boxes. A dark or tinted shade changes the color appearance and amount that reaches a table. Look at the table and nearby walls after sunset, when daylight no longer masks differences."
+      ],
+      [
+        "Compare the adjoining lights",
+        "Turn on the kitchen, living and dining fixtures normally seen together. Check whether any appears much cooler or warmer than expected. Keep sources consistent within a single view where practical."
+      ],
+      [
+        "Record the approved replacement",
+        "Note the fixture requirements, base, light appearance and whether the lamp supports dimming. Keep one compatible spare so a failure does not change the look. Compare both levels with a meal on the table."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Start with a warm appearance around 2700 K for a relaxed dining or living area.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 560,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "where-to-install-pendant-light-vacation-rental",
+      "dimmable-pendant-worth-it-short-term-rental"
+    ]
+  },
+  {
+    "question": "Is a dimmable pendant light worth it in a short-term rental?",
+    "slug": "dimmable-pendant-worth-it-short-term-rental",
+    "answer": "Dimming can be useful when the same table serves daylight tasks and evening meals. It earns its cost where guests can recognize the control and the fixture performs well at the low setting. A predictable single-level pendant and a separate lamp may be simpler in a room with one main use.",
+    "sections": [
+      [
+        "Decide which settings guests need",
+        "Try a game or meal at normal output, then sit down as you might late at night. Decide whether the space truly needs two light levels or an independent softer lamp. If there are multiple lamps in one view, test how they look together."
+      ],
+      [
+        "Verify the complete system",
+        "Check manufacturer compatibility among the fixture, light source and control. Ask appropriate help with wiring where needed. Confirm smooth operation through the usable range and note any flicker or startup issues."
+      ],
+      [
+        "Make it easy to reset",
+        "Show staff the intended default setting. Keep a compatible replacement source and check that the switch remains intuitive to a first-time guest. Verify the fixture still lights the farthest seat."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Dimming can be useful when the same table serves daylight tasks and evening meals.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 561,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "pendant-light-color-temperature-airbnb",
+      "pendant-light-for-vacation-rental-photos"
+    ]
+  },
+  {
+    "question": "How do I choose a pendant light that looks good in vacation rental photos?",
+    "slug": "pendant-light-for-vacation-rental-photos",
+    "answer": "Choose a fixture proportionate to the furniture below it and keep the room readable from the usual photo angle. An opaque or diffused shade can reduce bright hotspots when it suits the intended light. Check it in a test photo with both the nearby fixtures and the normal window treatments.",
+    "sections": [
+      [
+        "Mock up the silhouette",
+        "Take a wide view from the entry and mark the proposed shape using its advertised dimensions. Make sure it does not cover a meaningful view, artwork or the people seated beneath it. A table can look crowded if the shade appears disconnected from its real footprint."
+      ],
+      [
+        "Check exposure in context",
+        "Take photos with the light off and on. Check whether a visible light source reflects in glass or draws attention from the dining setup. Use the normal lighting rather than a different bulb solely for the photo."
+      ],
+      [
+        "Confirm everyday use",
+        "Verify coverage along the full table or island and check placement with seats occupied. Record the actual fixture and replacement specification for turnover."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a fixture proportionate to the furniture below it and keep the room readable from the usual photo angle.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 562,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-pendant-worth-it-short-term-rental",
+      "dimmable-wall-sconce-worth-it-short-term-rental"
+    ]
+  },
+  {
+    "question": "Is a dimmable wall sconce worth it in a short-term rental?",
+    "slug": "dimmable-wall-sconce-worth-it-short-term-rental",
+    "answer": "Use a dimmable sconce when guests need both a useful reading level and a softer evening light in the same position. Where a sconce has only one clear job, a simple switch may be enough. Decide by testing it from the actual seat or bed, not from standing in the doorway.",
+    "sections": [
+      [
+        "Check for separate controls",
+        "Sit on both sides of a bed or at the planned reading chair. Make sure the user can reach the control without disturbing the other side. Try the low level as a night setting and the higher level for reading under the real shade."
+      ],
+      [
+        "Confirm compatibility before installation",
+        "Match the fixture, source and control according to instructions. Verify stable output through the range and ask qualified help about the installation where needed. Avoid adding a series of controls that guests cannot distinguish."
+      ],
+      [
+        "Make the reset predictable",
+        "Save the specifications and a matching spare if appropriate. Include a brief control note only if the operation is not obvious."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Use a dimmable sconce when guests need both a useful reading level and a softer evening light in the same position.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 565,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "pendant-light-for-vacation-rental-photos",
+      "where-to-put-floor-lamp-vacation-rental"
+    ]
+  },
+  {
+    "question": "Where should I install a floor lamp in a vacation rental?",
+    "slug": "where-to-put-floor-lamp-vacation-rental",
+    "answer": "Place the floor lamp near the seat or surface it should serve, with the base and cord outside normal walking routes. A reading lamp works when a guest can reach its control and use the light without looking into the source. Check both placement and available power before buying.",
+    "sections": [
+      [
+        "Start with the seated position",
+        "Try a sample beside and behind the armchair or sofa. Look down to read and then forward. Move the head of the light until it reaches the page without making another guest look at glare. Check the reach of the switch."
+      ],
+      [
+        "Protect the route and stability",
+        "Place the actual base on the intended flooring and test nearby doors and foot traffic. Choose a suitable power location so the cord does not cross the aisle. Keep the lamp out of the path when guests open or convert seating."
+      ],
+      [
+        "Check the reset",
+        "Record the right lamp and bulb type and give staff a default position. Take a photo showing the cord and base arrangement."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Place the floor lamp near the seat or surface it should serve, with the base and cord outside normal walking routes.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 568,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-wall-sconce-worth-it-short-term-rental",
+      "floor-lamp-color-temperature-airbnb"
+    ]
+  },
+  {
+    "question": "What color temperature should I choose for a floor lamp in an Airbnb?",
+    "slug": "floor-lamp-color-temperature-airbnb",
+    "answer": "For a floor lamp used near a sofa or bed, try a warm light around 2700 K first. Compare 3000 K if guests need clearer task light. Judge how the actual shade, room finishes and neighboring lights change what you see, and select a compatible source for the fixture.",
+    "sections": [
+      [
+        "Test in the ordinary evening setup",
+        "Turn on the nearest fixtures and put the lamp by its intended seat. Look at a book and the nearest wall. A colored or heavy shade can change the apparent color of the source. Compare samples in the enclosure you will use."
+      ],
+      [
+        "Separate color from brightness",
+        "If a page is hard to see, check output and direction before choosing a cooler light. Try moving a reading head closer to the task and look for glare from the nearby chair. Coordinate adjacent sources within the same room view."
+      ],
+      [
+        "Record the exact spare",
+        "Write down the compatible base, light appearance and other fixture requirements. Use a matching spare in a busy guest area."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "For a floor lamp used near a sofa or bed, try a warm light around 2700 K first.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 569,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "where-to-put-floor-lamp-vacation-rental",
+      "dimmable-floor-lamp-worth-it-short-term-rental"
+    ]
+  },
+  {
+    "question": "Is a dimmable floor lamp worth it in a short-term rental?",
+    "slug": "dimmable-floor-lamp-worth-it-short-term-rental",
+    "answer": "It can be useful if the same floor lamp serves reading and general relaxation. A fixed-output lamp can be easier when it has one main task or guests already have independent lighting choices. Test the controls and the actual shade before deciding how much flexibility guests need.",
+    "sections": [
+      [
+        "Try two realistic conditions",
+        "Read from the normal sofa or chair with overhead sources off, then see whether the room can get comfortably softer without becoming hard to cross. Look at nearby screens and consider whether a different lamp position solves glare more effectively."
+      ],
+      [
+        "Check the chosen setup",
+        "Read the product guidance and verify the light source works with the lamp's dimming method. Cycle it from off to a low setting and back. Check whether someone can operate it intuitively while seated."
+      ],
+      [
+        "Keep fixture service simple",
+        "Record the compatible source and controls. Store any spare where staff can find it. Confirm the lamp returns to the intended setup after routine cleaning. Try the switch after the lamp has been off a while."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "It can be useful if the same floor lamp serves reading and general relaxation.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 570,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "floor-lamp-color-temperature-airbnb",
+      "floor-lamp-for-vacation-rental-photos"
+    ]
+  },
+  {
+    "question": "How do I choose a floor lamp that looks good in vacation rental photos?",
+    "slug": "floor-lamp-for-vacation-rental-photos",
+    "answer": "Pick a lamp that belongs to an actual seating or task area. The shade should support the room's proportions without crossing an important view. Check the light pattern and visible cord in a test shot from the entrance and from the main seating angle before making it a feature.",
+    "sections": [
+      [
+        "Look at shape and line",
+        "When possible, stand a similar shape at the planned height. Take one picture from each usual listing angle. See if it crowds artwork or reflects in glass. In a tight room, a compact base and lower visual profile can keep the area clear."
+      ],
+      [
+        "Check on and off",
+        "Use normal evening lighting and compare whether a bright spot overwhelms the room view. If the source looks bare from the camera or eye level, review a different suitable shade or angle. Protect the seated guest's real lighting needs."
+      ],
+      [
+        "Keep the arrangement repeatable",
+        "Move it into the place it will stay during the rental and make the cord route practical. Save a normal reset photo."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Pick a lamp that belongs to an actual seating or task area.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 571,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-floor-lamp-worth-it-short-term-rental",
+      "low-maintenance-floor-lamp-short-term-rentals"
+    ]
+  },
+  {
+    "question": "What should I consider when buying a floor lamp for easy maintenance between stays?",
+    "slug": "low-maintenance-floor-lamp-short-term-rentals",
+    "answer": "Look for a stable base, a shade that can be cleaned routinely, intuitive controls, and a clear replacement path. Confirm where the cord and base will sit before buying. A lamp that is easy to service on paper can still be awkward if staff must move a sofa to reach it.",
+    "sections": [
+      [
+        "Inspect the touchpoints",
+        "Check how the switch operates and whether the shade can be accessed without disassembly. Review supplier cleaning instructions. Large exposed ledges or open weaves may need more time to dust, especially near a window or entry."
+      ],
+      [
+        "Plan for a light failure",
+        "Record which source and shade can be replaced separately. Compare available spares and check whether the chosen lamp needs special parts. Note compatibility if the lamp has a built-in dimmer."
+      ],
+      [
+        "Choose a safe day-to-day location",
+        "Test the base on the actual floor and make sure it remains stable when nearby furniture moves. Keep the power cord outside the main path and add a quick operation check for staff."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Look for a stable base, a shade that can be cleaned routinely, intuitive controls, and a clear replacement path.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 572,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "floor-lamp-for-vacation-rental-photos",
+      "where-to-place-table-lamp-vacation-rental"
+    ]
+  },
+  {
+    "question": "Where should I install a table lamp in a vacation rental?",
+    "slug": "where-to-place-table-lamp-vacation-rental",
+    "answer": "Put a table lamp on a stable surface beside the bed or seat it serves. Place its switch within reach and leave space for the items guests actually set down, such as a phone or glasses. Consider eye height and shadow from where people will use it.",
+    "sections": [
+      [
+        "Test the real table and seat",
+        "Put the shade where it would sit and use the reading position or head of the bed. Keep the light source out of direct view. Confirm that the base leaves enough usable area and that the lamp will not get in the way when guests reach for a drink."
+      ],
+      [
+        "Check the switch and cord",
+        "Find where a guest's hand naturally reaches and position the control accordingly. Use a nearby outlet when feasible and keep cords outside normal foot and luggage traffic. Check any movement of neighboring drawers or furniture."
+      ],
+      [
+        "Check service access",
+        "Make sure staff can clean around the base easily. Record the matching light source and take a reset photograph after the placement works."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Put a table lamp on a stable surface beside the bed or seat it serves.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 573,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "low-maintenance-floor-lamp-short-term-rentals",
+      "table-lamp-color-temperature-airbnb"
+    ]
+  },
+  {
+    "question": "What color temperature should I choose for a table lamp in an Airbnb?",
+    "slug": "table-lamp-color-temperature-airbnb",
+    "answer": "Try a warm lamp around 2700 K for bedside or lounge lighting and compare a slightly whiter option where the lamp does desk or reading work. Consider the actual shade and room's other sources. Select a compatible bulb that meets the intended task without making adjacent light look out of place.",
+    "sections": [
+      [
+        "Take a sample into the room",
+        "Compare the wall, fabric and paper under two light sources at night. A thick or tinted shade can make two bulbs look less alike than their labels suggest. Check appearance from the doorway and while sitting."
+      ],
+      [
+        "Check the task first",
+        "Set out a book or laptop. If it is hard to see, see whether the direction or amount of light is the issue before changing color. Try the lamp in the intended place with other lights guests use."
+      ],
+      [
+        "Keep spares consistent",
+        "Save the fixture guidance, compatible bulb shape and color temperature. Label any spare for its room to avoid different light on opposite sides of a bed."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Try a warm lamp around 2700 K for bedside or lounge lighting and compare a slightly whiter option where the lamp does desk or reading work.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 574,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "where-to-place-table-lamp-vacation-rental",
+      "dimmable-table-lamp-worth-it-short-term-rental"
+    ]
+  },
+  {
+    "question": "Is a dimmable table lamp worth it in a short-term rental?",
+    "slug": "dimmable-table-lamp-worth-it-short-term-rental",
+    "answer": "A dimmable lamp can serve a bedside reading and evening role if the light is useful across its range and the control is easy to find. A fixed light is often a practical choice for a small area with an independent overhead light and one purpose for the table lamp.",
+    "sections": [
+      [
+        "Map when the light changes",
+        "Try reading with the lamps guests will use and decide what lower level would improve the evening. Look at control reach from the bed or chair. A separate independent lamp can be even simpler when guests want different levels on each side."
+      ],
+      [
+        "Test compatibility and controls",
+        "Review the fixture and light source instructions. Turn the lamp off from a low setting and check startup. Make sure the control functions normally and does not require an unfamiliar sequence."
+      ],
+      [
+        "Give staff a default",
+        "Record the source and keep compatible replacements where staff can find them. Check that the reset leaves the lamp controllable by the next guest. Try both low and high settings before check-in."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "A dimmable lamp can serve a bedside reading and evening role if the light is useful across its range and the control is easy to find.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 575,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "table-lamp-color-temperature-airbnb",
+      "table-lamp-for-vacation-rental-photos"
+    ]
+  },
+  {
+    "question": "How do I choose a table lamp that looks good in vacation rental photos?",
+    "slug": "table-lamp-for-vacation-rental-photos",
+    "answer": "Choose a lamp that fits the surface without taking it over and whose shade is proportional to nearby furnishings. The light should add context or show that a seat is usable. Check a wide photo and a guest's seated view so the appearance works alongside real comfort.",
+    "sections": [
+      [
+        "Mock up diameter and height",
+        "Place a paper shape or sample on the actual table. Check whether the shade blocks artwork or a window when viewed from the normal camera angle. Leave space for a phone, book or glass on the surface beside it."
+      ],
+      [
+        "Inspect the light pattern in the room",
+        "Take an image with the lamp off and then with it on. Watch for visible glare and mixed light that makes the lamp stand out for the wrong reason. Make sure the selected light source follows the fixture requirements."
+      ],
+      [
+        "Keep the arrangement representative",
+        "Photograph the lamp in the position it keeps for guests. Record the bulb and reset placement and test that the switch is easy to reach."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a lamp that fits the surface without taking it over and whose shade is proportional to nearby furnishings.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 576,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-table-lamp-worth-it-short-term-rental",
+      "low-maintenance-table-lamp-short-term-rentals"
+    ]
+  },
+  {
+    "question": "What should I consider when buying a table lamp for easy maintenance between stays?",
+    "slug": "low-maintenance-table-lamp-short-term-rentals",
+    "answer": "Look for a stable base, uncomplicated controls, cleaning instructions that suit the job, and readily replaceable parts. Choose a size that leaves the surface useful and a shade staff can reach without moving furniture. Keep a matching spare light source where it can be found quickly.",
+    "sections": [
+      [
+        "Test routine cleaning",
+        "Inspect seams, shade material and the underside. Ask the supplier which cleaning methods are allowed. Dust can build up more quickly beside an open window or where a dark base makes it visible. Try a normal cleaning pass without disconnecting or rearranging nearby furnishings."
+      ],
+      [
+        "Check the switch and replacement plan",
+        "Work the switch from the chair or bed and record which parts can be replaced separately. Follow compatibility guidance if the lamp dims or uses an integrated light source. Keep the relevant purchase information in the property inventory."
+      ],
+      [
+        "Set a usable position",
+        "Put the base and cord in a position staff can reproduce. Check that the lamp stays stable and that the guest-use surface remains accessible."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Look for a stable base, uncomplicated controls, cleaning instructions that suit the job, and readily replaceable parts.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 577,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "table-lamp-for-vacation-rental-photos"
+    ]
+  }
+]

@@ -1,0 +1,495 @@
+[
+  {
+    "slug": "design-accessible-features-for-a-short-term-rental",
+    "answer": "Design accessibility around continuous routes and specific guest tasks. Measure the way from arrival to a usable bedroom, bathroom, and common area, then describe the actual conditions so guests can decide whether the property suits them.",
+    "sections": [
+      [
+        "Survey a complete stay",
+        "Trace the path from the parking or drop-off point to the entrance, bedroom, toilet, shower, and areas guests use. Record surface changes, steps, threshold profiles, clear doorway openings, and places that require a turn. Measure with doors open and furniture in everyday positions. Ask people with relevant experience or a qualified accessibility professional to review any proposed changes."
+      ],
+      [
+        "Make common activities easier",
+        "Keep paths open, put frequently used controls and items where guests can reach them, and improve visibility around doors or changes in level. Photograph the real guest setup. For building work, get qualified site-specific advice and verify applicable requirements before altering the property."
+      ],
+      [
+        "Describe conditions precisely",
+        "A listed step-free entrance is only part of the route. State where it starts, show photos, and disclose steps or other interruptions elsewhere. Offer current measurements on request so visitors can compare the setup with their own needs."
+      ]
+    ],
+    "question": "How do I design a short-term rental with accessible features?",
+    "topic": "Rooms and furnishings",
+    "description": "Design accessibility around continuous routes and specific guest tasks.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 56,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-entrance"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-entrance",
+    "answer": "Improve wheelchair access by surveying the whole approach from arrival to inside the rental. A route that looks clear from the door may still have a steep surface, threshold, narrow gate, or limited room to open the door.",
+    "sections": [
+      [
+        "Trace the approach under real conditions",
+        "Record the surface and transitions from the drop-off or parking area. Measure clear openings with gates and doors open, and check the space to approach and turn at the landing. Note any slopes or lips and whether the surface becomes loose or slippery when wet. Mark where delivery items or waste bins could narrow the path."
+      ],
+      [
+        "Resolve access barriers with the right help",
+        "Move removable clutter and assign storage elsewhere. Have qualified help assess fixed steps, uneven paving, steep grades, door operation, and any ramp or structural work. Avoid improvised solutions during a stay and confirm how the entrance will work in its usual condition."
+      ],
+      [
+        "Give guests usable information",
+        "Photograph the continuous path, door and threshold profile, and any alternate entrance. State any remaining changes in level and where guests can obtain current dimensions before booking."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the entrance in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve wheelchair access by surveying the whole approach from arrival to inside the rental.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 827,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "design-accessible-features-for-a-short-term-rental",
+      "entrance-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "entrance-layout-changes-for-a-short-term-rental",
+    "answer": "Make the entrance easy to navigate by separating arrival, temporary bag placement, and household storage. Keep the first route into the living space direct while a guest opens the door or sets something down.",
+    "sections": [
+      [
+        "Start at the open door",
+        "Mark its full swing and the normal path to the next room. Include the position of someone reaching for the lock or a light. Move decorative tables, mail containers, or seasonal furniture out of that area. If the entrance has more than one door, check how they work when someone carries luggage between them."
+      ],
+      [
+        "Provide distinct landing spots",
+        "Put hooks, a bag surface, and suitable footwear storage where they can be used without spilling into the route. If the entrance is narrow, move one function into an adjoining room. Confirm that any furniture stays stable and does not obstruct handles or controls."
+      ],
+      [
+        "Check the arrangement as a visitor",
+        "Invite someone to enter with a roller bag and find the first light. Walk through in both directions. Revise any placement that forces them to turn sideways or reopen a door to move past belongings."
+      ]
+    ],
+    "question": "What layout changes would make the entrance easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Make the entrance easy to navigate by separating arrival, temporary bag placement, and household storage.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 828,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-entrance",
+      "lighting-upgrades-for-an-airbnb-entrance"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-entrance",
+    "answer": "Light the approach, threshold, lock, and first indoor route so a guest can identify each from their normal position. Use even coverage and reachable controls rather than a very bright spotlight at a single location.",
+    "sections": [
+      [
+        "Find the dark moments in the arrival",
+        "Visit after dark and approach from the parking or drop-off location. Check for shadows at the door handle, house number, threshold, and any surface changes. Stand on both sides of the door, since opening it can cast a shadow or hide a switch. Look for reflections that make the latch or floor hard to see."
+      ],
+      [
+        "Choose fixtures and controls for the site",
+        "Use suitable products for each location and get qualified advice for wiring or exterior installation. Ask how the lighting will operate for arrivals and exits, including any automatic controls. Confirm that manual operation is clear where it is provided and that light does not point directly into a guest’s eyes."
+      ],
+      [
+        "Test with the guest instructions",
+        "Ask a visitor to follow the arrival instructions after dark. Have them locate the right door, use the lock, and get through the first indoor space without relying on a phone flashlight."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the entrance of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Light the approach, threshold, lock, and first indoor route so a guest can identify each from their normal position.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 829,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "entrance-layout-changes-for-a-short-term-rental",
+      "photograph-entrance-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-entrance-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the approach as a sequence, including the configured parking or drop-off spot, gate, route to the door, and threshold. Add clear descriptions or dimensions for features a photograph cannot convey reliably.",
+    "sections": [
+      [
+        "Show a continuous route",
+        "Start where guests begin and show the path at typical eye height. Include turns, fixed barriers, surface material, steps, and any slope. Photograph the door from both sides and use a side view where a threshold is hard to judge. If an alternate route avoids a feature, document where it starts and ends."
+      ],
+      [
+        "Provide reliable context",
+        "Add the precise locations and any measured clear openings or changes in level. Take measurements in the usual operating condition rather than estimating from wide-angle photographs. Show the property as guests receive it, including nearby furniture or gates that affect access."
+      ],
+      [
+        "Update after changes",
+        "Repeat the sequence if you change the door, paving, approach, or stored items. Ask someone unfamiliar with the property whether they can identify the limits of the route using only the listing photos and captions."
+      ]
+    ],
+    "question": "What accessibility features of the entrance should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the approach as a sequence, including the configured parking or drop-off spot, gate, route to the door, and threshold.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 830,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-entrance",
+      "reduce-trip-hazards-at-a-vacation-rental-entrance"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-at-a-vacation-rental-entrance",
+    "answer": "Reduce entry trip hazards by clearing the route, fixing loose or uneven surfaces, and making changes in level easy to see. Test the setup during the actual conditions guests encounter, including an evening arrival and wet weather.",
+    "sections": [
+      [
+        "Walk both directions",
+        "Check the route from parking or drop-off through the front door. Locate loose mats, curled edges, cords, recessed lips, and items placed where people step. Check the threshold and any transition while opening the door. Give delivery supplies and bins a permanent space off the approach."
+      ],
+      [
+        "Resolve wear and visibility",
+        "Use stable, suitable matting where the surface and door allow it. Have fixed paving or threshold problems assessed by a qualified professional. Improve visibility at uneven transitions and make sure the lights reveal the floor rather than casting a deep shadow across it. Follow applicable instructions for lighting and building work."
+      ],
+      [
+        "Add the route to turnover",
+        "Ask the cleaner to check mat position, footwear storage, and loose objects from both sides of the entrance. If a defect cannot be corrected immediately, follow the property’s procedure for taking the affected route out of use and updating guests."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the entrance in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Reduce entry trip hazards by clearing the route, fixing loose or uneven surfaces, and making changes in level easy to see.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 831,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-entrance-accessibility-for-a-vacation-rental",
+      "wheelchair-access-to-a-vacation-rental-hallway"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-hallway",
+    "answer": "Start with the complete hallway route and measure the narrowest clear passage with doors and furnishings in their usual positions. Improve continuous access by moving obstacles and making sure a guest can approach, use, and leave the rooms it connects.",
+    "sections": [
+      [
+        "Measure more than wall width",
+        "Record the usable space between furniture, hardware, and doors, plus the room available at bends. Check how far nearby doors swing into the hall. Note thresholds, flooring transitions, and handle positions. Photograph the narrowest section and record which room it leads to."
+      ],
+      [
+        "Clear the route and assess fixed constraints",
+        "Remove plants, laundry carts, decorative storage, or other movable objects that pinch the hallway. Assign space for cleaning supplies outside the route. Ask a qualified accessibility professional to evaluate fixed obstacles, door replacements, or changes to the building rather than relying on a nominal hallway width."
+      ],
+      [
+        "Explain what visitors can expect",
+        "Show each connected room, fixed turns or doorway limitations, and current dimensions. Use clear descriptions and ordinary photographs so guests can decide how the actual hallway works for their equipment and needs."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the hallway in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Start with the complete hallway route and measure the narrowest clear passage with doors and furnishings in their usual positions.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 832,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "reduce-trip-hazards-at-a-vacation-rental-entrance",
+      "hallway-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "hallway-layout-changes-for-a-short-term-rental",
+    "answer": "Make the hallway a predictable path between rooms. Move storage and furniture away from door swings and corners, then test it with luggage and with several doors open.",
+    "sections": [
+      [
+        "Remove avoidable pinch points",
+        "Walk the corridor while a person exits each room. Note where open doors, drawers, laundry baskets, or decorative consoles limit the route. Give service goods a permanent storage area outside the hall. Avoid adding a narrow object near a corner merely because it appears to fit in a straight measurement."
+      ],
+      [
+        "Help people understand connections",
+        "Use simple, consistent signs or placement cues in a rental with similar doors. Check whether the route to the bathroom is clear after dark. Make laundry and luggage destinations easy to find without requiring guests to stop in the middle of the path."
+      ],
+      [
+        "Run a two-person walkthrough",
+        "Have one guest take a suitcase to a bedroom while another opens the bathroom door. Watch for changes of direction forced by furniture or rugs. Relocate anything that turns the hall into shared storage before updating the reset photo."
+      ]
+    ],
+    "question": "What layout changes would make the hallway easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Make the hallway a predictable path between rooms.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 833,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-hallway",
+      "lighting-upgrades-for-an-airbnb-hallway"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-hallway",
+    "answer": "Improve hallway lighting with visible controls, even coverage between rooms, and clear light at thresholds and changes in direction. Check whether a person can navigate from bedroom to bathroom at night before adding brighter fixtures.",
+    "sections": [
+      [
+        "Identify shadows and glare",
+        "Walk the route from both ends with bedroom and bathroom doors in common positions. Look for dark corners behind doors, sharp brightness changes near thresholds, and reflections at eye level. Check how seating or floor finishes affect visibility from different positions."
+      ],
+      [
+        "Make controls predictable",
+        "Ensure the normal lighting control is visible and reachable before a person enters the dark route. Use appropriate qualified help for changes to wiring or fixtures. If using automatic light, test timing and coverage from both directions, including someone moving slowly. Keep any movable fixtures and cords outside walking space."
+      ],
+      [
+        "Test the overnight route",
+        "Start in a dark bedroom, switch on or trigger the hallway light, and go to the bathroom. Confirm the floor and next handle are visible throughout the route. Ask someone new to the property to repeat the check."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the hallway of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve hallway lighting with visible controls, even coverage between rooms, and clear light at thresholds and changes in direction.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 834,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "hallway-layout-changes-for-a-short-term-rental",
+      "photograph-hallway-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-hallway-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the hallway as a route between actual rooms. Show where it starts and ends, its narrowest section, turns, relevant handles, thresholds, and the way doors open.",
+    "sections": [
+      [
+        "Take several clear viewpoints",
+        "Start at the entrance or bedroom and show how a guest reaches the next space. Include a view through any doorway and both sides of a turn. Show the floor and changes in surface, with furniture in normal positions. Avoid relying on a single wide-angle view that makes distance or clearance difficult to judge."
+      ],
+      [
+        "Add measured context",
+        "Record clear widths at narrow spots and identify where they occur. Describe any steps or level changes and list what rooms can be reached from the route. Keep the information current after changing furniture, door hardware, rugs, or the floor. Use simple captions instead of broad suitability claims."
+      ],
+      [
+        "Verify the photo story",
+        "Ask a person unfamiliar with the rental to identify the way to the principal bedroom and bathroom using only the sequence. Add a missing intermediate image or note where the route cannot be followed from the photos."
+      ]
+    ],
+    "question": "What accessibility features of the hallway should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the hallway as a route between actual rooms.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 835,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-hallway",
+      "reduce-trip-hazards-in-a-vacation-rental-hallway"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-in-a-vacation-rental-hallway",
+    "answer": "Keep the hallway free of loose cords, displaced rugs, uneven transitions, and items left outside rooms. Test the walking route in ordinary lighting and add an inspection during each turnover.",
+    "sections": [
+      [
+        "Handle clutter at its source",
+        "Give linens, cleaners, bins, and delivery cartons a storage location that does not occupy the corridor. Check door sweeps and drawer movement when deciding where furniture belongs. Keep guest luggage out of the shared path by marking a suitable place in bedrooms or at the entry."
+      ],
+      [
+        "Inspect the floor and light",
+        "Look for loose flooring, curled mats, prominent threshold edges, and unprotected cords. Consider removing a runner if it shifts or complicates access. Arrange qualified assessment for damaged flooring or transitions. Check the floor and handles after dark, looking for glare or shadows from open doors."
+      ],
+      [
+        "Leave a clear turnover check",
+        "Ask the cleaner to walk the corridor in both directions, test normal lights, and report a defect before guests arrive. Test with a full laundry basket to reveal anything that only obstructs the route during normal use."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the hallway in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Keep the hallway free of loose cords, displaced rugs, uneven transitions, and items left outside rooms.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 836,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-hallway-accessibility-for-a-vacation-rental",
+      "wheelchair-access-to-a-vacation-rental-living-room"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-living-room",
+    "answer": "Improve access to the living room by keeping an open route from its entrance to a useful seating position, controls, and main gathering area. Measure with furniture in use and document the arrangement guests will find.",
+    "sections": [
+      [
+        "Plan a usable seating position",
+        "Identify where someone could stay in their own chair and comfortably join the conversation or see the television. Check whether they can approach a usable surface, turn, and leave without requiring others to move furniture. Trace the full route through door openings and past any rug or cable."
+      ],
+      [
+        "Change the furniture footprint before structural work",
+        "Replace or move bulky side tables and unused chairs if they shrink the crossing point. Give movable pieces marked reset positions and avoid a configuration that needs special instructions every time. For fixed barriers or door changes, get qualified assessment."
+      ],
+      [
+        "Show what the layout actually offers",
+        "Photograph the entrance and routes between furnishings, including any fixed limitations. Give clear opening measurements and describe the usual arrangement. Ask a qualified reviewer or someone with relevant lived experience to provide feedback within the property’s permissions."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the living room in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve access to the living room by keeping an open route from its entrance to a useful seating position, controls, and main gathering area.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 837,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "reduce-trip-hazards-in-a-vacation-rental-hallway",
+      "living-room-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "living-room-layout-changes-for-a-short-term-rental",
+    "answer": "Arrange the living room around a continuous line from the entry to its seating and any connected spaces. Move furniture to give guests a useful place to sit without needing to pass between occupied chairs and the main focus.",
+    "sections": [
+      [
+        "Map the through-route",
+        "Trace the route to dining, bedrooms, and patio if those paths cross the living room. Tape out furniture depth and leave space for the positions people use when standing up or setting down a bag. Relocate occasional tables or floor accessories to keep the passage predictable."
+      ],
+      [
+        "Give the room multiple usable positions",
+        "Try seats of different useful heights and support where they can fit safely. Place side surfaces and lighting within easy reach without filling the walking route. Verify that the number of practical conversational seats fits your guest count and that television placement works from more than one position."
+      ],
+      [
+        "Test an occupied arrangement",
+        "Ask several people to sit and have another person walk through carrying a drink. Look for cords, moving stools, or a rug that changes position. Take a reset photo once the group can use the layout with all exits and connecting rooms easy to reach."
+      ]
+    ],
+    "question": "What layout changes would make the living room easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Arrange the living room around a continuous line from the entry to its seating and any connected spaces.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 838,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-living-room",
+      "lighting-upgrades-for-an-airbnb-living-room"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-living-room",
+    "answer": "Combine even general lighting with separate light for reading and walking routes. Place controls where people can find them when entering or seated, and check glare from screens, windows, and shiny surfaces.",
+    "sections": [
+      [
+        "Identify the major light needs",
+        "Walk from the entry across to the next room, then sit where guests sit. Check whether chair arms, surfaces, and changes in flooring are easy to see. Locate lamps that shine into the viewer’s eyes or reflect in the television. Add task lighting in seating positions that are routinely too dark for reading."
+      ],
+      [
+        "Make adjustments easy to use",
+        "Select lamps and controls that can be understood without instructions where possible. Check how cords reach outlets and route them away from travel. Use equipment suitable for intended use and get qualified help for wiring changes. Set a normal arrival lighting combination the staff can restore."
+      ],
+      [
+        "Run a daytime and nighttime test",
+        "Sit in different positions and check room features with curtains open and closed. Walk through again after dark. Move or diffuse sources that leave the main route hard to see."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the living room of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Combine even general lighting with separate light for reading and walking routes.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 839,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "living-room-layout-changes-for-a-short-term-rental",
+      "photograph-living-room-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-living-room-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the living room from its entrance and across the main seating and circulation area. Show usable routes, seating options, relevant controls, and any fixed steps or features that affect access.",
+    "sections": [
+      [
+        "Show arrangements in context",
+        "Capture views with chairs, rugs, and tables in the everyday position. Include the route to other rooms where it crosses the seating area. Photograph whether a guest can approach a side surface or join the group from an open position. Avoid staging furniture away from the path unless it will be set that way for every stay."
+      ],
+      [
+        "Add captions and measurement context",
+        "Identify relevant threshold heights, clear openings, and narrow spots using current measurements. Describe seat type or position when that information helps. Use close-ups where photographs cannot explain a handle or switch location. Show any limitations plainly and update photos after changes."
+      ],
+      [
+        "Check what the reader can learn",
+        "Ask someone to follow the photo sequence from the entrance to a seating position. Add an intermediate image where they cannot see the connection."
+      ]
+    ],
+    "question": "What accessibility features of the living room should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the living room from its entrance and across the main seating and circulation area.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 840,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-living-room"
+    ]
+  }
+]
