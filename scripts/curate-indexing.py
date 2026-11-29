@@ -68,6 +68,21 @@ NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', NS)
 reviewed_dates = {ORIGIN + '/learn/reference/' + key + '/': '2026-10-19' for key in EDITORIAL}
 reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
+    '/markets/big-bear-ca.html',
+    '/markets/breckenridge-co.html',
+    '/markets/charleston-sc.html',
+    '/markets/destin-fl.html',
+    '/markets/florida-keys.html',
+    '/markets/hawaii-big-island.html',
+    '/markets/joshua-tree-ca.html',
+    '/markets/lake-george-ny.html',
+    '/markets/lake-tahoe-ca.html',
+    '/markets/napa-valley-ca.html',
+    '/markets/park-city-ut.html',
+    '/markets/poconos-pa.html',
+    '/markets/savannah-ga.html',
+    '/markets/sedona-az.html',
+    '/markets/whitefish-mt.html',
     '/blog/airbnb-guests-pay-more-design-than-hotels/',
     '/blog/airbnb-listing-photos-design-guide/',
     '/blog/airbnb-vs-hotel-design-what-guests-expect/',
