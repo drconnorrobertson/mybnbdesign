@@ -138,6 +138,9 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 new_canonical_paths = (
+    '/compare/mayker-interiors-pricing/',
+    '/alternatives/mayker-interiors-alternative/',
+    '/compare/companies/mybnbdesign-vs-mayker-interiors/',
     '/markets/jupiter-fl.html',
     '/blog/airbnb-bedroom-setup-checklist/',
     '/compare/furlow-stays-pricing/',
