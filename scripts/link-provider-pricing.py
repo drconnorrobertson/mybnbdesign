@@ -62,12 +62,27 @@ for page in direct_comparisons:
         raise ValueError(f"No comparison content boundary in {page}")
     page.write_text(before + "".join(paragraphs) + end + after, encoding="utf-8")
 
+provider_shortlists = {
+    "minoan-pricing": ("minoan", "Minoan"),
+    "hostgpo-pricing": ("hostgpo", "HostGPO"),
+    "fulhaus-pricing": ("fulhaus", "Fülhaus"),
+}
 for page in sorted((dist / "compare").glob("*-pricing/index.html")):
     if page.parent.name == "furnishing-provider-pricing":
         continue
     original = page.read_text(encoding="utf-8")
     html = original
     paragraphs = []
+    shortlist = provider_shortlists.get(page.parent.name)
+    if shortlist:
+        slug, name = shortlist
+        route = f"/alternatives/{slug}-alternative/"
+        anchor = f"{route}#{slug}-alternatives-by-need"
+        if f'href="{anchor}"' not in html:
+            paragraphs.append(
+                f'<p><a href="{anchor}">Compare {name} alternatives by project scope</a> '
+                'when your quote assigns design, sourcing or installation to different teams.</p>'
+            )
     directory_route = "/compare/furnishing-provider-pricing/"
     if f'href="{directory_route}"' not in html:
         paragraphs.append(f'<p><a href="{directory_route}">Browse furnishing provider pricing guides</a>.</p>')
