@@ -55,6 +55,7 @@ for slug in (
  'best-patio-furniture-for-vacation-rental',
 ):
  changed['https://www.mybnbdesign.com/blog/'+slug+'/']='2026-11-29'
+changed['https://www.mybnbdesign.com/blog/airbnb-bedroom-setup-checklist/']='2026-11-29'
 for p in ROOT.glob('sitemap*.xml'):
  text=p.read_text()
  def date(m):
