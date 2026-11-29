@@ -1,0 +1,493 @@
+[
+  {
+    "question": "What type of sofa is best for a short-term rental living room?",
+    "slug": "sofa-type-short-term-rental-living-room",
+    "sections": [
+      [
+        "Compare how people sit",
+        "Use your intended seat count and ask who will sit together. In a family room, a straight sofa and two chairs may let people turn toward one another more naturally than a deep chaise. In a room for movie nights, check the view from each seating position."
+      ],
+      [
+        "Check the whole delivery",
+        "Measure the packaged dimensions and any allowed removable pieces against the narrowest door, landing, and turn. An assembled sleeper frame can be awkward even if the listed sofa width fits the room."
+      ],
+      [
+        "Check the day-to-day reset",
+        "Show staff how to reach under cushions and around the base. Ask whether the manufacturer offers compatible covers or cushions and follow the care guidance before laundering anything. Check the fit with all furniture placed."
+      ]
+    ],
+    "answer": "Start with a straight sofa if the room needs flexible seating and easy circulation. Consider a sectional when the same corner will stay in use across layouts, or a sleeper when the open bed leaves a useful route through the room.",
+    "topic": "Rooms and furnishings",
+    "description": "Start with a straight sofa if the room needs flexible seating and easy circulation.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 251,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sectional-type-short-term-rental"
+    ]
+  },
+  {
+    "question": "What type of sectional is best for a short-term rental living room?",
+    "slug": "sectional-type-short-term-rental",
+    "sections": [
+      [
+        "Try the corner seat",
+        "Sit on each side and then in the corner. Count the places an adult can use comfortably with the adjacent seats occupied. Try getting up from the corner while somebody is putting drinks on the table."
+      ],
+      [
+        "Decide whether flexibility helps",
+        "Measure the reverse arrangement if there is one. In a split-level property, smaller modules can be easier to carry through turns. Check that their connectors hold the intended configuration during normal use and can be assembled per the manufacturer."
+      ],
+      [
+        "Plan upkeep by section",
+        "Ask whether an individual arm, cushion, or cover is sold separately. Record each piece and orientation in the property inventory, and show staff how the sections belong together."
+      ]
+    ],
+    "answer": "A modular sectional can suit a rental when individual pieces are serviceable and the room has a permanent gathering corner. A chaise sectional can work in a smaller group rental if the long seat does not cut off the route to doors or occupy the space another guest needs.",
+    "topic": "Rooms and furnishings",
+    "description": "A modular sectional can suit a rental when individual pieces are serviceable and the room has a permanent gathering corner.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 256,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sofa-type-short-term-rental-living-room",
+      "sectional-material-high-turnover"
+    ]
+  },
+  {
+    "question": "What material should I choose for a sectional in a high-turnover rental?",
+    "slug": "sectional-material-high-turnover",
+    "sections": [
+      [
+        "Look where debris collects",
+        "Inspect the corner seat and module connections. Ask staff to try their usual vacuum attachment on a sample or showroom model. A sectional with deep cushion channels may take longer to reset even when the fabric surface is easy to wipe."
+      ],
+      [
+        "Test for matching repairs",
+        "Ask the supplier whether you can order one cushion cover from the same material range and whether dye lots may differ. In a property with strong daylight, check how a new cover might look next to older pieces after normal exposure."
+      ],
+      [
+        "Keep care consistent",
+        "Give staff the actual fabric code and model. If modules unzip or separate for cleaning, follow the supplier’s directions and check the connections after the room is put back together."
+      ]
+    ],
+    "answer": "Choose sectional upholstery that can be maintained in place, especially around the corners and joins between modules. A tightly woven fabric with straightforward care instructions can make a good candidate. Verify any claim about washability, stain resistance, or replacement before ordering.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose sectional upholstery that can be maintained in place, especially around the corners and joins between modules.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 258,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sectional-type-short-term-rental",
+      "sectional-placement-airbnb"
+    ]
+  },
+  {
+    "question": "Where should I put a sectional in an Airbnb living room?",
+    "slug": "sectional-placement-airbnb",
+    "sections": [
+      [
+        "Mark the chaise separately",
+        "Tape both widths and the whole return depth. In a room with a sliding door, compare whether the return works alongside the solid wall or away from the exit. Try a realistic walk past a person sitting on the chaise."
+      ],
+      [
+        "Plan what sits opposite",
+        "Decide whether the sectional faces a conversation area, view, or television. Sit at the end and center and check for awkward angles. Confirm any screen will be installed where wiring and the manufacturer’s requirements allow."
+      ],
+      [
+        "Leave staff enough space",
+        "Try finding dropped items between modules and reaching nearby curtains without moving the furniture. Note the intended floor position and show the orientation in the reset photo, particularly if the modules can be moved."
+      ]
+    ],
+    "answer": "Put the sectional where its return creates a useful seating edge and keeps major paths open. Choose the orientation by drawing the full chaise depth, then checking how guests reach the kitchen, entry, and outdoor doors when every seat is occupied.",
+    "topic": "Rooms and furnishings",
+    "description": "Put the sectional where its return creates a useful seating edge and keeps major paths open.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 260,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sectional-material-high-turnover",
+      "accent-chair-size-airbnb"
+    ]
+  },
+  {
+    "question": "What size accent chair should I get for an Airbnb living room?",
+    "slug": "accent-chair-size-airbnb",
+    "sections": [
+      [
+        "Mark how it will sit",
+        "Tape a full rectangle on the floor and then angle it where the actual chair will go. Try walking behind it with a bag and opening any nearby window or door. A chair tucked against a wall may need more room once turned toward the sofa."
+      ],
+      [
+        "Check a person’s position",
+        "Compare two samples with similar outside widths but different arm sizes. Sit and stand as normal, then set a nearby side table in place. If the chair swivels, allow for the sweep of its arms and back."
+      ],
+      [
+        "Check that the piece adds value",
+        "If a bulky chair takes up room needed for a second usable seat, compare a slimmer profile. Measure delivery doors before buying. Confirm the final shape in a listing photo."
+      ]
+    ],
+    "answer": "Choose an accent chair wide and deep enough for the use it serves while preserving access to the seat and surrounding furniture. Look at usable seat dimensions, arm height, and the total depth of the back when the chair is positioned at an angle.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose an accent chair wide and deep enough for the use it serves while preserving access to the seat and surrounding furniture.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 262,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "sectional-placement-airbnb",
+      "coffee-table-placement-airbnb"
+    ]
+  },
+  {
+    "question": "Where should I put a coffee table in an Airbnb living room?",
+    "slug": "coffee-table-placement-airbnb",
+    "sections": [
+      [
+        "Start with seating and drinks",
+        "Sit at each end of the sofa and set down a mug on a temporary surface. Repeat from each chair. Check whether someone can get up without catching the table edge. Adjust its angle or position before deciding that the table itself is the wrong size."
+      ],
+      [
+        "Check active traffic",
+        "Carry a suitcase past the table with someone seated and open nearby doors. For a room with a sleeper sofa, open it fully and decide where the table can go without blocking guests."
+      ],
+      [
+        "Make the reset obvious",
+        "Take a reference photo once all seats are in place. Staff should be able to repeat the position after vacuuming or moving furniture to retrieve items."
+      ]
+    ],
+    "answer": "Place the coffee table where guests can reach it from the primary seats and still walk across the room. It normally works inside the main seating group. If people frequently cross near the sofa, shift it away from that route and provide another surface where needed.",
+    "topic": "Rooms and furnishings",
+    "description": "Place the coffee table where guests can reach it from the primary seats and still walk across the room.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 270,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "accent-chair-size-airbnb",
+      "side-table-type-short-term-rental"
+    ]
+  },
+  {
+    "question": "What type of side table is best for a short-term rental living room?",
+    "slug": "side-table-type-short-term-rental",
+    "sections": [
+      [
+        "Match the table to its job",
+        "Set out the lamp, mug, and phone you expect someone to place on it. Check the reach from the actual seat. If a small table becomes crowded immediately, use a wider top or move the lamp to another approved position."
+      ],
+      [
+        "Look closely at the base",
+        "Check that the legs sit level on the actual floor and the top remains steady when used. Compare how exposed corners and feet fit the guest path. A slim pedestal may fit the space while a broad base may interfere with feet."
+      ],
+      [
+        "Plan to maintain it",
+        "Read care instructions and inspect how well staff can wipe edges and hardware. Identify where cords go if charging is expected. Keep the space around the top clear."
+      ]
+    ],
+    "answer": "Choose a side table with a stable, wipeable surface sized for everyday items. A simple open design works where the only job is holding a glass or phone. Closed storage is worthwhile if guests need an obvious place for remotes, games, or charging supplies.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a side table with a stable, wipeable surface sized for everyday items.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 271,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "coffee-table-placement-airbnb",
+      "side-table-material-high-turnover"
+    ]
+  },
+  {
+    "question": "What material should I choose for a side table in a high-turnover rental?",
+    "slug": "side-table-material-high-turnover",
+    "sections": [
+      [
+        "Look at the spill route",
+        "Place a glass on the actual table and see whether liquid could reach unfinished seams or enclosed storage. Review cleaning directions before buying. In a room with frequent drinks, compare how the sample looks after the maker’s approved wipe-down."
+      ],
+      [
+        "Look at the feet",
+        "Check whether the base shifts or marks the intended floor. Follow the furniture and flooring guidance for protective pads. Inspect decorative edges or projections where a passing suitcase might catch."
+      ],
+      [
+        "Check replacement availability",
+        "If several rooms use the same table, record the finish and approximate dimensions. Choose a material staff can maintain without introducing a one-off cleaning routine they will rarely use. For shared rooms, a serviceable finish can make a scratched unit easier to address between bookings."
+      ]
+    ],
+    "answer": "Choose a side-table material with a stable finish that suits routine wiping and probable spills. Sealed wood, suitable laminate, and finished metal can work. Check the specific product’s top, edges, and base rather than choosing by the material name alone.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a side-table material with a stable finish that suits routine wiping and probable spills.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 273,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "side-table-type-short-term-rental",
+      "media-console-material-high-turnover"
+    ]
+  },
+  {
+    "question": "What material should I choose for a media console in a high-turnover rental?",
+    "slug": "media-console-material-high-turnover",
+    "sections": [
+      [
+        "Inspect shelves and cutouts",
+        "Look at the edges around cable holes and where connectors pass through. Ask how those surfaces can be cleaned and whether shelves are rated for the equipment you plan to store. Allow enough space for airflow as each device requires."
+      ],
+      [
+        "Check doors and pulls",
+        "Try opening drawers or doors repeatedly and examine the hardware. In a busy family rental, consider whether the front collects marks where people reach for games or the remote. A smooth finish may make those areas quicker to wipe."
+      ],
+      [
+        "Keep information for maintenance",
+        "Record the cabinet model, shelf load guidance, and any anchoring requirements. Check whether the maker offers compatible parts if a latch or hinge is damaged. Store setup instructions where staff can check them before reconnecting a device."
+      ]
+    ],
+    "answer": "Choose a media console with a surface that handles fingerprints and dust under the manufacturer’s care instructions. A quality sealed wood or laminate cabinet can work. Treat ventilation, shelving capacity, and hardware as separate checks from the finish.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a media console with a surface that handles fingerprints and dust under the manufacturer’s care instructions.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 277,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "side-table-material-high-turnover",
+      "media-console-placement-airbnb"
+    ]
+  },
+  {
+    "question": "Where should I put a media console in an Airbnb living room?",
+    "slug": "media-console-placement-airbnb",
+    "sections": [
+      [
+        "Walk the room before mounting anything",
+        "Sit wherever guests normally watch the screen and check the corner seats. Look for glare at daylight and under lamps. Check nearby door swings and whether the console will block a register or other fixture."
+      ],
+      [
+        "Trace power and signal",
+        "Check where outlets and connections are and how cords can stay clear of the floor. Follow device and furniture instructions and ask installers to confirm mounting and electrical work as appropriate. Make sure the remote is usable with doors in their usual position."
+      ],
+      [
+        "Leave space for the reset",
+        "Open the cabinet with someone standing in front of it and test the main walkway. Ask staff to check where game controllers, batteries, and remotes belong. Include a cable route in the room inventory photo."
+      ]
+    ],
+    "answer": "Place the media console on a wall with a practical view from the main seating and a suitable location for power and cables. Keep it out of door swings and guest paths. Plan for ventilation if electronics sit inside it.",
+    "topic": "Rooms and furnishings",
+    "description": "Place the media console on a wall with a practical view from the main seating and a suitable location for power and cables.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 279,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "media-console-material-high-turnover",
+      "ottoman-material-high-turnover"
+    ]
+  },
+  {
+    "question": "What material should I choose for an ottoman in a high-turnover rental?",
+    "slug": "ottoman-material-high-turnover",
+    "sections": [
+      [
+        "Consider footwear and spills",
+        "In a rental where guests enter from outside through the living room, expect dust on pieces close to the sofa. Compare fabric samples under real room lighting and see how they respond to the maker’s care process."
+      ],
+      [
+        "Check panels and hardware",
+        "Look at corners where upholstery wraps around the base and edges that might rub against nearby furniture. If it has a lid, follow the maker’s use instructions and verify the lid closes without pressing stored items against hinges."
+      ],
+      [
+        "Ask about replaceable parts",
+        "Record the model and fabric and ask whether a cover or cushion can be changed when worn. Add the ottoman to the usual room inspection. Inspect the same spots after several stays."
+      ]
+    ],
+    "answer": "Choose durable upholstery with care instructions that fit routine turnover, especially if guests use the ottoman as a footrest. If it supports a tray or storage, check that the top is firm and the seams can be inspected. Match the finish to the way people use it.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose durable upholstery with care instructions that fit routine turnover, especially if guests use the ottoman as a footrest.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 282,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "media-console-placement-airbnb",
+      "ottoman-placement-airbnb"
+    ]
+  },
+  {
+    "question": "Where should I put an ottoman in an Airbnb living room?",
+    "slug": "ottoman-placement-airbnb",
+    "sections": [
+      [
+        "Test footrest position",
+        "Sit on the sofa or chair and check whether the ottoman is comfortably within reach. Then walk around it as a second person heading to the hallway. Move it to one side if a centered position creates a pinch point."
+      ],
+      [
+        "Check other uses",
+        "In a room with a sleeper sofa, try opening the bed and find a nearby holding position for the ottoman. If the item stores spare blankets, make sure guests can open it without squeezing alongside the sofa."
+      ],
+      [
+        "Show the normal reset",
+        "Photograph the usable position and the relocated position if there is one. Check that neither blocks access to doors, plugs, or equipment. Ask cleaners to confirm both positions remain stable."
+      ]
+    ],
+    "answer": "Put the ottoman within reach of its intended seat while preserving a direct route through the living room. If it is used for storage, leave space for the lid to open fully. A movable piece still needs a predictable home so guests and cleaners know where it belongs.",
+    "topic": "Rooms and furnishings",
+    "description": "Put the ottoman within reach of its intended seat while preserving a direct route through the living room.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 284,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "ottoman-material-high-turnover",
+      "area-rug-type-short-term-rental"
+    ]
+  },
+  {
+    "question": "What type of area rug is best for a short-term rental living room?",
+    "slug": "area-rug-type-short-term-rental",
+    "sections": [
+      [
+        "Check the edge height",
+        "Measure the rug and pad together and test door clearance. Walk across the exposed edges in the busiest path. Confirm floor and rug manufacturers allow the backing or pad you intend to use."
+      ],
+      [
+        "Compare cleanup by soil",
+        "For a rental near the beach, try vacuuming loose sand from a sample. Move a dining chair or sofa front leg onto the rug and check for wobble. Choose yarn and construction based on observations, not just a listing photo."
+      ],
+      [
+        "Plan a realistic reset",
+        "Ask staff where the rug would dry if it needed more than spot cleaning. Keep the dimensions and care details in the inventory for a substitute. Measure both the exposed end and corners."
+      ]
+    ],
+    "answer": "A low-profile rug with a compatible pad and care routine often works well in busy rental living rooms. Choose the rug by the floor, traffic, and cleaning equipment. A washable label helps only if the rug fits the intended washer and dries fast enough to return during turnover.",
+    "topic": "Rooms and furnishings",
+    "description": "A low-profile rug with a compatible pad and care routine often works well in busy rental living rooms.",
+    "related": [
+      [
+        "/resources/guides/furniture-cost-per-use/",
+        "Compare furniture cost per use"
+      ]
+    ],
+    "workbook_id": 285,
+    "workbook_topic": "Living room",
+    "related_questions": [
+      "ottoman-placement-airbnb"
+    ]
+  },
+  {
+    "question": "How much floor space should I leave around the bed frame in a compact Airbnb bedroom?",
+    "slug": "bed-frame-clearance-compact-airbnb",
+    "sections": [
+      [
+        "Mock up the whole frame",
+        "Mark the full frame with tape and set boxes where the bedside pieces or dresser will go. Walk the path from each side to the exit. Open closets and drawers with the approximate furniture in place, and leave a spot for a guest to open luggage."
+      ],
+      [
+        "Try staff’s reset",
+        "Carry a laundry basket beside the bed and fit a sheet on the least accessible corner. Check whether the actual vacuum attachment can reach around the legs. A narrow frame with no footboard may free up a more useful route than a smaller nightstand."
+      ],
+      [
+        "Verify the listing",
+        "Photograph the bed with its normal access. Confirm any advertised accessibility features from actual furnished dimensions and applicable requirements. Update photos after any substantial layout change."
+      ]
+    ],
+    "answer": "Leave a continuous route from the door to the usable sides of the bed and enough room to make the bed without moving furniture. Measure from the frame’s widest parts, including a footboard or headboard that extends beyond the mattress.",
+    "topic": "Rooms and furnishings",
+    "description": "Leave a continuous route from the door to the usable sides of the bed and enough room to make the bed without moving furniture.",
+    "related": [
+      [
+        "/resources/guides/delivery-route-fit-survey/",
+        "Check the delivery route"
+      ]
+    ],
+    "workbook_id": 293,
+    "workbook_topic": "Bedroom furniture",
+    "related_questions": [
+      "headboard-placement-compact-airbnb"
+    ]
+  },
+  {
+    "question": "Where should a headboard go in a compact Airbnb bedroom?",
+    "slug": "headboard-placement-compact-airbnb",
+    "sections": [
+      [
+        "Try the occupied height",
+        "Make the bed and mark where the top and sides of the headboard will be. Sit on the mattress and test the view of switches and reading lights. Open windows or curtains nearby to check interference. Consider how far pillows sit in front of the wall."
+      ],
+      [
+        "Check manufacturer fit",
+        "Verify frame attachments and rails if the model mounts to the bed. If it is mounted to a wall, have the installer confirm backing, hardware, and support. Consider where the headboard sits relative to hidden electrical equipment."
+      ],
+      [
+        "Measure after placement",
+        "Record the frame dimensions and take a photo from the entrance. Make sure the new piece preserves the intended walking space."
+      ]
+    ],
+    "answer": "Align the headboard with the bed while keeping windows, lights, switches, and the path around the frame usable. Check how far its total width and depth extend beyond the sleep surface. In a compact room, a thin compatible headboard may help retain space at the foot.",
+    "topic": "Rooms and furnishings",
+    "description": "Align the headboard with the bed while keeping windows, lights, switches, and the path around the frame usable.",
+    "related": [
+      [
+        "/resources/guides/delivery-route-fit-survey/",
+        "Check the delivery route"
+      ]
+    ],
+    "workbook_id": 298,
+    "workbook_topic": "Bedroom furniture",
+    "related_questions": [
+      "bed-frame-clearance-compact-airbnb"
+    ]
+  }
+]
