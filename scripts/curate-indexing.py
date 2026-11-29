@@ -144,6 +144,8 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
+    '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
+    '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
     '/alternatives/doorstep-furnishing-alternative/',
     '/compare/bnbready-rooms-pricing/',
