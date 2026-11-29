@@ -522,6 +522,8 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/best-vacation-rental-furnishing/',
     '/blog/airbnb-furniture-budget-5k.html',
+    '/blog/airbnb-furniture-budget-10k.html',
+    '/blog/airbnb-furniture-budget-25k.html',
     '/blog/airbnb-furniture-budget-50k.html',
     '/blog/airbnb-furniture-budget-100k.html',
 )})
