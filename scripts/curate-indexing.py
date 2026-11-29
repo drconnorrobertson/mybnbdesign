@@ -364,7 +364,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/resources/guides/quote-scope-comparison/',
     '/resources/ultimate-guide-str-design/',
 )})
-new_canonical_paths += ('/markets/delray-beach-fl.html', '/markets/west-palm-beach-fl.html', '/markets/boca-raton-fl.html', '/markets/pompano-beach-fl.html', '/markets/round-rock-tx.html', '/markets/jackson-ms.html', '/markets/stamford-ct.html', '/markets/lewisville-tx.html', '/markets/coral-springs-fl.html', '/markets/new-haven-ct.html', '/markets/fullerton-ca.html', '/markets/orange-ca.html')
+new_canonical_paths += ('/markets/delray-beach-fl.html', '/markets/west-palm-beach-fl.html', '/markets/boca-raton-fl.html', '/markets/pompano-beach-fl.html', '/markets/round-rock-tx.html', '/markets/jackson-ms.html', '/markets/stamford-ct.html', '/markets/lewisville-tx.html', '/markets/coral-springs-fl.html', '/markets/new-haven-ct.html', '/markets/fullerton-ca.html', '/markets/orange-ca.html', '/markets/torrance-ca.html')
 reviewed_dates[ORIGIN + '/markets/delray-beach-fl.html'] = '2026-11-29'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
