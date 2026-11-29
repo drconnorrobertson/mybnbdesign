@@ -140,6 +140,8 @@ new_canonical_paths = (
     '/markets/fayetteville-nc.html',
     '/markets/little-rock-ar.html',
     '/markets/rochester-ny.html',
+    '/markets/amarillo-tx.html',
+    '/markets/tallahassee-fl.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
