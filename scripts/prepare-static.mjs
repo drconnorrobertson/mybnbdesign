@@ -37,12 +37,20 @@ for (const entry of fs.readdirSync(markets)) {
  if (entry === 'index.html' || !entry.endsWith('.html')) continue;
  const file = path.join(markets, entry);
  const html = fs.readFileSync(file, 'utf8');
- if (furnishingResource.test(html)) continue;
+ const links = [];
+ if (!furnishingResource.test(html)) {
+  links.push('<p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p>');
+ }
+ const marketDirectory = /href="(?:https:\/\/www\.mybnbdesign\.com)?\/markets\/?"/i;
+ if (!marketDirectory.test(html)) {
+  links.push('<p>Comparing locations? <a href="/markets/">Browse all vacation rental design markets</a>.</p>');
+ }
+ if (!links.length) continue;
  const mainEnd = html.lastIndexOf('</main>');
  const end = mainEnd < 0 ? html.indexOf('<footer') : mainEnd;
  if (end < 0) continue;
- const link = '<div class="container"><p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p></div>\n';
- fs.writeFileSync(file, html.slice(0, end) + link + html.slice(end));
+ const block = '<div class="container">' + links.join('') + '</div>\n';
+ fs.writeFileSync(file, html.slice(0, end) + block + html.slice(end));
 }
 
 for(const file of excludedPaths){if(!fs.existsSync(path.join(repo,file)))throw new Error('Excluded source missing: '+file);if(fs.existsSync(path.join(out,file)))throw new Error('Test stub leaked into output: '+file);}
