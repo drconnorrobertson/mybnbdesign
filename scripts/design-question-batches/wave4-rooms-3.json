@@ -178,8 +178,9 @@
     "workbook_id": 338,
     "workbook_topic": "Beds and mattresses",
     "related_questions": [
+      "queen-mattress-airbnb",
       "show-full-bed-airbnb-photos",
-      "queen-mattress-airbnb"
+      "show-queen-bed-airbnb-photos"
     ],
     "long_form": true
   },
