@@ -144,6 +144,8 @@ new_canonical_paths = (
     '/compare/rank-one-stays-pricing/',
     '/compare/schieck-spaces-pricing/',
     '/compare/greylyn-wayne-pricing/',
+    '/compare/spruced-design-studio-pricing/',
+    '/compare/jennifer-faris-interiors-pricing/',
     '/compare/anna-le-pley-taylor-pricing/',
     '/compare/blue-olive-property-pricing/',
     '/compare/hayes-and-co-interiors-pricing/',
