@@ -60,8 +60,16 @@ for p in DATA['providers']:
  update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', 'Considering '+p['name']+' alternatives? Review '+brand+' fit, compare service scope and prepare the questions for your next provider call.',altbody)
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
+# Point readers to the full libraries from the homepage shortlist.
+directories = [
+    ('/compare/', 'Browse all design and furnishing comparisons'),
+    ('/compare/furnishing-provider-pricing/', 'Compare furnishing provider pricing'),
+    ('/alternatives/', 'Browse provider alternatives'),
+]
+homepage_cards = cards + '<ul>' + ''.join('<li>' + link(url, label) + '</li>' for url, label in directories) + '</ul>'
 for route in ['index.html','compare/index.html']:
- f=ROOT/route;s=f.read_text();block='<!-- brand-comparison-links:start --><section style="padding:32px 24px;max-width:1080px;margin:auto">'+cards+'</section><!-- brand-comparison-links:end -->'
+ page_cards = homepage_cards if route == 'index.html' else cards
+ f=ROOT/route;s=f.read_text();block='<!-- brand-comparison-links:start --><section style="padding:32px 24px;max-width:1080px;margin:auto">'+page_cards+'</section><!-- brand-comparison-links:end -->'
  s=re.sub(r'<!-- brand-comparison-links:start -->.*?<!-- brand-comparison-links:end -->','',s,flags=re.S)
  if '</main>' in s:s=s.replace('</main>',block+'</main>',1)
  else:s=s.replace('<footer',block+'<footer',1)
