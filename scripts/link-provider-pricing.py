@@ -7,6 +7,60 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from content.str_design_companies import COMPANIES
 
 dist = Path(sys.argv[1])
+
+# Existing comparisons are intentionally preserved by the incremental generator.
+# Refresh only the superseded text on pages that display these provider facts.
+revised_facts = {
+    "anna-le-pley-taylor": [
+        [
+            "Per-property refresh and empty-rental design",
+            "Design studio with past vacation rental offerings"
+        ],
+        [
+            "Refresh includes layout advice for existing pieces, a shopping list and one revision. Empty-property design adds full furnishing selections, a procurement list, installation guidance and two revisions.",
+            "Confirm whether short-term rental layout, furnishing selections and installation guidance are currently available."
+        ],
+        [
+            "The existing-rental refresh starts at $1,200 and empty-property design starts at $2,800. Larger, multi-unit or installation-intensive work may require a custom proposal.",
+            "Ask the studio for current availability and fees. The previous short-term rental rate page is no longer available."
+        ],
+        [
+            "https://www.annalepleytaylor.com/shorttermrentaldesign",
+            "https://www.annalepleytaylor.com/contact"
+        ]
+    ],
+    "chill-hut-design": [
+        [
+            "Orlando-area vacation rental styling and art curation",
+            "Orlando-area interior styling and art curation"
+        ],
+        [
+            "Vacation rental styling covers the layout, furniture placement, bedding and finishing touches. The studio lists optional photo staging. The separately listed art services cover sourcing or placement guidance.",
+            "The current services page describes interior styling and art curation. Confirm whether styling is available for your vacation rental."
+        ],
+        [
+            "The Vacation Home Glow Up listing describes the scope without a published project fee. Separate art packages list $395 for Mini Zhuzh, $1,250 for Signature Curation and custom commissions starting at $2,000.",
+            "The current services page describes a tailored proposal based on the rooms, sourcing and styling or placement support."
+        ],
+        [
+            "https://www.chillhutdesign.com/signatureservices",
+            "https://www.chillhutdesign.com/services/"
+        ]
+    ]
+}
+provider_directory = dist / "alternatives" / "str-design-companies" / "index.html"
+for slug, changes in revised_facts.items():
+    pages = list((dist / "compare" / "companies").glob(f"{slug}-vs-*/index.html"))
+    pages.extend((dist / "compare" / "companies").glob(f"*-vs-{slug}/index.html"))
+    pages.extend([dist / "alternatives" / f"{slug}-alternative" / "index.html", provider_directory])
+    for page in pages:
+        original = page.read_text(encoding="utf-8")
+        revised = original
+        for old, new in changes:
+            revised = revised.replace(escape(old), escape(new)).replace(escape(old, quote=False), escape(new, quote=False))
+        if revised != original:
+            page.write_text(revised, encoding="utf-8")
+
 providers = {provider["slug"]: provider["name"] for provider in COMPANIES}
 pricing_aliases = {"somerled-designs": "somerled", "str-cribs": "strcribs"}
 pricing = {}
