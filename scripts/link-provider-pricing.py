@@ -44,17 +44,23 @@ direct_comparisons = sorted(
 )
 for page in direct_comparisons:
     html = page.read_text(encoding="utf-8")
-    if f'href="{checklist_route}"' in html:
+    paragraphs = []
+    if f'href="{checklist_route}"' not in html:
+        paragraphs.append(
+            f'<p>Ready to request proposals? Use the <a href="{checklist_route}">'
+            'furnishing quote comparison checklist</a> to ask both teams to price the same room '
+            'inventory, delivery and installation scope.</p>'
+        )
+    if not any(f'href="{prefix}{route}' in html
+               for prefix in ("", "https://www.mybnbdesign.com")
+               for route in ("/contact.html", "/book/")):
+        paragraphs.append(f'<p><a href="{quote_route}">Discuss your furnishing scope with My BNB Design</a>.</p>')
+    if not paragraphs:
         continue
     before, end, after = html.partition("</main>")
     if not end:
         raise ValueError(f"No comparison content boundary in {page}")
-    paragraph = (
-        f'<p>Ready to request proposals? Use the <a href="{checklist_route}">'
-        'furnishing quote comparison checklist</a> to ask both teams to price the same room '
-        'inventory, delivery and installation scope.</p>'
-    )
-    page.write_text(before + paragraph + end + after, encoding="utf-8")
+    page.write_text(before + "".join(paragraphs) + end + after, encoding="utf-8")
 
 for page in sorted((dist / "compare").glob("*-pricing/index.html")):
     if page.parent.name == "furnishing-provider-pricing":
