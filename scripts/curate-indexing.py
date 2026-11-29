@@ -145,6 +145,7 @@ reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
     '/compare/doorstep-furnishing-pricing/',
+    '/alternatives/doorstep-furnishing-alternative/',
     '/compare/bnbready-rooms-pricing/',
     '/compare/mayker-interiors-pricing/',
     '/alternatives/mayker-interiors-alternative/',
