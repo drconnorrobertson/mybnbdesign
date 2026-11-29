@@ -540,6 +540,7 @@
     "workbook_id": 3,
     "workbook_topic": "Decor and styling",
     "related_questions": [
+      "decorate-airbnb-house-room-by-room",
       "decorate-airbnb-on-first-setup",
       "decorate-airbnb-priorities-and-finish",
       "decorate-for-airbnb-guest-turnover",
@@ -711,6 +712,7 @@
     "workbook_id": 9,
     "workbook_topic": "Decor and styling",
     "related_questions": [
+      "decorate-airbnb-house-room-by-room",
       "decorate-an-airbnb-basic-plan",
       "decorate-an-airbnb-house-by-zones",
       "decorate-for-airbnb-guest-turnover",
@@ -811,24 +813,72 @@
   {
     "question": "How to decorate an Airbnb house?",
     "slug": "decorate-airbnb-house-room-by-room",
-    "answer": "Choose a small palette for the house, then tailor decor to what guests do in each room. Use one arrival detail, one focal element around communal seating, and simpler choices in bedrooms. Confirm room capacity and storage before choosing accent pieces that affect use.",
+    "answer": "Decorate an Airbnb house room by room using a common background color, a few repeated materials and one useful point of interest in each room. Plan the entrance first, then the living and dining rooms, bedrooms, bathrooms and any outdoor connection. Give each room its own use and enough clear space for guests. Photograph and evaluate rooms through connecting doors so the house feels consistent. Take a final walk with all lights, storage and flexible furniture in their ordinary positions. Keep the exact colors and room arrangements available to the staff who will restore the house.",
     "sections": [
       [
-        "Make the entry and common room welcoming",
-        "Choose a paint tone, artwork, or texture that works from the main approach. Give entry furniture room for real bags and check seating around the largest shared room. Add surfaces for drinks and practical light before styling shelves or tabletops."
+        "Find what unifies the rooms already",
+        "Walk through the house and write down the finishes that you can see repeatedly. Existing trim, flooring, tile and wood can provide the shared base. If there are several unrelated surfaces, choose one or two as the main reference and check how transitions appear through doors and at stairs. Use actual samples in the rooms where possible. A base that feels right in a bright living room can seem too dark under a hall light or near a cool tile. Test visible transitions before placing a whole-house order. Keep the finishes that already work and explain the new color direction using what people will actually see.\n\nMake a small palette with a common background and a few secondary notes. Give one accent an assigned room so it does not dominate several important views at once. A warm base might work with a darker main seat in the living room and a lighter version of that accent in a bedroom. A bathroom might echo a trim color rather than carry the stronger accent. Use a visual record for the actual supplies, including the paint sheen, upholstery sample and wood tone. The visual connection is easier to preserve when substitutions follow the same real samples."
       ],
       [
-        "Match decor to the bedrooms",
-        "Compare the visual width around beds and use suitable light on both sides where possible. Choose window treatments by expected privacy or darkness. Keep textiles cleanable and the bedside surface open for personal items."
+        "Keep the entry and hall clear while setting a direction",
+        "Set out only the items guests use on arrival. Check the position of a light, mirror, hooks or a shelf, and leave a place for a bag if space permits. Try the front door and the approach to the next room with two people arriving. If an item is only decorative, check whether it needs floor space or could sit elsewhere. An entry rug, cabinet or lamp can define the look while narrowing a turn. Confirm actual dimensions with the doors open. Use appropriate mounting and equipment support. Keep the nearest door, threshold and any stairs visible at the normal arrival time.\n\nUse one finish or color that continues into the house. An entry print, light shade or trim may be enough. In a short corridor, use a nearby view of the main room instead of emphasizing both places equally. Give the eye somewhere to go and make the ordinary activity clear. Make sure hooks and other useful storage can work with the design rather than moving out of the way of an accent. Take one photo from the front door and one from the first interior room. Notice whether both show the same path and the relation between spaces."
       ],
       [
-        "Keep updates easy",
-        "Record paint, textile and light details by room. Take a reset photo after the cleaning team has restored the property. Use pictures that show the actual space and furnishings. Document the photo setup for the cleaner."
+        "Give the living room a recognizable anchor and useful light",
+        "Start with the actual seating and the route around it. Pick a main view and identify what people will see first. A piece of art, an existing fireplace or the main seating can work if the other objects allow it to read. Try arranging shapes first, then add color or a nearby accent. Test the main seats with a glass or book. An appealing side table should still serve someone sitting next to it. Place a lamp where it can be used, follow equipment requirements and keep cords away from ordinary routes. See whether the accent still works with the television or next room visible.\n\nAvoid occupying every surface. Leave practical room for a drink, controls and personal items. Give a few materials distinct jobs. Wood, a rug and one textile or art piece may define the room while keeping it open. Choose products that suit the ordinary cleaning conditions. Test how each finish and color reads from the far seat and from the way guests enter. If several elements compete in both views, reduce the number or find the accent that gives the room a clearer use. Save the usual furniture and lamp plan for turnover."
+      ],
+      [
+        "Make the dining room and kitchen support actual meals",
+        "View the table from the living room and from the kitchen. Think about the amount of visual attention it needs and the practical space for settings. A central light or accent on the wall can keep the table free. Try how the seats use the floor with people in them and something being carried from the kitchen. Use a centerpiece only if it can stay while people eat or has a good place to go. Materials should work with the room's normal care and use. Test the light across the table and at the routes to other rooms.\n\nTreat the visible kitchen finish as part of the larger design. Relate wood or color to the living room without buying a decorative object for every surface. Keep the active worktop usable and give most items a predictable storage location. If you want a noticeable color in the kitchen, try a suitable piece where it does not affect preparation or appliance access. Put an accent in the dining area when the kitchen already has strong tile, cabinet color or hardware. Take a picture with normal serving objects and seats. The kitchen should look like guests can put it to work."
+      ],
+      [
+        "Give bedrooms a common base and distinct identities",
+        "Choose a similar base for bedroom walls and bedding, then vary a useful accent in the view of the bed. A small upholstered item, artwork or washable textile can help guests distinguish between two similar rooms. Confirm actual bed sizes and the materials that need to work in each room. Keep open space for suitcases and a bedside surface for personal items. Try the lights from bed and along the route to the nearest bathroom. A tall decorative piece should not block a useful sightline, closet or window control. Check the real layout before fixing permanent pieces or buying a second version.\n\nUse photos of each exact room and label them consistently with arrival directions. If the house has a twin room and a larger one, show each full arrangement and the approach. Use color to support the room identity rather than making it necessary for directions. A shade, light level or dyed textile can change during replacement. Give staff the core arrangement and image, plus separate instructions for exact bedding care. Test how the room looks and works after it is reset in the ordinary way. Keep décor suitable for the actual users and household conditions."
+      ],
+      [
+        "Use bathrooms and exterior doors as transitions",
+        "Check the materials bathrooms already have. A simple linen color and suitable light can make a polished connection to the rest of the house. Keep room for guests' items and work with the actual fixture and door positions. Use products suitable for the relevant moisture conditions and follow installation and care directions. Avoid cluttering edges used for everyday storage or access. Make sure that the final photographs show useful conditions, including a relevant threshold or special fixture if guests may need that information.\n\nLook from the principal rooms toward any exterior door. A porch or patio can extend the visual direction through one finish or color, provided the outdoor pieces are designed for their location. Do not reuse indoor pieces in an unsuitable setting just to match the house. Verify ordinary shade, lighting, useful seating and clear routes. Keep accurate photos of the normal outdoor furniture and the way guests reach it. If an amenity or furniture group is seasonal, show an accurate picture and note its availability. That keeps a coordinated house from reading as if all rooms are always set in the same way."
+      ],
+      [
+        "Price the work in room-ready groups",
+        "Make a finishing list by room. Include product, placement or mounting, useful timing and care. Identify which rooms already work and which need an improvement before opening or the next photo update. Compare small sets of changes. A living room could need a usable lamp and one wall piece rather than a whole furniture group. A bedroom could need a new textile and stable surface. Make a placed cost for the whole change, including installation and delivery where applicable. Check that you can replace supplies without rebuilding the entire palette.\n\nSuppose a three-bedroom house already has matching wall colors and suitable principal furniture. In an example, lighting corrections at 85 dollars per room and two suitable textiles at 55 dollars each add up to 365 dollars before service and tax. If the existing fabrics and lights still work, a different plan may redirect some of that amount to useful entry storage. Compare the results in the ordinary night and daytime views. Use current quotes and actual materials for your own numbers. Buy the planned change only after testing its daily role and how it will be maintained."
+      ],
+      [
+        "Photograph the house as a whole at ordinary scale",
+        "Start with wide room pictures and views of the connections that help guests understand the layout. Review those images in sequence on a phone. Check whether the colors and finishes remain recognizable and the main room names make sense. Take a detail picture only when it supports a visible feature or clarifies use. Keep furniture, lights and ordinary supplies where guests will find them. Adjust editing to reflect the real colors and condition. Photograph another configuration if people use a foldout, extra seats or a table extension.\n\nGive the team setup photos taken from recognizable positions. Explain which movable objects and supplies live in each room and leave a procedure for missing or broken items. Ask the team to set the house back up using the same pictures, then look at the view between rooms again. If a particular accessory never returns to the intended spot, look for a better placement or remove it from the finished arrangement. Update the guest photos if the main layout changes. The best property-wide look should remain available between stays without a special styling session."
+      ],
+      [
+        "Use a room map to review the house in sequence",
+        "Put the main door, the most important interior doorways and the bedrooms on a simple map. Label the first recognizable feature from each door. Show the location of light controls, the place to set down a bag and the furniture visitors use every day. Note what remains visible from more than one room. If each nearby doorway presents a high-contrast accent, try simplifying the transition. A repeated wood, textile or wall color can link rooms without requiring the same artwork in all of them. Use a wide phone picture at each point to see if the plan reads in the actual house.\n\nReview the same route after dark. Follow the hall from the main room to the smallest bedroom, then use the closest bathroom without changing the furniture or turning on every light. Check whether the palette keeps uneven surfaces and doors easy to see. Compare two adjacent room pictures at regular photo size and note any misleading change in color. If one room depends on an unusually strong lamp or temporary position to look finished, adjust it and test the real effect. Ask an appropriate person to evaluate any installation changes. Record the current positions and relevant finish details where future staff can find them.\n\nGive the same map to the person preparing the house for photos and to the team that sets it up after a stay. Let both groups test the route without a verbal description. If a useful transition is obscured by a floor piece or moved chair, fix the room and refresh the photograph. Revisit the map after major purchases. Keep the connection between rooms useful as well as visually consistent."
+      ],
+      [
+        "Check one connecting view after every major change",
+        "Stand at the most-used transition near the entry or landing during the normal evening. Look into two adjacent rooms and note whether lights, color and movement still work together. If a replacement chair or rug closes an approach or makes one room read differently, test the actual occupied layout before keeping it. Capture a revised photo once the paths and care instructions are right. Let the team know what changed and how to restore it. A house benefits from distinct rooms that still feel related and remain easy to use across the length of the stay."
       ]
     ],
     "topic": "Design and staging",
-    "description": "Choose a small palette for the house, then tailor decor to what guests do in each room.",
+    "description": "Decorate an Airbnb house room by room with a shared palette, distinct bedroom details, usable dining and living spaces, and reliable listing and turnover photos.",
     "related": [
+      [
+        "/tools/color-palette-guide/",
+        "Choose a palette that connects several rooms"
+      ],
+      [
+        "/resources/rental-room-photo-readiness-checklist/",
+        "Review the real rooms in listing order"
+      ],
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Test light at actual walking and seating positions"
+      ],
+      [
+        "/resources/guides/room-reset-photo-standard/",
+        "Record how each room should look after cleaning"
+      ],
+      [
+        "/resources/rental-design-measurement-handoff/",
+        "Share measurements that support furniture and décor placement"
+      ],
       [
         "/resources/guides/measurement-photo-brief/",
         "Record the site's layout and measurements"
@@ -837,9 +887,12 @@
     "workbook_id": 11,
     "workbook_topic": "Decor and styling",
     "related_questions": [
+      "decorate-airbnb-on-first-setup",
+      "decorate-an-airbnb-basic-plan",
       "decorate-an-airbnb-house-by-zones",
       "decorate-your-airbnb-with-existing-furniture"
-    ]
+    ],
+    "long_form": true
   },
   {
     "question": "How to decorate your Airbnb?",
