@@ -844,6 +844,7 @@
     "workbook_id": 203,
     "workbook_topic": "Property types",
     "related_questions": [
+      "country-cottage-vacation-rental-amenity-upgrades",
       "country-cottage-vacation-rental-flooring",
       "furnish-city-apartment-short-term-rental",
       "furnish-converted-barn-short-term-rental"
@@ -931,7 +932,8 @@
     "workbook_id": 208,
     "workbook_topic": "Property types",
     "related_questions": [
-      "furnish-a-country-cottage-for-guests"
+      "furnish-a-country-cottage-for-guests",
+      "local-decor-for-a-converted-barn-airbnb"
     ],
     "long_form": true
   },

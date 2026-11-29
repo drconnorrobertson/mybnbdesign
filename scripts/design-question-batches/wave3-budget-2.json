@@ -106,7 +106,8 @@
     "related_questions": [
       "plan-target-pickup-or-delivery-for-a-vacation-rental",
       "tradeoffs-of-costco-furniture-for-an-airbnb",
-      "what-to-buy-from-target-for-a-vacation-rental"
+      "what-to-buy-from-target-for-a-vacation-rental",
+      "what-to-check-before-ordering-airbnb-furniture-from-target"
     ],
     "long_form": true,
     "sources": [
@@ -122,35 +123,87 @@
   },
   {
     "slug": "plan-target-pickup-or-delivery-for-a-vacation-rental",
-    "answer": "Plan pickup or delivery around the order’s actual fulfillment details, the deadline to have furnishings on site, and the person checking them. Treat split shipments as separate receiving tasks so the installation team knows what will be available.",
+    "answer": "Choose the fulfillment method for each item using its confirmed availability, package size and actual room deadline. Wait for the applicable ready notice before sending a pickup runner. Arrange a receiver for delivery, verify where the carrier stops and book any separate work needed to place bulky furniture. Give both teams the same room labels and order list.",
     "sections": [
       [
-        "Put the order on the room schedule",
-        "Record exact quantities and product references, delivery or pickup estimates, and the room where each item belongs. Check the item’s packed measurements if collecting it. Plan a route that fits the vehicle and the rental entrance. Avoid combining fragile boxes and unsecured heavy furniture in one load."
+        "Sort the cart by actual fulfillment method",
+        "Start with the selected store or the rental’s delivery address. Look at each product, not only the total cart, and record the methods actually offered for that item, variant and quantity. Target explains Order Pickup and Drive Up in its current help materials. Use the instructions for the specific checkout option and the confirmation for that order. If a furniture item cannot be collected through the method you prefer, price the alternative before promising the property manager a particular arrival. An order containing bath towels and an assembled-looking cabinet can require two different handoff plans. Assign each group to the right person.\n\nGive the buyer a short release record with the store or address, method, selected products, paid quantity, readiness date and the person responsible for collection or receipt. Add the final room and who checks condition. A checkout confirmation can establish what you ordered without proving that goods are ready for collection or that a shipment already has a suitable receiving appointment. Keep proposed, ordered, ready and actually received as separate statuses. For a finish-sensitive purchase or matching set, check the entire quantity before dispatching someone who cannot make useful progress with a partial order. Keep a verified alternate if one delayed product would leave the room unusable."
       ],
       [
-        "Check quantities and condition before setup",
-        "Compare the items delivered with what you selected, including finish and size when items repeat in multiple rooms. Photograph damage and note which room is affected. Check the current return instructions and keep the relevant packaging and purchase details until the furniture has been installed."
+        "Send a pickup runner only when the actual order is ready",
+        "Check the order's current status and applicable pickup instructions. Confirm the exact store and order reference and ensure the person collecting is authorized using the retailer's applicable process. Give them the local contact and a plan for contacting the buyer if the quantity or model differs. If the cart spans several stores, run the schedule against each actual readiness notice and the property's access window. Another store might have a similar-looking item but a different size or finish. Do not change stores or accept a substitute until the buyer verifies the correct product. Tie each purchase to a room rather than expecting the runner to decide which unit belongs in which property.\n\nCheck vehicle, loading and handling needs before the trip. A flat package might have a meaningful length or weight even when the assembled product looks small online. Ask which carton sizes and counts need to travel, what suitable handling is available and whether another carrier should collect instead. If the product cannot fit in the planned vehicle, use an approved alternative rather than committing to a second trip after the order is ready. Decide where the runner leaves regular supplies and who receives them. Avoid placing ordinary cartons in a common hall or room needed by another provider. Save the approved plan in the order record so someone can take over if the first runner is not available."
       ],
       [
-        "Worked split order",
-        "If bedside lamps are arriving separately from two desks, place lamps and check their switches first. Wait to schedule any desk assembly until all cartons are confirmed. Use room labels so a receiver can spot an extra desk or a missing lamp before photos."
+        "Compare pickup and delivery by what actually reaches the room",
+        "Use the same end point, including verified placement or assembly where the property needs it. List actual pickup labor, vehicle or carrier expenses, access appointments and the work that follows. For a hypothetical $320 table, collecting requires $45 in runner time and a separately quoted $110 room delivery and setup. The placed price is $475. The same furniture can ship for $55 with an independently quoted $70 setup and interior carry, bringing it to $445. The delivered route saves $30 under those assumptions. If it also needs a separate $50 receiving visit that the pickup path avoids, the delivery total becomes $495 and pickup costs $20 less. Check these amounts against actual scope and availability before choosing.\n\nA second store appointment can affect more than travel expense. The runner might be available while the operator is busy, or a receiving location might have limited access. Give the property manager the expected handoff and verify they can inspect it. Do not include time that has already been paid under the same service twice. Conversely, if the manager cannot add a task under existing terms, book it separately. Keep a little time for communication if the order does not match the plan. Paying for a faster method adds little if goods still cannot enter the intended room or wait for the only person who can assemble them."
+      ],
+      [
+        "Give large deliveries a measured route and a handoff point",
+        "Measure from unloading all the way to the final position. Include spaces where a carton needs to turn, stairs, lift openings, door hardware and any building restrictions. Ask for packaged dimensions and confirm which components can reasonably and appropriately travel separately. Give the carrier that information and say who decides fit. Determine where the vendor or carrier will leave the product and whether the quote covers carrying, unpacking, setup or packaging removal. Confirm any work a separate installer needs to perform and coordinate their date with the expected receipt and inspection. A delivery to the first dry point can still leave substantial time and labor before the guest space is usable.\n\nFor a delivery to an occupied or managed property, confirm who may enter and what access is already verified. If a lift or loading space is required, book it under the applicable building process. Give the local contact the delivery instructions and backup information. Ask which rooms can be entered and where a partly received product can wait. If the job relies on a permitted different access route, have it checked by the appropriate provider, with the actual work and date in writing. Do not let the carrier find the house and then discover that its agreed task stops at a different location from where the installer expects it."
+      ],
+      [
+        "Plan the calendar for orders that arrive in different pieces",
+        "Mark which products can arrive independently and which require every part before assembly. Group useful shipments by room and give the receiver expected carton counts when available. Assign separate times for goods receipt, condition inspection and installation. An entire room should not be marked ready because a light or compatible accessory arrived early. If a shipment is late, ask the installer which work can still be done and what cost would apply to return for the rest. Give the person approving spending an actual decision date. The operator needs time after final setup for a room check, cleaning or a replacement before the property is shown as ready.\n\nFor example, consider an illustrative Wednesday installation for two pieces. One boxed unit arrives on Monday and can be inspected. The other is delayed to Thursday. A separate $95 carry and $115 follow-up would add $210. Moving the full appointment might cost $145 if the provider can finish both pieces on Friday and the room still has time for inspection and cleaning. The full move saves $65 under those confirmed assumptions. Other contractors may need the room on Friday, so check the real calendar before deciding. If the late item is optional, decide whether to continue with the room without it and record what the photographs and guest materials can accurately show."
+      ],
+      [
+        "Decide when storage is better than a dedicated trip",
+        "If the rental cannot receive bulky products when the store or carrier can release them, identify a confirmed holding place, cost and onward appointment. Check that the location is suitable for the goods and that someone can accept and inspect them. Include loading, storage, transfer and the work at the rental. Keep the expected collection or release deadline and any fees for keeping furniture longer. A temporary owner garage or receiver is helpful only when that site is available and the item can travel onward in time. A dedicated transfer can erase a pickup saving that looked reliable on the first quote.\n\nIn a hypothetical order, a furniture product costs $410, collection to temporary storage is $75, holding costs $40 and onward placement is $125. The staged total is $650. A direct quote at $175 gives a $585 total and saves $65 if the property can accept it. If a specific direct appointment requires a $90 verified building charge that the staged route can avoid, the direct option becomes $675 and the staged plan saves $25. Compare suitable dates and actual services, not just shipping fees. Give both the property manager and the receiver the agreed latest day for the piece to leave staging."
+      ],
+      [
+        "Prepare for a wrong item, incomplete order or damage",
+        "Read the applicable product and order support terms and make sure the receiver knows how to report a discrepancy. Save the order record, actual product reference, condition photographs and relevant packaging as appropriate. Assign a person to confirm whether the issue belongs to the seller or a carrier and who can request a replacement. If a partner sells the actual item, use the relevant current terms for that purchase. Keep open orders, claims and expected credits tied to their room. Do not leave an unsuitable or unverified item among the ready inventory for staff to use by mistake. Confirm who can authorize a substitute and whether it will need another appointment.\n\nWhen an essential product is wrong, identify the latest time you can decide on a verified replacement. If a hypothetical $290 order awaits a refund and the suitable replacement costs $325, the transactions temporarily require $615 in product cash. The expected net amount is $325 assuming a full refund, with any separately billed work handled as its own line. Keep that distinction visible so the owner does not use pending funds to order something else. Tell the operating manager which room or product is not ready. Price and agree who will receive the substitute, what happens to the original and when any room can be photographed or used as planned."
+      ],
+      [
+        "Finish the handoff using the same room and order records",
+        "At receipt, check variant, size and quantity against the accepted order. Have the responsible provider finish the actual carry or setup and keep the manager informed about any missing pieces. After placement, walk the furniture footprint and the normal routes. Check whether the room still supports the function the listing will show. Save information on ordinary care, exact dimensions and how the goods actually moved into position. A furniture shipment can be marked delivered before it has become useful. Have the manager confirm the physical condition separately and document unresolved jobs and next dates.\n\nReconcile payments, receipts and added work after the last relevant appointment. Keep the actual route and applicable seller records for future replacement. Decide what the buyer should repeat next time. A small household order may be sensible as an independent pickup if it has a confirmed place and quantity, while a large order needs assigned room placement. Set a template for the store, address, item, fulfillment method and who verifies the final result. This makes it easier to tell which changes prevent an extra appointment and which require local help. Give different properties distinct labels even if all products arrive in similar boxes."
+      ],
+      [
+        "Use one final checklist before dispatch",
+        "Confirm the store or destination, readiness or booked window, item identifiers, package sizes, authority to collect, receiving contact and final room. Check who can approve a change and where the goods will go if the original appointment slips. If you have several orders, state which ones are opening-critical and give each a fallback date. Do not dispatch a crew based on an unverified estimate that the manager cannot use. After the visit, ask for completion evidence against the same checklist so the final fees and the room status can be reconciled together."
+      ],
+      [
+        "Give each location a receipt deadline and a backup contact",
+        "Ask who confirms that parcels have reached the intended address and what happens when the carrier scans a product as delivered while no one can find it. Keep account details with the person who owns the purchase. Send the operator the shipment references, destination and delivery support instructions they need. Have the receiving lead tell the buyer when actual receipt does not match the order, so the original item or a compatible replacement can be traced before installers arrive. Record visible condition and what can still be done under the original appointment. If a missed shipment affects only one room, keep the rest of the scope intact and decide how much another visit costs before booking it.\n\nIf two rental projects share the same receiver, use property and room labels on every cart. Verify where unplaced stock can stay and who authorizes a transfer to another unit. Do not use an incomplete package to supply another room unless the changed inventory is recorded and the owning buyer agrees. Give each shipment a next decision date and an appropriate alternate contact."
       ]
     ],
     "question": "How do I plan pickup or delivery from Target for a vacation rental setup?",
     "topic": "Budget and sourcing",
-    "description": "Plan pickup or delivery around the order’s actual fulfillment details, the deadline to have furnishings on site, and the person checking them.",
+    "description": "Choose the fulfillment method for each item using its confirmed availability, package size and actual room deadline.",
     "related": [
+      [
+        "/resources/guides/furnishing-critical-path/",
+        "Schedule pickup and installation before the room check"
+      ],
       [
         "/resources/guides/delivery-route-fit-survey/",
         "Measure the furniture delivery route"
+      ],
+      [
+        "/resources/guides/landed-furnishing-cost/",
+        "Price pickup, receiving and placement together"
+      ],
+      [
+        "/resources/rental-design-project-handover/",
+        "Close delivery in the operating inventory"
       ]
     ],
     "workbook_id": 883,
     "workbook_topic": "Sourcing and buying",
     "related_questions": [
       "compare-target-with-other-rental-furnishing-sources",
-      "tradeoffs-of-target-furniture-for-an-airbnb"
+      "tradeoffs-of-target-furniture-for-an-airbnb",
+      "what-to-buy-from-target-for-a-vacation-rental"
+    ],
+    "long_form": true,
+    "sources": [
+      [
+        "https://www.target.com/help/articles/delivery-options/drive-up-order-pickup",
+        "Target pickup and Drive Up help"
+      ],
+      [
+        "https://www.target.com/help/articles/returns-exchanges/returns",
+        "Target returns help"
+      ]
     ]
   },
   {
