@@ -1239,23 +1239,79 @@
   {
     "question": "What should be included in a quote from an interior designer for an Airbnb project?",
     "slug": "what-to-include-in-an-airbnb-interior-designer-quote",
-    "answer": "Ask for a quote that names the rooms, deliverables, pricing basis, decision deadlines, vendor responsibilities, and the point at which the project is handed over. A useful quote lets you identify a gap before paying a deposit or ordering a single item.",
+    "answer": "Ask for a room-by-room scope, measurable design deliverables, a separate price for goods and services, written responsibilities, and a schedule through acceptance. The quote should explain who measures and verifies access, who releases orders, how revisions and substitutions are approved, and which local work you still need to buy. Include the records the manager will receive and the point at which the designer’s work is complete.",
     "sections": [
       [
-        "Require a room and scope schedule",
-        "List the exact rooms and their use, the furniture that stays, the measured plan deliverable, the product list, and how revisions work. Ask whether the fee covers material samples, site measurements, vendor changes, and written approvals. Separate furnishings, professional fees, freight, installation, tax, and optional work so you can verify that each is priced once."
+        "Give each bidder the same property brief",
+        "List the property address or location detail the provider needs, current floor plan and room photos, intended guest count, condition of existing furniture, and the hoped-for opening date. Identify which rooms and features must be usable. Show which items you want to retain and who will check them before your scope is final. Note delivery routes, building access, and any renovations or other work still planned. Where photographs or measurements have not yet been checked, say so and assign the verification to someone.\n\nDescribe the finished condition as a set of use checks. For a two-bedroom rental, show who uses each bed, the useful number of seats at dining and lounge, and whether the design needs to cover an outdoor or work position. State which features depend on other providers. Give all bidders the same brief and revisions. A proposal for furnishing only the main room will have a different list of duties from a proposal that includes all sleeping positions, even if both describe themselves as apartment packages."
       ],
       [
-        "Spell out who responds when an order goes wrong",
-        "A scope should say who orders, receives, documents freight damage, follows up with vendors, and bears the cost of return delivery. Check how the designer handles substitutions, when payment is due, and what happens if the property is unavailable on installation day. Include deadlines for both owner decisions and vendor follow-up."
+        "Request an itemized list of design deliverables",
+        "Ask what the designer will deliver at the start, at product approval, and after setup. Separate measurements, a scaled layout, finish or furnishing decisions, product specifications, compatible parts, and replacement options where appropriate. Identify rooms and furniture that appear on the plan but are retained or separately purchased. Ask whether orientation, open dimensions, required care, packed sizes, and estimated delivery are included. Describe the format the buyer and installer can actually use. Ask which files or records the property manager will receive for the installed property.\n\nSet the agreed number of review rounds and describe what counts as a correction, a standard revision, or a change of scope. A revision to move a table may be part of a review while replacing the design brief for another room calls for a separate proposal. Ask for the price basis and the required approval before extra work begins. Put the people and response times for the owner’s decisions on the schedule. Mark which expected deliverables are drafts before anyone uses them to order."
       ],
       [
-        "Turn a vague quote line into a measurable deliverable",
-        "Replace ‘bedrooms complete’ with ‘two bedrooms, each with an approved layout, installed bed and nightstand, working bedside lighting, and fitted window coverings verified at a walkthrough.’ If the shade installer contracts separately, name the owner of that contract and the appointment deadline in the draft scope. Check the item schedule against the rooms before signing."
+        "Identify which dimensions are verified before an order",
+        "Write who measures room walls, door swings, windows, existing furniture, service doors, and the actual route from the delivery vehicle. If the designer works remotely, define the measurements you must supply and who checks them locally. Record gaps explicitly. A length on a building plan may need confirmation before a piece can be ordered. Ask the designer how discrepancies are flagged and whether the quoted services include another plan after on-site verification.\n\nUse measurements tied to a specific item. A sofa may require clearance past a hall turn as well as room to sit inside the living area. A fitted shade may require a measurement and install appointment by a separate provider. Ask which person obtains the packed dimensions and which person confirms the relevant conditions. Price any separate visits in the correct line. The approval worksheet should show who accepts the fact that an item fits before any nonrefundable work or order is released."
+      ],
+      [
+        "Separate service fees, goods, and charges charged by others",
+        "List design, reserve or allowances, purchasing compensation, on-site visits, merchandise, delivery, taxes, receiving or storage, assembly, and disposal independently where practical. Ask which amounts are fixed against the current scope and which will move. Identify the exact base for any percentage and whether adjustments or owner purchases change it. Clarify the source of product pricing. Quote the full placed scope to compare alternative providers. Keep optional work outside the required total and identify any quote expiry or agreed allowances.\n\nAsk which party pays the supplier and receives the invoice. Confirm how the owner will see approved prices, credits and shipping amounts. In the quote, put the agreed payment start and the amount due before orders. Identify later events that trigger service charges, such as separate photography, corrections outside scope, local storage, or added work. Keep allowances visible. A quote may include a starting furniture allowance while estimating freight, and the full sum can change when the exact orders and address are verified."
+      ],
+      [
+        "Worked example of an itemized proposal and owner scope",
+        "Assume a designer offers $2,350 to deliver two-bedroom and main-room layouts, selections, and the agreed review. Ordering and vendor coordination are $825. A furniture allowance is $6,400, written freight and receiving are $775, local assembly is $640, and assumed tax is $415. These figures total $11,405. The written scope leaves window fitting to the owner, who obtains a separate illustrative quote for $525. The forecast covering that additional work is $11,930. With an owner-held contingency of $600, the modeled cash target is $12,530. This example is theoretical and assumes the local work and tax have been verified for their scope.\n\nAsk the designer to confirm precisely which goods and fees are included before treating the total as comparable. If the $6,400 allowance only covers furniture and leaves bedding or kitchen replacements unpriced, mark those lines open and get estimates. If a seller offers a discount or a trade arrangement, ask whether it affects the allowance or charges. Obtain the full price and what happens to unused allowance. Do not treat an illustration about these amounts as a supplier promise for the property."
+      ],
+      [
+        "Assign every purchase and delivery exception",
+        "List who approves the product, places and pays the order, receives cartons, checks model and condition, and makes a return request. Ask who handles replacements when an item is unavailable or arrives damaged. Agree what can be substituted and which changes need written owner approval. Specify exact dimensions, product checks and care when comparing an alternative. Include the new delivery date and any fees for reordering, missed slots, or a return. Mark responsibility even when a vendor outside the designer’s business does the work.\n\nSuppose a planned table cannot arrive before the installer has a building appointment. Ask who identifies a measured backup, checks fit and seat use, records the price and actual arrival, and follows up with the original vendor. A replacement can change conditions for furniture that shares the space. The manager needs the new layout and product record. Ask which proof closes the problem and whether the quote includes a revised scope or an additional visit that might need approval."
+      ],
+      [
+        "Compare a service boundary the competing quote leaves out",
+        "Take a task that matters to the project and trace it through both proposals. In a hypothetical comparison, a designer offers a $2,175 flat package and leaves procurement and receiving to the owner. Another offers $2,550 for the same design work and specified procurement, with receiving outside the scope. If the owner can obtain equivalent independent procurement for $430, the relevant subtotal for the first option is $2,605. The second is then $55 lower before the same receiving and merchandise charges. Verify what the independent quote includes and whether the designer’s paid work covers the same decisions.\n\nIf the second proposal’s purchasing covers order placement only, obtain a price for the unassigned follow-up. Confirm whether you have records and account access sufficient to handle returns or stock issues without another paid visit. Write which completed action you will compare at the end. Keep equivalent evidence for goods, dates, and pricing when bids use different labels."
+      ],
+      [
+        "Give site work and scheduling their own lines",
+        "Ask whether the designer provides an estimated calendar, books its own visits, or coordinates independent receiving and assembly. List which dates depend on the owner, such as making the site ready, issuing approvals, or obtaining building access. Identify who confirms freight on the separate order and whether fit has been checked. Ask who moves existing items and handles packaging. Treat painting, electrical or fixed installation, cleaning, internet, and photography as separately identified tasks where appropriate and use qualified providers as needed. Confirm who has authority to commit an additional visit.\n\nKeep a schedule with expected and confirmed dates. Give opening-critical goods a latest useful arrival and a fallback. Set a date for checking whether the scheduled delivery still fits. A written date for installation can depend on the furniture being present and the room safe for work. Ask what happens when one prerequisite is late, who must notify others, and what change charges apply. Avoid assuming the property will be ready based solely on a planned installation day."
+      ],
+      [
+        "Specify payments and cost changes before releasing orders",
+        "Ask which amount begins design, what funds the goods, and what is due at later milestones. Confirm how the contract handles cancellations, returns and financing if applicable. Read which amounts become committed before an order is released and which require another authorization. Record any amount expected back separately from current funds. Give the manager the approval limits and current written scope. Ask for a price update before approving a substitute that changes material or installation. Keep design service and merchandise balances on identifiable lines.\n\nIn the $11,405 illustrative proposal, suppose payments are $1,600 at kickoff, $7,450 to release goods and services, and $2,355 after agreed later work. These amounts sum to $11,405 and exclude the outside $525 window work. If the owner expects to hold the $600 reserve throughout and the outside provider needs $525 in the second stage, the cumulative cash required by then is $10,175. Check the actual payment dates and terms before using this example to make a commitment."
+      ],
+      [
+        "Write separate expectations for problems that arise after handover",
+        "Ask which types of follow-up are included and how to reach the appropriate person. A provider may assist with a supplier claim but leave later furniture placement or normal wear to the owner. Confirm what documentation the provider keeps, what gets transferred, and when any follow-up period ends. Check how an outstanding claim is handed over if the designer’s scheduled work ends first. Record the person with authority to organize a local repair or approve another purchase.\n\nA sample support row can name a missing hardware part discovered during setup. It should identify who contacts the vendor, who checks the new part, who quotes and books a return visit if necessary, and when the manager verifies the installed item. Specify how freight or extra work is charged and which release milestone depends on it. If there is no support period in the proposal, assign those duties to the owner’s team and include the stated cost of any independent service."
+      ],
+      [
+        "Make a scope comparison worksheet for both bids",
+        "Use columns for room or task, requested outcome, item count, responsible party, quoted deliverable, included service, separately billed work, approval or due date, fixed or estimate status, and acceptance evidence. Add an issue column for unpriced work and who needs to quote it. Keep the review rounds, rights or access to files, and any proposed product substitutions visible. Document assumptions about the building and delivery route. Record the same information for each bidder so you can add the owner’s real expected expense to every quote consistently.\n\nFor a sample line, ask for a furnished dining area for four, with one installed table, four compatible seats, and circulation confirmed with people seated. Enter who measures it, sources it, orders it, places it, and verifies it. If the designer provides only specifications, obtain a separate quote for buying and installation. Keep the written total and the accepted use on the same row. Review one room in this fashion before applying the quoted language to the whole home."
+      ],
+      [
+        "Define completion and support after placement",
+        "Ask what the designer delivers at sign-off: the final measured layout, product references, quantities, finish and care requirements, approved alternatives, and any open items or replacement appointments. Note who receives documentation for warranties and purchase records. Ask if the company provides a room walkthrough or review from measured pictures, and what corrections are included. Make acceptance specific to the written work. Record which party verifies any installation requirements and who handles aftercare once the quote’s scope is complete.\n\nTry the finished room as guests and staff will use it. Confirm the beds and lights, privacy, actual seating, and use of doors and storage. Ask the manager to make a reset from the information received. If an item appears on the schedule but is still missing or incomplete, assign who resolves it and by when. Reconcile approved changes, returned goods, and payments at the same time. Make the last decision based on an installed result the owner can inspect, and a record the manager can use when a new issue occurs. Before signing, ask who can update the shared project record if the owner and designer disagree about whether something has been accepted."
       ]
     ],
     "topic": "Budget and sourcing",
     "related": [
+      [
+        "/resources/briefing-designer-str/",
+        "Prepare the measurements and scope to share with designers"
+      ],
+      [
+        "/resources/rental-furnishing-quote-normalization/",
+        "Compare providers using the same scope and costs"
+      ],
+      [
+        "/resources/rental-design-measurement-handoff/",
+        "Assign missing and verified site dimensions"
+      ],
+      [
+        "/resources/rental-furniture-substitution-approval/",
+        "Require measured, written substitution approvals"
+      ],
+      [
+        "/resources/rental-design-project-handover/",
+        "Specify the information the property manager receives"
+      ],
       [
         "/resources/guides/landed-furnishing-cost/",
         "Build an installed furnishing budget"
@@ -1269,7 +1325,8 @@
     "related_questions": [
       "what-is-included-in-turnkey-airbnb-furnishing",
       "how-much-does-an-airbnb-interior-designer-cost"
-    ]
+    ],
+    "long_form": true
   },
   {
     "question": "What furniture should I buy new for an Airbnb?",
