@@ -1,0 +1,64 @@
+[
+  {
+    "slug": "vacation-rental-entry-closet-checklist",
+    "question": "What should I keep in the entry closet at a vacation rental?",
+    "answer": "Keep the entry closet available for the things guests remove as they arrive. Start with coat hangers, a washable tray for wet shoes, and reachable hooks or a shelf for small items. Leave enough empty space to use those features at full occupancy. Move cleaning chemicals, replacement linens, and maintenance gear into a separate owner area.",
+    "sections": [
+      [
+        "Stage it for the worst arrival",
+        "Try the closet with the door open and a suitcase parked where someone would naturally set it down. For a four-person winter rental, hang four bulky coats and set four pairs of shoes on the tray. Check whether a guest can retrieve the coat at the back without pulling the others onto the floor. Position the shoe tray where meltwater stays away from wall trim and clothing."
+      ],
+      [
+        "Give wet and dry gear separate spots",
+        "Leave a clear place for damp jackets and umbrellas to dry. Check the flooring and ventilation in that spot. A boot tray several steps inside the closet may drip across the entry. Moving it closer to the door can make cleanup quicker if it stays outside the walking path."
+      ],
+      [
+        "Set one reset standard",
+        "Photograph the empty closet with the hanger count and tray location visible. Add a turnover check for abandoned belongings, standing water, and anything blocking the closet door. Keep the instructions with the room reset photos so replacement hangers and trays go back in the same places."
+      ]
+    ],
+    "topic": "Rooms and furnishings",
+    "description": "Keep the entry closet available for the things guests remove as they arrive.",
+    "related": [
+      [
+        "/resources/guides/family-storage-zones/",
+        "Plan storage zones around guest routines"
+      ]
+    ],
+    "workbook_id": 790,
+    "related_questions": [
+      "organize-vacation-rental-linen-closet"
+    ]
+  },
+  {
+    "slug": "organize-vacation-rental-linen-closet",
+    "question": "What should I keep in the linen closet at a vacation rental?",
+    "answer": "Set up the linen closet to make a bed change or towel replacement easy to finish without a second trip. Group clean sheets by exact bed size, towels by use, and spare blankets by room. Decide which items guests can take and which stock the turnover team needs to count and reserve.",
+    "sections": [
+      [
+        "Build full bed sets",
+        "Make a bundle per bed with the matching fitted sheet, top layer, and pillowcases. Label the shelf and the bundle if you stock queen, king, and specialty mattresses together. Open one bundle during a test reset and confirm that it can dress the intended bed. A correctly labeled bundle still fails if the fitted sheet lacks the depth for the mattress and protector."
+      ],
+      [
+        "Separate the guest shelf",
+        "If guests can access the closet, put their spare towels and an extra blanket on one plainly labeled shelf. Keep the operational reserve in an owner closet if an empty shelf would leave the next cleaner without an exchange set. For a rental with one king and two queens, track those sizes individually and reorder whichever bundle reaches its minimum first."
+      ],
+      [
+        "Close the clean-linen loop",
+        "Keep damp or soiled laundry out of the closet. Give the cleaner a count to record after restocking, along with a place to flag stains or worn elastic. When you replace a bed, update its size in the inventory and remove incompatible bundles so the old stock cannot end up on the wrong shelf."
+      ]
+    ],
+    "topic": "Rooms and furnishings",
+    "description": "Set up the linen closet to make a bed change or towel replacement easy to finish without a second trip.",
+    "related": [
+      [
+        "/resources/guides/family-storage-zones/",
+        "Plan storage zones around guest routines"
+      ]
+    ],
+    "workbook_id": 795,
+    "related_questions": [
+      "vacation-rental-entry-closet-checklist"
+    ]
+  }
+]

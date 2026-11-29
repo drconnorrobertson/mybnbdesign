@@ -51,12 +51,12 @@ def links_markup(links):
     return "<ul>" + "".join(f"<li>{ui.link(route, label)}</li>" for route, label in links) + "</ul>"
 
 
-def update_sitemap(root, routes):
+def update_sitemap(root, dates):
     sitemap = root / "sitemap.xml"
     tree = ET.parse(sitemap)
     tag = lambda name: f"{{{ui.NS}}}{name}"
     entries = {row.findtext(tag("loc")): row for row in tree.getroot()}
-    for route in sorted(routes):
+    for route, date in sorted(dates.items()):
         url = ui.ORIGIN + route
         row = entries.get(url)
         if row is None:
@@ -65,7 +65,8 @@ def update_sitemap(root, routes):
         lastmod = row.find(tag("lastmod"))
         if lastmod is None:
             lastmod = ET.SubElement(row, tag("lastmod"))
-        lastmod.text = DATE
+        if lastmod.text is None or lastmod.text < date:
+            lastmod.text = date
     ET.indent(tree)
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
 
@@ -73,7 +74,7 @@ def update_sitemap(root, routes):
 def build(root, entries):
     by_topic = defaultdict(list)
     root_links = defaultdict(list)
-    ui.DATE = DATE
+    dates = {}
     for entry in entries:
         slug = entry["slug"]
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
@@ -81,6 +82,7 @@ def build(root, entries):
         if len(entry["sections"]) < 3 or len(render_answer(entry).split()) < 190:
             raise ValueError(f"Question needs a developed answer: {slug}")
         entry["route"] = entry.get("owner", HUB + slug + "/")
+        dates[entry["route"]] = entry.get("published", DATE)
         by_topic[entry["topic"]].append(entry)
 
     questions = Counter(entry["question"].casefold() for entry in entries)
@@ -94,11 +96,18 @@ def build(root, entries):
     for topic, topic_entries in by_topic.items():
         topic_slug = topic.lower().replace(" ", "-")
         cards.append(f'<section class="guide-content"><h2 id="{topic_slug}">{ui.esc(topic)}</h2>')
-        cards.append(links_markup((item["route"], item["question"]) for item in topic_entries))
+        groups = defaultdict(list)
+        for item in topic_entries:
+            groups[item.get("workbook_topic")].append((item["route"], item["question"]))
+        for group, questions_in_group in groups.items():
+            if group:
+                cards.append(f'<h3>{ui.esc(group)}</h3>')
+            cards.append(links_markup(questions_in_group))
         cards.append("</section>")
         root_links[TOPICS[topic]].append((HUB + "#" + topic_slug, topic + " questions"))
         for entry in topic_entries:
             route = entry["route"]
+            ui.DATE = dates[route]
             title = entry["question"]
             authored = render_answer(entry)
             related = [tuple(pair) for pair in entry["related"]]
@@ -106,6 +115,7 @@ def build(root, entries):
                 if not ui.target(root, target).is_file() or target == route:
                     raise ValueError(f"Invalid related route: {route} → {target}")
                 root_links[target].append((route, title))
+                dates[target] = max(dates.get(target, DATE), ui.DATE)
             more_answers = [
                 (slugs[slug]["route"], slugs[slug]["question"])
                 for slug in entry.get("related_questions", [])
@@ -125,14 +135,20 @@ def build(root, entries):
 
     title = "Short-term rental design and furnishing questions"
     summary = "Practical answers for planning, furnishing, styling and photographing a short-term rental."
+    ui.DATE = max(dates.values())
+    dates[HUB] = ui.DATE
     intro = f'<header class="library-header">{ui.breadcrumbs(hub_crumbs)}<h1>{title}</h1><p class="lead">{summary}</p></header>'
-    write_page(root, HUB, ui.shell(title, summary, HUB, intro + "".join(cards), hub_crumbs))
+    navigation = '<nav class="library-topic-nav" aria-label="Question topics">' + "".join(
+        ui.link("#" + topic.lower().replace(" ", "-"), topic) for topic in by_topic
+    ) + '</nav>'
+    write_page(root, HUB, ui.shell(title, summary, HUB, intro + navigation + "".join(cards), hub_crumbs))
     for parent in ("/resources/", "/faq/"):
         root_links[parent].append((HUB, title))
     for target, links in root_links.items():
+        dates.setdefault(target, ui.DATE)
         add_section(root, target, "links", '<section class="library-resource-panel" aria-label="Related rental design answers"><h2>Related rental design answers</h2>' + links_markup(links) + '</section>')
 
-    update_sitemap(root, {*routes, HUB, *root_links})
+    update_sitemap(root, dates)
     return len(entries), sum("owner" not in item for item in entries), len(root_links)
 
 
@@ -140,6 +156,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    content = Path(__file__).with_name("design-questions.json").read_text(encoding="utf-8")
-    answers, new, parents = build(args.output, json.loads(content))
+    source = Path(__file__).parent
+    files = [source / "design-questions.json", *sorted((source / "design-question-batches").glob("*.json"))]
+    entries = [entry for file in files for entry in json.loads(file.read_text(encoding="utf-8"))]
+    answers, new, parents = build(args.output, entries)
     print(f"Published {answers} reviewed rental design answers ({new} new routes) with links from {parents} existing pages.")
