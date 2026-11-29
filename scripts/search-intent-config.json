@@ -102,5 +102,21 @@
   "compare/companies/showplace-vs-vacay-rental-design/index.html": {
     "heading": "Compare Showplace and Vacay Rental Design pricing",
     "body": "<p>Use the <a href=\"/compare/showplace-pricing/\">Showplace pricing guide</a> and <a href=\"/compare/vacay-rental-design-pricing/\">Vacay Rental Design pricing guide</a> to check what each provider publishes and what requires a written quote. Send both providers the same room inventory and ask who pays for freight, receiving, assembly and a return visit if items arrive late.</p>"
+  },
+  "alternatives/awning-alternative/index.html": {
+    "heading": "Compare Awning with My BNB Design",
+    "body": "<p>Compare setup and ongoing management responsibilities. Review <a href=\"/compare/companies/mybnbdesign-vs-awning/\">My BNB Design vs. Awning</a> or <a href=\"/alternatives/str-design-companies/\">browse the STR designer directory</a> to expand your shortlist.</p>"
+  },
+  "alternatives/str-design-lab-alternative/index.html": {
+    "heading": "Compare STR Design Lab with My BNB Design",
+    "body": "<p>Compare design deliverables and installation responsibilities. Review <a href=\"/compare/companies/mybnbdesign-vs-str-design-lab/\">My BNB Design vs. STR Design Lab</a> or <a href=\"/alternatives/str-design-companies/\">browse the STR designer directory</a> to expand your shortlist.</p>"
+  },
+  "alternatives/parklin-interiors-alternative/index.html": {
+    "heading": "Compare Parklin Interiors with My BNB Design",
+    "body": "<p>Compare who handles furniture procurement, receiving and installation. Review <a href=\"/compare/companies/mybnbdesign-vs-parklin-interiors/\">My BNB Design vs. Parklin Interiors</a> or <a href=\"/alternatives/str-design-companies/\">browse the STR designer directory</a> to expand your shortlist.</p>"
+  },
+  "alternatives/surge-alternative/index.html": {
+    "heading": "Compare Surge with My BNB Design",
+    "body": "<p>Compare differences in scope, materials and handoff. Review <a href=\"/compare/companies/mybnbdesign-vs-surge/\">My BNB Design vs. Surge</a> or <a href=\"/alternatives/str-design-companies/\">browse the STR designer directory</a> to expand your shortlist.</p>"
   }
 }
