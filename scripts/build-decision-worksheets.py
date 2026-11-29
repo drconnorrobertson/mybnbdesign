@@ -164,11 +164,16 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     heading = title(decision, scenario)
     meta = f"Use this worksheet to compare {decision.title.lower()} for {scenario.description}. Review {scenario.priorities} and record what changes your decision."
     other = [
-        link(route(next_decision, scenario), title(next_decision, scenario)) if decision.slug == 'design-cost' or scenario.slug in ORIGINAL_SCENARIO_SLUGS else link(HUB + '#decision-worksheets', HUB_LABEL),
+        link(route(next_decision, scenario), title(next_decision, scenario)) if scenario.slug in ORIGINAL_SCENARIO_SLUGS else link(HUB + '#decision-worksheets', HUB_LABEL),
         link(route(decision, next_scenario), title(decision, next_scenario)),
         link(reference, decision.title + " guide"),
     ]
     if decision.slug == "design-cost":
+        if scenario.slug not in ORIGINAL_SCENARIO_SLUGS:
+            other.append(link(
+                f"/{SECTION}/furnishing-quote-{scenario.slug}/",
+                "Compare furnishing quotes for " + scenario.description,
+            ))
         other.append(link(
             "/faq/pricing/",
             "See an itemized Airbnb interior design cost example",
