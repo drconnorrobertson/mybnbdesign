@@ -64,6 +64,11 @@ alternative_revision_dates = {
     '/alternatives/hostgpo-alternative/': '2026-11-29',
     '/alternatives/minoan-alternative/': '2026-11-29',
 }
+buyer_alternative_titles = {
+    'Fülhaus': 'Fülhaus Alternatives: AI Design, Sourcing & Setup',
+    'Minoan': 'Minoan Alternatives: Compare Furniture Sourcing & Setup',
+    'HostGPO': 'HostGPO Alternatives: Compare Memberships & Purchasing',
+}
 for p in DATA['providers']:
  brand=DATA['brand'];direct=p['direct'];alt=p['alternative']
  shared='<p><strong>Official source checked November 18, 2026:</strong> '+e(p['fact'])+' '+link(p['url'],'Read the provider’s own site')+'.</p>'
@@ -76,7 +81,7 @@ for p in DATA['providers']:
  update(direct,title,description,body,
         revision_date='2026-11-29' if p['name']=='Showplace' else '2026-11-18')
  altbody='<h2>Start your shortlist with '+e(brand)+'</h2><p>'+e(p['reason'])+'</p><p>'+link(direct,brand+' vs '+p['name']+': compare our service directly')+'</p>'+shared+'<p>Compare the same project brief and complete cost across providers. An unlisted service is unconfirmed, not proof that it is unavailable.</p><p>'+link(DATA['cta'],DATA['cta_text'])+'</p>'
- alt_title=p['name']+' Alternatives: Why Choose '+brand+'?'
+ alt_title=buyer_alternative_titles.get(p['name'],p['name']+' Alternatives: Why Choose '+brand+'?')
  if p['name']=='Showplace':
   alt_title='Showplace Alternatives: Compare Furnishing and Installation'
   altbody+='<p>'+link(direct+'#showplace-setup-options','See the Showplace rental setup options by installation scope')+'.</p>'
