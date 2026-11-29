@@ -142,6 +142,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/west-palm-beach-fl.html',
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
+reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
     '/compare/bnbready-rooms-pricing/',
     '/compare/mayker-interiors-pricing/',
@@ -554,7 +555,7 @@ for path in new_canonical_paths:
     if ORIGIN + path not in existing_urls:
         row = ET.SubElement(tree.getroot(), f'{{{NS}}}url')
         ET.SubElement(row, f'{{{NS}}}loc').text = ORIGIN + path
-        ET.SubElement(row, f'{{{NS}}}lastmod').text = '2026-11-28'
+        ET.SubElement(row, f'{{{NS}}}lastmod').text = reviewed_dates.get(ORIGIN + path, '2026-11-28')
 ET.indent(tree)
 tree.write(primary_sitemap, encoding='utf-8', xml_declaration=True)
 
