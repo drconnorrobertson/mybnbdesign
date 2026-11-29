@@ -714,6 +714,7 @@
       "design-a-short-term-rental-for-remote-workers",
       "furnish-an-airbnb-for-families-with-kids",
       "kitchen-amenities-for-families-with-toddlers",
+      "living-room-priorities-for-families-with-toddlers",
       "outdoor-features-for-families-with-toddlers-at-a-vacation-rental",
       "sleeping-arrangements-for-families-with-toddlers-in-an-airbnb"
     ],
@@ -815,6 +816,7 @@
     "workbook_topic": "Guest needs",
     "related_questions": [
       "furnish-a-vacation-rental-for-families-with-toddlers",
+      "living-room-priorities-for-families-with-toddlers",
       "sleeping-arrangements-for-multigenerational-families-in-an-airbnb"
     ],
     "long_form": true,
