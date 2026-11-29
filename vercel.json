@@ -205,7 +205,34 @@
   "buildCommand": "node scripts/build-release.cjs",
   "headers": [
     {
-      "source": "/assets/education-next-worksheets/(.*\\.csv)",
+      "source": "/assets/(education-next-worksheets|keyword-design-worksheets|reviewed-legacy-worksheets|longform-batch06|longform-batch42)/(.*\\.csv)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/learn/reference/(.*\\/worksheet\\.csv)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/design-roadmap/(.*\\/worksheet\\.csv)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/resources/(.*\\/worksheet\\.txt)",
       "headers": [
         {
           "key": "X-Robots-Tag",
