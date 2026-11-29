@@ -1,0 +1,495 @@
+[
+  {
+    "question": "Should I provide a coffee maker in an Airbnb kitchen?",
+    "slug": "coffee-maker-in-airbnb-kitchen",
+    "sections": [
+      [
+        "Choose the right capacity",
+        "Compare a small brewer for a two-person apartment with a carafe for a larger house. Make the intended number of mugs using the actual cups you supply, since brewer markings may be smaller than the servings guests pour."
+      ],
+      [
+        "Plan for the first morning",
+        "Set out filters or compatible pods and a clear instruction card. Test whether someone can fill the water reservoir and find the mugs without moving hot equipment. If a machine needs a separate grinder, decide whether the extra steps make sense for the property."
+      ],
+      [
+        "Work through cleaning",
+        "Follow the maker's instructions to empty and clean the brewer. Make sure the housekeeper can reset the station between stays and record where to find approved cleaning supplies and common replacement parts."
+      ]
+    ],
+    "answer": "Provide a coffee maker if the property has a suitable place for one and guests commonly make breakfast before leaving. A simple machine with compatible supplies can be easier to use than a specialty setup. Consider how many cups guests need in one round.",
+    "topic": "Rooms and furnishings",
+    "description": "Provide a coffee maker if the property has a suitable place for one and guests commonly make breakfast before leaving.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 405,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "coffee-maker-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a coffee maker in a small short-term rental kitchen?",
+    "slug": "coffee-maker-placement-small-rental",
+    "sections": [
+      [
+        "Mark the working footprint",
+        "Measure the unit with the lid open and the carafe pulled out. Include the space the cord and plug need. Follow the manufacturing instructions for placement, ventilation, and electrical use. Avoid forcing a full carafe across an occupied cooktop or under a low cabinet."
+      ],
+      [
+        "Leave the main preparation area available",
+        "In a narrow kitchen, try the coffee maker at the end of the counter with supplies above or beside it. Open the fridge and dishwasher while someone makes coffee. If both routes cross, test a different location that does not require a trailing cord."
+      ],
+      [
+        "Set up an easy reset",
+        "Put essential supplies nearby and leave a visible space for used grounds or the empty basket during cleanup. Take a photograph so staff know where everything belongs."
+      ]
+    ],
+    "answer": "Put the coffee maker on a stable counter with a suitable outlet and a clear route to water. Leave enough space to open or lift the reservoir, handle a full carafe, and set down a mug. Try the workflow beside everyday appliances before committing.",
+    "topic": "Rooms and furnishings",
+    "description": "Put the coffee maker on a stable counter with a suitable outlet and a clear route to water.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 407,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "coffee-maker-in-airbnb-kitchen",
+      "coffee-maker-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the coffee maker in an Airbnb?",
+    "slug": "coffee-maker-accessories-airbnb",
+    "sections": [
+      [
+        "Use the actual machine",
+        "For a drip brewer, make one pot from a blank counter and write down every item you reach for. Put matching paper filters or the approved reusable basket where guests can see them. For a pod brewer, leave only clearly compatible pods in the tray."
+      ],
+      [
+        "Make the instructions specific",
+        "Write a short card that names the controls the guest will see. Avoid assuming everyone knows where the water goes. Put instructions and any measuring tool in a dry spot so guests can keep the counter clear during use."
+      ],
+      [
+        "Choose an easy refill routine",
+        "List the per-booking starter quantity in the turnover checklist and keep backstock apart. Inspect condiments and supplies according to their storage instructions and replace anything damaged or expired."
+      ]
+    ],
+    "answer": "Set out the supplies someone needs to brew a first cup without opening a cabinet or running to the store. Leave the matching filter or pod, starter coffee, mugs, and any measuring tool the machine requires. Add condiments only if there is a practical way to stock and store them.",
+    "topic": "Rooms and furnishings",
+    "description": "Set out the supplies someone needs to brew a first cup without opening a cabinet or running to the store.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 408,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "coffee-maker-placement-small-rental",
+      "microwave-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the microwave in an Airbnb?",
+    "slug": "microwave-accessories-airbnb",
+    "sections": [
+      [
+        "Use a real reheat test",
+        "Take a leftover portion from the refrigerator and see whether the intended dish fits through the door and rotates freely when there is a turntable. Provide an appropriate nearby landing spot for hot dishes. Choose a location that does not force guests to cross an active stovetop."
+      ],
+      [
+        "Put directions where guests look",
+        "Include basic start, stop, or power controls in a card when those buttons are unclear. Keep the manufacturer’s instructions available, particularly for combination appliances whose convection or grill modes use different accessories."
+      ],
+      [
+        "Make the checkout routine obvious",
+        "Have staff verify the turntable sits as directed and clean the cover and interior using approved methods. Replace any labeled microwave-safe plate that chips or develops damage. Keep the accessory count small enough to check quickly."
+      ]
+    ],
+    "answer": "Keep microwave-safe dishes and basic operating instructions close to the microwave. A compatible splatter cover can help if the manufacturer allows it. Avoid presenting ordinary storage containers, metal racks, or foil as accessories for microwave use.",
+    "topic": "Rooms and furnishings",
+    "description": "Keep microwave-safe dishes and basic operating instructions close to the microwave.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 413,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "coffee-maker-accessories-airbnb",
+      "easy-clean-microwave-vacation-rental"
+    ]
+  },
+  {
+    "question": "What is an easy-to-clean microwave for a vacation rental?",
+    "slug": "easy-clean-microwave-vacation-rental",
+    "sections": [
+      [
+        "Try reaching the interior",
+        "At the intended height, reach the back corners and underside of the cavity without resting on the open door. Check how the turntable and its support come out, wash as directed, and go back in. Verify that the door sealing surfaces are accessible for ordinary inspection and cleaning as specified."
+      ],
+      [
+        "Review the controls and handle",
+        "Look at the seams around the handle and control panel, where fingerprints or residue may collect. For a rental with frequent turnover, wipe a sample unit using an approved method and see how long the complete reset takes."
+      ],
+      [
+        "Make the counter support cleanup",
+        "Put a clear surface beside the appliance for removable parts if the manufacturer's directions permit. Record the cleaning method in the turnover checklist and keep a spare only for components that the manufacturer allows staff to replace."
+      ]
+    ],
+    "answer": "Choose a microwave with a simple accessible interior, a removable turntable where applicable, and door edges your cleaner can reach. Use the manufacturer’s care instructions to compare finishes and cleaning products. Installation position can make a bigger difference than an advertised cleaning mode.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a microwave with a simple accessible interior, a removable turntable where applicable, and door edges your cleaner can reach.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 414,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "microwave-accessories-airbnb",
+      "toaster-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a toaster in a small short-term rental kitchen?",
+    "slug": "toaster-placement-small-rental",
+    "sections": [
+      [
+        "Check the heat and clearance",
+        "Read the maker's directions for space above and around the toaster. Check if cabinet doors, curtains, or the underside of a shelf would be too close. Find a suitable outlet and keep the cord away from water and other appliances that heat up."
+      ],
+      [
+        "Try breakfast with two users",
+        "Put a plate beside the toaster and simulate a guest reaching for bread while another uses the sink. At a kitchenette with only one stretch of counter, see whether a compact tray of breakfast supplies can go in a cabinet to preserve prep space."
+      ],
+      [
+        "Confirm cleanup in place",
+        "Check how the crumb tray slides out with the unit unplugged and cool. If it hits the wall or another appliance, leave a workable way to access it during the reset."
+      ]
+    ],
+    "answer": "Use a stable countertop position that meets the toaster’s instructions for clearance, supply, and use. Choose a spot with space for a plate and easy crumb-tray access. A toaster can be stored elsewhere if guests can move it safely to a clearly usable counter.",
+    "topic": "Rooms and furnishings",
+    "description": "Use a stable countertop position that meets the toaster’s instructions for clearance, supply, and use.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 417,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "easy-clean-microwave-vacation-rental",
+      "blender-in-airbnb-kitchen"
+    ]
+  },
+  {
+    "question": "Should I provide a blender in an Airbnb kitchen?",
+    "slug": "blender-in-airbnb-kitchen",
+    "sections": [
+      [
+        "Decide what guests will blend",
+        "In a group property near a beach, several guests may want smoothies at once. In a city studio where people rarely cook, the blender may spend most stays in a cupboard. A small model can be useful when its listed capacity and intended use match a typical recipe."
+      ],
+      [
+        "Find a usable setup",
+        "Follow the product’s directions for placement and electrical use. Check whether the lid can come off in its intended place and whether the jar is easy to carry to the sink. Put the instructions where guests can see them."
+      ],
+      [
+        "Evaluate the reset",
+        "Ask staff to clean the machine using the maker's process, including around the lid and seals. If an appliance takes too long to reset and guests seldom use it, remove it from the amenities list and free the cabinet space."
+      ]
+    ],
+    "answer": "Provide a blender if guests are likely to make drinks or meals that need it and you have space to store and use it. It is a lower priority than everyday cookware. Think about the likely audience and stock a machine suited to the foods it is allowed to handle.",
+    "topic": "Rooms and furnishings",
+    "description": "Provide a blender if guests are likely to make drinks or meals that need it and you have space to store and use it.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 419,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "toaster-placement-small-rental",
+      "blender-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a blender in a small short-term rental kitchen?",
+    "slug": "blender-placement-small-rental",
+    "sections": [
+      [
+        "Measure the whole assembly",
+        "Measure from the bottom of the base to the top of the fitted jar, then add the physical space needed to open the lid or lift the jar. Include outlet clearance and follow instructions on the electrical setup. Verify the cord will not cross the sink or another working area."
+      ],
+      [
+        "Test a full jar route",
+        "Set up the device with a clear surface for measuring, filling, and pouring. Carry a filled jar to the sink without moving around a breakfast appliance. If the route is too tight, shift the blender to the end of the counter nearest the clear prep area."
+      ],
+      [
+        "Keep loose parts together",
+        "Use a labeled shelf for the dry jar, lid, and any approved measuring cap or attachments. Show staff the normal stored or counter position in the kitchen reset photo."
+      ]
+    ],
+    "answer": "Choose a blender spot close to the preparation area, a suitable outlet, and an easy path to the sink. Store an appliance that is rarely used in a reachable cabinet and reserve the counter for frequent tasks. Check that the jar can be installed and removed when the blender is in use.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a blender spot close to the preparation area, a suitable outlet, and an easy path to the sink.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 421,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "blender-in-airbnb-kitchen",
+      "easy-clean-blender-vacation-rental"
+    ]
+  },
+  {
+    "question": "What is an easy-to-clean blender for a vacation rental?",
+    "slug": "easy-clean-blender-vacation-rental",
+    "sections": [
+      [
+        "Check the whole disassembly",
+        "Follow the instructions and take each washable part apart, if required. Inspect whether thick residue collects under the lid, near the seal, or around the pour spout. Avoid touching or removing blades unless the manufacturer specifically describes how to do so safely."
+      ],
+      [
+        "Compare service time after a real recipe",
+        "Try the method shortly after blending a permitted food, then see what it takes to clean dried residue according to the manual. In a home with a shallow sink, make sure staff can handle the wet jar comfortably and access any lid components without losing pieces."
+      ],
+      [
+        "Record safe replacement parts",
+        "Keep the model and manufacturer instructions on file. Check the seal, jar, and lid during resets and replace damaged components with compatible parts before returning the unit to use."
+      ]
+    ],
+    "answer": "Choose a blender with a jar and lid that can be washed safely using the equipment you have. An open jar can make residue easier to see. Check which components are removable and whether the manufacturer allows dishwasher cleaning or provides another straightforward method.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a blender with a jar and lid that can be washed safely using the equipment you have.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 423,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "blender-placement-small-rental",
+      "easy-clean-air-fryer-vacation-rental"
+    ]
+  },
+  {
+    "question": "What is an easy-to-clean air fryer for a vacation rental?",
+    "slug": "easy-clean-air-fryer-vacation-rental",
+    "sections": [
+      [
+        "Check food-contact parts",
+        "Try removing the cooled insert and look for places where grease can settle around handles, spacers, and perforations. Follow the maker's guidance on detergents and whether components can go in the dishwasher. Avoid scouring coatings or choosing a liner without confirming compatibility."
+      ],
+      [
+        "Test cleanup with actual use",
+        "Prepare a permitted food and wait for the appliance to cool according to its manual before cleaning. Time how long the full method takes. Make sure staff can see the interior areas the manufacturer calls for checking without tipping the machine awkwardly in a small kitchen."
+      ],
+      [
+        "Store the finished unit dry",
+        "Put clean, dry components back as instructed and give the appliance a designated home. Keep model and replacement information in the inventory so a damaged basket does not send unfamiliar parts into service."
+      ]
+    ],
+    "answer": "An easy-to-clean air fryer has accessible surfaces and food-contact parts staff can remove and wash as instructed. Look for a basket and insert that fit the sink or approved dishwasher position. Choose a unit the team can inspect in the time available between bookings.",
+    "topic": "Rooms and furnishings",
+    "description": "An easy-to-clean air fryer has accessible surfaces and food-contact parts staff can remove and wash as instructed.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 428,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "easy-clean-blender-vacation-rental",
+      "electric-kettle-accessories-airbnb"
+    ]
+  },
+  {
+    "question": "What accessories should I leave next to the electric kettle in an Airbnb?",
+    "slug": "electric-kettle-accessories-airbnb",
+    "sections": [
+      [
+        "Build a simple drink tray",
+        "Use a tray or shelf with clean mugs, a spoon, and packaged tea. Check that the mugs are easy to lift without shifting the kettle. Place tea somewhere dry and separate from the kettle’s steam, especially when cupboards are low."
+      ],
+      [
+        "Confirm power and water routines",
+        "Follow the appliance instructions for electrical use and placement. Check whether the kettle can be filled directly at the sink. If the faucet is too low, leave a clearly identifiable water pitcher that fits under it."
+      ],
+      [
+        "Document a basic restock",
+        "State where to keep packaged extras and how many starter servings to leave. Have staff look for residue and follow the manufacturer’s cleaning routine. Avoid adding accessories that make the station cluttered or unclear to use."
+      ]
+    ],
+    "answer": "Leave mugs, a small selection of tea or compatible drink supplies, and an easy place for used tea bags near the kettle. Give the kettle its own base if required and instructions that match the model. Keep the counter clear enough for guests to pour comfortably.",
+    "topic": "Rooms and furnishings",
+    "description": "Leave mugs, a small selection of tea or compatible drink supplies, and an easy place for used tea bags near the kettle.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 432,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "easy-clean-air-fryer-vacation-rental",
+      "choose-rice-cooker-vacation-rental"
+    ]
+  },
+  {
+    "question": "What features matter when choosing a rice cooker for a vacation rental?",
+    "slug": "choose-rice-cooker-vacation-rental",
+    "sections": [
+      [
+        "Compare capacity in real servings",
+        "Read how the seller defines cups and check the model’s minimum and maximum fill. Try cooking one permitted meal using its own cup and markings. A group property may need a larger batch, while a studio needs a machine that performs well at small quantities."
+      ],
+      [
+        "Look at storage and use",
+        "Find a stable operating spot that allows for steam clearance as instructed and check how far the lid opens. In a small rental, measure the cabinet where the cooker goes when it is dry. Leave space for a hot insert to be handled safely as the manual directs."
+      ],
+      [
+        "Test what staff must reset",
+        "Inspect the removable bowl, lid, and any condensation collector identified in the manual. Put the correct paddle and measuring cup in the same place and save the details for compatible spare parts."
+      ]
+    ],
+    "answer": "Choose a rice cooker with a capacity that matches typical meal sizes, clearly labeled controls, and parts the turnover team can clean according to the maker’s directions. A straightforward model can be easier for guests to use than a machine with unfamiliar preset labels.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a rice cooker with a capacity that matches typical meal sizes, clearly labeled controls, and parts the turnover team can clean according to the maker’s…",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 435,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "electric-kettle-accessories-airbnb",
+      "slow-cooker-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put a slow cooker in a small short-term rental kitchen?",
+    "slug": "slow-cooker-placement-small-rental",
+    "sections": [
+      [
+        "Check the lid and counter",
+        "Measure with the lid raised and a hand above it. Follow the maker’s guidance about heat around cabinets and appliances. Allow adjacent space to set down a lid or serve food as instructed. Avoid routing a cord across the sink or the path where guests enter."
+      ],
+      [
+        "Compare use and storage",
+        "In a compact cabin, test the far end of the counter against the area closer to the sink. Have a second person use the main prep surface while the cooker is in place. Keep the heavy insert at a manageable height in storage, following the product’s handling instructions."
+      ],
+      [
+        "Put the directions with it",
+        "Store the lid and any approved parts together. Show where the cooker is intended to operate if that is unclear from the layout, and ask staff to confirm all parts are back in place after turnover."
+      ]
+    ],
+    "answer": "Choose a stable counter position for the slow cooker that meets its clearance, ventilation, and electrical instructions, and leaves room to lift the lid. If guests use it only occasionally, reserve a reachable cabinet for storing it clean and dry after use.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a stable counter position for the slow cooker that meets its clearance, ventilation, and electrical instructions, and leaves room to lift the lid.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 441,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "choose-rice-cooker-vacation-rental",
+      "choose-toaster-vacation-rental"
+    ]
+  },
+  {
+    "question": "What features matter when choosing a toaster for a vacation rental?",
+    "slug": "choose-toaster-vacation-rental",
+    "sections": [
+      [
+        "Try the controls",
+        "Look for settings guests can see in the lighting at the counter, plus a cancel function they can find quickly. Check how common bread sizes sit in the slots within the model’s instructions. A lift function may make it easier to remove smaller pieces."
+      ],
+      [
+        "Measure overall width and depth",
+        "See how much counter space the model needs after allowing for plug and placement requirements. For a four-guest apartment, compare whether a two-slot machine works for the occasional shared breakfast or whether four slots make sense in that location."
+      ],
+      [
+        "Confirm staff can maintain it",
+        "With the toaster cool and unplugged, find the crumb tray and check how it goes back in. Ask whether it is easy to tell when fully seated. Save the manual and model number with the kitchen inventory."
+      ]
+    ],
+    "answer": "Choose a toaster with slots that accommodate the usual bread, straightforward controls, and access to the crumb tray. Compare the appliance’s actual countertop needs and confirm a suitable place to operate it before adding one to the guest kitchen.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a toaster with slots that accommodate the usual bread, straightforward controls, and access to the crumb tray.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 416,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "slow-cooker-placement-small-rental",
+      "air-fryer-placement-small-rental"
+    ]
+  },
+  {
+    "question": "Where should I put an air fryer in a small short-term rental kitchen?",
+    "slug": "air-fryer-placement-small-rental",
+    "sections": [
+      [
+        "Measure the cooking position",
+        "Mark the size with the basket or door fully extended. Consider the appliance height and clearance to upper cabinets or side walls as directed. Check whether there is a nearby place to set a cooked dish without moving another hot appliance."
+      ],
+      [
+        "Watch the kitchen route",
+        "Try opening a refrigerator or dishwasher while someone stands by the fryer. A location close to breakfast tools may work in an otherwise clear space, but it becomes a bottleneck if everyone must cross there to use the sink."
+      ],
+      [
+        "Choose a separate resting location",
+        "If the unit is usually off the counter, put it on a suitable shelf reachable without straining and leave operating instructions with it. Let the appliance cool and follow the manufacturer’s instructions before returning it to storage."
+      ]
+    ],
+    "answer": "Give the air fryer a stable counter spot with the clearances and suitable electrical supply listed in the manual. Check where hot air comes out and allow working space in front for the basket or door. If space is tight, store it when dry and show where it can be used.",
+    "topic": "Rooms and furnishings",
+    "description": "Give the air fryer a stable counter spot with the clearances and suitable electrical supply listed in the manual.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test the furnished rental before launch"
+      ]
+    ],
+    "workbook_id": 426,
+    "workbook_topic": "Kitchen equipment",
+    "related_questions": [
+      "choose-toaster-vacation-rental"
+    ]
+  }
+]

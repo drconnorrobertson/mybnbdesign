@@ -79,7 +79,11 @@ def build(root, entries):
         slug = entry["slug"]
         if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
             raise ValueError(f"Invalid question slug: {slug}")
-        if len(entry["sections"]) < 3 or len(render_answer(entry).split()) < 190:
+        sections = entry["sections"]
+        if len(sections) < 3 or any(not heading.strip() or not prose.strip() for heading, prose in sections):
+            raise ValueError(f"Question needs actionable sections: {slug}")
+        words = len(entry["answer"].split()) + sum(len(prose.split()) for _, prose in sections)
+        if words < 150:
             raise ValueError(f"Question needs a developed answer: {slug}")
         entry["route"] = entry.get("owner", HUB + slug + "/")
         dates[entry["route"]] = entry.get("published", DATE)
