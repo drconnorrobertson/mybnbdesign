@@ -175,6 +175,7 @@ new_canonical_paths = (
     '/markets/tempe-az.html',
     '/markets/akron-oh.html',
     '/markets/clarksville-tn.html',
+    '/markets/fort-lauderdale-fl.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
