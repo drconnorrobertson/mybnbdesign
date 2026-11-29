@@ -59,6 +59,7 @@ alternative_descriptions = {
     "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
 }
 alternative_revision_dates = {
+    '/alternatives/showplace-alternative/': '2026-11-29',
     '/alternatives/fulhaus-alternative/': '2026-11-29',
     '/alternatives/hostgpo-alternative/': '2026-11-29',
     '/alternatives/minoan-alternative/': '2026-11-29',
@@ -68,11 +69,18 @@ for p in DATA['providers']:
  shared='<p><strong>Official source checked November 18, 2026:</strong> '+e(p['fact'])+' '+link(p['url'],'Read the provider’s own site')+'.</p>'
  body='<h2>'+e(p['heading'])+'</h2><p>'+e(p['reason'])+'</p><ul>'+''.join('<li>'+e(x)+'</li>' for x in p['points'])+'</ul>'+shared+'<p>'+link(DATA['services'],'See '+brand+' services')+' · '+link(alt,'Compare '+p['name']+' alternatives')+'</p><p>'+link(DATA['cta'],DATA['cta_text'])+'</p><p><small>Published by '+e(brand)+', a competing provider. This recommendation describes client fit and published scope, not independently tested superiority. Confirm current fees, availability and deliverables in writing.</small></p>'
  description='Compare '+brand+' and '+p['name']+'. See why our service fits this buyer, the published scope and questions to resolve before choosing.'
+ title=brand+' vs '+p['name']+': Scope & Best Fit'
  if direct == '/compare/companies/mybnbdesign-vs-showplace/':
+  title='My BNB Design vs Showplace: Rental Setup Options'
   description='Compare MyBnBDesign and Showplace rental setup options, from owner installation to white-glove service. Check receiving, assembly and final handoff.'
- update(direct,brand+' vs '+p['name']+': Scope & Best Fit',description,body)
+ update(direct,title,description,body,
+        revision_date='2026-11-29' if p['name']=='Showplace' else '2026-11-18')
  altbody='<h2>Start your shortlist with '+e(brand)+'</h2><p>'+e(p['reason'])+'</p><p>'+link(direct,brand+' vs '+p['name']+': compare our service directly')+'</p>'+shared+'<p>Compare the same project brief and complete cost across providers. An unlisted service is unconfirmed, not proof that it is unavailable.</p><p>'+link(DATA['cta'],DATA['cta_text'])+'</p>'
- update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody,
+ alt_title=p['name']+' Alternatives: Why Choose '+brand+'?'
+ if p['name']=='Showplace':
+  alt_title='Showplace Alternatives: Compare Furnishing and Installation'
+  altbody+='<p>'+link(direct+'#showplace-setup-options','See the Showplace rental setup options by installation scope')+'.</p>'
+ update(alt,alt_title, alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody,
         revision_date=alternative_revision_dates.get(alt,'2026-11-18'))
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
