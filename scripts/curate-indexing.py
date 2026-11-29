@@ -134,6 +134,11 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/blog/a-frame-airbnb-interior-design.html',
     '/blog/beach-house-airbnb-interior-design.html',
     '/blog/lake-house-airbnb-interior-design.html',
+    '/blog/best-couch-for-airbnb-2026.html',
+    '/compare/companies/belo-home-styling-vs-euphoria-interiors/',
+    '/compare/companies/euphoria-interiors-vs-design-vision-studio/',
+    '/compare/companies/magic-interiors-vs-rankin-design/',
+    '/compare/companies/the-design-bar-interiors-vs-extra-nest/',
     '/markets/west-palm-beach-fl.html',
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
