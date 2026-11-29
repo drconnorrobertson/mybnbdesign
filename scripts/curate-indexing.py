@@ -518,6 +518,14 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/compare/the-design-bar-interiors-pricing/',
 )})
 
+# Furnishing budget and provider guides revised with property inventory links.
+reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
+    '/best-vacation-rental-furnishing/',
+    '/blog/airbnb-furniture-budget-5k.html',
+    '/blog/airbnb-furniture-budget-50k.html',
+    '/blog/airbnb-furniture-budget-100k.html',
+)})
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
