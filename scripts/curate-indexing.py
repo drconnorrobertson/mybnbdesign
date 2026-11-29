@@ -179,6 +179,8 @@ new_canonical_paths = (
     '/markets/glendale-ca.html',
     '/markets/ontario-ca.html',
     '/markets/elk-grove-ca.html',
+    '/markets/cary-nc.html',
+    '/markets/newport-news-va.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
