@@ -67,6 +67,9 @@ for page in sorted((dist / "compare").glob("*-pricing/index.html")):
         continue
     html = page.read_text(encoding="utf-8")
     paragraphs = []
+    directory_route = "/compare/furnishing-provider-pricing/"
+    if f'href="{directory_route}"' not in html:
+        paragraphs.append(f'<p><a href="{directory_route}">Browse furnishing provider pricing guides</a>.</p>')
     if f'href="{checklist_route}"' not in html:
         paragraphs.append(
             f'<p>Use the <a href="{checklist_route}">furnishing quote comparison checklist</a> '
