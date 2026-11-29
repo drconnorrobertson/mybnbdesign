@@ -1,0 +1,493 @@
+[
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-shower",
+    "answer": "Have a qualified accessibility professional evaluate the whole route to the shower and the actual entry, usable floor area, controls, seating, and support. A shower may have a low or level entry and still be difficult for a particular guest to approach or use.",
+    "sections": [
+      [
+        "Measure the whole bathroom route",
+        "Start at the bathroom door and record its usable opening, turns, and space near the shower. Document lips, doors, tracks, surfaces, and the location of controls and any fixtures. Check whether a door or sink blocks the approach and show how the space connects to the rest of the rental."
+      ],
+      [
+        "Use qualified help for fixed features",
+        "Ask the reviewer about water control, drainage, installed supports, and any equipment appropriate to the site. Confirm the design can be built and maintained under applicable requirements. Avoid claiming broad access from one feature or adding a portable item without professional site-specific consideration where it affects use."
+      ],
+      [
+        "Describe the installed conditions",
+        "Show the threshold, opening, seating, and controls at several angles. Give measured details and identify limitations plainly so visitors can evaluate the shower for their own use."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the shower in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Have a qualified accessibility professional evaluate the whole route to the shower and the actual entry, usable floor area, controls, seating, and support.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 856,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "shower-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "shower-layout-changes-for-a-short-term-rental",
+    "answer": "Make the shower easier to navigate by keeping the approach clear, placing everyday items where they are readily reached, and checking how the door, controls, and drying space work together. Ask qualified help to assess changes to fixed installations.",
+    "sections": [
+      [
+        "Find what blocks the approach",
+        "Open and close the bathroom and shower doors in their ordinary sequence. Confirm guests can put towels away from wet areas without blocking circulation. Move freestanding baskets and bins to measured positions off the route. Identify whether a door track or partition reduces the usable opening."
+      ],
+      [
+        "Organize the shower around normal use",
+        "Check where guests first adjust the water, place toiletries, and reach towels afterward. Use suitable accessories installed according to instructions and in compatible locations. Keep bottles contained so they cannot regularly roll onto the floor. Have qualified help assess any proposed changes to fixtures, supports, or wet-area surfaces."
+      ],
+      [
+        "Walk the room before publication",
+        "Ask a visitor to approach the door, locate the controls, and find a clean towel from the usual route. Record any interruption and photograph the updated daily setup."
+      ]
+    ],
+    "question": "What layout changes would make the shower easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Make the shower easier to navigate by keeping the approach clear, placing everyday items where they are readily reached, and checking how the door, controls,…",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 857,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-shower",
+      "lighting-upgrades-for-an-airbnb-shower"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-shower",
+    "answer": "Light the shower entrance and controls clearly while limiting glare on wet or glossy surfaces. Ask a qualified electrician about equipment and installation appropriate for the actual bathroom and shower location.",
+    "sections": [
+      [
+        "Check visibility in use",
+        "Look at the opening and controls while the shower door or curtain is in typical positions. Check which edges disappear behind shadows, especially with the bathroom door open. Identify glare from polished walls, glass, or mirrors and whether the shower floor and adjacent drying area are visible before stepping."
+      ],
+      [
+        "Specify light for each position",
+        "Ask the qualified installer about fixture placement and suitability in relation to water exposure and local requirements. Use easily identified controls and light the transition from the shower to the rest of the bathroom. Avoid temporary cords or unsuitable fixtures around the shower."
+      ],
+      [
+        "Test the installed result",
+        "Walk through in daytime and after dark with the actual surfaces and curtains in place. Check that the entrance, controls, and surrounding floor remain visible during ordinary use. Ask a new visitor to find the right light switch."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the shower of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Light the shower entrance and controls clearly while limiting glare on wet or glossy surfaces.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 858,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "shower-layout-changes-for-a-short-term-rental",
+      "photograph-shower-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-shower-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the complete approach, usable shower opening, entry or track, controls, and any installed seating or supports. Add precise descriptions and measurements for features that affect how guests approach or use the shower.",
+    "sections": [
+      [
+        "Show the actual path and threshold",
+        "Take one photo from the bathroom door and another approaching the shower. Show both the usual open and closed positions of the door or curtain if that changes access. Photograph fixed tracks from the side and show nearby shelves, towel locations, and clear floor space."
+      ],
+      [
+        "Describe supports and measurements accurately",
+        "If you provide seating or grab bars, photograph where they are installed and describe the actual features. Do not imply a towel rail is intended as a support. Add measured clear openings, dimensions of usable floor positions, and changes in level. Include limitations that a photo could hide."
+      ],
+      [
+        "Recheck after installation changes",
+        "If you replace the door or move cabinetry, update measurements and photos together. Ask someone unfamiliar with the property to explain how the guest reaches the shower using only the listing sequence."
+      ]
+    ],
+    "question": "What accessibility features of the shower should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the complete approach, usable shower opening, entry or track, controls, and any installed seating or supports.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 859,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-shower",
+      "reduce-trip-hazards-around-a-vacation-rental-shower"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-around-a-vacation-rental-shower",
+    "answer": "Keep the shower approach clear and dry enough for its intended use. Address transitions, displaced mats, pooled water, and loose items, and have qualified help assess defects in wet-area flooring or drainage.",
+    "sections": [
+      [
+        "Check the floor after ordinary use",
+        "With the bathroom set up for guests, observe where water collects and where someone steps to reach their towel. Inspect any mat position and check that it is suitable for the surface and does not move or curl. Keep bottle storage and hampers away from the main route."
+      ],
+      [
+        "Improve visibility and correct defects",
+        "Make the threshold and changes in surface easy to see. Inspect loose flooring or worn transitions and ask a qualified professional to assess repair needs. Follow manufacturer instructions for surfaces and accessories, particularly where they are routinely exposed to water."
+      ],
+      [
+        "Add a turnover check",
+        "Have the cleaner inspect the approach and bathroom lighting and leave the drying area in its agreed setup. If a defect cannot be resolved, use the property’s procedure for keeping the affected feature out of use."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the shower in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Keep the shower approach clear and dry enough for its intended use.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 860,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-shower-accessibility-for-a-vacation-rental",
+      "wheelchair-access-to-a-vacation-rental-patio"
+    ]
+  },
+  {
+    "slug": "wheelchair-access-to-a-vacation-rental-patio",
+    "answer": "Improve patio wheelchair access by assessing the complete route from the interior or exterior entrance to a useful outdoor seating position. Measure the door, threshold, surface, changes in level, and approach around furniture.",
+    "sections": [
+      [
+        "Survey the path in normal use",
+        "Try the doors, record clear openings, and photograph any threshold or fixed barrier. Measure outside routes and surface transitions through turns and gate openings. Check how a person reaches a usable seat or table position while other seats are occupied. Observe the surface when wet and in the usual seasonal arrangement."
+      ],
+      [
+        "Improve the practical arrangement",
+        "Move planters, unused furniture, and movable accessories out of circulation. Give the open seating position a clear approach. Consult qualified help about fixed thresholds, slopes, drainage, structural work, or any access equipment for the site."
+      ],
+      [
+        "Provide useful listing details",
+        "Show the complete route, include current measurements, and describe interruptions or alternative entrances. Explain where the guest can gather with others without asking to move furniture first. Include a photo from seated height if it clarifies the approach to the table."
+      ]
+    ],
+    "question": "How can I improve wheelchair access to the patio in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Improve patio wheelchair access by assessing the complete route from the interior or exterior entrance to a useful outdoor seating position.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 861,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "reduce-trip-hazards-around-a-vacation-rental-shower",
+      "patio-layout-changes-for-a-short-term-rental"
+    ]
+  },
+  {
+    "slug": "patio-layout-changes-for-a-short-term-rental",
+    "answer": "Make the patio easier to navigate by separating the route from gathering space and keeping doors and gates clear. Use the arrangement that works while tables and chairs are occupied and outdoor equipment is in its usual place.",
+    "sections": [
+      [
+        "Find the through-route",
+        "Walk from the door to the main table, stair, gate, or yard exit. Check what happens when chairs pull out or a door opens. Move containers, decorative pieces, and unused chairs away from those points. Leave storage for cushions when it does not occupy the main path."
+      ],
+      [
+        "Fit furniture to outdoor use",
+        "Test the occupied seat and table positions with a person carrying food from indoors. Check any movable items for stability on the existing surface and follow product instructions. Keep weather-related equipment and cables clear of traffic. Consider where seasonal layouts might need a different furniture arrangement."
+      ],
+      [
+        "Run a reset walkthrough",
+        "After gathering the normal supplies and placing chairs as guests use them, test routes again. Save a photograph for the manager and include the path in the inspection after weather events."
+      ]
+    ],
+    "question": "What layout changes would make the patio easier to navigate in a short-term rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Make the patio easier to navigate by separating the route from gathering space and keeping doors and gates clear.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 862,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "wheelchair-access-to-a-vacation-rental-patio",
+      "lighting-upgrades-for-an-airbnb-patio"
+    ]
+  },
+  {
+    "slug": "lighting-upgrades-for-an-airbnb-patio",
+    "answer": "Light the route to and from the patio, including door hardware, steps, changes in surface, and normal seating and dining tasks. Check glare at seated eye level and ask qualified help about fixtures and installation suited to the site.",
+    "sections": [
+      [
+        "Walk from inside after dark",
+        "Look for shadows at the door and places where a bright interior light makes the outdoor surface hard to see. Check where people approach the table, what happens when seats are occupied, and whether a light reflects in the glass. Identify safe positions for controls."
+      ],
+      [
+        "Plan lighting around sites and activities",
+        "Use suitable equipment for the outdoor conditions and consult a qualified installer for wiring and placement. Keep cords and portable lights clear of walking paths. Check that controls are easy to find and that lighting reveals the ground and connection points rather than shining straight toward the guest."
+      ],
+      [
+        "Test the return route",
+        "Carry a tray to the table and then return to the door as if the rest of the property were dark. Adjust the lighting for any remaining steps or hard-to-see obstacles."
+      ]
+    ],
+    "question": "What lighting upgrades improve visibility in the patio of an Airbnb?",
+    "topic": "Rooms and furnishings",
+    "description": "Light the route to and from the patio, including door hardware, steps, changes in surface, and normal seating and dining tasks.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 863,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "patio-layout-changes-for-a-short-term-rental",
+      "photograph-patio-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "photograph-patio-accessibility-for-a-vacation-rental",
+    "answer": "Photograph the patio from its actual access route, including doors, gates, thresholds, changes in surface, and the normal seating setup. Add clear measurements and explain what parts of the outdoor space a guest can approach.",
+    "sections": [
+      [
+        "Show the approach and transitions",
+        "Take photos from inside and outside the main patio door. Include the direction of travel and any alternate path from the parking or yard. Show lips, slopes, and fixed obstacles in context. If you show the table with a chair moved, explain whether that arrangement is available by default or on request."
+      ],
+      [
+        "Include useful access facts",
+        "Caption the clear door or gate openings, key turns, and open position beside the table. Describe surface conditions that cannot be understood from appearance alone. Avoid promising suitability based only on a wide patio if the entry or path has fixed limitations."
+      ],
+      [
+        "Verify when furnishings change",
+        "After adding an outdoor rug, seating, or planters, recheck the usable route and update images and dimensions. Ask an unfamiliar person to identify the outdoor route from the photos."
+      ]
+    ],
+    "question": "What accessibility features of the patio should I photograph for my vacation rental listing?",
+    "topic": "Rooms and furnishings",
+    "description": "Photograph the patio from its actual access route, including doors, gates, thresholds, changes in surface, and the normal seating setup.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 864,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "lighting-upgrades-for-an-airbnb-patio",
+      "reduce-trip-hazards-around-a-vacation-rental-patio"
+    ]
+  },
+  {
+    "slug": "reduce-trip-hazards-around-a-vacation-rental-patio",
+    "answer": "Reduce patio trip hazards by keeping a direct route clear, correcting loose or damaged surfaces, and making thresholds and steps visible. Inspect after weather changes and with the furniture in use.",
+    "sections": [
+      [
+        "Walk the patio under typical conditions",
+        "Start at the door and check joints, drainage areas, mats, extension cords, furniture feet, and weather equipment. Pull chairs out to test their true footprint. Move planters and loose accessories off the travel route and identify where water or debris collects after rain or wind."
+      ],
+      [
+        "Get fixed hazards assessed",
+        "Ask an appropriate professional to inspect uneven paving, loose decking, or other changes in level that need repair. Use suitable materials and products, following installation and maintenance instructions. Check lighting after dark so a guest can see the transition and the path to the door."
+      ],
+      [
+        "Add a seasonal reset",
+        "Give staff a routine for removing debris, checking mat position, and putting furniture back after weather or cleaning. Report defects promptly and use the property’s process for keeping unsafe areas out of guest use."
+      ]
+    ],
+    "question": "How can I reduce trip hazards around the patio in a vacation rental?",
+    "topic": "Rooms and furnishings",
+    "description": "Reduce patio trip hazards by keeping a direct route clear, correcting loose or damaged surfaces, and making thresholds and steps visible.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Walk through the property as a guest"
+      ]
+    ],
+    "workbook_id": 865,
+    "workbook_topic": "Accessibility and comfort",
+    "related_questions": [
+      "photograph-patio-accessibility-for-a-vacation-rental"
+    ]
+  },
+  {
+    "slug": "furnish-an-airbnb-for-families-with-kids",
+    "answer": "Furnish for families by matching the advertised sleeping arrangements and equipment to children’s ages, giving everyone useful seating and storage, and building a property inspection around ordinary family routines.",
+    "sections": [
+      [
+        "Test the full family stay",
+        "Walk through entry, meals, bath time, play, and bedtime. Check where guests can put bags and coats and whether children and adults can use dining seats without blocking paths. Photograph the actual room and specify bed types and provided equipment. Do not imply supplies are available unless the host verifies them before the stay."
+      ],
+      [
+        "Verify furniture and equipment",
+        "Check product instructions and recalls for equipment you provide. Have an appropriate installer address furniture and TV tip-over risks, and keep enticing items away from places children might climb to reach. Set out suitable furnishings and keep everyday storage easy for adults to reach and supervise."
+      ],
+      [
+        "Reset supplies before each arrival",
+        "Mark what depends on age or size and confirm it when appropriate. Recheck used furniture, bedding, and components after cleaning. If a child product cannot be verified, keep it out of guest use and update the listing."
+      ]
+    ],
+    "question": "How do I furnish an Airbnb for families with kids?",
+    "topic": "Design and staging",
+    "description": "Furnish for families by matching the advertised sleeping arrangements and equipment to children’s ages, giving everyone useful seating and storage, and…",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 45,
+    "workbook_topic": "Guest needs",
+    "related_questions": [
+      "best-furniture-for-a-pet-friendly-airbnb"
+    ]
+  },
+  {
+    "slug": "best-furniture-for-a-pet-friendly-airbnb",
+    "answer": "Choose stable, cleanable furniture with care instructions your turnover team can follow. Durable dining surfaces, upholstery with a practical cleaning process, and an approved place for pet items are more useful than buying everything in a style marketed for pets.",
+    "sections": [
+      [
+        "Test the furniture against real wear",
+        "Check how the manufacturer directs cleaning for spills, fur, and tracked moisture. Look for reachable seams and surfaces, removable covers where supported, and parts you can replace. Compare how easily the cleaner can reach beneath or around the piece. Confirm the surface still works if a cover must be washed between bookings."
+      ],
+      [
+        "Give pet routines their own spot",
+        "Plan where guests place bowls, bags, and washable covers if your policy permits them. Keep wet gear out of circulation. Choose a surface for water bowls and identify where staff should look for displaced items after checkout. Put limits and boundaries in the guest guide."
+      ],
+      [
+        "Test a specific selection",
+        "Compare two equally comfortable sofas by asking staff to remove fur and clean a test mark as instructed. Choose the piece whose care and replacement routine the property can actually accommodate."
+      ]
+    ],
+    "question": "What furniture works best in a pet-friendly Airbnb?",
+    "topic": "Design and staging",
+    "description": "Choose stable, cleanable furniture with care instructions your turnover team can follow.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 46,
+    "workbook_topic": "Guest needs",
+    "related_questions": [
+      "furnish-an-airbnb-for-families-with-kids",
+      "design-a-short-term-rental-for-remote-workers"
+    ]
+  },
+  {
+    "slug": "design-a-short-term-rental-for-remote-workers",
+    "answer": "Design a remote-work setup around reliable connectivity at the desk, useful seating, and conditions suitable for a call. Show guests where the workspace is and describe specific capabilities you have checked.",
+    "sections": [
+      [
+        "Plan the working position first",
+        "Pick a location away from the busiest room path when possible. Test the seated view, lighting, useful desk depth, and reach to an outlet. Check that the chair supports an ordinary work session and the space between desk and wall is usable. Route cables away from walking areas. Consider how another guest uses the home during a call."
+      ],
+      [
+        "Test internet where people work",
+        "Check the connection at the exact work location and during typical use. Record the date and actual measurement if you report it. Test audio background, window glare, and a camera-facing view. Give guests simple connection instructions and a support contact."
+      ],
+      [
+        "Show the setup accurately",
+        "Photograph the chair, desk and nearby lighting in normal positions. If a second work position is just a common table, show it clearly and describe how its use changes when the table is needed for meals."
+      ]
+    ],
+    "question": "How do I design a short-term rental for remote workers?",
+    "topic": "Design and staging",
+    "description": "Design a remote-work setup around reliable connectivity at the desk, useful seating, and conditions suitable for a call.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 50,
+    "workbook_topic": "Guest needs",
+    "related_questions": [
+      "best-furniture-for-a-pet-friendly-airbnb",
+      "furnish-a-vacation-rental-for-families-with-toddlers"
+    ]
+  },
+  {
+    "slug": "furnish-a-vacation-rental-for-families-with-toddlers",
+    "answer": "Furnish a toddler-friendly rental around supervised play, a clear sleeping plan, and stable furniture adults can manage easily. Verify any age-specific equipment before making it available, and describe the property’s actual features to caregivers.",
+    "sections": [
+      [
+        "Choose an ordinary family layout",
+        "Give the adult seats a clear view of the intended play area. Keep floor routes open and put luggage and shoes where they will stay during meals and bedtime. Choose wipeable furniture with clear care instructions and check tables and seating for stability. Move small decorations from areas that children can readily reach."
+      ],
+      [
+        "Schedule equipment checks",
+        "Follow manufacturer instructions and verify the condition and recall status of any child equipment you provide. Ask qualified help to address furniture or TV tip-over concerns and apply product instructions. Describe stairs and outdoor conditions plainly. Set a defined staff process to withdraw unverified equipment."
+      ],
+      [
+        "Walk through a family meal",
+        "Arrange adult and child seating with the maximum guest count in place. Put the child equipment in its intended location and check the way caregivers can reach the kitchen and play area without moving furniture."
+      ]
+    ],
+    "question": "How do I furnish a vacation rental for families with toddlers?",
+    "topic": "Design and staging",
+    "description": "Furnish a toddler-friendly rental around supervised play, a clear sleeping plan, and stable furniture adults can manage easily.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 213,
+    "workbook_topic": "Guest needs",
+    "related_questions": [
+      "design-a-short-term-rental-for-remote-workers",
+      "sleeping-arrangements-for-families-with-toddlers-in-an-airbnb"
+    ]
+  },
+  {
+    "slug": "sleeping-arrangements-for-families-with-toddlers-in-an-airbnb",
+    "answer": "Offer sleeping choices that caregivers can evaluate before booking. Give the adults and child a practical room arrangement, describe the products and room accurately, and verify that any provided child sleep equipment is intended for that child’s use.",
+    "sections": [
+      [
+        "Document the room and equipment",
+        "State available sleep products, the make or model if provided, and where the family can set it up without blocking doors or reaching cords. Provide the manufacturer’s instructions and confirm age, size, and use limits. Check for damage and recalls and leave unverified equipment out of guest use."
+      ],
+      [
+        "Follow current official infant sleep guidance",
+        "Families may travel with infants as well as toddlers. The U.S. Consumer Product Safety Commission recommends a product intended for infant sleep and keeping that sleep space free of pillows and other added bedding. Give caregivers the exact product details and avoid supplying extras that conflict with its instructions."
+      ],
+      [
+        "Test the layout with the adults present",
+        "Place the sleep setup where it would normally be used, then open the bedroom and closet doors and reach a light. Verify the path stays usable and describe what the host actually supplies."
+      ]
+    ],
+    "question": "What sleeping arrangements work best for families with toddlers in an Airbnb?",
+    "topic": "Design and staging",
+    "description": "Offer sleeping choices that caregivers can evaluate before booking.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 214,
+    "workbook_topic": "Guest needs",
+    "related_questions": [
+      "furnish-a-vacation-rental-for-families-with-toddlers"
+    ]
+  }
+]
