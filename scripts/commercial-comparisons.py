@@ -1,6 +1,6 @@
 """Apply the verified November commercial comparison sections idempotently."""
 from pathlib import Path
-from html import escape as e
+from html import escape as e, unescape
 import json,re,sys
 REPO=Path(__file__).resolve().parents[1]
 ROOT=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else REPO
@@ -85,3 +85,26 @@ for route in ['index.html','compare/index.html']:
  else:s=s.replace('<footer',block+'<footer',1)
  f.write_text(s)
 print(DATA['brand']+': updated '+str(2*len(DATA['providers']))+' comparison/alternative pages and two discovery routes')
+
+
+# Use the provider-specific quote question already published on each directory page.
+for page in sorted((ROOT / "alternatives").glob("*-alternative/index.html")):
+    markup = page.read_text(encoding="utf-8")
+    generic = re.search(
+        r'<meta name="description" content="(Compare (.*?) alternatives) '
+        r'using official service information, execution responsibilities and proposal questions for rental owners\.">',
+        markup,
+    )
+    if not generic:
+        continue
+    question = re.search(
+        r'<h2>The question to clarify first</h2>\s*<p>([^<]+)</p>',
+        markup,
+    )
+    if not question:
+        raise ValueError(f"Missing provider quote question in {page}")
+    old_description = unescape(generic.group(0).split('content="', 1)[1][:-2])
+    description = unescape(generic.group(1)) + ". " + unescape(question.group(1))
+    markup = markup.replace(e(old_description, quote=True), e(description, quote=True))
+    markup = markup.replace(json.dumps(old_description), json.dumps(description))
+    page.write_text(markup, encoding="utf-8")
