@@ -86,7 +86,7 @@
   },
   {
     "slug": "cost-to-furnish-a-three-bedroom-rental-house",
-    "answer": "In a hypothetical three-bedroom house for six guests, a new furniture and setup plan could total $19,420, including delivery, placement and contingency. Reusing selected pieces and doing some of the coordination yourself could bring a second modeled plan to $15,610. Start with the real room plan and local written quotes. Prices and delivery conditions can change the total more than a simple price per bedroom suggests.",
+    "answer": "In a hypothetical three-bedroom house for six guests, a new furniture and setup plan could total $19,420, including delivery, placement and contingency. Keeping selected pieces and funding their inspection or repair brings the second modeled plan to $15,610. Start with the real room plan and local written quotes. Prices and delivery conditions can change the total more than a simple price per bedroom suggests.",
     "sections": [
       [
         "Set the scope using the room plan and guest count",
@@ -110,7 +110,7 @@
       ],
       [
         "Build a refresh estimate with clear inspection rules",
-        "In the refresh example, keeping suitable bedroom furniture saves $1,520 from the goods plan. Retaining living furniture saves $1,130 and retained dining furniture saves $950. A usable existing window treatment and selected pieces of entry furniture save $710. The reduction totals $4,310, leaving $10,760 in goods. Add $930 in expected purchase charges, $960 for delivery, $1,130 for placement, $1,160 for quoted repairs or care work, $220 for protection and removal, and $450 contingency. The hypothetical refresh reaches $15,610, or $3,810 less than the mostly new plan.\n\nAssign the retained pieces to rooms and get a service quote where there is a problem. Verify that any needed repair delivers a suitable, usable result within the opening calendar. Do not assign the full saving to an item that might still be needed somewhere else or has not passed inspection. The refresh allowance may cover more work and less merchandise, so compare both submitted budgets by the setup you will have at handback. If money saved on an old sofa must be used to repair it and book another carry, update the refresh model before briefing the owner."
+        "In the refresh example, keeping suitable bedroom furniture saves $1,520 from the goods plan. Retaining living furniture saves $1,130 and retained dining furniture saves $950. A usable existing window treatment and selected pieces of entry furniture save $710. The reduction totals $4,310, leaving $10,760 in goods. Add $930 in expected purchase charges, $960 for delivery, $1,130 for placement, $1,160 for quoted repairs or care work, $220 for protection and removal, and $450 contingency. The hypothetical refresh reaches $15,610, or $3,810 less than the mostly new plan. The goods cost falls by $4,310, while the other allowances rise from $4,350 to $4,850. Placement remains $1,130 in both plans. No owner coordination savings are priced.\n\nAssign the retained pieces to rooms and get a service quote where there is a problem. Verify that any needed repair delivers a suitable, usable result within the opening calendar. Do not assign the full saving to an item that might still be needed somewhere else or has not passed inspection. The refresh allowance may cover more work and less merchandise, so compare both submitted budgets by the setup you will have at handback. If money saved on an old sofa must be used to repair it and book another carry, update the refresh model before briefing the owner."
       ],
       [
         "Use the planned sleep configuration to evaluate a change",
@@ -162,7 +162,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "two-bedroom-condo-furniture-replacement-reserve",
-      "three-bedroom-vacation-rental-house-furnishing-checklist"
+      "three-bedroom-vacation-rental-house-furnishing-checklist",
+      "what-to-buy-first-for-a-three-bedroom-airbnb"
     ],
     "long_form": true
   },
@@ -240,7 +241,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "cost-to-furnish-a-three-bedroom-rental-house",
-      "what-to-buy-first-for-a-three-bedroom-airbnb"
+      "what-to-buy-first-for-a-three-bedroom-airbnb",
+      "three-bedroom-rental-furniture-replacement-reserve"
     ],
     "long_form": true
   },
@@ -274,7 +276,7 @@
       ],
       [
         "Protect the budget for placement and a late substitute",
-        "An illustrative $18,500 opening allowance allocates $4,900 to the first bedroom furniture, $2,950 to living-room seating, $1,650 to dining, $950 to necessary treatments and lighting, and $1,350 to confirmed placement and freight. Those lines reserve $11,800 before any remaining charges or goods. The difference is $6,700. Keeping a contingency of $900 leaves $5,800 for other purchases and work, including textiles, housewares and any independently quoted services. The allocations are simply example inputs. Replace them with the quotes and actual counts for your property. Check that labor already inside a product invoice does not appear under a second general allowance.\n\nGive each order an approval cap and shipping date. Use the contingency only for the assumptions that have genuinely changed. If a substitute requires $160 more in product and $125 in separate handling, its incremental amount is $285. If the manager can authorize $240, get another $45 of documented approval or use a verified cheaper plan. Record whether a separate return fee or a pending refund affects available cash in the meantime. This route works only if the team can confirm that the replacement serves the actual room and can be delivered by the acceptance date."
+        "An illustrative $18,500 opening allowance allocates $4,900 to the first bedroom furniture, $2,950 to living-room seating, $1,650 to dining, $950 to necessary treatments and lighting, and $1,350 to confirmed placement and freight. Those lines reserve $11,800 before any remaining charges or goods. The difference is $6,700. Keeping a contingency of $900 leaves $5,800 for other purchases and work, including textiles, housewares and any independently quoted services. The allocations are simply example inputs. Replace them with the quotes and actual counts for your property. Check that labor already inside a product invoice does not appear under a second general allowance.\n\nGive each order an approval cap and shipping date. Use the contingency only for the assumptions that have genuinely changed. If a substitute requires $160 more in product and $125 in separate handling, its incremental amount is $285. If the manager can authorize $240, get another $45 of documented approval or use a verified cheaper plan. If approved against an untouched $900 contingency, charge the full $285 there, leaving $615. Keep the $5,800 later-purchase allowance unchanged and avoid recording the substitute cost twice. Record whether a separate return fee or a pending refund affects available cash in the meantime. This route works only if the team can confirm that the replacement serves the actual room and can be delivered by the acceptance date."
       ],
       [
         "Sequence the first orders around access and opening",
@@ -318,7 +320,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "three-bedroom-vacation-rental-house-furnishing-checklist",
-      "where-to-cut-furnishing-costs-in-a-three-bedroom-rental"
+      "where-to-cut-furnishing-costs-in-a-three-bedroom-rental",
+      "cost-to-furnish-a-three-bedroom-rental-house"
     ],
     "long_form": true
   },
@@ -394,13 +397,18 @@
       [
         "/resources/rental-design-project-handover/",
         "Close cost changes against the actual room setup"
+      ],
+      [
+        "/resources/guides/three-bedroom-airbnb-furnishing-package/",
+        "Compare the three-bedroom installed package scope"
       ]
     ],
     "workbook_id": 77,
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "what-to-buy-first-for-a-three-bedroom-airbnb",
-      "three-bedroom-rental-furniture-replacement-reserve"
+      "three-bedroom-rental-furniture-replacement-reserve",
+      "cost-to-furnish-a-three-bedroom-rental-house"
     ],
     "long_form": true
   },
@@ -410,7 +418,7 @@
     "sections": [
       [
         "Inventory three rooms separately before combining their reserves",
-        "Create a line for each sleeping room, including its bed, support, shades, tables and luggage or clothing furniture. Mark which rooms are interchangeable and which serve different guest needs. A king bedroom on the entry floor and a pair of twin beds upstairs may together support a six-guest listing, yet a mattress in one configuration cannot necessarily cover a failure in the other. Use the sizes and actual planned arrangement to decide which replacements need their own cash allowance.\n\nInventory living room, dining room and major outdoor furniture separately. Quantify what happens when one item goes out of service. Losing one dining chair might leave a host with an appropriate replacement available on site. Losing the large table could make the dining area unusable for the listed group even though every chair is sound. Mark items that also serve another use. A console may house supplies needed to reset two rooms. A shade can be just another accessory in one location and necessary for privacy in another. This step gives the reserve a context beyond dollar value."
+        "Create a line for each sleeping room, including its bed, support, shades, tables and luggage or clothing furniture. Mark which rooms are interchangeable and which serve different guest needs. The financial example below uses one king bed and two queens. If your actual layout includes a pair of twins, model their sizes, availability and replacement costs separately. Use the sizes and actual planned arrangement to decide which replacements need their own cash allowance.\n\nInventory living room, dining room and major outdoor furniture separately. Quantify what happens when one item goes out of service. Losing one dining chair might leave a host with an appropriate replacement available on site. Losing the large table could make the dining area unusable for the listed group even though every chair is sound. Mark items that also serve another use. A console may house supplies needed to reset two rooms. A shade can be just another accessory in one location and necessary for privacy in another. This step gives the reserve a context beyond dollar value."
       ],
       [
         "Get installed replacement prices for your real route",
@@ -422,11 +430,11 @@
       ],
       [
         "Make the opening balance a decision about simultaneous losses",
-        "Find a sensible large-event scenario and decide how much cash you need available before a bill arrives. In the hypothetical example, a main sofa and half of the house's shade inventory may be the two most expensive plausible near-term calls. If sofa replacement requires $1,800 and a quoted urgent subset of shades costs $750, the concurrent amount is $2,550. This figure is separate from the $190 monthly contribution. If the actual property has an aging king mattress and an issue with the sectional, model those together instead. Removing a bedroom from service changes what an operator can offer a six-person reservation.\n\nAfter starting at the modeled $2,550, assume the house has made four monthly contributions and has no other withdrawals. Its balance reaches $3,310. A $1,800 sofa replacement leaves $1,510. The $1,040 gap to the opening balance takes six more transfers of $190 to close, assuming no other bills intervene. If the manager needs the full reserve sooner, decide which account or approved owner transfer covers the shortfall while the sofa invoice clears. Record the date and amount needed, since funds budgeted later in the year cannot pay an invoice due today."
+        "Find a sensible large-event scenario and decide how much cash you need available before a bill arrives. In the hypothetical example, a main sofa and half of the house's shade inventory may be the two most expensive plausible near-term calls. If sofa replacement requires $1,800 and a quoted urgent subset of shades costs $750, the concurrent amount is $2,550. This figure is separate from the $190 monthly contribution. If the actual property has an aging king mattress and an issue with the sectional, model those together instead. Removing a bedroom from service changes what an operator can offer a six-person reservation.\n\nAfter starting at the modeled $2,550, assume the house has made four monthly contributions and has no other withdrawals. Its balance reaches $3,310. A $1,800 sofa replacement leaves $1,510. The $1,040 gap to the opening balance takes six more transfers of $190 to close, assuming no other bills intervene. If the $750 shade replacement follows the sofa before further contributions, the balance falls to $760, leaving a $1,790 gap. An immediate $1,790 transfer would restore the floor. At $190 per month it takes ten transfers, assuming no further withdrawals and that the agreed reserve plan allows a gradual rebuild. If the manager needs the full reserve sooner, decide which account or approved owner transfer covers the shortfall while the sofa invoice clears. Record the date and amount needed, since funds budgeted later in the year cannot pay an invoice due today."
       ],
       [
         "Calculate the cash impact of known deterioration",
-        "Give a near-term replacement its own dated target. For example, assume the upstairs queen mattress is likely to need replacement in ten months and its placed estimate is $930. If the owner can assign $330 of existing funds specifically to the mattress without lowering the separate reserve below its agreed floor, the remaining amount is $600. Funding that target takes $60 monthly for ten months. The mattress was already accruing $15.50 per month under the five-year model, so temporarily increasing its line raises the total monthly contribution by $44.50, to $234.50 with all other lines unchanged.\n\nConcerns can become more urgent after an inspection. If the mattress will need service sooner than expected, calculate the gap using current available cash and a written delivery quote. A price difference is useful only if the earliest placement meets the property's needs. Once the new mattress is in service, reset that line to the current plan. Preserve its purchase and placement records so the next contribution is based on verified dimensions, delivery cost and the correct room."
+        "Give a near-term replacement its own dated target. For example, assume the upstairs queen mattress is likely to need replacement in ten months and its placed estimate is $930. If the owner has $330 available above the emergency floor to earmark specifically for the mattress, the remaining amount is $600. Funding that target takes $60 monthly for ten months. The mattress was already accruing $15.50 per month under the five-year model, so temporarily increasing its line raises the total monthly contribution by $44.50, to $234.50 with all other lines unchanged.\n\nConcerns can become more urgent after an inspection. If the mattress will need service sooner than expected, calculate the gap using current available cash and a written delivery quote. A price difference is useful only if the earliest placement meets the property's needs. Once the new mattress is in service, reset that line to the current plan. Preserve its purchase and placement records so the next contribution is based on verified dimensions, delivery cost and the correct room."
       ],
       [
         "Manage dining chairs as a service group with individual options",
@@ -482,7 +490,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "where-to-cut-furnishing-costs-in-a-three-bedroom-rental",
-      "cost-to-furnish-a-four-bedroom-rental-house"
+      "cost-to-furnish-a-four-bedroom-rental-house",
+      "three-bedroom-vacation-rental-house-furnishing-checklist"
     ],
     "long_form": true
   },
@@ -564,7 +573,9 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "three-bedroom-rental-furniture-replacement-reserve",
-      "four-bedroom-vacation-rental-house-furnishing-checklist"
+      "four-bedroom-vacation-rental-house-furnishing-checklist",
+      "where-to-cut-furnishing-costs-in-a-four-bedroom-rental",
+      "what-to-buy-first-for-a-four-bedroom-airbnb"
     ],
     "long_form": true
   },
@@ -724,7 +735,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "four-bedroom-vacation-rental-house-furnishing-checklist",
-      "where-to-cut-furnishing-costs-in-a-four-bedroom-rental"
+      "where-to-cut-furnishing-costs-in-a-four-bedroom-rental",
+      "cost-to-furnish-a-four-bedroom-rental-house"
     ],
     "long_form": true
   },
@@ -766,7 +778,7 @@
       ],
       [
         "Keep the savings calculation separate from the cash balance",
-        "Use a short worksheet with the original plan, proposed alternative, added labor or delivery and conditions still to confirm. In a hypothetical $25,000 plan, assume separately verified savings of $205 on bedside purchases, $900 on dining, $725 in the second seating area and $140 on textiles after the additional linen purchase. The total reduction is $1,970. Suppose access protection adds a new $260 charge outside all four comparisons. The net reduction becomes $1,710, yielding a $23,290 plan. If the dining table later requires the extra $230 move described above, the revised model becomes $23,520.\n\nKeep pending credit or refund amounts on a payment schedule instead of adding them to the money immediately available for another purchase. If an approved repair has not happened, hold the related savings as proposed. If a model changes the total because furniture moves to a later phase, keep that phase visible and check whether it creates another trip. Show the last quote date and approval contact for each line. The goal is to identify a defensible revised total after confirming the room functions, not to bundle tentative opportunities into a headline discount."
+        "Use a short worksheet with the original plan, proposed alternative, added labor or delivery and conditions still to confirm. In a hypothetical $25,000 plan, assume separately verified savings of $205 on bedside purchases, $900 on dining, $725 in the second seating area and $140 on textiles after the additional linen purchase. The total reduction is $1,970. Suppose access protection adds a new $260 charge outside all four comparisons. The net opening-phase reduction is $1,710, yielding an opening budget of $23,290. If the dining table needs the extra $230 move, the opening budget becomes $23,520. If the owner later orders both deferred pieces, add $820. Total spending then reaches $24,110 without the move or $24,340 with it, before any separate installation visit. Keep the later purchase on its own funding line.\n\nKeep pending credit or refund amounts on a payment schedule instead of adding them to the money immediately available for another purchase. If an approved repair has not happened, hold the related savings as proposed. If a model changes the total because furniture moves to a later phase, keep that phase visible and check whether it creates another trip. Show the last quote date and approval contact for each line. The goal is to identify a defensible revised total after confirming the room functions, not to bundle tentative opportunities into a headline discount."
       ],
       [
         "Check the effect of a cut on the room next door",
@@ -806,7 +818,7 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "what-to-buy-first-for-a-four-bedroom-airbnb",
-      "cost-to-furnish-a-five-bedroom-vacation-home"
+      "cost-to-furnish-a-four-bedroom-rental-house"
     ],
     "long_form": true
   },
@@ -882,13 +894,17 @@
       [
         "/resources/rental-design-project-handover/",
         "Reconcile rooms and records at opening"
+      ],
+      [
+        "/resources/guides/five-bedroom-airbnb-furnishing-package/",
+        "Review the five-bedroom installed furnishing package"
       ]
     ],
     "workbook_id": 83,
     "workbook_topic": "Budget and planning",
     "related_questions": [
-      "where-to-cut-furnishing-costs-in-a-four-bedroom-rental",
-      "five-bedroom-vacation-home-furnishing-checklist"
+      "five-bedroom-vacation-home-furnishing-checklist",
+      "where-to-cut-furnishing-costs-in-a-five-bedroom-rental"
     ],
     "long_form": true
   },
@@ -906,7 +922,7 @@
       ],
       [
         "Worked bed and linen inventory for a ten-person plan",
-        "Assume an example home has rooms with one king bed, two separate queen beds, two twin beds sharing a room, and a full bed. There are six separate beds and a planned group of ten under these assumptions. The plan assigns compatible surfaces and lights for every sleep setup and a useful place to handle luggage in each room. Give the cleaner a map that separates the king, queen, twin, and full sizes. Confirm actual fit and how the layout serves each group. Verify that the privacy and lighting work from their normal positions.\n\nIf the bedding plan includes one set installed and one full clean change available for every bed, the example has 12 sets in total. That is two king, four queen, four twin, and two full sets before any additional reserve. Count protectors and other components separately by size. If laundering does not return all sets before the next reset, add the exact extra quantities that the operating schedule needs. Mark where each goes and how the manager records a damaged or missing item. These are example quantities rather than a universal laundry standard."
+        "Assume an example home assigns two guests to the king room, two to the first queen room, two to the second queen room, two to the room with two twins and two to the full-bed room. That is six beds and ten planned sleeping places. Confirm the full-bed fit for the intended guests and verify the applicable occupancy limit and shared-space capacity. In the final walkthrough, record planned and accepted dining and lounge seats separately. If an order is short, name the person responsible, the vendor return deadline and when the replacement must be in service. The plan assigns compatible surfaces and lights for every sleep setup and a useful place to handle luggage in each room. Give the cleaner a map that separates the king, queen, twin, and full sizes. Confirm actual fit and how the layout serves each group. Verify that the privacy and lighting work from their normal positions.\n\nIf the bedding plan includes one set installed and one full clean change available for every bed, the example has 12 sets in total. That is two king, four queen, four twin, and two full sets before any additional reserve. Count protectors and other components separately by size. If laundering does not return all sets before the next reset, add the exact extra quantities that the operating schedule needs. Mark where each goes and how the manager records a damaged or missing item. These are example quantities rather than a universal laundry standard."
       ],
       [
         "Check the group’s shared dining and lounge capacity",
@@ -974,7 +990,8 @@
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "cost-to-furnish-a-five-bedroom-vacation-home",
-      "what-to-buy-first-for-a-five-bedroom-airbnb"
+      "what-to-buy-first-for-a-five-bedroom-airbnb",
+      "five-bedroom-vacation-home-furniture-replacement-reserve"
     ],
     "long_form": true
   },
@@ -1128,13 +1145,18 @@
       [
         "/resources/rental-design-project-handover/",
         "Check the rooms and communicate approved changes"
+      ],
+      [
+        "/resources/guides/five-bedroom-airbnb-furnishing-package/",
+        "Review the five-bedroom installed furnishing package"
       ]
     ],
     "workbook_id": 86,
     "workbook_topic": "Budget and planning",
     "related_questions": [
       "what-to-buy-first-for-a-five-bedroom-airbnb",
-      "large-group-vacation-rental-furnishing-checklist"
+      "large-group-vacation-rental-furnishing-checklist",
+      "cost-to-furnish-a-five-bedroom-vacation-home"
     ],
     "long_form": true
   },

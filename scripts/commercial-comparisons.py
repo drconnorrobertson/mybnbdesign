@@ -59,6 +59,8 @@ alternative_descriptions = {
     "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
 }
 alternative_revision_dates = {
+    '/alternatives/strcribs-alternative/': '2026-11-29',
+    '/alternatives/somerled-alternative/': '2026-11-29',
     '/alternatives/bee-setups-alternative/': '2026-11-29',
     '/alternatives/showplace-alternative/': '2026-11-29',
     '/alternatives/fulhaus-alternative/': '2026-11-29',
@@ -66,6 +68,8 @@ alternative_revision_dates = {
     '/alternatives/minoan-alternative/': '2026-11-29',
 }
 buyer_alternative_titles = {
+    'STR Cribs': 'STR Cribs Alternatives: Renovation and Furnishing',
+    'Somerled Designs': 'Somerled Designs Alternatives: Virtual Design or Managed Setup',
     'Bee Setups': 'Bee Setups Alternatives: Compare Rental Furnishing & Setup',
     'Fülhaus': 'Fülhaus Alternatives: AI Design, Sourcing & Setup',
     'Minoan': 'Minoan Alternatives: Compare Furniture Sourcing & Setup',

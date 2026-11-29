@@ -31,6 +31,8 @@ def write(route,title,body,kind):
 for g in GUIDES:
  body='<p>Use this guide to turn the design goal into a property-specific decision. Worked examples are hypothetical; no independent product ranking or promised booking result is asserted.</p>'
  for title,text in g['sections']:body+=section(title,text)
+ if g.get('sources'):
+  body+='<p>Sources for published specifications and operating guidance: '+', '.join(ui.link(url,label) for url,label in g['sources'])+'.</p>'
  body+=worksheet(g['route'],g['fields']+['Exact products and permitted care','Complete landed cost and local work','Guest-use and turnover acceptance','Final record and approved substitutes'])
  body+=section('Make the decision reviewable','Keep the measured plan, actual product or deliverable specification and approval together. A useful record names the problem, the proposed change and the test that will establish whether it works. Distinguish estimated dates and costs from confirmed commitments. If the proposed item changes, review the affected room decisions rather than approving it solely because its appearance is similar.\n\nAfter implementation, repeat the guest-use and operating checks and record what remains unresolved. A photograph is useful evidence of the arrangement, but it does not replace care information, installation instructions or a complete handoff. Review observed operating results before carrying the same specification to another property.')
  body+=related(g['related'])+PARTNERS+'<p>'+ui.link('/services.html','Review MyBnBDesign services')+' · '+ui.link('/book/','Discuss your measured property brief')+'.</p>'

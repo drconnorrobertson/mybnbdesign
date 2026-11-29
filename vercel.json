@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/blog/mid-century-modern-airbnb-design.html",
+      "destination": "/blog/mid-century-modern-airbnb-design/",
+      "permanent": true
+    },
+    {
       "source": "/blog/noise-monitoring-devices-for-airbnb",
       "destination": "/blog/noise-monitoring-devices-for-airbnb.html",
       "permanent": true
