@@ -145,6 +145,8 @@ new_canonical_paths = (
     '/markets/overland-park-ks.html',
     '/markets/columbus-ga.html',
     '/markets/knoxville-tn.html',
+    '/markets/augusta-ga.html',
+    '/markets/grand-rapids-mi.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
