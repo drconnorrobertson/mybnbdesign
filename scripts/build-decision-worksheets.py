@@ -173,6 +173,10 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
             "/resources/guides/landed-furnishing-cost/",
             "Calculate installed furnishing costs, including owner-paid work",
         ))
+        other.append(link(
+            "/tools/design-budget-calculator/",
+            "Estimate a furniture and housewares budget before requesting quotes",
+        ))
     if decision.slug == "furnishing-quote":
         other.append(link(
             "/resources/guides/quote-scope-comparison/#itemized-quote-matrix",
