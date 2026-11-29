@@ -518,7 +518,7 @@ best_items = [
     ("best cleaning supplies for airbnb", "Best Cleaning Supplies for Airbnb Hosts and Turnover Teams", "cleaning supplies", "The right cleaning supplies keep your property sparkling between guests without damaging surfaces or leaving chemical odors. Build a turnover cleaning kit that is efficient, effective, and guest-safe."),
 ]
 
-for keyword, title, desc_short, item_name in best_items:
+for keyword, title, item_name, desc_short in best_items:
     kw_slug = slug(keyword)
     
     desc = f"Find the {keyword.replace('best ', '')} with our comprehensive buying guide. Top picks for durability, guest appeal, and value in short-term rental properties."
