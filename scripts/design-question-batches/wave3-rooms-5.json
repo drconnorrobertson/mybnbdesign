@@ -645,6 +645,7 @@
       "easy-clean-kitchen-island",
       "kitchen-island-size-short-term-rental",
       "space-around-kitchen-island-airbnb",
+      "stage-kitchen-island-vacation-rental",
       "stage-picnic-table-vacation-rental"
     ],
     "long_form": true
@@ -728,7 +729,8 @@
     "related_questions": [
       "easy-clean-kitchen-island",
       "kitchen-island-size-short-term-rental",
-      "kitchen-island-vacation-rental"
+      "kitchen-island-vacation-rental",
+      "stage-kitchen-island-vacation-rental"
     ],
     "long_form": true,
     "sources": [
