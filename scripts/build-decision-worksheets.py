@@ -186,6 +186,10 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
             "/resources/guides/quote-scope-comparison/#itemized-quote-matrix",
             "Compare two itemized furnishing bids",
         ))
+        other.append(link(
+            "/contact.html#furnishing-quote-before-closing",
+            "Request an itemized quote for your property",
+        ))
     if decision.slug == "designer-scope" and scenario.slug == "lake-house":
         other.append(link("/blog/lake-house-airbnb-interior-design.html", "Lake-house Airbnb interior design guide"))
     priorities = scenario.priorities.rsplit(" and ", 1)[0].split(", ", 1) + [scenario.priorities.rsplit(" and ", 1)[-1]]
