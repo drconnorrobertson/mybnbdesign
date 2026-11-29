@@ -359,6 +359,10 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/resources/guides/landed-furnishing-cost/',
     '/resources/guides/studio-airbnb-furnishing-package/',
     '/resources/guides/three-bedroom-airbnb-furnishing-package/',
+    '/best-airbnb-design-companies/',
+    '/blog/diy-airbnb-design-vs-professional-complete-guide/',
+    '/resources/guides/quote-scope-comparison/',
+    '/resources/ultimate-guide-str-design/',
 )})
 new_canonical_paths += ('/markets/delray-beach-fl.html',)
 reviewed_dates[ORIGIN + '/markets/delray-beach-fl.html'] = '2026-11-29'
