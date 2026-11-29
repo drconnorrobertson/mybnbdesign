@@ -547,8 +547,9 @@
     "workbook_id": 280,
     "workbook_topic": "Living room",
     "related_questions": [
+      "area-rug-placement-airbnb-living-room",
       "media-console-size-airbnb",
-      "area-rug-placement-airbnb-living-room"
+      "ottoman-size-airbnb-living-room"
     ],
     "long_form": true
   },
@@ -665,6 +666,7 @@
     "workbook_id": 297,
     "workbook_topic": "Bedroom furniture",
     "related_questions": [
+      "headboard-placement-compact-airbnb",
       "skip-nightstand-small-vacation-rental"
     ],
     "long_form": true
