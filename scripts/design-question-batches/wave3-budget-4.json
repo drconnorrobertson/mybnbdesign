@@ -99,25 +99,81 @@
   },
   {
     "slug": "what-to-include-in-a-local-procurement-quote-for-an-airbnb",
-    "answer": "A local procurement quote should state who sources, orders, receives, inspects, stores, returns, and replaces items. Split the cost of merchandise from service fees, local labor, storage, and work triggered by changes.",
+    "answer": "A local procurement quote should show which work the service owns from approved selection through delivered goods. Identify who orders and pays, what the service fee includes, how goods are priced, and who handles receiving, storage, returns, and replacement orders. Ask for limits on authorized spending and a record the property manager can use. Price assembly and placement separately when they are outside the procurement scope.",
     "sections": [
       [
-        "Define the purchasing authority",
-        "Specify whether the provider proposes alternatives or buys approved goods. List spending limits, documentation, and any markup or supplier arrangement. Make it clear which names orders and receipts use, who holds refunds, and who approves an alternate size, finish, or price."
+        "Give the service an approved room scope to price",
+        "Start with a room inventory, intended guest use, and the work already assigned to the owner, designer, or property manager. List exact products or the requirements the service will source against. Include dimensions, useful capacity, known installation or access details, and required arrival dates. Identify which pieces stay and which are being removed. Mark unverified items and name the person who will confirm them. Let the service distinguish a request to locate and quote furniture from an instruction to purchase an approved product.\n\nDescribe the completed result, such as two furnished bedrooms and dining for four with the selected furnishings accepted inside the home. If the service stops at delivery to a staging point or handoff to an installer, state that explicitly. Note whether local decisions such as checking a door dimension or selecting a suitable alternate are part of the quote. Give each provider the same room and merchandise list so their responsibilities can be compared against the same project."
       ],
       [
-        "Write down the receiving service",
-        "Confirm where boxes will go, whether they will be opened, how damage is photographed, and how long they can be stored. Include rates for return pickups, missed appointments, redelivery, and added handling. Ask whether room placement or handoff to the assembler is included."
+        "Separate sourcing decisions from buying authority",
+        "Ask whether the company proposes options, obtains written vendor estimates, confirms stock, purchases products, or performs all of those tasks. Define the evidence you need for approval. An item row should contain its seller, precise size or model, finish, intended room, quantity, placed cost as known, expected date, and approval status. Identify the person who can sign off on selected items and an alternate if they are unavailable. Record what the service should do if an approval is not received before a supplier’s cutoff.\n\nPut approval limits in writing. State dollar thresholds and which change always needs approval, such as a different model, quantity, or delivery scope. When a product requires a new measurement or different parts, agree who verifies that before an order is released. Give the service a path for reporting a stock or timing problem. Make clear whether it can simply suggest a backup or has authority to order under agreed conditions. A valid product list does not automatically authorize every subsequent charge."
       ],
       [
-        "Test scope with a problem",
-        "If a partly delivered dining set cannot be assembled, the quote should name who checks carton counts, contacts the seller, explains date changes, and retrieves the replacement. Ask what that work costs under the proposed terms."
+        "Ask how the service price relates to merchandise",
+        "Separate fixed fees, hourly work, order management, merchandise, delivery, storage, handling, and onsite services. If procurement charges a percentage, ask precisely what it applies to. Is the base quoted goods before tax, the net price after discount, or a different amount? Confirm the treatment of freight, rebates, credits, refunds, and owner purchases. Ask whether merchandise pricing includes amounts above the vendor’s stated cost and what the owner will see. Agree which amounts are signed commitments and which are estimated or capped.\n\nFor an illustrative comparison, a $7,600 net goods order with a 9 percent procurement fee has a $684 service charge, assuming that is its only basis. If a $950 freight and receiving total is also included in that base under another proposal, the fee would be $769.50 at the same rate. That is $85.50 more before any other change. Confirm the actual fee bases and whether both services do the same work. Compare the whole expected cost rather than reading the rate by itself."
+      ],
+      [
+        "Decide who pays, receives the invoices, and claims credits",
+        "Ask in whose name goods are ordered and who can obtain the itemized invoices, order numbers, and product documentation. Clarify whether the company uses owner funds, invoices on an agreed schedule, or uses a different arrangement documented in its proposal. Identify how you can reconcile approved amounts and payments. Reserve charging authority for named people. Ask which conditions release an order and how the service records a partial shipment. Keep the order’s actual costs separate from subsequent local visits or damage claims.\n\nDefine who receives any vendor refund and when the owner sees the benefit. Ask how a pending credit affects the payment schedule and whether service fees or freight are recoverable under the actual agreement. If an owner buys some items directly, list those separately and assign the steps the procurement company still needs to coordinate. A mattress or fitting might be outside the merchandise base while still requiring attention in the shared schedule. Put its ordering party, arrival and place in the same record."
+      ],
+      [
+        "Get exact definitions of receiving and storage",
+        "Ask what happens at the first location that accepts the boxes. Who checks the item and quantity, what can be opened, what photographs are taken, and who follows up if something is missing? State whether the provider receives at the rental or another agreed building or facility. Ask how long the provider can store furniture, how items are protected and identified, and what triggers extra handling fees. Decide who makes local access appointments and what documentation or deposits may be needed. Get current building and vendor rules.\n\nGive the quote a written handoff point. Receiving may cover intake and an initial condition check while leaving room placement and setup to someone else. If local pickup or a second trip is required, ask who loads, moves, and releases the goods. Confirm responsibility for appropriate equipment and staff and the location where boxes remain. Include how the warehouse or receiver identifies the furniture by room and item reference. These records can keep a local installer from arriving before all necessary parts are ready."
+      ],
+      [
+        "Worked cost example covering separate procurement and local execution",
+        "Assume a hypothetical procurement quote includes $980 for sourcing and ordering, $8,150 in budgeted goods, $620 freight, $390 receiving, $180 short-term storage, and $475 in assumed tax. This totals $10,795. The owner also needs $690 for directly quoted assembly and placement and $105 for packaging removal. The combined placed forecast is $11,590. Under these assumptions the owner holds $550 separately for realistic contingencies, for an available-cash target of $12,140. Confirm actual expenses and what the service includes before using these categories for your own property.\n\nSuppose another provider bundles receiving and storage into one part of the proposal. Verify that it covers the same quantity and holding time, and compare the usable total. If the first service no longer requires the $180 storage cost after the installation dates align, remove it only after confirmation. The hypothetical placed figure becomes $11,410 and the same reserve would bring the cash target to $11,960. Put the delivery and assembly dates next to each amount that depends on them."
+      ],
+      [
+        "Write down what happens after a short or damaged shipment",
+        "Ask how the service reports a missing order, verifies pieces, and escalates a suspected defect. Require a record of the vendor, order reference, condition photos where relevant, current status, and who can approve the next step. Confirm who retains packaging or damaged material if required and where it can wait. Identify who asks for a refund or approved replacement and whether an additional receiving or transport appointment would be charged. A replacement from the same vendor can still require local work.\n\nFor example, a table base is missing and the assembler’s visit depends on the full set. Ask who identifies its exact part, who tracks it, and how the installer is notified. If the supplier confirms it will send the part, document its expected arrival separately from a complete table. A hypothetical $70 local receiver visit plus $45 of building fees would add $115 even with no separate product charge. Confirm whether these fees are actually necessary or covered elsewhere before approving them."
+      ],
+      [
+        "Require an update when a proposed substitute affects the room",
+        "Keep the original role, acceptable dimensions, care requirements, deadline, and current price. Compare the proposed substitute at the exact variant and installed cost. Check whether its packed dimensions, support or other parts, and placement still fit. Ask what approval the procurement provider needs, and record the date and name. If another product or order changes as a result, update the quantities and timing before releasing the substitution. Keep the original order visible until any return or cancellation has been resolved.\n\nA replacement sofa with a later delivery can affect installation even if a vendor offers it for the original price. Record whether the quoted freight still applies. Ask if the new furniture changes the position and use of other seats or if a second move needs local labor. The owner can use the difference to decide whether to keep the original or approve the alternate. Send the actual checked requirements to the person receiving and installing the goods so they know what to accept."
+      ],
+      [
+        "Agree how the company reports orders in progress",
+        "Ask to see the record before choosing the service. Each line should show the approved product, supplier, quantity, payment status, expected packages, arrival, and any issue. Choose who gets updates and how often. A weekly report may be useful for ordinary buying, while an opening-critical change should reach the manager before the building or installer locks another date. Decide who records a revised estimate and who checks the relevant fees. Ask whether the owner keeps current access to the reports as individual vendors finish.\n\nA practical update might show two furniture cartons arrived, one matching hardware carton still due, and an installer date held subject to inspection. Keep the missing parts on separate lines if they can arrive independently. The report should say whether the vendor has confirmed the date or the buyer is estimating it. Ask the provider to record who owns each handoff and when they will check again. A receiving record is useful once it identifies which purchases can actually move into finished rooms."
+      ],
+      [
+        "Link fees to dated milestones and a cash schedule",
+        "Ask who invoices at kickoff, what funds purchases, when delivery and storage fees are billed, and when the final service payment becomes due. Identify the completion event each charge depends on. Add any separate vendor payments to the same cash schedule and mark amounts already paid. Do not reduce current funding needs by credits you still expect to receive. Check what happens to fees if goods cannot be bought or a project phase is paused. Ask whether there is a different rate for additional orders beyond the approved list.\n\nIn an illustrative cash schedule, if a $980 fee is split into $400 before work and $580 after the approved order records are delivered, identify those as separate payment events. If $8,150 in inventory funds are also due when orders are released, the owner must plan for that amount on its own date. Track the balance for delivery, independent installation and the separate reserve. Use the accepted written terms rather than treating a quote’s headline amount as the first payment."
+      ],
+      [
+        "Build a comparison worksheet for competing services",
+        "Use a row for the exact task and required output. Include provider, estimated or fixed price, purchase amount or fee basis, approval owner, access and evidence needed, date, and whether each responsibility belongs to the service, owner, or another vendor. Add separate lines for merchandise, freight, storage, placement, assembly, returns, and any service fee. Record what evidence the manager will see at handover. Put a deadline against missing scope and ask for a written response. Compare the same work through final use.\n\nTake one sample item through the worksheet. Follow a chair from measured specification and written quote through purchase, receipt and installation. Note who updates the record if a package has damage or arrives late. Check how the owner learns about a change and who can approve it. If the paperwork cannot identify who owns the next action, ask the bidder to clarify before entrusting the order. Review whether the item can still be serviceable if the procurement company’s part of the project ends at handoff."
+      ],
+      [
+        "Ask for a closeout record you can use after installation",
+        "Ask for the final item schedule, order records, receipts as appropriate, exact models, room locations, approved replacements, and instructions or care information. List open issues alongside claimed or credited goods, with deadlines and contacts. Give the service a named manager who receives records and confirms when the goods are placed and usable. If the service quotes only receiving, document the point when it transfers authority to the installer, manager, or owner. Ask who will help if something changes soon after that handoff.\n\nAt the final check, compare accepted quantities with the planned rooms, then reconcile purchases and charges. Confirm the service dealt with any unresolved returns or handed them to somebody who can finish them. Give the manager a useful route to the current product information when a component requires attention. Keep the actual costs and responsible parties. That makes the quote a practical description of the work when the rental needs another purchase months later. Ask the manager to acknowledge the transfer and document any responsibilities that no longer belong to the provider."
       ]
     ],
     "question": "What should be included in a quote from a local procurement service for an Airbnb project?",
     "topic": "Budget and sourcing",
     "description": "A local procurement quote should state who sources, orders, receives, inspects, stores, returns, and replaces items.",
     "related": [
+      [
+        "/resources/rental-furnishing-quote-normalization/",
+        "Compare local sourcing and installed service scope"
+      ],
+      [
+        "/resources/guides/landed-furnishing-cost/",
+        "Add freight, handling and placement costs once"
+      ],
+      [
+        "/resources/guides/furnishing-critical-path/",
+        "Tie purchases and receiving to the install schedule"
+      ],
+      [
+        "/resources/furniture-damage-claim-workflow/",
+        "Record issues and transfer supplier responsibility"
+      ],
+      [
+        "/resources/rental-design-project-handover/",
+        "Specify the manager’s final order and product records"
+      ],
       [
         "/resources/guides/quote-scope-comparison/",
         "Compare the scope of furnishing quotes"
@@ -128,7 +184,8 @@
     "related_questions": [
       "how-to-evaluate-an-airbnb-handyman",
       "what-to-ask-local-procurement-before-hiring-for-a-vacation-rental"
-    ]
+    ],
+    "long_form": true
   },
   {
     "slug": "what-to-ask-local-procurement-before-hiring-for-a-vacation-rental",
