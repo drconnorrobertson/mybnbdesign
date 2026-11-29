@@ -1,0 +1,489 @@
+[
+  {
+    "question": "What should I look for in dishwasher-safe coffee mugs for a short-term rental?",
+    "slug": "dishwasher-safe-coffee-mugs-rental",
+    "sections": [
+      [
+        "Load a realistic breakfast",
+        "Put mugs beside bowls and plates in the rack positions specified by the dishwasher maker. Check that the handles do not interfere with one another and that the machine can operate normally. Compare how easily cleaners unload the mugs with a rack full of plates beneath them."
+      ],
+      [
+        "Inspect the washed sample",
+        "Check for pooled water in the foot and ordinary wear around the rim. Follow the manufacturer’s care instructions for the finish and verify any separate microwave approval if guests will reheat drinks."
+      ],
+      [
+        "Choose a reliably available shape",
+        "Keep the supplier, mug size, and product reference in the inventory. A damaged mug should be replaced by an appropriate fit for the coffee maker as well as the dishwasher."
+      ]
+    ],
+    "answer": "Choose mugs expressly approved for the dishwasher, then check that their handles and bases fit your actual rack. A mug can meet the published care instructions and still be awkward to wash when the machine contains a full group’s dishware. Try one approved cycle before ordering.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose mugs expressly approved for the dishwasher, then check that their handles and bases fit your actual rack.",
+    "related": [
+      [
+        "/resources/guides/room-reset-photo-standard/",
+        "Build a room reset photo standard"
+      ]
+    ],
+    "workbook_id": 480,
+    "workbook_topic": "Stocking the kitchen"
+  },
+  {
+    "question": "How do I keep a picnic table easy to clean between guest stays?",
+    "slug": "easy-clean-picnic-table",
+    "sections": [
+      [
+        "Check the seat edges and underside",
+        "Look where food falls during a shared meal, including joints beneath the bench. Choose a method the turnover team can repeat without dragging the table or kneeling in a wet area. Follow the approved methods for coatings and hardware."
+      ],
+      [
+        "Choose a workable position",
+        "Try wiping each end and clearing the ground underneath. If the floor is uneven or puddles collect underneath, find a more appropriate location. Test whether staff can work while keeping the door route open."
+      ],
+      [
+        "Inspect between heavier uses",
+        "Have staff flag loose fasteners, damaged finish, or moisture around places that should dry. Handle repair according to the manufacturer and keep basic care details available. Take a photo after cleaning."
+      ]
+    ],
+    "answer": "Choose a picnic table with a finish that suits outdoor cleaning and reachable points around the benches and supports. Follow the manufacturer’s care directions and try the routine with the table in its normal spot. A smooth top can still be awkward if the table is jammed against a wall.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a picnic table with a finish that suits outdoor cleaning and reachable points around the benches and supports.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 508,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "picnic-table-size-short-term-rental"
+    ]
+  },
+  {
+    "question": "What size picnic table should I choose for a short-term rental?",
+    "slug": "picnic-table-size-short-term-rental",
+    "sections": [
+      [
+        "Try a full place setting",
+        "Mark the table’s full dimensions on the patio and put the intended plates and serving dish on an equivalent surface. Check whether the bench length and supports let guests sit in the places you counted."
+      ],
+      [
+        "Test the route around the ends",
+        "Take a serving tray from the door and approach each side. Have somebody step into the bench area while the nearest seats are occupied. If access depends on an empty walkway, reduce the table size or move it."
+      ],
+      [
+        "Check the listing and upkeep",
+        "Show the normal capacity and allow staff to reach the tabletop and ground beneath it. Save the assembled dimensions for a future replacement. Recheck usable seats with serving dishes in place."
+      ]
+    ],
+    "answer": "Size the picnic table by the number of guests who can comfortably sit at it and the space needed to reach the fixed benches. Measure with loaded places and diners moving, not just the tabletop. Confirm the assembled weight, footprint, and setup suit the intended outdoor surface.",
+    "topic": "Rooms and furnishings",
+    "description": "Size the picnic table by the number of guests who can comfortably sit at it and the space needed to reach the fixed benches.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 509,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "easy-clean-picnic-table",
+      "space-around-bistro-table-airbnb"
+    ]
+  },
+  {
+    "question": "How much space should I leave around a bistro table in an Airbnb?",
+    "slug": "space-around-bistro-table-airbnb",
+    "sections": [
+      [
+        "Test the finished footprint",
+        "Tape the tabletop or use an existing piece as a mock-up. Put both chairs where they will sit at breakfast. Try leaving the seat nearest the wall while somebody sits opposite it. Check if any corner or balcony rail limits movement."
+      ],
+      [
+        "Check doors and serving paths",
+        "Open the nearest door fully and walk through with two drinks. Follow any property or manufacturer requirements for outdoor placement. In a compact studio, verify that the dining setup does not consume the circulation needed around the bed or kitchenette."
+      ],
+      [
+        "Make the reset repeatable",
+        "Record the best position and take a reference photo. Ask staff to restore that arrangement after cleaning rather than pushing chairs into the main route."
+      ]
+    ],
+    "answer": "Leave enough room to pull out both chairs, use nearby doors, and carry a plate past a seated guest. Measure to the back of the chair while it is in use. A small tabletop can still block access if its chairs have a broad footprint.",
+    "topic": "Rooms and furnishings",
+    "description": "Leave enough room to pull out both chairs, use nearby doors, and carry a plate past a seated guest.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 512,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "picnic-table-size-short-term-rental",
+      "easy-clean-bistro-table"
+    ]
+  },
+  {
+    "question": "How do I keep a bistro table easy to clean between guest stays?",
+    "slug": "easy-clean-bistro-table",
+    "sections": [
+      [
+        "Try a messy breakfast",
+        "Set two mugs and plates on the table and check where crumbs and drips are likely to go. Try a wipe-down according to the care directions. Inspect the edge next to a wall or railing and any openings in the top."
+      ],
+      [
+        "Check underneath",
+        "Move the chairs as staff would and confirm the table and base are accessible for wiping. Check how feet contact the floor and avoid equipment that requires dragging the table on an unsuitable surface."
+      ],
+      [
+        "Set an outdoor or indoor routine",
+        "For a balcony setup, verify that moisture drains and follow approved storage guidance. Document the clean position and report loose parts when found. Include the base when inspecting."
+      ]
+    ],
+    "answer": "Choose a tabletop and base your cleaning team can wipe and inspect while the table sits in its planned position. A small tabletop is quick to wipe, but grooves, exposed hardware, and a tight wall gap can hold debris. Follow the finish and placement instructions for the exact model.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a tabletop and base your cleaning team can wipe and inspect while the table sits in its planned position.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 513,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "space-around-bistro-table-airbnb",
+      "bistro-table-size-short-term-rental"
+    ]
+  },
+  {
+    "question": "What size bistro table should I choose for a short-term rental?",
+    "slug": "bistro-table-size-short-term-rental",
+    "sections": [
+      [
+        "Use a tabletop template",
+        "Cut a piece of paper to the candidate footprint, then set out the plates, mugs, and bowls you expect. Try moving each piece without bumping the other place setting. If a laptop or shared meal is part of the plan, test that version too."
+      ],
+      [
+        "Try the chair clearances",
+        "Include the leg positions or pedestal size below the top. Sit and get up from both positions and open nearby doors. In a tight balcony, choose a shape that leaves a clear route with someone seated."
+      ],
+      [
+        "Verify suitable use",
+        "Check stability in the intended location and follow the manufacturer’s outdoor or indoor instructions. Show the actual seat count in the listing."
+      ]
+    ],
+    "answer": "Choose a bistro table big enough to hold two complete place settings and a small shared item if guests will eat there. Check the dimensions with both chairs and the base in use. An occasional coffee spot can fit a smaller table than a main two-person dining area.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose a bistro table big enough to hold two complete place settings and a small shared item if guests will eat there.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 514,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "easy-clean-bistro-table",
+      "easy-clean-kitchen-island"
+    ]
+  },
+  {
+    "question": "How do I keep a kitchen island easy to clean between guest stays?",
+    "slug": "easy-clean-kitchen-island",
+    "sections": [
+      [
+        "Test a morning reset",
+        "Use the same stool and appliance positions guests will find. Clear dishes, wipe the surface according to its instructions, and open cabinets under the top. In a group rental, check the seating side where crumbs collect from several meals."
+      ],
+      [
+        "Check finish and fixtures",
+        "Read the surface guidance for moisture, heat, and cleaners. If there is a sink, include the fixture base and counter joints in the reset. Confirm any outlet and electrical maintenance follows appropriate requirements."
+      ],
+      [
+        "Leave the area simple",
+        "Remove extra decorative objects that complicate wiping and photograph the intended clean setup. Put bins and tools where staff can reach them without crossing occupied paths around the island. Check the floor after moving and restowing the stools."
+      ]
+    ],
+    "answer": "Choose island finishes that are approved for the cleaning routine and leave enough access around stools, cabinets, and appliances. Plan a clear preparation surface. Check edges, joins, drawer pulls, and any part of the floor where staff cannot easily retrieve debris.",
+    "topic": "Rooms and furnishings",
+    "description": "Choose island finishes that are approved for the cleaning routine and leave enough access around stools, cabinets, and appliances.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 517,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "bistro-table-size-short-term-rental",
+      "kitchen-island-size-short-term-rental"
+    ]
+  },
+  {
+    "question": "What size kitchen island should I choose for a short-term rental?",
+    "slug": "kitchen-island-size-short-term-rental",
+    "sections": [
+      [
+        "Mock up preparation space",
+        "Mark the counter dimensions and place an actual cutting board, mixing bowl, and serving dishes on a temporary surface. Have someone use the range and another reach the refrigerator. Check whether the island adds genuinely useful work area."
+      ],
+      [
+        "Measure with occupied stools",
+        "If seating is planned, set all the stools out and test how far people project behind them. Open a dishwasher or oven as appropriate and check the remaining route. Fewer seats or a narrower island may preserve a useful layout."
+      ],
+      [
+        "Check installation",
+        "Have any required electrical, plumbing, or fixed mounting reviewed by qualified help. Save the finished measurements for future furniture changes. Retain a measured plan showing the actual open appliance positions."
+      ]
+    ],
+    "answer": "Size the island around its work or seating purpose while preserving clearance to open appliances and cabinets. Verify relevant building and accessibility requirements where applicable. Decide what the top must accommodate, then compare the complete depth and width with the room in use.",
+    "topic": "Rooms and furnishings",
+    "description": "Size the island around its work or seating purpose while preserving clearance to open appliances and cabinets.",
+    "related": [
+      [
+        "/resources/guides/test-stay-commissioning-log/",
+        "Test dining and other guest routines"
+      ]
+    ],
+    "workbook_id": 518,
+    "workbook_topic": "Dining and hosting",
+    "related_questions": [
+      "easy-clean-kitchen-island"
+    ]
+  },
+  {
+    "question": "What should I budget for a bath mat in an Airbnb bathroom?",
+    "slug": "bath-mat-budget-airbnb",
+    "sections": [
+      [
+        "Measure each bathroom separately",
+        "Check the first step outside the shower and the distance under any door. Read the floor and mat manufacturers’ guidance on compatible materials. Buy and wash a sample before choosing the same model throughout a property."
+      ],
+      [
+        "Compare quantity and care",
+        "In a rental with two same-size bathrooms and same-day check-ins, price two in use plus a clean spare for each if needed. Include shipping and compare the time staff need for the actual care method."
+      ],
+      [
+        "Budget for wear",
+        "Choose a model available by the piece and record its backing and dimensions. Replace mats that curl or no longer stay in the intended position. Make sure the spare dries in time."
+      ]
+    ],
+    "answer": "Budget for a bath mat that fits the shower exit, clears the door, and can be laundered and dried on time. Include a clean spare when turnovers happen before washing is complete. The total cost includes all mats needed to repeat the setup, not just one price per room.",
+    "topic": "Rooms and furnishings",
+    "description": "Budget for a bath mat that fits the shower exit, clears the door, and can be laundered and dried on time.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 528,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "vanity-mirror-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a vanity mirror in an Airbnb bathroom?",
+    "slug": "vanity-mirror-budget-airbnb",
+    "sections": [
+      [
+        "Check whether the existing position works",
+        "Tape out the proposed size and see how guests of different heights can use it. Check the view from the doorway. If the current lighting works, a straightforward mirror can leave more budget for waterproofing or other necessary bathroom work."
+      ],
+      [
+        "Get the installation priced",
+        "Have an installer verify wall backing and fastening requirements. Include delivery, appropriate handling, old-mirror removal if needed, and electrical work for any integrated fixture. Ask separately what is required to restore the wall."
+      ],
+      [
+        "Keep care and replacement details",
+        "Choose a finish staff can maintain as directed. Record the model and dimensions so a future replacement has the correct size and mounting requirements. Keep mounting information with care details for the bathroom’s other fixtures. Note any warranty terms."
+      ]
+    ],
+    "answer": "Budget for the mirror, suitable mounting components and installation, and any related lighting or electrical work. Start by choosing dimensions that suit the basin, intended users, and wall conditions. Compare complete installed costs instead of comparing the glass price alone.",
+    "topic": "Rooms and furnishings",
+    "description": "Budget for the mirror, suitable mounting components and installation, and any related lighting or electrical work.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 533,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "bath-mat-budget-airbnb",
+      "towel-rack-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a towel rack in an Airbnb bathroom?",
+    "slug": "towel-rack-budget-airbnb",
+    "sections": [
+      [
+        "Count towels in the working layout",
+        "Hang the normal towels at the shower exit and check whether several will fit without overlapping or blocking a door. Compare one bar with a few spaced hooks. Measure usable wall space and check reach."
+      ],
+      [
+        "Price the mounting correctly",
+        "Have suitable installation and support verified according to the manufacturer. If nearby surfaces require special work, include it in the quote. Do not use a standard towel rack as a support rail."
+      ],
+      [
+        "Save a replacement option",
+        "Choose a model with available parts or a comparable size. Record the finish, mounting, and approved care guidance so staff can flag damage before the next use. Include the true delivery and installation cost in the comparison."
+      ]
+    ],
+    "answer": "Price the towel rack as a storage setup for everyone using the bathroom. Include the required mounting hardware and appropriate installation. An inexpensive bar can be sufficient when it gives towels enough room to dry. More money may be better spent on separate usable drying locations.",
+    "topic": "Rooms and furnishings",
+    "description": "Price the towel rack as a storage setup for everyone using the bathroom.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 538,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "vanity-mirror-budget-airbnb",
+      "shower-caddy-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a shower caddy in an Airbnb bathroom?",
+    "slug": "shower-caddy-budget-airbnb",
+    "sections": [
+      [
+        "Price by the installed arrangement",
+        "Check the proposed location for reach, drainage, and interference with the door or curtain. Verify the product’s rated load and surface compatibility. Ask an installer about hardware or installation needs if the mounting type calls for it."
+      ],
+      [
+        "Check what maintenance adds",
+        "Look at how staff can wipe around the shelf and underneath its base. A cheaply made piece that cannot be maintained or safely installed is harder to justify. Confirm whether damaged components can be replaced individually."
+      ],
+      [
+        "Leave useful room for guests",
+        "Take a photo with the regular products in place and leave part of the shelf open. Save the model and mounting instructions for replacements. Label the spare if several bathrooms use different caddy styles. Retain the purchase receipt."
+      ]
+    ],
+    "answer": "Budget for the caddy, approved mounting system, and any installation the shower surface requires. Size the caddy for the actual bottles and enough room for personal items. Pay more only when a different finish, material, or mounting method solves a practical issue.",
+    "topic": "Rooms and furnishings",
+    "description": "Budget for the caddy, approved mounting system, and any installation the shower surface requires.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 542,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "towel-rack-budget-airbnb",
+      "soap-dispenser-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a soap dispenser in an Airbnb bathroom?",
+    "slug": "soap-dispenser-budget-airbnb",
+    "sections": [
+      [
+        "Check the countertop and model",
+        "Test the working footprint by the sink. If choosing a mounted model, confirm the location and hardware with the manufacturer’s instructions. Check that staff can clean the unit and see how much soap remains."
+      ],
+      [
+        "Compare the ongoing costs",
+        "Record the price and size of compatible refills and whether they are available locally. If you can replace the pump independently, compare its cost with a full replacement. Avoid mixing formulations or parts the manufacturer does not approve."
+      ],
+      [
+        "Plan a compact backstock",
+        "Store clearly labeled refills in a staff area and set a reorder point. Choose consistent compatible models across similar bathrooms where practical. Keep written compatibility instructions near the refill stock. Check refill stock monthly."
+      ]
+    ],
+    "answer": "Price both the dispenser and the refill system, including any required mounting and replacement pumps or cartridges. Start with a model that is easy to operate with damp hands and which supports the soap you plan to supply. Compare the cost over the same number of refills.",
+    "topic": "Rooms and furnishings",
+    "description": "Price both the dispenser and the refill system, including any required mounting and replacement pumps or cartridges.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 547,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "shower-caddy-budget-airbnb",
+      "hair-dryer-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a hair dryer in an Airbnb bathroom?",
+    "slug": "hair-dryer-budget-airbnb",
+    "sections": [
+      [
+        "Confirm the use position first",
+        "Read the model’s directions and test an appropriate dry use location. Check what guests can see in the mirror and whether the cord can sit as directed. If a suitable outlet or installation needs work, price that separately with qualified help."
+      ],
+      [
+        "Compare basic and extra features",
+        "Try the heat and speed controls and decide whether extra attachments are useful. Count any matching storage or included accessory. Check guidance for maintenance and part replacement before buying several units."
+      ],
+      [
+        "Price a sensible replacement",
+        "Save the exact model and where it belongs. Take a damaged dryer out of use promptly and source one that meets the same requirements. Inspect the cords under the product’s guidance at routine turnovers."
+      ]
+    ],
+    "answer": "Budget for a model guests can operate easily, with suitable storage and an appropriate place to use it. Include the cost of any manufacturer-approved mount or required installation. A compact dryer with clear controls may be sufficient if it fits the property’s normal electrical setup.",
+    "topic": "Rooms and furnishings",
+    "description": "Budget for a model guests can operate easily, with suitable storage and an appropriate place to use it.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 552,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "soap-dispenser-budget-airbnb",
+      "bathroom-shelf-budget-airbnb"
+    ]
+  },
+  {
+    "question": "What should I budget for a bathroom shelf in an Airbnb bathroom?",
+    "slug": "bathroom-shelf-budget-airbnb",
+    "sections": [
+      [
+        "Take a real measurement",
+        "Set a toiletry bag and a bottle on a temporary shelf outline. See how far the shelf needs to extend from the wall. Confirm the available space and any constraints around mirrors, fittings, or hidden systems with appropriate help."
+      ],
+      [
+        "Compare complete options",
+        "Ask about the shelf’s rated load, cleaning directions, and suitable wall fixing. Count installation and any basic wall restoration in your comparison. A freestanding option may work where wall attachment is impractical, provided it is stable and fits."
+      ],
+      [
+        "Make the purchase repeatable",
+        "Keep the model, dimensions, and any mounting information. Save a staff reset photo showing the shelf open for guests’ belongings. Put backup items elsewhere so the shelf stays useful on arrival."
+      ]
+    ],
+    "answer": "Budget for a shelf that gives guests usable toiletry space and can be installed correctly on the actual wall. Include appropriate hardware, installation, and moisture-resistant materials as required. A simple ledge may do the job if it leaves the sink and door clear.",
+    "topic": "Rooms and furnishings",
+    "description": "Budget for a shelf that gives guests usable toiletry space and can be installed correctly on the actual wall.",
+    "related": [
+      [
+        "/resources/guides/bathroom-accessory-cleanability/",
+        "Compare bathroom accessories for cleaning"
+      ]
+    ],
+    "workbook_id": 557,
+    "workbook_topic": "Bathroom setup",
+    "related_questions": [
+      "hair-dryer-budget-airbnb"
+    ]
+  }
+]

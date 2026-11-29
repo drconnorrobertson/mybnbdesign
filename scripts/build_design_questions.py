@@ -6,6 +6,7 @@ import re
 import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import build_host_library as ui
 
@@ -44,6 +45,13 @@ def render_answer(entry):
         f"<section><h2>{ui.esc(heading)}</h2>{ui.paragraphs(prose)}</section>"
         for heading, prose in entry["sections"]
     )
+    sources = entry.get("sources", [])
+    if sources:
+        for url, label in sources:
+            address = urlsplit(url)
+            if address.scheme != "https" or not address.hostname or not label.strip():
+                raise ValueError(f"Invalid source for {entry['slug']}")
+        sections += f'<section class="guide-sources"><h2>Sources</h2>{links_markup(sources)}</section>'
     return ui.paragraphs(entry["answer"]) + sections
 
 
@@ -163,5 +171,12 @@ if __name__ == "__main__":
     source = Path(__file__).parent
     files = [source / "design-questions.json", *sorted((source / "design-question-batches").glob("*.json"))]
     entries = [entry for file in files for entry in json.loads(file.read_text(encoding="utf-8"))]
+    source_links = json.loads((source / "design-question-sources.json").read_text(encoding="utf-8"))
+    unknown = source_links.keys() - {entry["slug"] for entry in entries}
+    if unknown:
+        raise ValueError(f"Source references unknown answers: {sorted(unknown)}")
+    for entry in entries:
+        if entry["slug"] in source_links:
+            entry["sources"] = entry.get("sources", []) + source_links[entry["slug"]]
     answers, new, parents = build(args.output, entries)
     print(f"Published {answers} reviewed rental design answers ({new} new routes) with links from {parents} existing pages.")

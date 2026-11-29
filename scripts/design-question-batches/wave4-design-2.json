@@ -1,0 +1,491 @@
+[
+  {
+    "question": "What color temperature should I choose for an LED strip in an Airbnb?",
+    "slug": "led-strip-color-temperature-airbnb",
+    "answer": "Try a warm setting around 2700 K for indirect evening light or a warm-neutral setting around 3000 K for a work surface. Compare the strip with neighboring fixtures, and check how its covering and mounting position affect the light. The clearest result usually comes from selecting for the task.",
+    "sections": [
+      [
+        "Inspect reflected color",
+        "Place a sample in the intended location. Check the walls, shelves or counter with normal lamps on. Light reflected from paint or wood can shift the appearance of the strip compared with a plain sample board."
+      ],
+      [
+        "Compare at the right output",
+        "Look at the surface on a bright setting, then change it to an evening level if offered. If it remains hard to see a work area, evaluate position, shadows and output before selecting a cooler setting. Keep neighboring light visually consistent."
+      ],
+      [
+        "Record the assembly",
+        "Save the strip, power supply and control specifications as one set. Document the default setting for staff and verify replacements before buying. Compare the samples at the actual time of use."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Try a warm setting around 2700 K for indirect evening light or a warm-neutral setting around 3000 K for a work surface.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 593,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-led-strip-worth-it-vacation-rental"
+    ]
+  },
+  {
+    "question": "Is a dimmable LED strip worth it in a short-term rental?",
+    "slug": "dimmable-led-strip-worth-it-vacation-rental",
+    "answer": "A dimmable strip makes sense where an indirect light needs to work both early in the evening and later after other lights are off. Where a strip serves one simple task, independent on-off control may be easier. Decide what benefit the guest will notice before paying for more modes.",
+    "sections": [
+      [
+        "Test full and low levels",
+        "Try the strip for its practical task at full light. Then turn other lights off and test what lower output does from the doorway and nearby seats. Check whether the strip still guides navigation or adds glare."
+      ],
+      [
+        "Review compatibility",
+        "Follow product guidance on the strip, driver and controller and verify the finished installation with suitable help as needed. Test startup and stability at the lowest useful level. Consider independent switching if the strip and nearby fixtures have different jobs."
+      ],
+      [
+        "Specify the default",
+        "Make the control reachable and easy to identify. Record the expected setting and keep details available for compatible replacement parts. Test the control from a normal guest position."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "A dimmable strip makes sense where an indirect light needs to work both early in the evening and later after other lights are off.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 594,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "led-strip-color-temperature-airbnb",
+      "led-strip-for-vacation-rental-photos"
+    ]
+  },
+  {
+    "question": "How do I choose an LED strip that looks good in vacation rental photos?",
+    "slug": "led-strip-for-vacation-rental-photos",
+    "answer": "Choose a strip that lights a meaningful surface without showing individual dots or distracting reflections. Use it where the light supports the room rather than outlining every available edge. Take a test image of the actual position and surrounding fixtures, with the strip off and on.",
+    "sections": [
+      [
+        "Start with the camera and the guest's view",
+        "Place a temporary sample where its installation is intended. Look across the counter or shelf from standing and seated heights. From the normal photo angle, check whether the glowing source is exposed from below."
+      ],
+      [
+        "Check a matte and reflective surface",
+        "Observe glass, polish and tile around the proposed area. A compatible diffuser or different position can help where separate points of light dominate the view. Compare color appearance to the other lights in the frame."
+      ],
+      [
+        "Preserve the real arrangement",
+        "Use the same setting guests can select and avoid adding a temporary color mode solely for the picture. Save the control settings with the room inventory. Check whether nearby lamps change the effect. Show the intended daytime use too."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a strip that lights a meaningful surface without showing individual dots or distracting reflections.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 595,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "dimmable-led-strip-worth-it-vacation-rental",
+      "low-maintenance-led-strip-vacation-rental"
+    ]
+  },
+  {
+    "question": "What should I consider when buying an LED strip for easy maintenance between stays?",
+    "slug": "low-maintenance-led-strip-vacation-rental",
+    "answer": "Choose a compatible strip, power supply and control with accessible service locations. Keep the installation appropriate for the exposure and surface. A strip is easier to operate between stays when the cleaner can test it quickly and a future failure does not require guessing which component was used.",
+    "sections": [
+      [
+        "Map how someone will access the parts",
+        "Check where power and connections will sit before buying. Review applicable product requirements, including ventilation, mounting and location suitability. Ask qualified help to review work where appropriate. Keep the service location reachable without relocating built-in furniture."
+      ],
+      [
+        "Verify replacements are obtainable",
+        "Save the strip identifier, length, matching driver and controller. Ask whether a failed section or power unit can be replaced independently and whether any connectors are specific to that product. Label suitable spares with the room."
+      ],
+      [
+        "Make the turnover test short",
+        "Choose an easy-to-find control and a default mode. Check that all sections illuminate evenly and that no loose piece appears to need attention before check-in. Label the intended light setting for staff."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a compatible strip, power supply and control with accessible service locations.",
+    "related": [
+      [
+        "/resources/guides/layered-room-lighting-test/",
+        "Check lighting in real room conditions"
+      ]
+    ],
+    "workbook_id": 596,
+    "workbook_topic": "Lighting",
+    "related_questions": [
+      "led-strip-for-vacation-rental-photos"
+    ]
+  },
+  {
+    "question": "How to design Airbnb?",
+    "slug": "design-airbnb-first-property-plan",
+    "answer": "Start an Airbnb design with a measured map, a realistic booking group and a list of activities the home must support. Establish the sleeping, dining and arrival layouts before choosing the look. Sketch how each room should work at full use and identify what the property can reasonably keep.",
+    "sections": [
+      [
+        "Draw a guest's first hour",
+        "Start outside the entrance and trace the route to leave bags, get to the bathroom and settle in. Mark doors, stairs, switches and likely luggage positions. Add the full bed and chair footprints and see where the plan still has room."
+      ],
+      [
+        "Define a short design brief",
+        "Name the booking group, its main activities and one element that makes the property distinctive, such as a patio, corner window or a welcoming place to eat. Choose durable finishes and a palette that support those features."
+      ],
+      [
+        "Set the opening tests",
+        "Mock up the intended layout and run a meal and bedtime routine. Record purchases by room, delivery constraints and the expected turnover state. Photograph the final setup the way guests will find it."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Start an Airbnb design with a measured map, a realistic booking group and a list of activities the home must support.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 13,
+    "workbook_topic": "Design styles",
+    "related_questions": [
+      "design-an-airbnb-room-by-room"
+    ]
+  },
+  {
+    "question": "How to design an Airbnb?",
+    "slug": "design-an-airbnb-room-by-room",
+    "answer": "Design each Airbnb room around a guest activity, then check that the rooms work together. Size dining, sleeping and lounge areas to the actual occupancy. Give the entry room for bags, the living room enough seats, and bedrooms reachable light and privacy before spending on decorative accents.",
+    "sections": [
+      [
+        "Create a room-by-room schedule",
+        "For every room, note its capacity, the furniture to keep, the pieces to buy and a measurable check. For example, set the dining table for the whole group and carry a dish to it with chairs occupied. Check bedroom walkways with bags open."
+      ],
+      [
+        "Coordinate finish and service choices",
+        "Pick repeatable paint and textiles and record their care needs. Put replaceable pieces in the busiest rooms. Identify how each large item gets through doors and stairs, then plan a place to store spares."
+      ],
+      [
+        "Confirm the rooms connect",
+        "Walk from the entrance through meal, relaxation and bedtime setups with realistic lighting. Fix friction before taking the listing photos. Save reference pictures so staff can keep the layout consistent."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Design each Airbnb room around a guest activity, then check that the rooms work together.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 14,
+    "workbook_topic": "Design styles",
+    "related_questions": [
+      "design-airbnb-first-property-plan",
+      "design-your-airbnb-around-guest-use"
+    ]
+  },
+  {
+    "question": "How to design your Airbnb?",
+    "slug": "design-your-airbnb-around-guest-use",
+    "answer": "If your Airbnb is already furnished, use actual guest routines and feedback to pick the changes that matter. Record how the room handles a normal stay before changing its style. Improve access, sleep, meal circulation and furniture condition where needed, then give the property one more distinctive ready-to-use feature.",
+    "sections": [
+      [
+        "Begin with guest evidence",
+        "Group comments and turnover notes by activity. A repeated mention of hard-to-find charging or crowded dining is more actionable than a broad style preference. Reproduce the issue at the property. Verify what a practical improvement would change."
+      ],
+      [
+        "Choose changes with different effort levels",
+        "Move or replace an obstructive piece first. If a room needs several connected changes, measure the retained furniture and check the full layout before ordering. Price delivery, installation and disposal as well as the products."
+      ],
+      [
+        "Measure the finished result",
+        "Try the original routine again with the changes in place. Check after dusk if the improvement affects light or access. Update listing photos and instructions only after confirming the result works as intended."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "If your Airbnb is already furnished, use actual guest routines and feedback to pick the changes that matter.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 15,
+    "workbook_topic": "Design styles",
+    "related_questions": [
+      "design-an-airbnb-room-by-room"
+    ]
+  },
+  {
+    "question": "How to decorate Airbnb?",
+    "slug": "decorate-airbnb-priorities-and-finish",
+    "answer": "Decorate an Airbnb by selecting one visual anchor per main room and keeping the useful surfaces clear. Start with the entry and main seating or dining area. Coordinate lighting, one or two repeat colors, and maintainable textiles around furniture that already works.",
+    "sections": [
+      [
+        "Make an inventory before browsing",
+        "Take a photo from the doorway and note the furniture, paint and fixed finishes that will stay. Identify the part of the room that needs a clear visual focus. Mock up an artwork or lamp in proportion to that area before choosing a set of smaller accents."
+      ],
+      [
+        "Spend where daily use and appearance meet",
+        "Choose a lamp that actually helps a guest read, curtains that work for glare or privacy, and a washable textile where it improves comfort. Keep tables and bedside surfaces available for belongings. Test the arrangement with luggage present."
+      ],
+      [
+        "Keep the look easy to reproduce",
+        "Take a reference photo and save sizes and sources for frequently replaced items. Compare the listing photo with the room after a real turnover."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Decorate an Airbnb by selecting one visual anchor per main room and keeping the useful surfaces clear.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 2,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-an-airbnb-basic-plan"
+    ]
+  },
+  {
+    "question": "How to decorate an Airbnb?",
+    "slug": "decorate-an-airbnb-basic-plan",
+    "answer": "Choose a look that grows out of the home's setting and existing finishes. Make the largest room feel coordinated with a useful layout, warm working light and a few clear accents. Treat bedrooms and baths as comfort-first spaces and use materials your turnover team can readily maintain.",
+    "sections": [
+      [
+        "Set a short visual brief",
+        "Choose two compatible finishes, a base color and a repeat accent from the trim, floor or view. Compare real samples in the room after dark. Use one large piece, such as a print or rug, to focus the main seating view."
+      ],
+      [
+        "Give each accessory a place",
+        "A lamp belongs by a chair, curtains should open around the view and a mirror should reflect something guests want to see. Keep fragile pieces away from bags and give occupants room for drinks, phones or books."
+      ],
+      [
+        "Test the practical reset",
+        "Use the house at realistic occupancy, then put the furnishings back in their normal positions. Check what needs laundering and photograph the final setup the way guests will find it."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a look that grows out of the home's setting and existing finishes.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 3,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-airbnb-priorities-and-finish",
+      "decorate-for-airbnb-guest-turnover"
+    ]
+  },
+  {
+    "question": "How to decorate for Airbnb?",
+    "slug": "decorate-for-airbnb-guest-turnover",
+    "answer": "Decorating for Airbnb means making a room attractive and straightforward to use repeatedly. Choose visual details that also solve something for guests: a lamp where they read, hooks where they unload or a washable rug where it suits the layout. Plan how cleaners will replace or reset the frequently touched pieces.",
+    "sections": [
+      [
+        "Define what stays available to guests",
+        "Mark the tables, shelves and bedside surfaces people need for their belongings. Keep the entry route clear. Put distinctive decoration on larger wall or furniture surfaces rather than occupying every usable spot with small objects."
+      ],
+      [
+        "Choose according to the maintenance routine",
+        "Ask staff how they clean rugs, linens and hard surfaces before selecting a finish. Record care and replacement information. Reserve one-off or fragile items for positions outside the main guest traffic."
+      ],
+      [
+        "Use the photo as a check",
+        "Take a normal listing picture after a full reset. If an item only works in the photograph because something necessary was moved away, adjust the setup and shoot it again. Reserve an empty spot for a guest bag."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Decorating for Airbnb means making a room attractive and straightforward to use repeatedly.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 4,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-an-airbnb-basic-plan",
+      "decorate-airbnb-on-first-setup"
+    ]
+  },
+  {
+    "question": "How to decorate a Airbnb?",
+    "slug": "decorate-airbnb-on-first-setup",
+    "answer": "Decorate your rental in layers: set the usable layout, coordinate its existing finishes, then add lighting, wall art or textiles. Put one strong element in each primary view. In a first setup, choose decor that can be returned to its intended position and replaced independently after ordinary guest wear.",
+    "sections": [
+      [
+        "Start with a walk-through",
+        "Carry a bag through the door and turn on the lights after dark. Identify where guests set their things, how they reach the bathroom and where they sit. Fix the practical needs before adding decorative accessories to those surfaces."
+      ],
+      [
+        "Build one coherent room",
+        "Take a large picture of the room with existing furniture in place. Match one accent to the floor or a retained finish, then place it on a durable textile, painted surface or artwork. Test it in both daylight and evening light."
+      ],
+      [
+        "Photograph the actual rental",
+        "Keep ordinary cushions and curtains in the listing pictures. Share a reference with the cleaner and record spares and replacement sizes."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Decorate your rental in layers: set the usable layout, coordinate its existing finishes, then add lighting, wall art or textiles.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 9,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-for-airbnb-guest-turnover",
+      "decorate-an-airbnb-house-by-zones"
+    ]
+  },
+  {
+    "question": "How to decorate Airbnb house?",
+    "slug": "decorate-an-airbnb-house-by-zones",
+    "answer": "Decorate a full rental house around the common rooms first, then carry a few colors or materials into bedrooms and entry zones. Guests experience the home as a series of routes and activities. Use those connections to decide which pieces to repeat and where one larger statement will carry the space.",
+    "sections": [
+      [
+        "Start where people gather",
+        "Measure dining and seating for the usual booking size. Compare the view from kitchen, entry and family seating. Anchor each connected zone with a clear object or material, such as a pendant and coordinated textile, while keeping walking routes open."
+      ],
+      [
+        "Give bedrooms local variation",
+        "Repeat basic finishes or a fabric color across rooms. Let the main bedroom and smaller guest rooms have separate lighting and useful storage. Use repeatable bedding standards even when the art or wall tones differ."
+      ],
+      [
+        "Make an inventory by zone",
+        "Save which pieces are shared across the house and which fit only one spot. Check how guests move between rooms at night and photograph the real room-to-room layout."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Decorate a full rental house around the common rooms first, then carry a few colors or materials into bedrooms and entry zones.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 10,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-airbnb-on-first-setup",
+      "decorate-airbnb-house-room-by-room"
+    ]
+  },
+  {
+    "question": "How to decorate an Airbnb house?",
+    "slug": "decorate-airbnb-house-room-by-room",
+    "answer": "Choose a small palette for the house, then tailor decor to what guests do in each room. Use one arrival detail, one focal element around communal seating, and simpler choices in bedrooms. Confirm room capacity and storage before choosing accent pieces that affect use.",
+    "sections": [
+      [
+        "Make the entry and common room welcoming",
+        "Choose a paint tone, artwork, or texture that works from the main approach. Give entry furniture room for real bags and check seating around the largest shared room. Add surfaces for drinks and practical light before styling shelves or tabletops."
+      ],
+      [
+        "Match decor to the bedrooms",
+        "Compare the visual width around beds and use suitable light on both sides where possible. Choose window treatments by expected privacy or darkness. Keep textiles cleanable and the bedside surface open for personal items."
+      ],
+      [
+        "Keep updates easy",
+        "Record paint, textile and light details by room. Take a reset photo after the cleaning team has restored the property. Use pictures that show the actual space and furnishings. Document the photo setup for the cleaner."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose a small palette for the house, then tailor decor to what guests do in each room.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 11,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-an-airbnb-house-by-zones",
+      "decorate-your-airbnb-with-existing-furniture"
+    ]
+  },
+  {
+    "question": "How to decorate your Airbnb?",
+    "slug": "decorate-your-airbnb-with-existing-furniture",
+    "answer": "Begin with the furnishings and finishes already in your Airbnb. Retain sound pieces that guests can use comfortably, then change a small set of visible details such as lighting, a washable textile or artwork. Tie the work to one guest need so the refresh gives the room a practical benefit as well as a stronger look.",
+    "sections": [
+      [
+        "Find the smallest clear improvement",
+        "Photograph the room from the entry. Choose a view that seems dark, crowded or disconnected. Try moving a seat or lamp before shopping. Add one larger accent if the room still has no point of focus."
+      ],
+      [
+        "Spend on the pieces that wear well",
+        "Look at how the cleaner handles the current furnishings. If a chair is hard to clean, a compatible cover or replacement may make better use of the budget than purely decorative items. Check samples in person and in normal evening lighting."
+      ],
+      [
+        "Keep the new layout consistent",
+        "Retake the listing pictures once the room works as intended. Document placement and replacement details for the pieces that carry the new look."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Begin with the furnishings and finishes already in your Airbnb.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 12,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-airbnb-house-room-by-room",
+      "low-maintenance-curtains-short-term-rentals"
+    ]
+  },
+  {
+    "question": "How do I choose low-maintenance curtains for short-term rental decor?",
+    "slug": "low-maintenance-curtains-short-term-rentals",
+    "answer": "Choose curtains by the care method, how often guests operate them and the fit of the hardware. Use fabrics staff can clean on the actual schedule and make sure panels move without snagging furniture or rubbing the floor. Test privacy and light control before repeating the setup.",
+    "sections": [
+      [
+        "Check the operating position",
+        "Stand where guests will open the curtains. Check whether a chair, side table or window handle makes it awkward. Choose track or rod parts appropriate to the position and preserve normal access and clearance with panels open and closed."
+      ],
+      [
+        "Compare cleaning methods",
+        "Read the instructions for the exact fabric, any blackout lining and hardware. Review whether regular laundering, spot cleaning or outside service is practical. Factor in drying time and check an appropriate sample before buying duplicates."
+      ],
+      [
+        "Retain replacement details",
+        "Record panel and track sizes, material and components. Keep spares where high-use rooms can need them and take a reset photo of the expected daytime position. Test the panels early in the morning as well."
+      ]
+    ],
+    "topic": "Design and staging",
+    "description": "Choose curtains by the care method, how often guests operate them and the fit of the hardware.",
+    "related": [
+      [
+        "/resources/guides/measurement-photo-brief/",
+        "Record the site's layout and measurements"
+      ]
+    ],
+    "workbook_id": 614,
+    "workbook_topic": "Decor and styling",
+    "related_questions": [
+      "decorate-your-airbnb-with-existing-furniture"
+    ]
+  }
+]
