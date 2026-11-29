@@ -6,7 +6,7 @@ REPO=Path(__file__).resolve().parents[1]
 ROOT=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else REPO
 DATA=json.loads((REPO/'scripts/commercial-comparisons.json').read_text())
 def link(u,t):return '<a href="'+e(u,quote=True)+'">'+e(t)+'</a>'
-def update(route,title,description,body):
+def update(route,title,description,body,revision_date='2026-11-18'):
  f=ROOT/route.lstrip('/')
  if route.endswith('/'):f=f/'index.html'
  if not f.exists():raise RuntimeError('Missing comparison owner: '+route)
@@ -33,7 +33,7 @@ def update(route,title,description,body):
      if 'headline' in v:v['headline']=title
      if 'name' in v:v['name']=title
      v['description']=description
-     if 'dateModified' in v:v['dateModified']='2026-11-18'
+     if 'dateModified' in v:v['dateModified']=revision_date
     for x in v.values():walk(x)
    elif isinstance(v,list):
     for x in v:walk(x)
@@ -44,8 +44,8 @@ def update(route,title,description,body):
   xml=sitemap.read_text()
   def dated(m):
    if '<loc>'+DATA['origin']+route+'</loc>' not in m[0]:return m[0]
-   if '<lastmod>' in m[0]:return re.sub(r'<lastmod>.*?</lastmod>','<lastmod>2026-11-18</lastmod>',m[0])
-   return m[0].replace('</url>','<lastmod>2026-11-18</lastmod></url>')
+   if '<lastmod>' in m[0]:return re.sub(r'<lastmod>.*?</lastmod>',f'<lastmod>{revision_date}</lastmod>',m[0])
+   return m[0].replace('</url>',f'<lastmod>{revision_date}</lastmod></url>')
   nxt=re.sub(r'<url>.*?</url>',dated,xml,flags=re.S)
   if nxt!=xml:sitemap.write_text(nxt)
 alternative_descriptions = {
@@ -58,6 +58,11 @@ alternative_descriptions = {
     "Minoan": "Compare Minoan alternatives for sourcing hospitality furniture, managing orders and setting up a rental. Check shipping and installation separately.",
     "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
 }
+alternative_revision_dates = {
+    '/alternatives/fulhaus-alternative/': '2026-11-29',
+    '/alternatives/hostgpo-alternative/': '2026-11-29',
+    '/alternatives/minoan-alternative/': '2026-11-29',
+}
 for p in DATA['providers']:
  brand=DATA['brand'];direct=p['direct'];alt=p['alternative']
  shared='<p><strong>Official source checked November 18, 2026:</strong> '+e(p['fact'])+' '+link(p['url'],'Read the provider’s own site')+'.</p>'
@@ -67,7 +72,8 @@ for p in DATA['providers']:
   description='Compare MyBnBDesign and Showplace rental setup options, from owner installation to white-glove service. Check receiving, assembly and final handoff.'
  update(direct,brand+' vs '+p['name']+': Scope & Best Fit',description,body)
  altbody='<h2>Start your shortlist with '+e(brand)+'</h2><p>'+e(p['reason'])+'</p><p>'+link(direct,brand+' vs '+p['name']+': compare our service directly')+'</p>'+shared+'<p>Compare the same project brief and complete cost across providers. An unlisted service is unconfirmed, not proof that it is unavailable.</p><p>'+link(DATA['cta'],DATA['cta_text'])+'</p>'
- update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody)
+ update(alt,p['name']+' Alternatives: Why Choose '+brand+'?', alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody,
+        revision_date=alternative_revision_dates.get(alt,'2026-11-18'))
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
 # Point readers to the full libraries from the homepage shortlist.
