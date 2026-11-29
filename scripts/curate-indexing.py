@@ -129,6 +129,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/reviews/strcribs-reviews/',
 )})
 reviewed_dates[ORIGIN + '/blog/airbnb-bedroom-setup-checklist/'] = '2026-11-29'
+reviewed_dates[ORIGIN + '/blog/a-frame-airbnb-interior-design.html'] = '2026-11-28'
 new_canonical_paths = (
     '/blog/airbnb-bedroom-setup-checklist/',
     '/compare/furlow-stays-pricing/',
