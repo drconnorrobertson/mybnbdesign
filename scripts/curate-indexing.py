@@ -183,6 +183,8 @@ new_canonical_paths = (
     '/markets/newport-news-va.html',
     '/markets/salem-or.html',
     '/markets/aurora-il.html',
+    '/markets/santa-rosa-ca.html',
+    '/markets/eugene-or.html',
     '/markets/santa-clarita-ca.html',
     '/markets/fremont-ca.html',
     '/markets/baton-rouge-la.html',
