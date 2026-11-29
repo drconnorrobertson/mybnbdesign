@@ -192,6 +192,11 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         ))
     if decision.slug == "designer-scope" and scenario.slug == "lake-house":
         other.append(link("/blog/lake-house-airbnb-interior-design.html", "Lake-house Airbnb interior design guide"))
+    if decision.slug == "design-cost" and scenario.slug == "a-frame":
+        other.append(link(
+            "/blog/a-frame-airbnb-interior-design.html#a-frame-installed-furnishing-budget",
+            "Measurements to take before pricing A-frame furniture",
+        ))
     priorities = scenario.priorities.rsplit(" and ", 1)[0].split(", ", 1) + [scenario.priorities.rsplit(" and ", 1)[-1]]
     checks = "".join(f"<li>{html.escape(item.capitalize())}</li>" for item in priorities)
     response, review = notes
