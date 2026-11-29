@@ -169,8 +169,10 @@
     "workbook_id": 255,
     "workbook_topic": "Living room",
     "related_questions": [
+      "accent-chair-type-vacation-rental",
       "sofa-material-high-turnover-rental",
-      "accent-chair-type-vacation-rental"
+      "sofa-size-airbnb-living-room",
+      "sofa-type-short-term-rental-living-room"
     ],
     "long_form": true
   },
