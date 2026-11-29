@@ -45,6 +45,10 @@ for (const entry of fs.readdirSync(markets)) {
  if (!marketDirectory.test(html)) {
   links.push('<p>Comparing locations? <a href="/markets/">Browse all vacation rental design markets</a>.</p>');
  }
+ const quoteRoute = '/contact.html#furnishing-quote-before-closing';
+ if (!html.includes('#furnishing-quote-before-closing')) {
+  links.push('<p>Have a room list and target setup date? <a href="' + quoteRoute + '">Request an itemized furnishing quote</a> for delivery, assembly and installation.</p>');
+ }
  if (!links.length) continue;
  const mainEnd = html.lastIndexOf('</main>');
  const end = mainEnd < 0 ? html.indexOf('<footer') : mainEnd;
