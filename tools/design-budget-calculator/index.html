@@ -1111,12 +1111,14 @@
         }
 
         function calculateBudget() {
-            const sqft = parseFloat(document.getElementById('sqft').value);
+            const wrapper = document.getElementById('resultsWrapper');
+            wrapper.classList.remove('visible');
+            const sqft = Number(document.getElementById('sqft').value);
             const market = document.getElementById('market').value;
             const style = document.getElementById('style').value;
 
             // Validation
-            if (!sqft || sqft < 200 || sqft > 10000) {
+            if (!Number.isFinite(sqft) || sqft < 200 || sqft > 10000) {
                 alert('Please enter a property size between 200 and 10,000 square feet.');
                 return;
             }
@@ -1155,7 +1157,6 @@
             }));
 
             // Show results
-            const wrapper = document.getElementById('resultsWrapper');
             wrapper.classList.add('visible');
 
             // Summary text
