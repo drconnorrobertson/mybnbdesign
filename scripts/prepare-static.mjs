@@ -32,13 +32,13 @@ execFileSync(process.execPath,[path.join(repo,'scripts/search-intent.mjs'),'--wr
 
 
 const markets = path.join(out, 'markets');
-const furnishingResource = /href="[^"]*\/(?:faq\/pricing\/|faq-pricing\.html|[^"]*furnishing-package\/|[^"]*landed-furnishing-cost\/|[^"]*furnishing-quotes[^"]*|[^"]*pricing\/)/i;
+const furnishingBudget = /href=["'](?:https:\/\/(?:www\.)?mybnbdesign\.com)?\/(?:faq\/pricing\/|resources\/guides\/landed-furnishing-cost\/)(?:[?#][^"']*)?["']/i;
 for (const entry of fs.readdirSync(markets)) {
  if (entry === 'index.html' || !entry.endsWith('.html')) continue;
  const file = path.join(markets, entry);
  const html = fs.readFileSync(file, 'utf8');
  const links = [];
- if (!furnishingResource.test(html)) {
+ if (!furnishingBudget.test(html)) {
   links.push('<p>Planning a furnishing budget? Use the <a href="/resources/guides/landed-furnishing-cost/">installed furnishing cost guide</a> to compare design, products, delivery and setup on the same scope.</p>');
  }
  const marketDirectory = /href="(?:https:\/\/www\.mybnbdesign\.com)?\/markets\/?"/i;
