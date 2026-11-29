@@ -499,6 +499,24 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/centennial-co.html',
     '/markets/downey-ca.html',
 )})
+# Provider guides revised to link to related shortlist comparisons.
+reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
+    '/compare/companies/mybnbdesign-vs-belo-home-styling/',
+    '/compare/belo-home-styling-pricing/',
+    '/compare/companies/mybnbdesign-vs-design-vision-studio/',
+    '/compare/design-vision-studio-pricing/',
+    '/compare/companies/mybnbdesign-vs-euphoria-interiors/',
+    '/compare/euphoria-interiors-pricing/',
+    '/compare/companies/mybnbdesign-vs-extra-nest/',
+    '/compare/extra-nest-pricing/',
+    '/compare/companies/mybnbdesign-vs-magic-interiors/',
+    '/compare/magic-interiors-pricing/',
+    '/compare/companies/mybnbdesign-vs-rankin-design/',
+    '/compare/rankin-design-pricing/',
+    '/compare/companies/mybnbdesign-vs-the-design-bar-interiors/',
+    '/compare/the-design-bar-interiors-pricing/',
+)})
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
