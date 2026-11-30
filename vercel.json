@@ -257,6 +257,14 @@
   ],
   "rewrites": [
     {
+      "source": "/check-in",
+      "destination": "/check-in.html"
+    },
+    {
+      "source": "/check-in/",
+      "destination": "/check-in.html"
+    },
+    {
       "source": "/onboarding",
       "destination": "/onboarding.html"
     },
