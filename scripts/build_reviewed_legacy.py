@@ -33,6 +33,12 @@ def worksheet(route,fields):
 def write(route,title,description,body,kind,source=None):
  p=path(route);assert p.exists(),route
  old=p.read_text();published=re.search(r'"datePublished"\s*:\s*"(\d{4}-\d{2}-\d{2})',old)
+ # Preserve the checked-in Awning editorial review when refreshing legacy pages.
+ if route == '/reviews/awning-design-reviews/' and 'id="awning-review-proposal-and-handoff"' in old:
+  article=re.search(r'<article>(.*?)</article>',old,flags=re.S)[1]
+  plain=html.unescape(re.sub('<[^>]+>',' ',article))
+  manifest.append(dict(route=route,title=title,kind=kind,source='https://awning.com/vacation-rental-furnishing',words=len(plain.split()),reviewed='2026-12-10',changes='Preserved verified editorial buyer workflow and evidence'))
+  return
  crumbs=[('/','Home'),('/resources/','Design decisions'),(route,title)]
  p.write_text(ui.shell(title,description,route,'<div class="host-library reviewed-design"><article><p class="label">Owner decision guide · Reviewed October 13, 2026</p><h1>'+h(title)+'</h1>'+body+'</article></div>',crumbs,article=True,published=published[1] if published else ui.DATE))
  plain=re.sub('<[^>]+>',' ',body);manifest.append(dict(route=route,title=title,kind=kind,source=source,words=len(html.unescape(plain).split()),reviewed='2026-10-13',changes='Replaced unsupported comparisons/ratings with evidence, owner decisions and crawlable related guides'))
@@ -64,6 +70,8 @@ for key,p in APPROACHES.items():
  body+=section('Apply the approach to a real rental','Start with guest routines and the constraints of the property before evaluating the sales presentation. Identify the rooms, retained furniture, delivery route and operating date. A service label or retail brand cannot answer those questions for you. Make the intended finished condition part of the brief so each proposed approach has the same destination.')
  body+=section('Worked planning scenario',p['scenario']+' This scenario is hypothetical and does not describe a provider’s completed project.')
  body+=section('Acceptance evidence',p['test'])
+ if key=='hotel-design-firm':
+  body+=(ROOT/'content/legacy_review/hotel-design-firm-purchasing.fragment').read_text(encoding='utf-8')
  body+=worksheet(route,[p['focus'],'Business or product identity','Measured room and delivery path','Product or deliverable specification','Landed cost and excluded work','Named execution lead',p['test']])+common+workflow
  body+='<h2>Related planning tools</h2><p>'+safe_link(p['related'],'Use the related design guide')+' · '+safe_link('/learn/reference/','Inspect component-level workbooks')+' · '+safe_link('/resources/guides/quote-scope-comparison/','Compare written proposals')+'.</p>'
  if source:body+='<h2>Source and scope</h2><p>'+link(source,'Official provider material')+'. Reviewed October 13, 2026. Historical material is identified in the text; it does not establish current package availability. MyBnBDesign publishes this guide and has a commercial interest in design services.</p>'
@@ -129,6 +137,8 @@ robots=ROOT/'robots.txt';text=robots.read_text();line='Sitemap: '+ORIGIN+'/sitem
 if line not in text:robots.write_text(text.rstrip()+'\n'+line+'\n')
 # Replace the old testimonial hub: its aggregate score and quotes lacked verified records.
 hub_body='<p class="label">Provider evidence and service scope</p><h1>STR design service reviews and owner evidence</h1><p>Use these guides to understand published services, implementation responsibilities and the evidence to request before choosing a design team. MyBnBDesign publishes this directory and may compete with the providers discussed. It does not provide an independent customer-rating aggregate.</p><h2>Evaluate the evidence behind a review</h2><p>A customer review should identify the relevant project and service tier. Distinguish the owner’s account of design work from a guest’s review of the completed stay. Check the original source and date, and ask whether the work resembles your property, budget and implementation model. A testimonial can describe an experience without establishing typical outcomes.</p><p>The prior numerical score, review total and unattributed-to-verifiable-source testimonial collection on this hub have been removed. No replacement star score or aggregate performance result is asserted. For MyBnBDesign, start with the published portfolio and request project-specific evidence and a written scope.</p><h2>Read the service reviews</h2><ul>'+''.join('<li>'+link(reviews[k],PROFILES[k]['name']+' service review and evidence checklist')+'</li>' for k in REVIEW_KEYS)+'</ul><h2>Check MyBnBDesign’s project fit</h2><p>'+link('/mybnbdesign-reviews/','Evaluate MyBnBDesign evidence')+' · '+link('/portfolio.html','Review the published portfolio')+' · '+link('/services.html','Review services and request a scope')+'.</p><h2>Compare scope before price</h2><p>Bring the same measured plan and retained-item inventory to each candidate. Ask who orders, receives, installs and accepts the finished rooms, and compare the complete project cost after assigning excluded work. A provider’s lowest advertised package is not a quote for your property.</p><p>'+link('/resources/guides/quote-scope-comparison/','Use the proposal-comparison guide')+' · '+link('/best-airbnb-design-companies/','Build a design-company shortlist')+' · '+link('/compare/','Compare design and furnishing approaches')+'.</p>'
+hub_evidence=(ROOT/'content/legacy_review/reviews-hub-evidence.fragment').read_text(encoding='utf-8')
+hub_body=hub_body.replace('<h2>Read the service reviews</h2>',hub_evidence+'<h2>Read the service reviews</h2>',1)
 (ROOT/'reviews/index.html').write_text(ui.shell('STR design reviews: service scope and evidence','Evaluate STR design services with sourced provider reviews, implementation questions and a clear owner-evidence checklist.','/reviews/','<div class="host-library reviewed-design"><article>'+hub_body+'</article></div>',[('/','Home'),('/reviews/','Service reviews')]))
 
 # All reviewed owners get both incoming discovery and meaningful onward routes.
