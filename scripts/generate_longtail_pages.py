@@ -403,6 +403,17 @@ more_howtos = [
 
 for keyword, title, desc in more_howtos:
     kw_slug = slug(keyword)
+    # Preserve the checked-in phased refresh guide during manual regeneration.
+    if kw_slug == "how-to-refresh-airbnb-without-full-redesign":
+        editorial_path = f"blog/{kw_slug}/index.html"
+        if os.path.isfile(editorial_path):
+            with open(editorial_path, encoding="utf-8") as editorial_page:
+                howto_pages.append({
+                    "path": editorial_path,
+                    "title": title,
+                    "content": editorial_page.read(),
+                })
+            continue
     topic = keyword.replace("how to ", "").replace("airbnb", "Airbnb")
     
     sections = [
@@ -459,6 +470,10 @@ for keyword, title, desc in more_howtos:
             internal_links
         )
     }
+    # Preserve the checked-in hot tub guide during manual regeneration.
+    if page["path"] == "blog/how-to-add-hot-tub-to-airbnb/index.html" and os.path.isfile(page["path"]):
+        with open(page["path"], encoding="utf-8") as editorial_page:
+            page["content"] = editorial_page.read()
     howto_pages.append(page)
 
 # Add the detailed how-to pages
@@ -661,6 +676,10 @@ for style_name, title, style_adj, elements, intro in styles:
             internal_links
         )
     }
+    # Preserve the checked-in industrial guide during manual regeneration.
+    if page["path"] == "blog/industrial-airbnb-design/index.html" and os.path.isfile(page["path"]):
+        with open(page["path"], encoding="utf-8") as editorial_page:
+            page["content"] = editorial_page.read()
     style_pages.append(page)
 
 print(f"Generated {len(style_pages)} style pages")
@@ -675,9 +694,19 @@ print(f"\nTotal pages generated: {len(all_pages)}")
 output_dir = "."  # Write to repo root in GitHub Actions
 os.makedirs(output_dir, exist_ok=True)
 
+# These editorial guides are maintained in checked-in HTML.
+editorial_paths = {
+    "blog/how-to-design-airbnb-for-couples/index.html",
+    "blog/best-washer-dryer-for-airbnb/index.html",
+    "blog/best-toaster-for-airbnb/index.html",
+}
+
 manifest = []
 for page in all_pages:
     filepath = os.path.join(output_dir, page["path"])
+    if page["path"] in editorial_paths and os.path.isfile(filepath):
+        manifest.append({"path": page["path"], "title": page["title"]})
+        continue
     os.makedirs(os.path.dirname(filepath), exist_ok=True)
     with open(filepath, "w") as f:
         f.write(page["content"])
@@ -826,6 +855,9 @@ with open(manifest_path) as f:
 
 for page in extra_pages:
     filepath = os.path.join(output_dir, page["path"])
+    if page["path"] in editorial_paths and os.path.isfile(filepath):
+        manifest.append({"path": page["path"], "title": page["title"]})
+        continue
     os.makedirs(os.path.dirname(filepath), exist_ok=True)
     with open(filepath, "w") as f:
         f.write(page["content"])
