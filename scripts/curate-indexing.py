@@ -635,6 +635,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/aurora-il.html': 'aurora-il-fox-river-stair-fit',
     '/markets/newport-news-va.html': 'newport-news-hosted-porch-furnishing',
     '/markets/elk-grove-ca.html': 'elk-grove-license-dining-and-furnishing',
     '/markets/clarksville-tn.html': 'clarksville-riverwalk-relocation-furnishing',
@@ -648,6 +649,7 @@ for route, section_id in {
     '/markets/akron-oh.html': 'akron-towpath-entry-and-furnishing',
     '/markets/glendale-ca.html': 'glendale-ca-hosted-layout-and-furnishing',
     '/markets/cary-nc.html': 'cary-visit-length-and-furnishing',
+    '/markets/salem-or.html': 'salem-or-license-riverfront-and-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
