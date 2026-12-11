@@ -1257,6 +1257,18 @@ ET.indent(tree)
 tree.write(primary_sitemap, encoding='utf-8', xml_declaration=True)
 
 quote_checklist = '/airbnb-furnishing-quotes-comparison-checklist.html'
+
+quote_checklist_path = OUT / quote_checklist.lstrip('/')
+quote_checklist_html = quote_checklist_path.read_text(encoding='utf-8')
+quote_decision_heading = '<h2>Work through the decision</h2>'
+assert quote_checklist_html.count(quote_decision_heading) == 1
+quote_shortlist = '<p id="shortlist-suppliers-before-comparing-quotes">If you still need bidders, compare <a href="/compare/best-airbnb-furniture-packages/">Airbnb furniture package suppliers by installation and handoff</a>. Send the room inventory below only to suppliers that can reach your address and name who will accept deliveries.</p>'
+if 'id="shortlist-suppliers-before-comparing-quotes"' not in quote_checklist_html:
+    quote_checklist_path.write_text(
+        quote_checklist_html.replace(quote_decision_heading, quote_shortlist + '\n' + quote_decision_heading),
+        encoding='utf-8',
+    )
+
 quote_paths = {
     quote_checklist,
     '/resources/guides/quote-scope-comparison/',
