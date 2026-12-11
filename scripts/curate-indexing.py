@@ -1221,6 +1221,12 @@ new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-selah-collective/'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-studio-melencion/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-studio-melencion/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-curated-designs-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-curated-designs-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-11'
+new_canonical_paths += ('/compare/best-airbnb-furniture-packages/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
