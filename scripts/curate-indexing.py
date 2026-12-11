@@ -150,6 +150,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-str-refresh/',
     '/compare/companies/doorstep-furnishing-vs-rankin-design/',
     '/compare/companies/doorstep-furnishing-vs-str-refresh/',
+    '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -581,6 +582,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rankin-design/'] =
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = '2026-12-10'
 
