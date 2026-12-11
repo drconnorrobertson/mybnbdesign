@@ -156,6 +156,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
+    '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -589,10 +590,13 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-launch/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/gio-design-company-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-gio-design-company/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-enchanted-home-studio/'] = '2026-12-10'
@@ -729,6 +733,7 @@ for route, section_id in {
     '/markets/thornton-co.html': 'thornton-co-split-level-and-rail-arrival',
     '/markets/midland-tx.html': 'midland-tx-project-housing-and-shift-change',
     '/markets/rockford-il.html': 'rockford-il-registration-and-tournament-turnover',
+    '/markets/columbia-sc.html': 'columbia-sc-frontage-and-porch-furnishing',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -736,6 +741,7 @@ for route, section_id in {
         reviewed_dates[ORIGIN + route] = '2026-12-11' if route in {
             '/markets/midland-tx.html',
             '/markets/rockford-il.html',
+            '/markets/columbia-sc.html',
         } else '2026-12-10'
 
 for file in OUT.glob('sitemap*.xml'):
