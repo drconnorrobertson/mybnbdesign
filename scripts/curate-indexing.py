@@ -719,6 +719,9 @@ reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-bnbready-rooms/'] =
 
 new_canonical_paths += ('/compare/companies/acm-interiors-vs-doorstep-furnishing/',)
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-doorstep-furnishing/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-well-hosted-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-well-hosted-design/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/sterling-heights-mi.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
@@ -737,6 +740,7 @@ reviewed_dates[ORIGIN + '/compare/drift-interiors-pricing/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/vacay-rental-design-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/turnkey-bnb-design-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/str-design-lab-pricing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
