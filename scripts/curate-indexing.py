@@ -640,6 +640,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/shreveport-la.html': 'shreveport-permit-arrival-and-freight',
     '/markets/rancho-cucamonga-ca.html': 'rancho-cucamonga-hosted-arrival-and-patio',
     '/markets/aurora-il.html': 'aurora-il-fox-river-stair-fit',
     '/markets/newport-news-va.html': 'newport-news-hosted-porch-furnishing',
@@ -658,6 +659,7 @@ for route, section_id in {
     '/markets/salem-or.html': 'salem-or-license-riverfront-and-furnishing',
     '/markets/santa-rosa-ca.html': 'santa-rosa-city-permit-and-furnishing',
     '/markets/eugene-or.html': 'eugene-city-registration-and-furnishing',
+    '/markets/pembroke-pines-fl.html': 'pembroke-pines-address-and-patio-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
