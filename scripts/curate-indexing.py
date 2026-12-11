@@ -142,7 +142,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/markets/west-palm-beach-fl.html',
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
-reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-12-11'
 new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
@@ -152,6 +152,7 @@ new_canonical_paths = (
     '/compare/companies/doorstep-furnishing-vs-str-refresh/',
     '/compare/companies/bnbready-rooms-vs-gio-design-company/',
     '/compare/companies/bnbready-rooms-vs-str-launch/',
+    '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
@@ -586,6 +587,7 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-launch/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
@@ -596,6 +598,7 @@ reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/resources/guides/guest-towel-drying-plan/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/resources/furniture-damage-claim-workflow/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-photography-tips.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/design-airbnb-like-pro-without-hiring/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/increase-airbnb-revenue-interior-design/'] = '2026-12-10'
@@ -720,11 +723,12 @@ for route, section_id in {
     '/markets/pomona-ca.html': 'pomona-ca-hosted-room-furnishing-plan',
     '/markets/waco-tx.html': 'waco-tx-license-and-family-arrival',
     '/markets/thornton-co.html': 'thornton-co-split-level-and-rail-arrival',
+    '/markets/midland-tx.html': 'midland-tx-project-housing-and-shift-change',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
-        reviewed_dates[ORIGIN + route] = '2026-12-10'
+        reviewed_dates[ORIGIN + route] = '2026-12-11' if route == '/markets/midland-tx.html' else '2026-12-10'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
