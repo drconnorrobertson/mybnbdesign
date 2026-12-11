@@ -1450,6 +1450,15 @@ new_canonical_paths += ('/compare/companies/belo-home-styling-vs-well-hosted-des
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-foundhomeco/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/showplace-vs-foundhomeco/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-mg-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-mg-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-studio-melencion/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/madisyn-b-interior-design-vs-studio-melencion/',)
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-furnishr/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-furnishr/',)
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-bella-palazzo/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/michael-interieurs-vs-bella-palazzo/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
