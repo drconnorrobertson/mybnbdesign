@@ -640,6 +640,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/killeen-tx.html': 'killeen-inspection-bedroom-inventory',
     '/markets/denton-tx.html': 'denton-registration-transit-and-dining',
     '/markets/lancaster-ca.html': 'lancaster-ca-desert-entry-and-patio',
     '/markets/murfreesboro-tn.html': 'murfreesboro-campus-greenway-furnishing',
@@ -668,6 +669,7 @@ for route, section_id in {
     '/markets/oceanside-ca.html': 'oceanside-ca-coastal-permits-and-furnishing',
     '/markets/garden-grove-ca.html': 'garden-grove-zoning-and-furnished-tenancy',
     '/markets/springfield-mo.html': 'springfield-mo-permit-and-furnishing',
+    '/markets/roseville-ca.html': 'roseville-ca-primary-residence-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
