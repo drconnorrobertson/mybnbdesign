@@ -156,6 +156,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-design-vision-stud
 reviewed_dates[ORIGIN + '/compare/companies/design-vision-studio-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/design-vision-studio-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/colormybnb-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/built-by-niki-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/designed-by-ash-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
@@ -730,6 +731,9 @@ reviewed_dates[ORIGIN + '/markets/santa-clara-ca.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-staystyled/',)
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-staystyled/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/abilene-tx.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-str-design-lab/',)
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-design-lab/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/norman-ok.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
@@ -740,6 +744,7 @@ reviewed_dates[ORIGIN + '/compare/moxie-and-co-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-11'
 
 new_canonical_paths += ('/alternatives/blue-beetle-interiors-alternative/',)
+new_canonical_paths += ('/alternatives/built-by-niki-alternative/',)
 reviewed_dates[ORIGIN + '/alternatives/blue-beetle-interiors-alternative/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/alternatives/fl-vacation-interiors-alternative/'] = '2026-12-11'
