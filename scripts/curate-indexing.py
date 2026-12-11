@@ -1005,6 +1005,8 @@ new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-designs-to-amaze/'
 reviewed_dates[ORIGIN + '/compare/designs-by-lren-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-designs-to-amaze/'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/compare/envision-staging-design-pricing/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
