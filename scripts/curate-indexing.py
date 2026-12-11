@@ -588,6 +588,7 @@ reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/furniture-package-vs-custom-plan/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/matching-bedroom-sets-vs-mixed-furniture/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-designed-by-ash/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-moxie-and-co/'] = '2026-12-10'
