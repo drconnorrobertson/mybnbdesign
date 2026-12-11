@@ -1141,6 +1141,9 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-the-rentals-d
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-furlow-stays/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-the-rentals-design-desk/', '/compare/companies/built-by-niki-vs-furlow-stays/')
 
+reviewed_dates[ORIGIN + '/compare/companies/rankin-design-vs-furlow-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/rankin-design-vs-furlow-stays/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
