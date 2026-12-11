@@ -1318,6 +1318,12 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-blue-olive-property/'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-blue-olive-property/',)
 reviewed_dates[ORIGIN + '/markets/branson-mo.html'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/markets/breckenridge-co.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/fredericksburg-tx.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/hilton-head-sc.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-keeper-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-keeper-design-studio/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
