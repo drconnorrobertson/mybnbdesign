@@ -640,6 +640,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/lancaster-ca.html': 'lancaster-ca-desert-entry-and-patio',
     '/markets/murfreesboro-tn.html': 'murfreesboro-campus-greenway-furnishing',
     '/markets/fort-collins-co.html': 'fort-collins-zoning-bike-winter-furnishing',
     '/markets/shreveport-la.html': 'shreveport-permit-arrival-and-freight',
@@ -664,6 +665,7 @@ for route, section_id in {
     '/markets/pembroke-pines-fl.html': 'pembroke-pines-address-and-patio-furnishing',
     '/markets/surprise-az.html': 'surprise-az-license-and-shade-furnishing',
     '/markets/oceanside-ca.html': 'oceanside-ca-coastal-permits-and-furnishing',
+    '/markets/garden-grove-ca.html': 'garden-grove-zoning-and-furnished-tenancy',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
