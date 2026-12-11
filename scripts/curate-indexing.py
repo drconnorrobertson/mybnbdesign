@@ -145,6 +145,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-moxie-and-co/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-fl-vacation-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/'] = '2026-12-11'
 new_canonical_paths = (
@@ -157,6 +158,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-gio-design-company/',
     '/compare/companies/bnbready-rooms-vs-str-launch/',
     '/compare/companies/bnbready-rooms-vs-hostgpo/',
+    '/compare/companies/bnbready-rooms-vs-moxie-and-co/',
     '/compare/companies/bnbready-rooms-vs-fl-vacation-interiors/',
     '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/',
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
@@ -659,6 +661,9 @@ reviewed_dates[ORIGIN + '/compare/moxie-and-co-pricing/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-11'
 
+new_canonical_paths += ('/alternatives/blue-beetle-interiors-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/blue-beetle-interiors-alternative/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -782,6 +787,7 @@ for route, section_id in {
     '/markets/elizabeth-nj.html': 'elizabeth-nj-owner-occupied-and-rail-arrival',
     '/markets/victorville-ca.html': 'victorville-ca-shift-stay-and-installed-bid',
     '/markets/round-rock-tx.html': 'round-rock-tx-tournament-turnover-and-bids',
+    '/markets/jackson-ms.html': 'jackson-ms-hospital-visit-and-livability-bids',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -798,6 +804,7 @@ for route, section_id in {
             '/markets/elizabeth-nj.html',
             '/markets/victorville-ca.html',
             '/markets/round-rock-tx.html',
+            '/markets/jackson-ms.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
