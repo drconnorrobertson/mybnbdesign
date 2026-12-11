@@ -770,6 +770,7 @@ reviewed_dates[ORIGIN + '/markets/simi-valley-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/rochester-mn.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/lafayette-la.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/vallejo-ca.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/concord-ca.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-foundhomeco/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-foundhomeco/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-design-for-penthouse-properties/'] = '2026-12-11'
