@@ -835,6 +835,8 @@ reviewed_dates[ORIGIN + '/compare/companies/azure-design-studio-vs-zava-designs/
 reviewed_dates[ORIGIN + '/compare/azure-design-studio-pricing/'] = '2026-12-11'
 new_canonical_paths += ('/alternatives/azure-design-studio-alternative/',)
 reviewed_dates[ORIGIN + '/alternatives/azure-design-studio-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/azure-design-studio-vs-bnbready-rooms/',)
+reviewed_dates[ORIGIN + '/compare/companies/azure-design-studio-vs-bnbready-rooms/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-furniture-durability-guide.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-on-design-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-on-design-interiors/'] = '2026-12-11'
