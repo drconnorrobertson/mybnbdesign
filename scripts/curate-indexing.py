@@ -1096,6 +1096,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-happy-place-i
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-built-by-niki/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-happy-place-interiors/', '/compare/companies/hostgpo-vs-built-by-niki/')
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-parklin-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-selah-collective/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-selah-collective/', '/compare/companies/michael-interieurs-vs-built-by-niki/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
