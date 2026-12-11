@@ -148,6 +148,7 @@ new_canonical_paths = (
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
     '/compare/companies/bnbready-rooms-vs-rankin-design/',
     '/compare/companies/doorstep-furnishing-vs-rankin-design/',
+    '/compare/companies/doorstep-furnishing-vs-str-refresh/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -577,7 +578,9 @@ reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-doorstep-furnishing/'
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-bnbready-rooms/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = '2026-12-10'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
