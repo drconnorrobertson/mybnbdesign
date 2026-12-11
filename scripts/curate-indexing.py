@@ -1312,6 +1312,12 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-hayes-and-co-interior
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-drift-interiors/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-drift-interiors/',)
 
+reviewed_dates[ORIGIN + '/markets/bradenton-fl.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/davenport-fl.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-blue-olive-property/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-blue-olive-property/',)
+reviewed_dates[ORIGIN + '/markets/branson-mo.html'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
