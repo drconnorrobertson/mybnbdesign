@@ -642,6 +642,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/bellevue-wa.html': 'bellevue-entry-seating-and-access',
     '/markets/hollywood-fl.html': 'hollywood-florida-elevator-and-beach-reset',
     '/markets/sunnyvale-ca.html': 'sunnyvale-hosted-suite-and-workspace',
     '/markets/macon-ga.html': 'macon-bibb-permit-porch-and-upholstery',
@@ -683,6 +684,7 @@ for route, section_id in {
     '/markets/kansas-city-ks.html': 'kansas-city-ks-duplex-and-permit-furnishing',
     '/markets/hayward-ca.html': 'hayward-ca-adu-and-tenant-storage',
     '/markets/lakewood-co.html': 'lakewood-co-primary-residence-and-artline',
+    '/markets/springfield-ma.html': 'springfield-ma-owner-adjacent-family-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
