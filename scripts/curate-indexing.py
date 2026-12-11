@@ -163,6 +163,7 @@ new_canonical_paths = (
     '/compare/companies/quill-decor-vs-designed-by-ash/',
     '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
     '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/',
+    '/compare/companies/doorstep-furnishing-vs-moxie-and-co/',
     '/compare/companies/amenistays-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
@@ -611,6 +612,7 @@ reviewed_dates[ORIGIN + '/compare/erica-ooh-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-moxie-and-co/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/amenistays-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
@@ -646,6 +648,8 @@ reviewed_dates[ORIGIN + '/resources/guides/boston-medical-academic-furnished-hou
 
 new_canonical_paths += ('/resources/guides/denver-corporate-apartment-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/denver-corporate-apartment-furnishing/'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/compare/blue-beetle-interiors-pricing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -767,6 +771,7 @@ for route, section_id in {
     '/markets/syracuse-ny.html': 'syracuse-ny-winter-handoff-and-duplex-furnishing',
     '/markets/meridian-id.html': 'meridian-id-family-entry-and-dining-plan',
     '/markets/miramar-fl.html': 'miramar-fl-registered-layout-and-patio-bid',
+    '/markets/elizabeth-nj.html': 'elizabeth-nj-owner-occupied-and-rail-arrival',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -780,6 +785,7 @@ for route, section_id in {
             '/markets/syracuse-ny.html',
             '/markets/meridian-id.html',
             '/markets/miramar-fl.html',
+            '/markets/elizabeth-nj.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
