@@ -1335,6 +1335,12 @@ reviewed_dates[ORIGIN + '/markets/moab-ut.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/napa-valley-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/outer-banks-nc.html'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/markets/panama-city-beach-fl.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/pigeon-forge-tn.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/poconos-pa.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/smoky-mountains-tn.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/wisconsin-dells-wi.html'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
