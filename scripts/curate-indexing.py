@@ -773,8 +773,13 @@ reviewed_dates[ORIGIN + '/markets/vallejo-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/concord-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/arvada-co.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/odessa-tx.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/cambridge-ma.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furniture-durability-guide.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-on-design-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-on-design-interiors/'] = '2026-12-11'
+
+new_canonical_paths += ('/compare/companies/azure-design-studio-vs-doorstep-furnishing/',)
+reviewed_dates[ORIGIN + '/compare/companies/azure-design-studio-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/coastal-airbnb-design/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-on-design-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-on-design-interiors/'] = '2026-12-11'
