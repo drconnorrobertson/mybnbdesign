@@ -1409,6 +1409,16 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-pineapple-coast/',)
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-happy-place-interiors/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-happy-place-interiors/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-rankin-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-rankin-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-belo-home-styling/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-belo-home-styling/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-design-vision-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-design-vision-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designed-by-ash/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-designed-by-ash/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
