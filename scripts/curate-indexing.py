@@ -847,6 +847,8 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rank-one-stays/'] 
 reviewed_dates[ORIGIN + '/markets/beaumont-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/south-fulton-ga.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/carlsbad-ca.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/sparks-nv.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/gresham-or.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/tyler-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/miami-gardens-fl.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/everett-wa.html'] = '2026-12-11'
