@@ -1468,6 +1468,15 @@ new_canonical_paths += ('/compare/companies/turnkey-bnb-design-vs-fulhaus/',)
 reviewed_dates[ORIGIN + '/compare/companies/upliving-design-vs-mayker-interiors/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/upliving-design-vs-mayker-interiors/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-mayker-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/str-refresh-vs-mayker-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-str-design-lab/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/happy-place-interiors-vs-str-design-lab/',)
+reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-furnish4stay/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/laurie-mattson-interiors-vs-furnish4stay/',)
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-moxie-and-co/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-moxie-and-co/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
