@@ -850,7 +850,6 @@ reviewed_dates[ORIGIN + '/markets/carlsbad-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/san-diego-ca.html'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/mission-beach-seasonal-vacation-rental-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/mission-beach-seasonal-vacation-rental-furnishing/'] = '2026-12-11'
-reviewed_dates[ORIGIN + '/markets/seattle-wa.html'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/seattle-primary-residence-and-secondary-rental-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/seattle-primary-residence-and-secondary-rental-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/davie-fl.html'] = '2026-12-11'
@@ -1111,6 +1110,8 @@ reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/markets/seattle-wa.html'] = '2026-12-11'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
