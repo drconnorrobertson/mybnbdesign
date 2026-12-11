@@ -1194,6 +1194,11 @@ reviewed_dates[ORIGIN + '/alternatives/happy-place-interiors-alternative/'] = '2
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-chady-property-management/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-chady-property-management/',)
 
+reviewed_dates[ORIGIN + '/alternatives/j-squared-home-designs-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/moxie-and-co-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/designs-to-amaze-vs-doorstep-furnishing/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/designs-to-amaze-vs-doorstep-furnishing/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
