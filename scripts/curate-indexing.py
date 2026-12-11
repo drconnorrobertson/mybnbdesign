@@ -753,7 +753,12 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-magic-interiors/']
 reviewed_dates[ORIGIN + '/markets/athens-ga.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-turnkey-bnb-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-turnkey-bnb-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/colormybnb-vs-doorstep-furnishing/',)
+reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/college-station-tx.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-bell-jar-designs/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-bell-jar-designs/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/wilmington-nc.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/magic-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-acm-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-amenistays/'] = '2026-12-11'
