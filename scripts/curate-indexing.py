@@ -129,6 +129,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/compare/companies/str-cribs-vs-toile-oak-interiors/',
     '/reviews/strcribs-reviews/',
 )})
+reviewed_dates[ORIGIN + '/case-studies/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-bedroom-setup-checklist/'] = '2026-11-29'
 reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/blog/a-frame-airbnb-interior-design.html',
@@ -154,6 +155,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-str-launch/',
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
+    '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -589,7 +591,9 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-gio-design-company
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-gio-design-company/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-enchanted-home-studio/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-the-nested-company/'] = '2026-12-10'
@@ -724,11 +728,15 @@ for route, section_id in {
     '/markets/waco-tx.html': 'waco-tx-license-and-family-arrival',
     '/markets/thornton-co.html': 'thornton-co-split-level-and-rail-arrival',
     '/markets/midland-tx.html': 'midland-tx-project-housing-and-shift-change',
+    '/markets/rockford-il.html': 'rockford-il-registration-and-tournament-turnover',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
-        reviewed_dates[ORIGIN + route] = '2026-12-11' if route == '/markets/midland-tx.html' else '2026-12-10'
+        reviewed_dates[ORIGIN + route] = '2026-12-11' if route in {
+            '/markets/midland-tx.html',
+            '/markets/rockford-il.html',
+        } else '2026-12-10'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
