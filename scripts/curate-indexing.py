@@ -642,6 +642,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/macon-ga.html': 'macon-bibb-permit-porch-and-upholstery',
     '/markets/salinas-ca.html': 'salinas-lawful-furnished-residence',
     '/markets/corona-ca.html': 'corona-permitted-residential-furnishing',
     '/markets/killeen-tx.html': 'killeen-inspection-bedroom-inventory',
@@ -677,6 +678,7 @@ for route, section_id in {
     '/markets/palmdale-ca.html': 'palmdale-ca-parcel-and-workstay-furnishing',
     '/markets/paterson-nj.html': 'paterson-nj-eastside-walkup-furnishing',
     '/markets/alexandria-va.html': 'alexandria-va-permit-and-rail-arrival',
+    '/markets/kansas-city-ks.html': 'kansas-city-ks-duplex-and-permit-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
