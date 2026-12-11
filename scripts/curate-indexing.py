@@ -661,6 +661,7 @@ reviewed_dates[ORIGIN + '/compare/moxie-and-co-pricing/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-11'
 
+new_canonical_paths += ('/alternatives/blue-beetle-interiors-alternative/',)
 reviewed_dates[ORIGIN + '/alternatives/blue-beetle-interiors-alternative/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
