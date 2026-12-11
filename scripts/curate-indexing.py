@@ -1174,6 +1174,11 @@ reviewed_dates[ORIGIN + '/alternatives/yellowwood-atelier-alternative/'] = '2026
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-studio-host/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-studio-host/',)
 
+reviewed_dates[ORIGIN + '/alternatives/magic-interiors-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/belo-home-styling-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-spruced-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-spruced-design-studio/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
