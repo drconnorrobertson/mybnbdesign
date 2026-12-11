@@ -1241,6 +1241,12 @@ new_canonical_paths += ('/alternatives/greylyn-wayne-alternative/',)
 
 reviewed_dates[ORIGIN + '/resources/guides/two-bedroom-airbnb-furnishing-package/'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/alternatives/toscano-interiors-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/toscano-interiors-alternative/',)
+
+reviewed_dates[ORIGIN + '/alternatives/tnt-staging-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/tnt-staging-alternative/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
