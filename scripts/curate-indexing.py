@@ -666,7 +666,7 @@ reviewed_dates[ORIGIN + '/resources/furniture-damage-claim-workflow/'] = '2026-1
 reviewed_dates[ORIGIN + '/airbnb-photography-tips.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/design-airbnb-like-pro-without-hiring/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/increase-airbnb-revenue-interior-design/'] = '2026-12-10'
-reviewed_dates[ORIGIN + '/compare/furniture-package-vs-custom-plan/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/furniture-package-vs-custom-plan/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/matching-bedroom-sets-vs-mixed-furniture/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-designed-by-ash/'] = '2026-12-10'
@@ -1168,6 +1168,11 @@ reviewed_dates[ORIGIN + '/alternatives/pineapple-coast-alternative/'] = '2026-12
 reviewed_dates[ORIGIN + '/alternatives/maukaa-interior-design-studio-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-lush-living-designs/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-lush-living-designs/',)
+
+reviewed_dates[ORIGIN + '/alternatives/mg-interiors-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/yellowwood-atelier-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-studio-host/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-studio-host/',)
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
