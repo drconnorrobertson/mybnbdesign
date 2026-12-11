@@ -741,6 +741,10 @@ reviewed_dates[ORIGIN + '/markets/columbia-mo.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bell-jar-designs-vs-doorstep-furnishing/',)
 reviewed_dates[ORIGIN + '/compare/companies/bell-jar-designs-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/pearland-tx.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/bell-jar-designs-pricing/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-paper-and-onyx/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-paper-and-onyx/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/clovis-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
