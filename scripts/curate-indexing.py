@@ -588,6 +588,7 @@ reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-the-design-bar-interi
 reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/blog/design-airbnb-like-pro-without-hiring/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/furniture-package-vs-custom-plan/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/matching-bedroom-sets-vs-mixed-furniture/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-10'
