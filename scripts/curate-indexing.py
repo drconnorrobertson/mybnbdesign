@@ -1045,6 +1045,9 @@ reviewed_dates[ORIGIN + '/compare/interiors-by-studio-a-pricing/'] = '2026-12-11
 reviewed_dates[ORIGIN + '/compare/paper-and-onyx-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-michael-interieurs/'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/compare/blue-olive-property-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/hayes-and-co-interiors-pricing/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
