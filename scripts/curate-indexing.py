@@ -155,6 +155,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-drift-interiors/']
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-moxie-and-co/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-fl-vacation-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/blue-beetle-interiors-vs-doorstep-furnishing/'] = '2026-12-11'
 new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
@@ -174,6 +175,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-moxie-and-co/',
     '/compare/companies/bnbready-rooms-vs-fl-vacation-interiors/',
     '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/',
+    '/compare/companies/blue-beetle-interiors-vs-doorstep-furnishing/',
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
@@ -673,6 +675,10 @@ reviewed_dates[ORIGIN + '/resources/guides/philadelphia-furnished-apartment-move
 
 new_canonical_paths += ('/resources/guides/austin-project-team-furnished-housing/',)
 reviewed_dates[ORIGIN + '/resources/guides/austin-project-team-furnished-housing/'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/',)
+reviewed_dates[ORIGIN + '/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/blue-beetle-interiors-pricing/'] = '2026-12-11'
@@ -818,6 +824,7 @@ for route, section_id in {
     '/markets/new-haven-ct.html': 'new-haven-ct-campus-arrivals-and-walk-up-bids',
     '/markets/fullerton-ca.html': 'fullerton-ca-campus-arrival-and-permit-first-bids',
     '/markets/torrance-ca.html': 'torrance-hosted-layout-and-installed-bids',
+    '/markets/orange-ca.html': 'orange-ca-old-towne-retention-and-approval',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -841,6 +848,7 @@ for route, section_id in {
             '/markets/new-haven-ct.html',
             '/markets/fullerton-ca.html',
             '/markets/torrance-ca.html',
+            '/markets/orange-ca.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
