@@ -875,6 +875,8 @@ new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-keeper-design-stud
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-keeper-design-studio/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-enchanted-home-studio/',)
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-enchanted-home-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-envision-staging-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-envision-staging-design/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-gio-design-company/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/happy-place-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/enchanted-home-studio-pricing/'] = '2026-12-11'
@@ -1160,6 +1162,7 @@ for route, section_id in {
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/austin-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
