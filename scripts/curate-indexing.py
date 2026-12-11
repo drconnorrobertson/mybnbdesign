@@ -1253,6 +1253,12 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-furnish4stay/',)
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-spruced-design-studio/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-spruced-design-studio/',)
 
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/alternatives/str-launch-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/str-launch-alternative/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
