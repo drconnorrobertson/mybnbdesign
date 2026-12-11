@@ -1250,6 +1250,9 @@ new_canonical_paths += ('/alternatives/tnt-staging-alternative/',)
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-furnish4stay/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-furnish4stay/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-spruced-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-spruced-design-studio/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
