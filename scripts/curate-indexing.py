@@ -154,6 +154,7 @@ new_canonical_paths = (
     '/compare/companies/doorstep-furnishing-vs-str-refresh/',
     '/compare/companies/bnbready-rooms-vs-gio-design-company/',
     '/compare/companies/bnbready-rooms-vs-str-launch/',
+    '/compare/companies/bnbready-rooms-vs-hostgpo/',
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
@@ -593,6 +594,7 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-launch/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-hostgpo/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/gio-design-company-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
@@ -601,6 +603,7 @@ reviewed_dates[ORIGIN + '/compare/companies/quill-decor-vs-designed-by-ash/'] = 
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/hostgpo-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/erica-ooh-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
@@ -610,7 +613,7 @@ reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-enchanted-ho
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-the-nested-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-the-design-bar-interiors/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/'] = '2026-12-10'
-reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/resources/guides/guest-towel-drying-plan/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/resources/furniture-damage-claim-workflow/'] = '2026-12-11'
@@ -629,6 +632,9 @@ reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = 
 new_canonical_paths += ('/resources/guides/osceola-multi-property-vacation-rental-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/osceola-multi-property-vacation-rental-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/kissimmee-fl.html'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/nyc-longer-stay-apartment-furnishing/',)
+reviewed_dates[ORIGIN + '/resources/guides/nyc-longer-stay-apartment-furnishing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -747,6 +753,7 @@ for route, section_id in {
     '/markets/columbia-sc.html': 'columbia-sc-frontage-and-porch-furnishing',
     '/markets/visalia-ca.html': 'visalia-ca-sequoia-day-trip-furnishing',
     '/markets/escondido-ca.html': 'escondido-ca-eligibility-and-slope-furnishing',
+    '/markets/syracuse-ny.html': 'syracuse-ny-winter-handoff-and-duplex-furnishing',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -757,7 +764,10 @@ for route, section_id in {
             '/markets/columbia-sc.html',
             '/markets/visalia-ca.html',
             '/markets/escondido-ca.html',
+            '/markets/syracuse-ny.html',
         } else '2026-12-10'
+
+reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
