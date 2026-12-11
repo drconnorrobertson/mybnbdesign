@@ -314,6 +314,10 @@
     "description": "The cost to furnish an Airbnb is the total of the items guests will use, the work needed to put them into service, and a reserve for changes.",
     "related": [
       [
+        "/airbnb-furnishing-quotes-comparison-checklist.html",
+        "Compare itemized furnishing proposals room by room"
+      ],
+      [
         "/faq/pricing/",
         "Review worked complete furnishing budgets"
       ],
