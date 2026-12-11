@@ -1144,6 +1144,11 @@ new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-the-rentals-d
 reviewed_dates[ORIGIN + '/compare/companies/rankin-design-vs-furlow-stays/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/rankin-design-vs-furlow-stays/',)
 
+reviewed_dates[ORIGIN + '/alternatives/bell-jar-designs-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-tnt-staging/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bell-jar-designs-vs-bnbready-rooms/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/bell-jar-designs-alternative/', '/compare/companies/navilize-vs-tnt-staging/', '/compare/companies/bell-jar-designs-vs-bnbready-rooms/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
