@@ -161,6 +161,7 @@ new_canonical_paths = (
     '/compare/companies/quill-decor-vs-designed-by-ash/',
     '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
     '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/',
+    '/compare/companies/amenistays-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -608,6 +609,8 @@ reviewed_dates[ORIGIN + '/compare/erica-ooh-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/amenistays-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-enchanted-home-studio/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-the-nested-company/'] = '2026-12-10'
@@ -635,6 +638,9 @@ reviewed_dates[ORIGIN + '/markets/kissimmee-fl.html'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/nyc-longer-stay-apartment-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/nyc-longer-stay-apartment-furnishing/'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/boston-medical-academic-furnished-housing/',)
+reviewed_dates[ORIGIN + '/resources/guides/boston-medical-academic-furnished-housing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -754,6 +760,7 @@ for route, section_id in {
     '/markets/visalia-ca.html': 'visalia-ca-sequoia-day-trip-furnishing',
     '/markets/escondido-ca.html': 'escondido-ca-eligibility-and-slope-furnishing',
     '/markets/syracuse-ny.html': 'syracuse-ny-winter-handoff-and-duplex-furnishing',
+    '/markets/meridian-id.html': 'meridian-id-family-entry-and-dining-plan',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -765,9 +772,12 @@ for route, section_id in {
             '/markets/visalia-ca.html',
             '/markets/escondido-ca.html',
             '/markets/syracuse-ny.html',
+            '/markets/meridian-id.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
