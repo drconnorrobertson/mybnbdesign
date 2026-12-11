@@ -635,7 +635,9 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/chattanooga-tn.html': 'chattanooga-certificate-arrival-furnishing',
     '/markets/birmingham-al.html': 'birmingham-2027-rental-furnishing',
+    '/markets/providence-ri.html': 'providence-parcel-stair-and-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
