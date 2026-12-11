@@ -838,6 +838,11 @@ reviewed_dates[ORIGIN + '/alternatives/azure-design-studio-alternative/'] = '202
 reviewed_dates[ORIGIN + '/blog/airbnb-furniture-durability-guide.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-on-design-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-on-design-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-extra-nest/',)
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-extra-nest/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/tuscaloosa-al.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/murrieta-ca.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/lansing-mi.html'] = '2026-12-11'
 
 new_canonical_paths += ('/compare/companies/azure-design-studio-vs-doorstep-furnishing/',)
 reviewed_dates[ORIGIN + '/compare/companies/azure-design-studio-vs-doorstep-furnishing/'] = '2026-12-11'
