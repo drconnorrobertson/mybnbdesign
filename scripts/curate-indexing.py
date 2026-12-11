@@ -145,6 +145,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 )})
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/'] = '2026-12-11'
 new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
@@ -155,6 +156,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-gio-design-company/',
     '/compare/companies/bnbready-rooms-vs-str-launch/',
     '/compare/companies/bnbready-rooms-vs-hostgpo/',
+    '/compare/companies/blue-beetle-interiors-vs-bnbready-rooms/',
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
@@ -642,6 +644,9 @@ reviewed_dates[ORIGIN + '/resources/guides/nyc-longer-stay-apartment-furnishing/
 new_canonical_paths += ('/resources/guides/boston-medical-academic-furnished-housing/',)
 reviewed_dates[ORIGIN + '/resources/guides/boston-medical-academic-furnished-housing/'] = '2026-12-11'
 
+new_canonical_paths += ('/resources/guides/denver-corporate-apartment-furnishing/',)
+reviewed_dates[ORIGIN + '/resources/guides/denver-corporate-apartment-furnishing/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -761,6 +766,7 @@ for route, section_id in {
     '/markets/escondido-ca.html': 'escondido-ca-eligibility-and-slope-furnishing',
     '/markets/syracuse-ny.html': 'syracuse-ny-winter-handoff-and-duplex-furnishing',
     '/markets/meridian-id.html': 'meridian-id-family-entry-and-dining-plan',
+    '/markets/miramar-fl.html': 'miramar-fl-registered-layout-and-patio-bid',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -773,11 +779,14 @@ for route, section_id in {
             '/markets/escondido-ca.html',
             '/markets/syracuse-ny.html',
             '/markets/meridian-id.html',
+            '/markets/miramar-fl.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
