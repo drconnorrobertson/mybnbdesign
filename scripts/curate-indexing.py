@@ -863,6 +863,9 @@ reviewed_dates[ORIGIN + '/compare/companies/pineapple-coast-vs-gio-design-compan
 new_canonical_paths += ('/resources/guides/pilot-unit-furnishing-before-portfolio-rollout/', '/compare/companies/bnbready-rooms-vs-sol-vibe-design/')
 reviewed_dates[ORIGIN + '/resources/guides/pilot-unit-furnishing-before-portfolio-rollout/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-sol-vibe-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-sol-vibe-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-sol-vibe-design/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/doorstep-furnishing-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/sol-vibe-design-alternative/'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/furnished-room-turnover-with-roommates/', '/compare/companies/bnbready-rooms-vs-extra-nest/')
 reviewed_dates[ORIGIN + '/resources/guides/furnished-room-turnover-with-roommates/'] = '2026-12-11'
