@@ -583,6 +583,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-refresh/'] = '
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = '2026-12-10'
 
@@ -687,6 +688,7 @@ for route, section_id in {
     '/markets/hayward-ca.html': 'hayward-ca-adu-and-tenant-storage',
     '/markets/lakewood-co.html': 'lakewood-co-primary-residence-and-artline',
     '/markets/springfield-ma.html': 'springfield-ma-owner-adjacent-family-furnishing',
+    '/markets/naperville-il.html': 'naperville-il-lease-and-commuter-storage',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
