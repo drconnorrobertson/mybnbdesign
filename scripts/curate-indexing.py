@@ -873,6 +873,10 @@ reviewed_dates[ORIGIN + '/resources/guides/pilot-unit-furnishing-before-portfoli
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-sol-vibe-design/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-keeper-design-studio/',)
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-keeper-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-enchanted-home-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-enchanted-home-studio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/enchanted-home-studio-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/on-design-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/michael-interieurs-pricing/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-sol-vibe-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-sol-vibe-design/'] = '2026-12-11'
