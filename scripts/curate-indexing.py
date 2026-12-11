@@ -1159,6 +1159,11 @@ reviewed_dates[ORIGIN + '/compare/companies/envision-staging-design-vs-designed-
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-furlow-stays/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-furlow-stays/',)
 
+reviewed_dates[ORIGIN + '/alternatives/foundhomeco-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/staystyled-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-hayes-and-co-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-hayes-and-co-interiors/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
