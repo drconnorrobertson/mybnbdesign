@@ -146,6 +146,7 @@ reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
+    '/compare/companies/bnbready-rooms-vs-rankin-design/',
     '/compare/companies/doorstep-furnishing-vs-rankin-design/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
@@ -574,6 +575,7 @@ for route, section_id in {
 
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-doorstep-furnishing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-bnbready-rooms/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
 
@@ -650,6 +652,7 @@ for route, section_id in {
     '/markets/glendale-ca.html': 'glendale-ca-hosted-layout-and-furnishing',
     '/markets/cary-nc.html': 'cary-visit-length-and-furnishing',
     '/markets/salem-or.html': 'salem-or-license-riverfront-and-furnishing',
+    '/markets/santa-rosa-ca.html': 'santa-rosa-city-permit-and-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
