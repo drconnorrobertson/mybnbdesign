@@ -59,7 +59,7 @@ GUIDES=[
 CSS='''body{margin:0;background:#fbf8f3;color:#282c29;font:17px/1.7 system-ui,sans-serif}header,main,footer{max-width:1040px;margin:auto;padding:24px}header{display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #ddd}a{color:#355746;text-underline-offset:4px}h1{font:clamp(30px,5vw,52px)/1.15 Georgia,serif;max-width:850px}h2{font:28px/1.3 Georgia,serif;margin-top:36px}.label{letter-spacing:.1em;text-transform:uppercase;font-size:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;vertical-align:top;padding:16px;border:1px solid #d8ddd6}th{background:#e8ede7}.example{padding:24px;background:#e8ede7;border-left:4px solid #355746}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}.cards article{padding:20px;border:1px solid #ddd;background:white}.cta{display:inline-block;padding:12px 20px;background:#355746;color:white;border-radius:5px}footer{border-top:1px solid #ddd;font-size:14px}a:focus-visible{outline:3px solid #ad772b;outline-offset:4px}'''
 (ROOT/'assets/comparison-guides.css').write_text(CSS+'\n')
 def page(title,desc,route,body):
- schema={'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':BASE+route,'dateModified':'2026-10-06','publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}
+ schema={'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':BASE+route,'dateModified':'2026-12-10' if route == '/compare/matching-bedroom-sets-vs-mixed-furniture/' else '2026-10-06','publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+h(title)+' | MyBnBDesign</title><meta name="description" content="'+h(desc,quote=True)+'"><link rel="canonical" href="'+BASE+route+'"><meta property="og:title" content="'+h(title,quote=True)+'"><meta property="og:description" content="'+h(desc,quote=True)+'"><meta property="og:url" content="'+BASE+route+'"><meta property="og:type" content="website"><link rel="stylesheet" href="/assets/comparison-guides.css"><script type="application/ld+json">'+json.dumps(schema)+'</script></head><body><header><a href="/">MyBnBDesign</a><nav aria-label="Main"><a href="/services.html">Services</a> · <a href="/compare/">Comparisons</a> · <a href="/resources/">Planning resources</a></nav></header><main>'+body+'</main><footer>Published by MyBnBDesign. Use the same scope questions when evaluating our proposal or another provider. <a href="/contact.html">Contact us</a>.</footer></body></html>\n'
 for i,(slug,title,intro,a,b,rows,example,questions) in enumerate(GUIDES):
  route='/compare/'+slug+'/'
@@ -71,6 +71,10 @@ for i,(slug,title,intro,a,b,rows,example,questions) in enumerate(GUIDES):
   start=body.index('<h2>A property scenario</h2>')
   end=body.index('<h2>Apply this to your MyBnBDesign proposal</h2>')
   body=body[:start]+editorial+body[end:]
+ if slug == 'matching-bedroom-sets-vs-mixed-furniture':
+  editorial = (ROOT / 'scripts' / 'comparison-editorial' / f'{slug}.html').read_text(encoding='utf-8')
+  body = body.replace('<h2>Apply this to your MyBnBDesign proposal</h2>', editorial + '<h2>Apply this to your MyBnBDesign proposal</h2>')
+  body = body.replace('Updated October 6, 2026', 'Updated December 10, 2026', 1)
  target=ROOT/route.lstrip('/')/'index.html';target.parent.mkdir(parents=True,exist_ok=True);target.write_text(page(title,intro,route,body))
 # Preserve existing hub content while adding an explicitly bounded section.
 hub=ROOT/'compare/index.html';s=hub.read_text();start='<!-- comparison-guides:start -->';end='<!-- comparison-guides:end -->'
@@ -87,6 +91,6 @@ for route in ['/compare/']+['/compare/'+g[0]+'/' for g in GUIDES]:
  else:row=next(x for x in root if x.find('{'+ns+'}loc').text==url)
  mod=row.find('{'+ns+'}lastmod')
  if mod is None:mod=E.SubElement(row,'{'+ns+'}lastmod')
- mod.text='2026-10-06'
+ mod.text='2026-12-10' if route == '/compare/matching-bedroom-sets-vs-mixed-furniture/' else '2026-10-06'
 E.indent(tree);tree.write(ROOT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 print('Rendered',len(GUIDES),'comparison guides and updated hub/sitemap')

@@ -584,10 +584,12 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-the-design-bar-interiors/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/furniture-package-vs-custom-plan/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/matching-bedroom-sets-vs-mixed-furniture/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-designed-by-ash/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-moxie-and-co/'] = '2026-12-10'
@@ -701,6 +703,7 @@ for route, section_id in {
     '/markets/mesquite-tx.html': 'mesquite-tx-license-and-evening-furnishing',
     '/markets/mcallen-tx.html': 'mcallen-tx-registration-and-visitor-gear',
     '/markets/olathe-ks.html': 'olathe-ks-wet-gear-furnishing-plan',
+    '/markets/gainesville-fl.html': 'gainesville-fl-appointment-stay-furnishings',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
