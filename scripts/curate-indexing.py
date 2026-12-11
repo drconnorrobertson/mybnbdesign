@@ -1048,6 +1048,12 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-michael-inter
 reviewed_dates[ORIGIN + '/compare/blue-olive-property-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/hayes-and-co-interiors-pricing/'] = '2026-12-11'
 
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-studio-host/',)
+reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/madisyn-b-interior-design-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/toscano-interiors-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-studio-host/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
