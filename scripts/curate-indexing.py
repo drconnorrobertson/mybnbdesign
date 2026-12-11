@@ -147,6 +147,7 @@ new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
     '/compare/companies/bnbready-rooms-vs-rankin-design/',
+    '/compare/companies/bnbready-rooms-vs-str-refresh/',
     '/compare/companies/doorstep-furnishing-vs-rankin-design/',
     '/compare/companies/doorstep-furnishing-vs-str-refresh/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
@@ -577,6 +578,7 @@ for route, section_id in {
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-doorstep-furnishing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-bnbready-rooms/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rankin-design/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
@@ -670,6 +672,7 @@ for route, section_id in {
     '/markets/garden-grove-ca.html': 'garden-grove-zoning-and-furnished-tenancy',
     '/markets/springfield-mo.html': 'springfield-mo-permit-and-furnishing',
     '/markets/roseville-ca.html': 'roseville-ca-primary-residence-furnishing',
+    '/markets/palmdale-ca.html': 'palmdale-ca-parcel-and-workstay-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
