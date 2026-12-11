@@ -612,6 +612,10 @@ for url in sorted(existing_urls | {ORIGIN + path for path in new_canonical_paths
     path.write_text(page, encoding='utf-8')
     reviewed_dates[url] = '2026-11-29'
 
+little_rock = '/markets/little-rock-ar.html'
+if 'id="little-rock-furnishing-plan"' in (OUT / little_rock.lstrip('/')).read_text(encoding='utf-8'):
+    reviewed_dates[ORIGIN + little_rock] = '2026-12-10'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
