@@ -704,6 +704,14 @@ reviewed_dates[ORIGIN + '/resources/guides/roaring-fork-valley-seasonal-employee
 
 new_canonical_paths += ('/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/',)
 reviewed_dates[ORIGIN + '/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/'] = '2026-12-11'
+new_canonical_paths += (
+    '/resources/guides/hotel-liquidation-furniture-vacation-rental/',
+    '/resources/guides/condominium-furniture-delivery-coi/',
+    '/resources/guides/nantucket-cottage-furniture-ferry-delivery/',
+)
+reviewed_dates[ORIGIN + '/resources/guides/hotel-liquidation-furniture-vacation-rental/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/guides/condominium-furniture-delivery-coi/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/guides/nantucket-cottage-furniture-ferry-delivery/'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/vacation-rental-furniture-installation-cost/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-11'
