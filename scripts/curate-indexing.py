@@ -1149,6 +1149,11 @@ reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-tnt-staging/'] = '2026-1
 reviewed_dates[ORIGIN + '/compare/companies/bell-jar-designs-vs-bnbready-rooms/'] = '2026-12-11'
 new_canonical_paths += ('/alternatives/bell-jar-designs-alternative/', '/compare/companies/navilize-vs-tnt-staging/', '/compare/companies/bell-jar-designs-vs-bnbready-rooms/')
 
+reviewed_dates[ORIGIN + '/compare/anna-le-pley-taylor-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/fulhaus-vs-awning/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/blue-olive-property-vs-bnbready-rooms/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/fulhaus-vs-awning/', '/compare/companies/blue-olive-property-vs-bnbready-rooms/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
