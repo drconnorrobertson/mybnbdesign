@@ -154,6 +154,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-chill-hut-design/'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-designed-by-ash/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-design-vision-studio/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/design-vision-studio-vs-doorstep-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/design-vision-studio-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/designed-by-ash-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
@@ -722,6 +723,9 @@ reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-doorstep-furnishing
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-well-hosted-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-well-hosted-design/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/sterling-heights-mi.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-jennifer-faris-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-jennifer-faris-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/santa-clara-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
