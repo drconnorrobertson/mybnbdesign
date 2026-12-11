@@ -615,6 +615,8 @@ for url in sorted(existing_urls | {ORIGIN + path for path in new_canonical_paths
 for route, section_id in {
     '/markets/little-rock-ar.html': 'little-rock-furnishing-plan',
     '/markets/rochester-ny.html': 'rochester-winter-furnishing-plan',
+    '/markets/amarillo-tx.html': 'amarillo-panhandle-furnishing-plan',
+    '/markets/tallahassee-fl.html': 'tallahassee-capital-campus-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
