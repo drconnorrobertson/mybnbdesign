@@ -617,6 +617,8 @@ for route, section_id in {
     '/markets/rochester-ny.html': 'rochester-winter-furnishing-plan',
     '/markets/amarillo-tx.html': 'amarillo-panhandle-furnishing-plan',
     '/markets/tallahassee-fl.html': 'tallahassee-capital-campus-furnishing',
+    '/markets/overland-park-ks.html': 'overland-park-guest-routine-furnishing',
+    '/markets/columbus-ga.html': 'columbus-georgia-furnishing-plan',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
