@@ -710,6 +710,9 @@ reviewed_dates[ORIGIN + '/resources/guides/airbnb-design-consultation-vs-audit/'
 
 new_canonical_paths += ('/resources/guides/buy-vs-rent-furniture-for-vacation-rental/',)
 reviewed_dates[ORIGIN + '/resources/guides/buy-vs-rent-furniture-for-vacation-rental/'] = '2026-12-11'
+new_canonical_paths += ('/resources/guides/apartment-model-unit-furnishing/', '/compare/companies/doorstep-furnishing-vs-fl-vacation-interiors/')
+reviewed_dates[ORIGIN + '/resources/guides/apartment-model-unit-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-fl-vacation-interiors/'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/vacation-rental-furniture-warranty/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-warranty/'] = '2026-12-11'
