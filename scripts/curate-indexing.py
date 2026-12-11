@@ -586,6 +586,7 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/']
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-designed-by-ash/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-moxie-and-co/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/slipcovered-vs-fixed-upholstery-sofa/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = '2026-12-10'
@@ -692,6 +693,7 @@ for route, section_id in {
     '/markets/lakewood-co.html': 'lakewood-co-primary-residence-and-artline',
     '/markets/springfield-ma.html': 'springfield-ma-owner-adjacent-family-furnishing',
     '/markets/naperville-il.html': 'naperville-il-lease-and-commuter-storage',
+    '/markets/joliet-il.html': 'joliet-il-registration-and-gear-route',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
