@@ -129,6 +129,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/compare/companies/str-cribs-vs-toile-oak-interiors/',
     '/reviews/strcribs-reviews/',
 )})
+reviewed_dates[ORIGIN + '/compare/theme-room-vs-flexible-guest-room/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/case-studies/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-bedroom-setup-checklist/'] = '2026-11-29'
 reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
@@ -156,6 +157,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/',
     '/compare/companies/doorstep-furnishing-vs-str-launch/',
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
+    '/compare/companies/quill-decor-vs-designed-by-ash/',
     '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
@@ -594,8 +596,10 @@ reviewed_dates[ORIGIN + '/compare/gio-design-company-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-the-design-bar-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-gio-design-company/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/quill-decor-vs-designed-by-ash/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-toile-oak-interiors/'] = '2026-12-10'
@@ -734,6 +738,7 @@ for route, section_id in {
     '/markets/midland-tx.html': 'midland-tx-project-housing-and-shift-change',
     '/markets/rockford-il.html': 'rockford-il-registration-and-tournament-turnover',
     '/markets/columbia-sc.html': 'columbia-sc-frontage-and-porch-furnishing',
+    '/markets/visalia-ca.html': 'visalia-ca-sequoia-day-trip-furnishing',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -742,6 +747,7 @@ for route, section_id in {
             '/markets/midland-tx.html',
             '/markets/rockford-il.html',
             '/markets/columbia-sc.html',
+            '/markets/visalia-ca.html',
         } else '2026-12-10'
 
 for file in OUT.glob('sitemap*.xml'):
