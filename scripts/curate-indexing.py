@@ -152,6 +152,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-pineapple-coast/']
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-built-by-niki/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-chill-hut-design/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-designed-by-ash/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-design-vision-studio/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/designed-by-ash-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
@@ -178,6 +179,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-built-by-niki/',
     '/compare/companies/bnbready-rooms-vs-chill-hut-design/',
     '/compare/companies/bnbready-rooms-vs-designed-by-ash/',
+    '/compare/companies/bnbready-rooms-vs-design-vision-studio/',
     '/compare/companies/designed-by-ash-vs-doorstep-furnishing/',
     '/compare/companies/built-by-niki-vs-doorstep-furnishing/',
     '/compare/companies/doorstep-furnishing-vs-pineapple-coast/',
@@ -703,6 +705,9 @@ reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-warranty/']
 
 new_canonical_paths += ('/resources/guides/duplex-short-term-rental-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/duplex-short-term-rental-furnishing/'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/airbnb-game-room-furnishing-cost/',)
+reviewed_dates[ORIGIN + '/resources/guides/airbnb-game-room-furnishing-cost/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
@@ -855,6 +860,7 @@ for route, section_id in {
     '/markets/hampton-va.html': 'hampton-va-approved-layout-and-arrival-bids',
     '/markets/warren-mi.html': 'warren-mi-inspected-layout-and-work-arrival-bids',
     '/markets/dayton-oh.html': 'dayton-museum-arrival-and-stairway-bids',
+    '/markets/fargo-nd.html': 'fargo-winter-arrival-and-staged-bids',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -884,6 +890,7 @@ for route, section_id in {
             '/markets/hampton-va.html',
             '/markets/warren-mi.html',
             '/markets/dayton-oh.html',
+            '/markets/fargo-nd.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
