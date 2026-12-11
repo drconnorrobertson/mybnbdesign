@@ -1230,6 +1230,12 @@ new_canonical_paths += ('/compare/best-airbnb-furniture-packages/',)
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/resources/guides/landed-furnishing-cost/'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/markets/jupiter-fl.html'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/alternatives/studio-host-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/studio-host-alternative/',)
+reviewed_dates[ORIGIN + '/compare/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
