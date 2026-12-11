@@ -1259,6 +1259,14 @@ reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/str-launch-alternative/'] = '2026-12-11'
 new_canonical_paths += ('/alternatives/str-launch-alternative/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designs-by-lren/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-designs-by-lren/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-rank-one-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-rank-one-stays/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-toscano-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-toscano-interiors/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
