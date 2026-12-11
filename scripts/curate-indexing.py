@@ -642,6 +642,7 @@ for route, section_id in {
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
     '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
     '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
+    '/markets/corona-ca.html': 'corona-permitted-residential-furnishing',
     '/markets/killeen-tx.html': 'killeen-inspection-bedroom-inventory',
     '/markets/denton-tx.html': 'denton-registration-transit-and-dining',
     '/markets/lancaster-ca.html': 'lancaster-ca-desert-entry-and-patio',
@@ -673,6 +674,7 @@ for route, section_id in {
     '/markets/springfield-mo.html': 'springfield-mo-permit-and-furnishing',
     '/markets/roseville-ca.html': 'roseville-ca-primary-residence-furnishing',
     '/markets/palmdale-ca.html': 'palmdale-ca-parcel-and-workstay-furnishing',
+    '/markets/paterson-nj.html': 'paterson-nj-eastside-walkup-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
