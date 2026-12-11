@@ -701,6 +701,9 @@ new_canonical_paths += ('/resources/guides/vacation-rental-furniture-installatio
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/vacation-rental-furniture-removal-and-replacement/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-removal-and-replacement/'] = '2026-12-11'
+new_canonical_paths += ('/resources/guides/urgent-vacation-rental-furniture-replacement/',)
+reviewed_dates[ORIGIN + '/resources/guides/urgent-vacation-rental-furniture-replacement/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-fl-vacation-interiors/'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/airbnb-design-consultation-vs-audit/',)
 reviewed_dates[ORIGIN + '/resources/guides/airbnb-design-consultation-vs-audit/'] = '2026-12-11'
