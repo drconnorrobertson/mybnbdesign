@@ -699,6 +699,8 @@ reviewed_dates[ORIGIN + '/resources/guides/furniture-receiving-warehouse-vs-dire
 
 new_canonical_paths += ('/resources/guides/vacation-rental-furniture-installation-cost/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-11'
+new_canonical_paths += ('/resources/guides/vacation-rental-furniture-removal-and-replacement/',)
+reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-removal-and-replacement/'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/airbnb-design-consultation-vs-audit/',)
 reviewed_dates[ORIGIN + '/resources/guides/airbnb-design-consultation-vs-audit/'] = '2026-12-11'
