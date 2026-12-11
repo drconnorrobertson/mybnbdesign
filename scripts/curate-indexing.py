@@ -852,6 +852,8 @@ new_canonical_paths += ('/resources/guides/mission-beach-seasonal-vacation-renta
 reviewed_dates[ORIGIN + '/resources/guides/mission-beach-seasonal-vacation-rental-furnishing/'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/seattle-primary-residence-and-secondary-rental-furnishing/',)
 reviewed_dates[ORIGIN + '/resources/guides/seattle-primary-residence-and-secondary-rental-furnishing/'] = '2026-12-11'
+new_canonical_paths += ('/resources/guides/jacksonville-medical-stay-furnishing/',)
+reviewed_dates[ORIGIN + '/resources/guides/jacksonville-medical-stay-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/davie-fl.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/edinburg-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/santa-maria-ca.html'] = '2026-12-11'
@@ -1112,6 +1114,8 @@ reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/seattle-wa.html'] = '2026-12-11'
+reviewed_dates.update({ORIGIN + '/markets/' + city + '.html': '2026-12-11'
+                       for city in ('pueblo-co', 'ventura-ca', 'palm-coast-fl', 'jacksonville-fl')})
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
