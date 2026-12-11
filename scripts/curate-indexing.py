@@ -756,8 +756,12 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-turnkey-bnb-d
 new_canonical_paths += ('/compare/companies/colormybnb-vs-doorstep-furnishing/',)
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-doorstep-furnishing/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/bella-palazzo-vs-bnbready-rooms/',)
+new_canonical_paths += ('/compare/companies/bella-palazzo-vs-doorstep-furnishing/',)
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-bnbready-rooms/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/allentown-pa.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/topeka-ks.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/mg-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/colormybnb-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/college-station-tx.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-bell-jar-designs/',)
