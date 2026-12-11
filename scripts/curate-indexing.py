@@ -584,6 +584,7 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-refresh/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-designed-by-ash/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/slipcovered-vs-fixed-upholstery-sofa/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
