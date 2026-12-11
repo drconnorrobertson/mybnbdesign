@@ -166,6 +166,7 @@ new_canonical_paths = (
     '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
     '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/',
     '/compare/companies/doorstep-furnishing-vs-moxie-and-co/',
+    '/compare/companies/doorstep-furnishing-vs-hostgpo/',
     '/compare/companies/amenistays-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
@@ -614,6 +615,7 @@ reviewed_dates[ORIGIN + '/compare/erica-ooh-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-hostgpo/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-moxie-and-co/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/amenistays-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-doorstep-furnishing/'] = '2026-12-11'
@@ -654,6 +656,8 @@ reviewed_dates[ORIGIN + '/resources/guides/denver-corporate-apartment-furnishing
 reviewed_dates[ORIGIN + '/compare/blue-beetle-interiors-pricing/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/moxie-and-co-pricing/'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -777,6 +781,7 @@ for route, section_id in {
     '/markets/miramar-fl.html': 'miramar-fl-registered-layout-and-patio-bid',
     '/markets/elizabeth-nj.html': 'elizabeth-nj-owner-occupied-and-rail-arrival',
     '/markets/victorville-ca.html': 'victorville-ca-shift-stay-and-installed-bid',
+    '/markets/round-rock-tx.html': 'round-rock-tx-tournament-turnover-and-bids',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -792,6 +797,7 @@ for route, section_id in {
             '/markets/miramar-fl.html',
             '/markets/elizabeth-nj.html',
             '/markets/victorville-ca.html',
+            '/markets/round-rock-tx.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
