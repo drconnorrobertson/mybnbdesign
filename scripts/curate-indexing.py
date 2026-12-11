@@ -847,6 +847,12 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rank-one-stays/'] 
 reviewed_dates[ORIGIN + '/markets/beaumont-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/south-fulton-ga.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/carlsbad-ca.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/san-diego-ca.html'] = '2026-12-11'
+new_canonical_paths += ('/resources/guides/mission-beach-seasonal-vacation-rental-furnishing/',)
+reviewed_dates[ORIGIN + '/resources/guides/mission-beach-seasonal-vacation-rental-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/santa-maria-ca.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/hillsboro-or.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/peoria-il.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/sparks-nv.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/gresham-or.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/tyler-tx.html'] = '2026-12-11'
