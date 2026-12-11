@@ -1419,6 +1419,19 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-design-vision-studio/
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designed-by-ash/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-designed-by-ash/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-euphoria-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-euphoria-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-laurie-mattson-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-laurie-mattson-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-madisyn-b-interior-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-madisyn-b-interior-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-design-bar-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-design-bar-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-nested-company/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-nested-company/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
