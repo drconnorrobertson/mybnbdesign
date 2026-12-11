@@ -551,6 +551,24 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/blog/airbnb-furniture-budget-100k.html',
 )})
 
+# Keep the reviewed provider pages' machine-readable dates aligned with
+# the substantial editorial revisions shown on each page.
+for route, section_id in {
+    '/alternatives/toile-oak-interiors-alternative/': 'toile-oak-alternatives-by-handoff',
+    '/compare/companies/bee-setups-vs-milan-premier-realty/': 'bee-milan-installed-vs-managed',
+    '/compare/companies/turnkey-bnb-design-vs-rankin-design/': 'turnkey-rankin-launch-calendar',
+}.items():
+    page_file = OUT / route.lstrip('/') / 'index.html'
+    markup = page_file.read_text(encoding='utf-8')
+    if f'id="{section_id}"' not in markup:
+        raise ValueError(f'Missing reviewed provider section on {route}')
+    updated = '2026-12-10'
+    revised, count = re.subn(r'("dateModified"\s*:\s*")[^"]+', lambda match: match[1] + updated, markup)
+    if count != 1:
+        raise ValueError(f'Expected one structured-data revision date on {route}')
+    page_file.write_text(revised, encoding='utf-8')
+    reviewed_dates[ORIGIN + route] = updated
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
