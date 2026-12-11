@@ -157,6 +157,7 @@ reviewed_dates[ORIGIN + '/compare/companies/design-vision-studio-vs-doorstep-fur
 reviewed_dates[ORIGIN + '/alternatives/design-vision-studio-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/colormybnb-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/alternatives/built-by-niki-alternative/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/alternatives/acm-interiors-alternative/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/designed-by-ash-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
@@ -737,6 +738,9 @@ reviewed_dates[ORIGIN + '/markets/norman-ok.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-bee-setups/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-showplace/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/columbia-mo.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bell-jar-designs-vs-doorstep-furnishing/',)
+reviewed_dates[ORIGIN + '/compare/companies/bell-jar-designs-vs-doorstep-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/pearland-tx.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
