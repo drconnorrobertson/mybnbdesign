@@ -1209,6 +1209,12 @@ reviewed_dates[ORIGIN + '/alternatives/schieck-spaces-alternative/'] = '2026-12-
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-plan-it-ink-style/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-sensible-redesign/', '/alternatives/schieck-spaces-alternative/', '/compare/companies/bnbready-rooms-vs-plan-it-ink-style/')
 
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-euphoria-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-euphoria-interiors/',)
+
+reviewed_dates[ORIGIN + '/alternatives/paper-and-onyx-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/paper-and-onyx-alternative/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
