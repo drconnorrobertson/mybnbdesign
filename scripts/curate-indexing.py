@@ -1441,6 +1441,15 @@ new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-envision-stag
 reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-str-launch/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-str-launch/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-greylyn-wayne/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/magic-interiors-vs-greylyn-wayne/',)
+reviewed_dates[ORIGIN + '/compare/companies/rankin-design-vs-selah-collective/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/rankin-design-vs-selah-collective/',)
+reviewed_dates[ORIGIN + '/compare/companies/belo-home-styling-vs-well-hosted-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/belo-home-styling-vs-well-hosted-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-foundhomeco/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/showplace-vs-foundhomeco/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
