@@ -144,6 +144,7 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
+    '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -569,6 +570,8 @@ for route, section_id in {
     page_file.write_text(revised, encoding='utf-8')
     reviewed_dates[ORIGIN + route] = updated
 
+reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-doorstep-furnishing/'] = '2026-12-10'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -621,6 +624,8 @@ for route, section_id in {
     '/markets/columbus-ga.html': 'columbus-georgia-furnishing-plan',
     '/markets/knoxville-tn.html': 'knoxville-guest-routine-furnishing',
     '/markets/ontario-ca.html': 'ontario-guest-arrival-furnishing',
+    '/markets/augusta-ga.html': 'augusta-address-arrival-furnishing',
+    '/markets/grand-rapids-mi.html': 'grand-rapids-winter-and-downtown-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
