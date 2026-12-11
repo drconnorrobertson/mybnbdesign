@@ -1432,6 +1432,15 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-design-bar-interi
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-nested-company/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-nested-company/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-on-design-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/becky-jones-vs-on-design-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/moxie-and-co-vs-parklin-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/moxie-and-co-vs-parklin-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-envision-staging-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-envision-staging-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-str-launch/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-str-launch/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
