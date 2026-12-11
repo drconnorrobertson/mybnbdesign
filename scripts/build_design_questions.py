@@ -167,16 +167,18 @@ def build(root, entries):
             title = entry["question"]
             authored = render_answer(entry)
             related = [tuple(pair) for pair in entry["related"]]
-            for target, _ in related:
+            outbound = [tuple(pair) for pair in entry.get("outbound_links", [])]
+            for target, _ in related + outbound:
                 if not ui.target(root, target).is_file() or target == route:
                     raise ValueError(f"Invalid related route: {route} → {target}")
+            for target, _ in related:
                 root_links[target].append((route, title))
                 dates[target] = max(dates.get(target, DATE), ui.DATE)
             more_answers = [
                 (slugs[slug]["route"], slugs[slug]["question"])
                 for slug in entry.get("related_questions", [])
             ]
-            extra = links_markup(list(dict(related + more_answers).items()) + [(HUB, "Browse rental design questions")])
+            extra = links_markup(list(dict(outbound + related + more_answers).items()) + [(HUB, "Browse rental design questions")])
             if "owner" in entry:
                 add_section(root, route, "answer", f'<section class="container guide-content"><h2>{ui.esc(title)}</h2>{authored}<h2>Related design guidance</h2>{extra}</section>')
                 continue
