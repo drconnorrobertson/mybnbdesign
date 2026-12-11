@@ -692,6 +692,7 @@ for route, section_id in {
     '/markets/lakewood-co.html': 'lakewood-co-primary-residence-and-artline',
     '/markets/springfield-ma.html': 'springfield-ma-owner-adjacent-family-furnishing',
     '/markets/naperville-il.html': 'naperville-il-lease-and-commuter-storage',
+    '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
