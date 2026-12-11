@@ -1040,6 +1040,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-enchanted-hom
 reviewed_dates[ORIGIN + '/compare/lush-living-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/keeper-design-studio-pricing/'] = '2026-12-11'
 
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-michael-interieurs/',)
+reviewed_dates[ORIGIN + '/compare/interiors-by-studio-a-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/paper-and-onyx-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-michael-interieurs/'] = '2026-12-11'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
