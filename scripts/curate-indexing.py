@@ -146,6 +146,7 @@ reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-11-29'
 new_canonical_paths = (
     '/compare/companies/becky-jones-vs-doorstep-furnishing/',
     '/compare/companies/becky-jones-vs-bnbready-rooms/',
+    '/compare/companies/doorstep-furnishing-vs-rankin-design/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -573,6 +574,7 @@ for route, section_id in {
 
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-doorstep-furnishing/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-bnbready-rooms/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rankin-design/'] = '2026-12-10'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -630,6 +632,8 @@ for route, section_id in {
     '/markets/grand-rapids-mi.html': 'grand-rapids-winter-and-downtown-furnishing',
     '/markets/mobile-al.html': 'mobile-arrival-and-installation-furnishing',
     '/markets/peoria-az.html': 'peoria-lake-sports-furnishing',
+    '/markets/vancouver-wa.html': 'vancouver-wa-address-arrival-furnishing',
+    '/markets/oxnard-ca.html': 'oxnard-harbor-arrival-and-furnishing',
 }.items():
     page_file = OUT / route.lstrip('/')
     if f'id="{section_id}"' in page_file.read_text(encoding='utf-8'):
