@@ -149,6 +149,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-erica-ooh-designs/
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-design-lab/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-colormybnb/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-pineapple-coast/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/resources/guides/keep-repair-replace-audit/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-drift-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-moxie-and-co/'] = '2026-12-11'
@@ -168,6 +169,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-str-design-lab/',
     '/compare/companies/bnbready-rooms-vs-colormybnb/',
     '/compare/companies/bnbready-rooms-vs-pineapple-coast/',
+    '/compare/companies/doorstep-furnishing-vs-pineapple-coast/',
     '/compare/companies/bnbready-rooms-vs-drift-interiors/',
     '/compare/companies/bnbready-rooms-vs-moxie-and-co/',
     '/compare/companies/bnbready-rooms-vs-fl-vacation-interiors/',
@@ -668,6 +670,9 @@ reviewed_dates[ORIGIN + '/resources/guides/denver-corporate-apartment-furnishing
 
 new_canonical_paths += ('/resources/guides/philadelphia-furnished-apartment-move-in/',)
 reviewed_dates[ORIGIN + '/resources/guides/philadelphia-furnished-apartment-move-in/'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/austin-project-team-furnished-housing/',)
+reviewed_dates[ORIGIN + '/resources/guides/austin-project-team-furnished-housing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/blue-beetle-interiors-pricing/'] = '2026-12-11'
@@ -812,6 +817,7 @@ for route, section_id in {
     '/markets/coral-springs-fl.html': 'coral-springs-fl-inspection-and-swim-gear-bids',
     '/markets/new-haven-ct.html': 'new-haven-ct-campus-arrivals-and-walk-up-bids',
     '/markets/fullerton-ca.html': 'fullerton-ca-campus-arrival-and-permit-first-bids',
+    '/markets/torrance-ca.html': 'torrance-hosted-layout-and-installed-bids',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -834,6 +840,7 @@ for route, section_id in {
             '/markets/coral-springs-fl.html',
             '/markets/new-haven-ct.html',
             '/markets/fullerton-ca.html',
+            '/markets/torrance-ca.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
