@@ -10,8 +10,8 @@ BASE='https://www.mybnbdesign.com'
 DATE='2026-10-09'
 changed=[]
 def link(route,title):return '<a href="'+h(route,quote=True)+'">'+h(title)+'</a>'
-def write(route,title,description,body,article=True):
-    schema=[{'@context':'https://schema.org','@type':'Article' if article else 'CollectionPage','headline':title,'name':title,'description':description,'url':BASE+route,'dateModified':DATE,'datePublished':DATE,'author':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'},'publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}, {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':BASE+'/'},{'@type':'ListItem','position':2,'name':'Design decision library','item':BASE+'/resources/design-decisions/'},{'@type':'ListItem','position':3,'name':title,'item':BASE+route}]}]
+def write(route,title,description,body,article=True,modified=DATE):
+    schema=[{'@context':'https://schema.org','@type':'Article' if article else 'CollectionPage','headline':title,'name':title,'description':description,'url':BASE+route,'dateModified':modified,'datePublished':DATE,'author':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'},'publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}, {'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Home','item':BASE+'/'},{'@type':'ListItem','position':2,'name':'Design decision library','item':BASE+'/resources/design-decisions/'},{'@type':'ListItem','position':3,'name':title,'item':BASE+route}]}]
     s='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'''
     s+='<title>'+h(title)+' | MyBnBDesign</title><meta name="description" content="'+h(description,quote=True)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+BASE+route+'">'
     s+='<meta property="og:title" content="'+h(title,quote=True)+'"><meta property="og:description" content="'+h(description,quote=True)+'"><meta property="og:url" content="'+BASE+route+'"><meta property="og:type" content="'+('article' if article else 'website')+'"><meta name="twitter:card" content="summary"><link rel="stylesheet" href="/assets/comparison-guides.css">'
@@ -30,11 +30,14 @@ for i,(slug,title,intro,a,b,rows,example,steps,questions) in enumerate(COMPARISO
     body='<nav class="toc" aria-label="On this page"><a href="#tradeoffs">Compare tradeoffs</a> · <a href="#workflow">Make the decision</a> · <a href="#worksheet">Use the worksheet</a></nav><h2 id="tradeoffs">'+h(a)+' or '+h(b)+'?</h2>'
     body+='<div class="table-wrap" role="region" aria-label="Comparison" tabindex="0"><table><caption>Compare the practical differences for your property</caption><thead><tr><th scope="col">Consideration</th><th scope="col">'+h(a)+'</th><th scope="col">'+h(b)+'</th></tr></thead><tbody>'+''.join('<tr><th scope="row">'+h(k)+'</th><td>'+h(x)+'</td><td>'+h(y)+'</td></tr>' for k,x,y in rows)+'</tbody></table></div>'
     body+='<h2>A worked planning scenario</h2><p class="example">'+h(example)+'</p><h2 id="workflow">A practical decision process</h2><ol>'+''.join('<li>'+h(x)+'</li>' for x in steps)+'</ol><h2>Questions before you commit</h2><ul>'+''.join('<li>'+h(x)+'</li>' for x in questions)+'</ul>'
+    reviewed_sofa = slug == 'slipcovered-vs-fixed-upholstery-sofa'
+    if reviewed_sofa:
+        body = (ROOT / 'content/editorial/slipcovered-vs-fixed-upholstery-sofa.fragment').read_text()
     fields=['Property, room and intended use']+[k+' requirements' for k,_,_ in rows]+['Option A: product, logistics and labor cost','Option B: product, logistics and labor cost']+questions+['Selected option and reason','Implementation owner and review date']
     body+=worksheet(route,title,fields)
     nxt=COMPARISONS[(i+1)%len(COMPARISONS)]
     body+=finish([('/compare/'+nxt[0]+'/',nxt[1]),('/resources/rental-furnishing-quote-normalization/','Normalize furnishing proposals'),('/resources/rental-design-project-handover/','Prepare the project handover')])
-    write(route,title,intro,body)
+    write(route,title,intro,body,modified='2026-12-10' if reviewed_sofa else DATE)
 for i,(slug,title,intro,steps,example,fields) in enumerate(PLAYBOOKS):
     route='/resources/'+slug+'/'
     body='<nav class="toc" aria-label="On this page">'+''.join(link('#step-'+str(j+1),heading)+' · ' for j,(heading,_) in enumerate(steps))+link('#worksheet','Worksheet')+'</nav>'
