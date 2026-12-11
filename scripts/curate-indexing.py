@@ -1154,6 +1154,11 @@ reviewed_dates[ORIGIN + '/compare/companies/fulhaus-vs-awning/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/blue-olive-property-vs-bnbready-rooms/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/fulhaus-vs-awning/', '/compare/companies/blue-olive-property-vs-bnbready-rooms/')
 
+reviewed_dates[ORIGIN + '/compare/maukaa-interior-design-studio-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/envision-staging-design-vs-designed-by-ash/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-furlow-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-furlow-stays/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
