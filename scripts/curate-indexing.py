@@ -1091,6 +1091,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-madisyn-b-int
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-built-by-niki/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-madisyn-b-interior-design/', '/compare/companies/str-cribs-vs-built-by-niki/')
 
+reviewed_dates[ORIGIN + '/compare/plan-it-ink-style-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-happy-place-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-happy-place-interiors/', '/compare/companies/hostgpo-vs-built-by-niki/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
