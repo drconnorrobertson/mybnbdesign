@@ -875,7 +875,7 @@
   {
     "question": "How much does an Airbnb interior designer cost?",
     "slug": "how-much-does-an-airbnb-interior-designer-cost",
-    "answer": "Before comparing proposals, ask how much design costs, how much buying and managing orders costs, and what you will pay for a furnished property ready to use. In one hypothetical two-bedroom project, a $1,750 design-only fee produces an $11,130 installed budget after adding goods and local services the owner coordinates. A $3,250 managed service package produces a $12,630 installed budget on the same assumptions. These are examples of how to read proposals. Your fee depends on the rooms, work, and responsibilities specified in your written quote.",
+    "answer": "Before comparing proposals, ask how much design costs, how much buying and managing orders costs, and what you will pay for a furnished property ready to use. In one hypothetical two-bedroom project, a $1,750 design-only fee produces an $11,130 installed budget after adding goods and local services the owner coordinates. A $3,250 managed service package produces a $12,630 installed budget on the same assumptions. These are examples of how to read proposals. Your fee depends on the rooms, work, and responsibilities specified in your written quote. To request an itemized fee for your own rental, send the property address, the rooms included, the furniture you plan to keep, and the date you need them ready. Ask the designer to identify the fee for the plan and the separate charge for any orders, site visits, or installation they will manage.",
     "sections": [
       [
         "Identify the work you are paying a designer to do",
@@ -924,6 +924,10 @@
     ],
     "topic": "Budget and sourcing",
     "outbound_links": [
+      [
+        "/contact.html",
+        "Request an itemized design and furnishing quote for your rental"
+      ],
       [
         "/airbnb-furnishing-quotes-comparison-checklist.html",
         "Put design fees and delivered furniture on the same quote worksheet"
