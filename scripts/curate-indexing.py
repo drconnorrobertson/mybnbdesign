@@ -159,6 +159,7 @@ new_canonical_paths = (
     '/compare/companies/doorstep-furnishing-vs-gio-design-company/',
     '/compare/companies/quill-decor-vs-designed-by-ash/',
     '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/',
+    '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/',
     '/compare/companies/mybnbdesign-vs-doorstep-furnishing/',
     '/compare/companies/mybnbdesign-vs-bnbready-rooms/',
     '/compare/doorstep-furnishing-pricing/',
@@ -598,7 +599,9 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-str-launch/']
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-gio-design-company/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/quill-decor-vs-designed-by-ash/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-toile-oak-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-erica-ooh-designs/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/str-launch-pricing/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/compare/erica-ooh-designs-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/designed-by-ash-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/toile-oak-interiors-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-11'
@@ -622,6 +625,10 @@ reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-mox
 reviewed_dates[ORIGIN + '/compare/slipcovered-vs-fixed-upholstery-sofa/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/professional-airbnb-design-worth-investment/'] = '2026-12-10'
+
+new_canonical_paths += ('/resources/guides/osceola-multi-property-vacation-rental-furnishing/',)
+reviewed_dates[ORIGIN + '/resources/guides/osceola-multi-property-vacation-rental-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/kissimmee-fl.html'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -739,6 +746,7 @@ for route, section_id in {
     '/markets/rockford-il.html': 'rockford-il-registration-and-tournament-turnover',
     '/markets/columbia-sc.html': 'columbia-sc-frontage-and-porch-furnishing',
     '/markets/visalia-ca.html': 'visalia-ca-sequoia-day-trip-furnishing',
+    '/markets/escondido-ca.html': 'escondido-ca-eligibility-and-slope-furnishing',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -748,6 +756,7 @@ for route, section_id in {
             '/markets/rockford-il.html',
             '/markets/columbia-sc.html',
             '/markets/visalia-ca.html',
+            '/markets/escondido-ca.html',
         } else '2026-12-10'
 
 for file in OUT.glob('sitemap*.xml'):
