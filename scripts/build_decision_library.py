@@ -42,10 +42,14 @@ for i,(slug,title,intro,steps,example,fields) in enumerate(PLAYBOOKS):
     route='/resources/'+slug+'/'
     body='<nav class="toc" aria-label="On this page">'+''.join(link('#step-'+str(j+1),heading)+' · ' for j,(heading,_) in enumerate(steps))+link('#worksheet','Worksheet')+'</nav>'
     body+=''.join('<section><h2 id="step-'+str(j+1)+'">'+h(heading)+'</h2><p>'+h(text)+'</p></section>' for j,(heading,text) in enumerate(steps))
-    body+='<h2>A worked planning scenario</h2><p class="example">'+h(example)+'</p>'+worksheet(route,title,fields)
+    body+='<h2>A worked planning scenario</h2><p class="example">'+h(example)+'</p>'
+    reviewed_damage_claim = slug == 'furniture-damage-claim-workflow'
+    if reviewed_damage_claim:
+        body += (ROOT / 'content/editorial/furniture-damage-claim-workflow.fragment').read_text()
+    body+=worksheet(route,title,fields)
     nxt=PLAYBOOKS[(i+1)%len(PLAYBOOKS)]
     body+=finish([('/resources/'+nxt[0]+'/',nxt[1]),('/compare/individual-vs-bulk-furniture-delivery/','Individual vs consolidated deliveries'),('/compare/repairable-vs-lowest-price-furniture/','Repairability vs purchase price')])
-    write(route,title,intro,body)
+    write(route,title,intro,body,modified='2026-12-11' if reviewed_damage_claim else DATE)
 cards=lambda records,folder: ''.join('<article><h3>'+link('/'+folder+'/'+g[0]+'/',g[1])+'</h3><p>'+h(g[2])+'</p></article>' for g in records)
 title='Rental design decisions: comparisons and project playbooks'
 write('/resources/design-decisions/',title,'Compare furnishing choices and turn decisions into a clear project plan with practical tradeoffs, worked scenarios and 20 downloadable worksheets.', '<h2>Choose furniture and design approaches</h2><div class="cards">'+cards(COMPARISONS,'compare')+'</div><h2>Plan receiving, installation and handover</h2><div class="cards">'+cards(PLAYBOOKS,'resources')+'</div><p>'+link('/compare/','Explore all provider and approach comparisons')+' · '+link('/resources/','Browse the full host planning library')+'</p>',False)

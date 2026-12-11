@@ -596,6 +596,7 @@ reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-bella-palazzo/
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-gio-design-company/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/portfolio.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/resources/guides/guest-towel-drying-plan/'] = '2026-12-10'
+reviewed_dates[ORIGIN + '/resources/furniture-damage-claim-workflow/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-photography-tips.html'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/design-airbnb-like-pro-without-hiring/'] = '2026-12-10'
 reviewed_dates[ORIGIN + '/blog/increase-airbnb-revenue-interior-design/'] = '2026-12-10'
