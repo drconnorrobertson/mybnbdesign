@@ -1071,6 +1071,11 @@ reviewed_dates[ORIGIN + '/compare/companies/str-launch-vs-built-by-niki/'] = '20
 new_canonical_paths += ('/compare/companies/showplace-vs-built-by-niki/',)
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-built-by-niki/'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/compare/selah-collective-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-paper-and-onyx/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-paper-and-onyx/', '/compare/companies/furnishr-vs-built-by-niki/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
