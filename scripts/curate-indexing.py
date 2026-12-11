@@ -1106,6 +1106,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-parklin-inter
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-built-by-niki/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-parklin-interiors/', '/compare/companies/minoan-vs-built-by-niki/')
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-surge/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-lush-living-designs/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/bell-jar-designs-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-lush-living-designs/', '/compare/companies/bell-jar-designs-vs-built-by-niki/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
