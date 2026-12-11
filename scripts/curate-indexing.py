@@ -1121,6 +1121,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-hayes-and-co-
 reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-tnt-staging/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-hayes-and-co-interiors/', '/compare/companies/built-by-niki-vs-tnt-staging/')
 
+reviewed_dates[ORIGIN + '/compare/the-design-bar-interiors-pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-rae-rockwell-studio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/lush-living-designs-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-rae-rockwell-studio/', '/compare/companies/lush-living-designs-vs-built-by-niki/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
