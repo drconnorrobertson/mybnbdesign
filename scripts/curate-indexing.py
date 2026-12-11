@@ -713,6 +713,9 @@ reviewed_dates[ORIGIN + '/resources/guides/airbnb-game-room-furnishing-cost/'] =
 
 new_canonical_paths += ('/resources/guides/vacation-rental-patio-furnishing-cost/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-patio-furnishing-cost/'] = '2026-12-11'
+
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-bnbready-rooms/',)
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-bnbready-rooms/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
@@ -728,6 +731,8 @@ reviewed_dates[ORIGIN + '/alternatives/blue-beetle-interiors-alternative/'] = '2
 reviewed_dates[ORIGIN + '/alternatives/fl-vacation-interiors-alternative/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/compare/drift-interiors-pricing/'] = '2026-12-11'
+
+reviewed_dates[ORIGIN + '/compare/vacay-rental-design-pricing/'] = '2026-12-11'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
@@ -867,6 +872,7 @@ for route, section_id in {
     '/markets/dayton-oh.html': 'dayton-museum-arrival-and-stairway-bids',
     '/markets/fargo-nd.html': 'fargo-winter-arrival-and-staged-bids',
     '/markets/pasadena-ca.html': 'pasadena-ca-primary-residence-and-delivery-bids',
+    '/markets/kent-wa.html': 'kent-wa-station-arrivals-and-dry-receiving',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -898,6 +904,7 @@ for route, section_id in {
             '/markets/dayton-oh.html',
             '/markets/fargo-nd.html',
             '/markets/pasadena-ca.html',
+            '/markets/kent-wa.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
