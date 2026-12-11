@@ -1346,6 +1346,15 @@ reviewed_dates[ORIGIN + '/markets/lake-tahoe-ca.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/steamboat-springs-co.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/whitefish-mt.html'] = '2026-12-11'
 
+reviewed_dates[ORIGIN + '/alternatives/jennifer-faris-interiors-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/jennifer-faris-interiors-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/chill-hut-design-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/chill-hut-design-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/drift-interiors-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/drift-interiors-alternative/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lush-living-designs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-lush-living-designs/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
