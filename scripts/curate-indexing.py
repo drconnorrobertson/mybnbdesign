@@ -850,6 +850,7 @@ new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-on-design-int
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-on-design-interiors/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-extra-nest/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-extra-nest/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-enchanted-home-studio/'] = '2026-12-11'
 new_canonical_paths += ('/resources/guides/furnished-room-turnover-with-roommates/', '/compare/companies/bnbready-rooms-vs-extra-nest/')
 reviewed_dates[ORIGIN + '/resources/guides/furnished-room-turnover-with-roommates/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-extra-nest/'] = '2026-12-11'
