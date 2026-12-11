@@ -693,6 +693,14 @@ reviewed_dates[ORIGIN + '/resources/guides/philadelphia-furnished-apartment-move
 
 new_canonical_paths += ('/resources/guides/austin-project-team-furnished-housing/',)
 reviewed_dates[ORIGIN + '/resources/guides/austin-project-team-furnished-housing/'] = '2026-12-11'
+new_canonical_paths += (
+    '/resources/guides/atlanta-film-crew-housing-furnishing/',
+    '/resources/guides/boston-september-apartment-furnishing-delivery/',
+    '/resources/guides/roaring-fork-valley-seasonal-employee-housing-furnishing/',
+)
+reviewed_dates[ORIGIN + '/resources/guides/atlanta-film-crew-housing-furnishing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/guides/boston-september-apartment-furnishing-delivery/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/guides/roaring-fork-valley-seasonal-employee-housing-furnishing/'] = '2026-12-11'
 
 new_canonical_paths += ('/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/',)
 reviewed_dates[ORIGIN + '/resources/guides/furniture-receiving-warehouse-vs-direct-delivery/'] = '2026-12-11'
@@ -1127,6 +1135,7 @@ for route, section_id in {
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
 
