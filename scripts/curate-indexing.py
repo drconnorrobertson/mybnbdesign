@@ -150,6 +150,7 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-design-lab/'] 
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-colormybnb/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-pineapple-coast/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-built-by-niki/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/built-by-niki-vs-doorstep-furnishing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-pineapple-coast/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/resources/guides/keep-repair-replace-audit/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-drift-interiors/'] = '2026-12-11'
@@ -172,6 +173,7 @@ new_canonical_paths = (
     '/compare/companies/bnbready-rooms-vs-colormybnb/',
     '/compare/companies/bnbready-rooms-vs-pineapple-coast/',
     '/compare/companies/bnbready-rooms-vs-built-by-niki/',
+    '/compare/companies/built-by-niki-vs-doorstep-furnishing/',
     '/compare/companies/doorstep-furnishing-vs-pineapple-coast/',
     '/compare/companies/bnbready-rooms-vs-drift-interiors/',
     '/compare/companies/bnbready-rooms-vs-moxie-and-co/',
@@ -683,6 +685,9 @@ reviewed_dates[ORIGIN + '/resources/guides/furniture-receiving-warehouse-vs-dire
 
 new_canonical_paths += ('/resources/guides/vacation-rental-furniture-installation-cost/',)
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-11'
+
+new_canonical_paths += ('/resources/guides/airbnb-design-consultation-vs-audit/',)
+reviewed_dates[ORIGIN + '/resources/guides/airbnb-design-consultation-vs-audit/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/airbnb-furnishing-quotes-comparison-checklist.html'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-11'
 
@@ -831,6 +836,7 @@ for route, section_id in {
     '/markets/torrance-ca.html': 'torrance-hosted-layout-and-installed-bids',
     '/markets/orange-ca.html': 'orange-ca-old-towne-retention-and-approval',
     '/markets/cedar-rapids-ia.html': 'cedar-rapids-district-arrival-and-retained-bids',
+    '/markets/west-valley-city-ut.html': 'west-valley-city-arrival-and-floor-by-floor-bids',
     '/markets/bridgeport-ct.html': 'bridgeport-ct-zoning-and-rail-arrival',
 }.items():
     page_file = OUT / route.lstrip('/')
@@ -856,6 +862,7 @@ for route, section_id in {
             '/markets/torrance-ca.html',
             '/markets/orange-ca.html',
             '/markets/cedar-rapids-ia.html',
+            '/markets/west-valley-city-ut.html',
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
