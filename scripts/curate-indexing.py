@@ -2492,6 +2492,11 @@ reviewed_dates[ORIGIN + '/reviews/designed-to-book/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/alternatives/designed-to-book-alternative/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/temple-tx.html', '/markets/vista-ca.html')
+reviewed_dates[ORIGIN + '/markets/temple-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/vista-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
