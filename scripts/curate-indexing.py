@@ -2335,6 +2335,15 @@ reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-sensible-redesign/'] = '
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-azure-design-studio/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-sensible-redesign/'] = '2026-12-12'
 
+new_canonical_paths += (
+    '/compare/companies/staystyled-vs-fulhaus/',
+    '/compare/companies/minoan-vs-surge/',
+    '/compare/companies/sensible-redesign-vs-furnish4stay/',
+)
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-fulhaus/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-surge/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/sensible-redesign-vs-furnish4stay/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
