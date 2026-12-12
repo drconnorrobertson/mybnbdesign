@@ -2108,6 +2108,11 @@ reviewed_dates[ORIGIN + '/markets/dalton-ga.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/douglasville-ga.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/lithia-springs-ga.html'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/just-assemble-services-pricing/', '/alternatives/just-assemble-services-alternative/', '/compare/companies/mybnbdesign-vs-just-assemble-services/')
+reviewed_dates[ORIGIN + '/compare/just-assemble-services-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/just-assemble-services-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-just-assemble-services/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
