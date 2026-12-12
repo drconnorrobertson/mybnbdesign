@@ -1712,6 +1712,8 @@ reviewed_dates[ORIGIN + '/blog/airbnb-design-company-phoenix/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-interior-design-san-diego/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-company-denver/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-designer-san-antonio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-studio-new-orleans/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-staging-service-moab/'] = '2026-12-11'
 new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
 
 primary_sitemap = OUT / 'sitemap.xml'
