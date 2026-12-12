@@ -1233,6 +1233,8 @@ reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-joseph-ellen-designs/'] 
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-laurie-mattson-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-toile-oak-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-laurie-mattson-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-designed-by-ash/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-acm-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/moxie-and-co-vs-enchanted-home-studio/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/sol-vibe-design-vs-laurie-mattson-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-selah-collective/'] = '2026-12-12'
