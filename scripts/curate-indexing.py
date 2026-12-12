@@ -2276,6 +2276,10 @@ reviewed_dates[ORIGIN + '/compare/performance-fabric-vs-leather/'] = '2026-12-12
 reviewed_dates[ORIGIN + '/compare/modular-vs-one-piece-sofa/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/sleeper-sofa-vs-dedicated-bed/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/reviews/winland-designs-reviews/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/reviews/furnishr-reviews/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/reviews/showplace-reviews/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
