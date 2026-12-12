@@ -2268,6 +2268,10 @@ reviewed_dates[ORIGIN + '/markets/santa-fe-nm.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/boulder-co.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/compare/full-refresh-vs-room-by-room-upgrade/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/remote-vs-local-designer/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/individual-vs-bulk-furniture-delivery/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
