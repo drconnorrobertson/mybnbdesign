@@ -13,6 +13,11 @@ import build_host_library as ui
 HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
+EDITORIAL_UPDATES = {
+    "plan-ikea-pickup-or-delivery-for-a-vacation-rental": (
+        "2026-12-11", "ikea-pickup-delivery-readiness.fragment"
+    ),
+}
 TOPICS = {
     "Budget and sourcing": "/resources/planning/",
     "Rooms and furnishings": "/resources/comfort/",
@@ -166,6 +171,11 @@ def build(root, entries):
             ui.DATE = dates[route]
             title = entry["question"]
             authored = render_answer(entry)
+            revision = EDITORIAL_UPDATES.get(entry["slug"])
+            if revision:
+                _, filename = revision
+                fragment = Path(__file__).resolve().parent.parent / "content" / filename
+                authored = fragment.read_text(encoding="utf-8")
             related = [tuple(pair) for pair in entry["related"]]
             outbound = [tuple(pair) for pair in entry.get("outbound_links", [])]
             for target, _ in related + outbound:
@@ -189,7 +199,12 @@ def build(root, entries):
                 f'<article class="guide-content">{authored}'
                 f'<section class="guide-related"><h2>Related design guidance</h2>{extra}</section></article>'
             )
-            write_page(root, route, ui.shell(title, description, route, main, crumbs, article=True))
+            published = dates[route]
+            if revision:
+                ui.DATE, _ = revision
+            write_page(root, route, ui.shell(
+                title, description, route, main, crumbs, article=True, published=published,
+            ))
 
     title = "Short-term rental design and furnishing questions"
     summary = "Practical answers for planning, furnishing, styling and photographing a short-term rental."
@@ -206,6 +221,8 @@ def build(root, entries):
         dates.setdefault(target, ui.DATE)
         add_section(root, target, "links", '<section class="library-resource-panel" aria-label="Related rental design answers"><h2>Related rental design answers</h2>' + links_markup(links) + '</section>')
 
+    for slug, (modified, _) in EDITORIAL_UPDATES.items():
+        dates[slugs[slug]["route"]] = modified
     update_sitemap(root, dates)
     return len(entries), sum("owner" not in item for item in entries), len(root_links)
 
