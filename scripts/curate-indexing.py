@@ -2227,6 +2227,9 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-riley-james-i
 reviewed_dates[ORIGIN + '/compare/doorstep-furnishing-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/airbnb-design-for-townhouse-properties/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/reviews/bnb-turnkey-reviews/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-design-farmhouse-for-airbnb.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
