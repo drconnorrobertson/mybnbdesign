@@ -2153,6 +2153,11 @@ reviewed_dates[ORIGIN + '/markets/indian-harbour-beach-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/cocoa-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/merritt-island-fl.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/daytona-beach-shores-fl.html', '/markets/satellite-beach-fl.html', '/markets/fort-myers-beach-fl.html')
+reviewed_dates[ORIGIN + '/markets/daytona-beach-shores-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/satellite-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/fort-myers-beach-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
