@@ -2487,6 +2487,11 @@ reviewed_dates[ORIGIN + '/compare/companies/designed-to-book-vs-hostgpo/'] = '20
 reviewed_dates[ORIGIN + '/compare/companies/designed-to-book-vs-showplace/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/reviews/designed-to-book/', '/alternatives/designed-to-book-alternative/')
+reviewed_dates[ORIGIN + '/reviews/designed-to-book/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/designed-to-book-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
