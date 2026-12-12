@@ -2118,6 +2118,11 @@ reviewed_dates[ORIGIN + '/markets/sanford-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/winter-garden-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/apopka-fl.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/clermont-fl.html', '/markets/reunion-fl.html', '/markets/retreat-at-championsgate-fl.html')
+reviewed_dates[ORIGIN + '/markets/clermont-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/reunion-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/retreat-at-championsgate-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
