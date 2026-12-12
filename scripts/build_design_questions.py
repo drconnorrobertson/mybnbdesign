@@ -14,6 +14,9 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "replacement-mattress-airbnb-sleeper-sofa": (
+        "2026-12-12", "str-sleeper-mattress-replacement-depth.fragment"
+    ),
     "plan-ikea-pickup-or-delivery-for-a-vacation-rental": (
         "2026-12-11", "ikea-pickup-delivery-readiness.fragment"
     ),
