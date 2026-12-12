@@ -1706,6 +1706,8 @@ reviewed_dates[ORIGIN + '/blog/airbnb-staging-company-hilton-head/'] = '2026-12-
 reviewed_dates[ORIGIN + '/blog/str-design-service-miami/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/str-furnishing-company-big-bear/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/str-furnishing-service-mammoth-lakes/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-company-lake-george/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-staging-orlando/'] = '2026-12-11'
 new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
 
 primary_sitemap = OUT / 'sitemap.xml'
