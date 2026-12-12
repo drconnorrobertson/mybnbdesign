@@ -2317,6 +2317,10 @@ reviewed_dates[ORIGIN + '/reviews/strcribs-reviews/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/alternatives/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-awning/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-parklin-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-furnish4stay/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
