@@ -1693,6 +1693,9 @@ new_canonical_paths += ('/resources/rental-furnishing-quote-normalization/',)
 reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design.html'] = '2026-12-11'
 new_canonical_paths += ('/blog/airbnb-guest-bedroom-design.html',)
 
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-wayfair-furniture-package.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/mybnbdesign-vs-wayfair-furniture-package.html',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
