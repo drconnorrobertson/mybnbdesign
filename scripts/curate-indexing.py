@@ -2187,6 +2187,7 @@ reviewed_dates[ORIGIN + '/design-roadmap/landed-budget-and-reserves/'] = '2026-1
 reviewed_dates[ORIGIN + '/design-roadmap/measured-layout-and-delivery-access/'] = '2026-12-12'
 
 reviewed_dates[ORIGIN + '/design-roadmap/guest-and-property-brief/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-diy-design.html'] = '2026-12-12'
 
 reviewed_dates[ORIGIN + '/resources/guides/replacement-reserve-worksheet/'] = '2026-12-12'
 
