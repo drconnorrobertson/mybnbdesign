@@ -2204,6 +2204,12 @@ new_canonical_paths += ('/alternatives/quill-decor-alternative/',)
 reviewed_dates[ORIGIN + '/alternatives/quill-decor-alternative/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/quill-decor-vs-designed-by-ash/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/blog/airbnb-laundry-room-ideas-2026/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-convert-basement-into-an-airbnb/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-convert-attic-into-an-airbnb/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-convert-triplex-into-an-airbnb/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-design-mountain-cabin-for-airbnb.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
