@@ -2176,6 +2176,8 @@ reviewed_dates[ORIGIN + '/compare/general-contractor-furnishing/'] = '2026-12-12
 
 reviewed_dates[ORIGIN + '/compare/diy-installation-vs-professional-installation/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/design-roadmap/installation-photography-and-launch/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
