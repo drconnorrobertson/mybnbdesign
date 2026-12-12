@@ -2182,6 +2182,8 @@ reviewed_dates[ORIGIN + '/design-roadmap/procurement-receiving-and-claims/'] = '
 
 reviewed_dates[ORIGIN + '/design-roadmap/scope-and-provider-selection/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/design-roadmap/landed-budget-and-reserves/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
