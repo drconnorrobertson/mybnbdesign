@@ -2375,6 +2375,12 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-laurie-mattso
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-on-design-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-riley-james-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/spokane-valley-wa.html', '/markets/lees-summit-mo.html', '/markets/georgetown-tx.html')
+reviewed_dates[ORIGIN + '/markets/spokane-valley-wa.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/lees-summit-mo.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/georgetown-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
