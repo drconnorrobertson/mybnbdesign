@@ -1908,6 +1908,10 @@ new_canonical_paths += ('/markets/wrightsville-beach-nc.html', '/markets/carolin
 reviewed_dates[ORIGIN + '/markets/wrightsville-beach-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/carolina-beach-nc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/design-intervention-pricing/', '/compare/companies/mybnbdesign-vs-design-intervention/')
+reviewed_dates[ORIGIN + '/compare/design-intervention-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-design-intervention/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
