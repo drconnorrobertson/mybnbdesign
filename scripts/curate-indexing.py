@@ -1952,6 +1952,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-sensible-rede
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-maukaa-interior-design-studio/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-maukaa-interior-design-studio/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/kure-beach-nc.html', '/markets/surf-city-nc.html', '/markets/oak-island-nc.html')
+reviewed_dates[ORIGIN + '/markets/kure-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/surf-city-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/oak-island-nc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
