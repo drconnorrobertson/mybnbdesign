@@ -2143,6 +2143,11 @@ reviewed_dates[ORIGIN + '/markets/plant-city-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/riverview-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/brandon-fl.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/daytona-beach-fl.html', '/markets/new-smyrna-beach-fl.html', '/markets/port-orange-fl.html')
+reviewed_dates[ORIGIN + '/markets/daytona-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/new-smyrna-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/port-orange-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
