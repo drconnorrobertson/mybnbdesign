@@ -1360,6 +1360,9 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-madisyn-b-interior
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-madisyn-b-interior-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-surge/'] = '2026-12-12'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-surge/',)
+reviewed_dates[ORIGIN + '/reviews/str-design-solutions-reviews/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-gio-design-company/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-extra-nest/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-fulhaus/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-designed-by-ash/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-upliving-design/'] = '2026-12-12'
