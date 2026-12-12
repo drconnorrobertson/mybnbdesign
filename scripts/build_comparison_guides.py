@@ -5,6 +5,8 @@ import json
 import xml.etree.ElementTree as E
 ROOT=Path(__file__).resolve().parents[1]
 BASE='https://www.mybnbdesign.com'
+MODIFIED = {"/compare/matching-bedroom-sets-vs-mixed-furniture/": "2026-12-10",
+            "/compare/diy-installation-vs-professional-installation/": "2026-12-12"}
 # slug, title, decision context, option A, option B, three dimensions, scenario, quote questions
 GUIDES=[
 ('full-service-vs-design-only','Full-service vs design-only STR furnishing','Choose how much of the furnishing project you want to manage yourself. A room plan and shopping list do not automatically include purchasing, receiving or installation.','Full-service engagement','Design-only engagement',[
@@ -59,13 +61,18 @@ GUIDES=[
 CSS='''body{margin:0;background:#fbf8f3;color:#282c29;font:17px/1.7 system-ui,sans-serif}header,main,footer{max-width:1040px;margin:auto;padding:24px}header{display:flex;gap:20px;flex-wrap:wrap;border-bottom:1px solid #ddd}a{color:#355746;text-underline-offset:4px}h1{font:clamp(30px,5vw,52px)/1.15 Georgia,serif;max-width:850px}h2{font:28px/1.3 Georgia,serif;margin-top:36px}.label{letter-spacing:.1em;text-transform:uppercase;font-size:12px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{text-align:left;vertical-align:top;padding:16px;border:1px solid #d8ddd6}th{background:#e8ede7}.example{padding:24px;background:#e8ede7;border-left:4px solid #355746}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}.cards article{padding:20px;border:1px solid #ddd;background:white}.cta{display:inline-block;padding:12px 20px;background:#355746;color:white;border-radius:5px}footer{border-top:1px solid #ddd;font-size:14px}a:focus-visible{outline:3px solid #ad772b;outline-offset:4px}'''
 (ROOT/'assets/comparison-guides.css').write_text(CSS+'\n')
 def page(title,desc,route,body):
- schema={'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':BASE+route,'dateModified':'2026-12-10' if route == '/compare/matching-bedroom-sets-vs-mixed-furniture/' else '2026-10-06','publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}
+ schema={'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':BASE+route,'dateModified':MODIFIED.get(route, "2026-10-06"),'publisher':{'@type':'Organization','name':'MyBnBDesign','url':BASE+'/'}}
  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+h(title)+' | MyBnBDesign</title><meta name="description" content="'+h(desc,quote=True)+'"><link rel="canonical" href="'+BASE+route+'"><meta property="og:title" content="'+h(title,quote=True)+'"><meta property="og:description" content="'+h(desc,quote=True)+'"><meta property="og:url" content="'+BASE+route+'"><meta property="og:type" content="website"><link rel="stylesheet" href="/assets/comparison-guides.css"><script type="application/ld+json">'+json.dumps(schema)+'</script></head><body><header><a href="/">MyBnBDesign</a><nav aria-label="Main"><a href="/services.html">Services</a> · <a href="/compare/">Comparisons</a> · <a href="/resources/">Planning resources</a></nav></header><main>'+body+'</main><footer>Published by MyBnBDesign. Use the same scope questions when evaluating our proposal or another provider. <a href="/contact.html">Contact us</a>.</footer></body></html>\n'
 for i,(slug,title,intro,a,b,rows,example,questions) in enumerate(GUIDES):
  route='/compare/'+slug+'/'
  table='<div class="table-wrap" role="region" aria-label="Comparison table" tabindex="0"><table><caption>Compare the practical tradeoffs</caption><thead><tr><th scope="col">Decision</th><th scope="col">'+h(a)+'</th><th scope="col">'+h(b)+'</th></tr></thead><tbody>'+''.join('<tr><th scope="row">'+h(k)+'</th><td>'+h(x)+'</td><td>'+h(y)+'</td></tr>' for k,x,y in rows)+'</tbody></table></div>'
  related=[GUIDES[(i+1)%len(GUIDES)],GUIDES[(i+4)%len(GUIDES)]]
  body='<p class="label">Rental furnishing comparison · Updated October 6, 2026</p><h1>'+h(title)+'</h1><p>'+h(intro)+'</p><h2>What changes between the options?</h2>'+table+'<h2>A property scenario</h2><p class="example">'+h(example)+'</p><h2>Questions to resolve before committing</h2><ul>'+''.join('<li>'+h(q)+'</li>' for q in questions)+'</ul><h2>Compare the complete project cost</h2><p>Put both options against the same rooms, guest capacity and completion date. List product costs, design fees, shipping, receiving, assembly, installation and any repeat visits separately. Assign a person to each task and document exclusions. A lower quoted fee is only comparable when the responsibilities and deliverables match.</p><h2>Apply this to your MyBnBDesign proposal</h2><p>Review our <a href="/services.html">service overview</a>, then ask for a written scope for your actual property. Confirm which tasks are included, who handles site access and how approvals work before ordering. The distinctions above describe project approaches; they do not promise that every provider offers every task.</p><p><a class="cta" href="/book/">Discuss your furnishing project</a></p><h2>Continue comparing</h2><ul>'+''.join('<li><a href="/compare/'+r[0]+'/">'+h(r[1])+'</a></li>' for r in related)+'</ul><p><a href="/compare/">See all design and furnishing comparisons</a></p>'
+ if slug == 'diy-installation-vs-professional-installation':
+  editorial = (ROOT / 'scripts' / 'comparison-editorial' / f'{slug}.html').read_text(encoding='utf-8')
+  start = body.index('<h2>What changes between the options?</h2>')
+  end = body.index('<h2>Apply this to your MyBnBDesign proposal</h2>')
+  body = (body[:start] + editorial + body[end:]).replace('Updated October 6, 2026', 'Updated December 12, 2026', 1)
  if slug=='washable-rugs-vs-traditional-rugs':
   editorial=(ROOT/'scripts'/'comparison-editorial'/'washable-rugs-vs-traditional-rugs.html').read_text(encoding='utf-8')
   start=body.index('<h2>A property scenario</h2>')
@@ -91,6 +98,6 @@ for route in ['/compare/']+['/compare/'+g[0]+'/' for g in GUIDES]:
  else:row=next(x for x in root if x.find('{'+ns+'}loc').text==url)
  mod=row.find('{'+ns+'}lastmod')
  if mod is None:mod=E.SubElement(row,'{'+ns+'}lastmod')
- mod.text='2026-12-10' if route == '/compare/matching-bedroom-sets-vs-mixed-furniture/' else '2026-10-06'
+ mod.text=MODIFIED.get(route, "2026-10-06")
 E.indent(tree);tree.write(ROOT/'sitemap.xml',encoding='utf-8',xml_declaration=True)
 print('Rendered',len(GUIDES),'comparison guides and updated hub/sitemap')
