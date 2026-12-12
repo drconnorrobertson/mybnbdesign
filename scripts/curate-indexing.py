@@ -1884,6 +1884,10 @@ new_canonical_paths += ('/markets/canyon-lake-tx.html', '/markets/wimberley-tx.h
 reviewed_dates[ORIGIN + '/markets/canyon-lake-tx.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/wimberley-tx.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/tybee-island-ga.html', '/markets/st-simons-island-ga.html')
+reviewed_dates[ORIGIN + '/markets/tybee-island-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/st-simons-island-ga.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
