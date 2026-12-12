@@ -2168,6 +2168,8 @@ reviewed_dates[ORIGIN + '/blog/design-upgrades-pay-themselves-90-days/'] = '2026
 reviewed_dates[ORIGIN + '/airbnb-full-redesign-vs-targeted-refresh.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/creating-boutique-hotel-vibes-airbnb/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/blog/how-to-choose-furniture-for-vacation-rental/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}

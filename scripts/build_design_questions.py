@@ -74,9 +74,12 @@ def render_answer(entry):
             + links_markup((f"#section-{index}", heading) for index, (heading, _) in sections)
             + '</nav>'
         )
+        section_links = entry.get("section_links", {})
         body = "".join(
             f'<section aria-labelledby="section-{index}"><h2 id="section-{index}">{ui.esc(heading)}</h2>'
-            f'{ui.paragraphs(prose)}</section>'
+            f'{ui.paragraphs(prose)}'
+            + (f'<p>{ui.link(*section_links[heading])}.</p>' if heading in section_links else "")
+            + '</section>'
             for index, (heading, prose) in sections
         )
     else:
@@ -172,6 +175,9 @@ def build(root, entries):
             title = entry["question"]
             authored = render_answer(entry)
             revision = EDITORIAL_UPDATES.get(entry["slug"])
+            for target, _ in entry.get("section_links", {}).values():
+                if not ui.target(root, target).is_file() or target == route:
+                    raise ValueError(f"Invalid section link: {route} → {target}")
             if revision:
                 _, filename = revision
                 fragment = Path(__file__).resolve().parent.parent / "content" / filename
@@ -202,6 +208,8 @@ def build(root, entries):
             published = dates[route]
             if revision:
                 ui.DATE, _ = revision
+            else:
+                ui.DATE = entry.get("modified", published)
             write_page(root, route, ui.shell(
                 title, description, route, main, crumbs, article=True, published=published,
             ))
@@ -223,6 +231,9 @@ def build(root, entries):
 
     for slug, (modified, _) in EDITORIAL_UPDATES.items():
         dates[slugs[slug]["route"]] = modified
+    for entry in entries:
+        if modified := entry.get("modified"):
+            dates[entry["route"]] = max(dates[entry["route"]], modified)
     update_sitemap(root, dates)
     return len(entries), sum("owner" not in item for item in entries), len(root_links)
 

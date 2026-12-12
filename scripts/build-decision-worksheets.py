@@ -12,6 +12,8 @@ import xml.etree.ElementTree as ET
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
+OCCUPIED_REFRESH_ROUTE = f"/{SECTION}/furnishing-quote-occupied-refresh/"
+OCCUPIED_REFRESH_DATE = "2026-12-12"
 START = "<!-- decision-worksheets:start -->"
 END = "<!-- decision-worksheets:end -->"
 
@@ -249,6 +251,17 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
             {"@type": "ListItem", "position": 3, "name": heading, "item": ORIGIN + route(decision, scenario)},
         ],
     }).replace("<", "\\u003c")
+    editorial = ""
+    revision_schema = ""
+    if route(decision, scenario) == OCCUPIED_REFRESH_ROUTE:
+        fragment = Path(__file__).resolve().parent.parent / "content/design-occupied-refresh-quote.fragment"
+        editorial = fragment.read_text(encoding="utf-8")
+        revision = json.dumps({
+            "@context": "https://schema.org", "@type": "WebPage",
+            "url": ORIGIN + OCCUPIED_REFRESH_ROUTE, "name": heading,
+            "dateModified": OCCUPIED_REFRESH_DATE,
+        })
+        revision_schema = f'<script type="application/ld+json">{revision}</script>'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -257,7 +270,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
   <title>{e(heading)} | {BRAND}</title>
   <meta name="description" content="{e(meta, quote=True)}">
   <link rel="canonical" href="{ORIGIN}{route(decision, scenario)}">
-  <script type="application/ld+json">{breadcrumb}</script>
+  <script type="application/ld+json">{breadcrumb}</script>{revision_schema}
   <link rel="stylesheet" href="{STYLESHEET}">
   <style>
     .worksheet {{max-width: 52rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); color: #1e2e2a; background: #fff; line-height: 1.65}}
@@ -283,6 +296,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     <p>Suppose {e(scenario.complication)}. Identify which part of {e(decision.title.lower())} changes first, who can verify the impact and when you need their answer. Compare three responses: proceed with documented conditions, revise the scope or schedule, or pause until you have the missing evidence.</p>
     <p>{e(response)}</p>
     <p><strong>Before you proceed:</strong> {e(review)}</p>
+    {editorial}
     <h2>Record your decision</h2>
     <table>
       <thead><tr><th scope="col">Record</th><th scope="col">What to capture</th></tr></thead>
@@ -391,11 +405,12 @@ def add_sitemap(output, urls):
             entry = ET.SubElement(root, tag("url"))
             ET.SubElement(entry, tag("loc")).text = url
             entries[url] = entry
-        if url in revised_urls:
+        modified = OCCUPIED_REFRESH_DATE if url == ORIGIN + OCCUPIED_REFRESH_ROUTE else "2026-11-28" if url in revised_urls else None
+        if modified:
             lastmod = entry.find(tag("lastmod"))
             if lastmod is None:
                 lastmod = ET.SubElement(entry, tag("lastmod"))
-            lastmod.text = "2026-11-28"
+            lastmod.text = modified
     tree.write(target, encoding="utf-8", xml_declaration=True)
 
 
