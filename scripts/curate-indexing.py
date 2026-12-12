@@ -1373,6 +1373,10 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-toile-oak-interior
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-toile-oak-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-schieck-spaces/'] = '2026-12-12'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-schieck-spaces/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-greylyn-wayne/'] = '2026-12-12'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-greylyn-wayne/',)
+reviewed_dates[ORIGIN + '/compare/companies/belo-home-styling-vs-bnbready-rooms/'] = '2026-12-12'
+new_canonical_paths += ('/compare/companies/belo-home-styling-vs-bnbready-rooms/',)
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-hostgpo/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-hostgpo/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-fulhaus/'] = '2026-12-12'
