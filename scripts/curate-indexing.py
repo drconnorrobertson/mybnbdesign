@@ -2607,7 +2607,6 @@ reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
 
-reviewed_dates[ORIGIN + '/markets/seattle-wa.html'] = '2026-12-11'
 reviewed_dates.update({ORIGIN + '/markets/' + city + '.html': '2026-12-11'
                        for city in ('pueblo-co', 'ventura-ca', 'palm-coast-fl', 'jacksonville-fl')})
 reviewed_dates.update({ORIGIN + '/markets/' + city + '.html': '2026-12-11'
