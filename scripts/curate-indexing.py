@@ -1962,6 +1962,11 @@ reviewed_dates[ORIGIN + '/markets/topsail-beach-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/holden-beach-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/ocean-isle-beach-nc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/north-topsail-beach-nc.html', '/markets/sunset-beach-nc.html', '/markets/southport-nc.html')
+reviewed_dates[ORIGIN + '/markets/north-topsail-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/sunset-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/southport-nc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
