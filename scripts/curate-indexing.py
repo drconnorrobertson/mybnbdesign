@@ -2344,6 +2344,15 @@ reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-fulhaus/'] = '2026-12-
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-surge/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/sensible-redesign-vs-furnish4stay/'] = '2026-12-12'
 
+new_canonical_paths += (
+    '/compare/companies/hostgpo-vs-joseph-ellen-designs/',
+    '/compare/companies/turnkey-bnb-design-vs-surge/',
+    '/compare/companies/bee-setups-vs-azure-design-studio/',
+)
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-joseph-ellen-designs/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-surge/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-azure-design-studio/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
