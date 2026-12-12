@@ -2397,6 +2397,12 @@ reviewed_dates[ORIGIN + '/markets/west-covina-ca.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/yuma-az.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/chico-ca.html', '/markets/el-monte-ca.html', '/markets/sandy-springs-ga.html')
+reviewed_dates[ORIGIN + '/markets/chico-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/el-monte-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/sandy-springs-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
