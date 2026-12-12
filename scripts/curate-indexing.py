@@ -2133,6 +2133,11 @@ reviewed_dates[ORIGIN + '/markets/ocoee-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/altamonte-springs-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/lake-mary-fl.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/wesley-chapel-fl.html', '/markets/zephyrhills-fl.html', '/markets/new-port-richey-fl.html')
+reviewed_dates[ORIGIN + '/markets/wesley-chapel-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/zephyrhills-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/new-port-richey-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
