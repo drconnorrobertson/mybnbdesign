@@ -1352,6 +1352,11 @@ reviewed_dates[ORIGIN + '/alternatives/chill-hut-design-alternative/'] = '2026-1
 new_canonical_paths += ('/alternatives/chill-hut-design-alternative/',)
 reviewed_dates[ORIGIN + '/alternatives/drift-interiors-alternative/'] = '2026-12-11'
 new_canonical_paths += ('/alternatives/drift-interiors-alternative/',)
+
+reviewed_dates[ORIGIN + '/alternatives/design-intervention-alternative/'] = '2026-12-12'
+new_canonical_paths += ('/alternatives/design-intervention-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/str-design-companies/'] = '2026-12-12'
+
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lush-living-designs/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-lush-living-designs/',)
 
