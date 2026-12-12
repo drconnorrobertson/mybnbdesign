@@ -2262,6 +2262,12 @@ reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-for-winter-guests/'] = '2026
 reviewed_dates[ORIGIN + '/blog/how-to-design-outdoor-space-for-rental/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-for-large-groups/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/sugar-land-tx.html', '/markets/santa-fe-nm.html', '/markets/boulder-co.html')
+reviewed_dates[ORIGIN + '/markets/sugar-land-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/santa-fe-nm.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/boulder-co.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
