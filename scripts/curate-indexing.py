@@ -2032,6 +2032,11 @@ reviewed_dates[ORIGIN + '/markets/greenville-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/pawleys-island-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/summerville-sc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/spartanburg-sc.html', '/markets/rock-hill-sc.html', '/markets/north-myrtle-beach-sc.html')
+reviewed_dates[ORIGIN + '/markets/spartanburg-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/rock-hill-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/north-myrtle-beach-sc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
