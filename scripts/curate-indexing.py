@@ -1381,6 +1381,10 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-interiors-by-studi
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-interiors-by-studio-a/',)
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-joseph-ellen-designs/'] = '2026-12-12'
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-joseph-ellen-designs/',)
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-parklin-interiors/'] = '2026-12-12'
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-parklin-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-toscano-interiors/'] = '2026-12-12'
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-toscano-interiors/',)
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-hostgpo/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-hostgpo/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-fulhaus/'] = '2026-12-12'
