@@ -1720,6 +1720,10 @@ reviewed_dates[ORIGIN + '/blog/vacation-rental-designer-lake-tahoe/'] = '2026-12
 reviewed_dates[ORIGIN + '/blog/vacation-rental-furnishing-company-panama-city-beach/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-design-charleston/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-service-park-city/'] = '2026-12-11'
+new_canonical_paths += (
+    '/compare/companies/str-refresh-vs-hayes-and-co-interiors/',
+    '/compare/companies/magic-interiors-vs-schieck-spaces/',
+)
 reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-hayes-and-co-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-schieck-spaces/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/resources/rental-furniture-substitution-approval/'] = '2026-12-11'
