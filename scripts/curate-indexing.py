@@ -1726,6 +1726,10 @@ new_canonical_paths += (
 )
 new_canonical_paths += ('/compare/companies/acm-interiors-vs-furlow-stays/', '/compare/companies/staystyled-vs-navilize/', '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/')
 new_canonical_paths += ('/compare/companies/erica-ooh-designs-vs-toscano-interiors/', '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/', '/compare/companies/surge-vs-spruced-design-studio/')
+new_canonical_paths += ('/compare/companies/yellowwood-atelier-vs-blue-beetle-interiors/', '/compare/companies/staystyled-vs-enchanted-home-studio/', '/compare/companies/enchanted-home-studio-vs-extra-nest/')
+reviewed_dates[ORIGIN + '/compare/companies/yellowwood-atelier-vs-blue-beetle-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-enchanted-home-studio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/enchanted-home-studio-vs-extra-nest/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/erica-ooh-designs-vs-toscano-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/surge-vs-spruced-design-studio/'] = '2026-12-11'
