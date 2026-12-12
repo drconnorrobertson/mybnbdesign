@@ -1538,6 +1538,15 @@ new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-cha
 reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-chill-hut-design/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-chill-hut-design/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-colormybnb/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-colormybnb/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-design-vision-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-design-vision-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-designed-by-ash/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-designed-by-ash/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-designs-by-lren/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-designs-by-lren/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
