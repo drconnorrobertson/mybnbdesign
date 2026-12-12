@@ -1917,6 +1917,11 @@ reviewed_dates[ORIGIN + '/compare/companies/designs-by-lren-vs-doorstep-furnishi
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-schieck-spaces/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-doorstep-furnishing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-rae-rockwell-studio/', '/compare/companies/bnbready-rooms-vs-tiffanys-design-co/', '/compare/companies/curated-designs-studio-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rae-rockwell-studio/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-tiffanys-design-co/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-doorstep-furnishing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
