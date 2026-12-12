@@ -2216,6 +2216,12 @@ reviewed_dates[ORIGIN + '/alternatives/str-design-haus-alternative/'] = '2026-12
 reviewed_dates[ORIGIN + '/compare/elevated-escapes-design-co-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-12'
 
+new_canonical_paths += ('/resources/guides/seven-eight-bedroom-airbnb-furnishing-package/',)
+reviewed_dates[ORIGIN + '/resources/guides/seven-eight-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/resources/guides/six-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-for-duplex-properties/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-competitive-analysis.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
