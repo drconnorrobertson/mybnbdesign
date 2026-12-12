@@ -1360,6 +1360,8 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-madisyn-b-interior
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-madisyn-b-interior-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-surge/'] = '2026-12-12'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-surge/',)
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-moxie-and-co/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-chady-property-management/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-designed-by-ash/'] = '2026-12-12'
 
 
