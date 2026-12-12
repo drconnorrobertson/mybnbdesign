@@ -1360,6 +1360,8 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-madisyn-b-interior
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-madisyn-b-interior-design/',)
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-surge/'] = '2026-12-12'
 new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-surge/',)
+reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-upliving-design/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-navilize/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-milan-premier-realty/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-madisyn-b-interior-design/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-fl-vacation-interiors/'] = '2026-12-12'
