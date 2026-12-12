@@ -1232,6 +1232,8 @@ reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-turnkey-bnb-d
 reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-joseph-ellen-designs/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-laurie-mattson-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-toile-oak-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-laurie-mattson-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/moxie-and-co-vs-enchanted-home-studio/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/sol-vibe-design-vs-laurie-mattson-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-selah-collective/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-chady-property-management/'] = '2026-12-12'
