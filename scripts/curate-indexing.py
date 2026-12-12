@@ -1912,6 +1912,11 @@ new_canonical_paths += ('/compare/design-intervention-pricing/', '/compare/compa
 reviewed_dates[ORIGIN + '/compare/design-intervention-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-design-intervention/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/designs-by-lren-vs-doorstep-furnishing/', '/compare/companies/bnbready-rooms-vs-schieck-spaces/', '/compare/companies/chady-property-management-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/designs-by-lren-vs-doorstep-furnishing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-schieck-spaces/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-doorstep-furnishing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
