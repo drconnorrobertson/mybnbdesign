@@ -2017,6 +2017,11 @@ reviewed_dates[ORIGIN + '/markets/folly-beach-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/kiawah-island-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/bluffton-sc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/isle-of-palms-sc.html', '/markets/surfside-beach-sc.html', '/markets/murrells-inlet-sc.html')
+reviewed_dates[ORIGIN + '/markets/isle-of-palms-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/surfside-beach-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/murrells-inlet-sc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
