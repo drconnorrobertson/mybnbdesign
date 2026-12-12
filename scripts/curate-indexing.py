@@ -2288,6 +2288,11 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-sol-vibe-design/'] = '2
 reviewed_dates[ORIGIN + '/compare/companies/enchanted-home-studio-vs-designed-by-ash/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-pottery-barn-str.html'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/reviews/laurie-mattson-interiors-reviews/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-designed-by-ash/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-on-design-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-professional-stager.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
