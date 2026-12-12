@@ -2093,6 +2093,11 @@ reviewed_dates[ORIGIN + '/compare/mrmvr-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/alternatives/mrmvr-alternative/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-mrmvr/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/supreme-interior-design-pricing/', '/alternatives/supreme-interior-design-alternative/', '/compare/companies/mybnbdesign-vs-supreme-interior-design/')
+reviewed_dates[ORIGIN + '/compare/supreme-interior-design-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/supreme-interior-design-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-supreme-interior-design/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
