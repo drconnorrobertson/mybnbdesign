@@ -2170,6 +2170,10 @@ reviewed_dates[ORIGIN + '/blog/creating-boutique-hotel-vibes-airbnb/'] = '2026-1
 
 reviewed_dates[ORIGIN + '/blog/how-to-choose-furniture-for-vacation-rental/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/waves-nc.html',)
+reviewed_dates[ORIGIN + '/markets/waves-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/general-contractor-furnishing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
