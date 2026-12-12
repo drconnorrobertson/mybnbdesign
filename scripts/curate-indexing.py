@@ -2272,6 +2272,10 @@ reviewed_dates[ORIGIN + '/compare/full-refresh-vs-room-by-room-upgrade/'] = '202
 reviewed_dates[ORIGIN + '/compare/remote-vs-local-designer/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/individual-vs-bulk-furniture-delivery/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/compare/performance-fabric-vs-leather/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/modular-vs-one-piece-sofa/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/sleeper-sofa-vs-dedicated-bed/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
