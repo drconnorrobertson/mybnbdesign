@@ -2314,6 +2314,9 @@ reviewed_dates[ORIGIN + '/reviews/bee-setups-reviews/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/reviews/somerled-designs-reviews/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/reviews/strcribs-reviews/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/alternatives/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
