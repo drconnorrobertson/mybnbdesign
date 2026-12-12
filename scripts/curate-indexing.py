@@ -2012,6 +2012,11 @@ reviewed_dates[ORIGIN + '/markets/carova-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/edenton-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/elizabeth-city-nc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/folly-beach-sc.html', '/markets/kiawah-island-sc.html', '/markets/bluffton-sc.html')
+reviewed_dates[ORIGIN + '/markets/folly-beach-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/kiawah-island-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/bluffton-sc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
