@@ -2192,6 +2192,7 @@ reviewed_dates[ORIGIN + '/compare/repairable-vs-lowest-price-furniture/'] = '202
 reviewed_dates[ORIGIN + '/compare/refinish-vs-replace-rental-furniture/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/how-bad-design-costs-you-10k-per-year.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/faq-pricing.html'] = '2026-12-12'
 
 reviewed_dates[ORIGIN + '/resources/guides/replacement-reserve-worksheet/'] = '2026-12-12'
 
