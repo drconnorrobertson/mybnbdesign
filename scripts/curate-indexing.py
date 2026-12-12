@@ -1684,6 +1684,9 @@ new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-maukaa-interi
 reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/well-hosted-design-vs-maukaa-interior-design-studio/',)
 
+reviewed_dates[ORIGIN + '/blog/airbnb-furniture-assembly-installation.html'] = '2026-12-11'
+new_canonical_paths += ('/blog/airbnb-furniture-assembly-installation.html',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
