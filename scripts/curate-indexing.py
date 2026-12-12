@@ -2241,6 +2241,12 @@ reviewed_dates[ORIGIN + '/blog/how-to-design-tiny-home-for-airbnb.html'] = '2026
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-for-families/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-joshua-tree/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/green-bay-wi.html', '/markets/fayetteville-ar.html', '/markets/fort-myers-fl.html')
+reviewed_dates[ORIGIN + '/markets/green-bay-wi.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/fayetteville-ar.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/fort-myers-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
