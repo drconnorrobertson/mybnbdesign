@@ -2298,6 +2298,9 @@ reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-plan-it-ink-style/'
 reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-envision-staging-design/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-turnkey-bnb-design/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-upliving-design/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-gio-design-company/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
