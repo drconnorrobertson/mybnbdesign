@@ -2280,6 +2280,10 @@ reviewed_dates[ORIGIN + '/reviews/winland-designs-reviews/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/reviews/furnishr-reviews/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/reviews/showplace-reviews/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-michael-interieurs/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-the-design-bar-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-designed-by-ash/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
