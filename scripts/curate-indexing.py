@@ -1937,6 +1937,11 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-sensible-redesign/
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-milan-premier-realty/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/chill-hut-design-vs-doorstep-furnishing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-interiors-by-studio-a/', '/compare/companies/doorstep-furnishing-vs-plan-it-ink-style/', '/compare/companies/doorstep-furnishing-vs-euphoria-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-interiors-by-studio-a/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-plan-it-ink-style/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-euphoria-interiors/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
