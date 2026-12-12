@@ -1716,6 +1716,8 @@ reviewed_dates[ORIGIN + '/blog/airbnb-design-studio-new-orleans/'] = '2026-12-11
 reviewed_dates[ORIGIN + '/blog/airbnb-staging-service-moab/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/vacation-rental-staging-cape-cod/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/blog/vacation-rental-interior-design-sedona/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-designer-lake-tahoe/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-furnishing-company-panama-city-beach/'] = '2026-12-11'
 new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
 
 primary_sitemap = OUT / 'sitemap.xml'
