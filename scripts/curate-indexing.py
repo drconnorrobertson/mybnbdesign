@@ -1977,6 +1977,11 @@ reviewed_dates[ORIGIN + '/markets/caswell-beach-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/beaufort-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/morehead-city-nc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/pine-knoll-shores-nc.html', '/markets/new-bern-nc.html', '/markets/swansboro-nc.html')
+reviewed_dates[ORIGIN + '/markets/pine-knoll-shores-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/new-bern-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/swansboro-nc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
