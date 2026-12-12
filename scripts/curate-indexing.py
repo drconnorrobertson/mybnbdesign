@@ -2465,7 +2465,7 @@ for url in sorted(existing_urls | {ORIGIN + path for path in new_canonical_paths
     page, count = re.subn(r'</main>|<footer\b', lambda match: quote_section + match.group(), page, count=1)
     assert count, f'No insertion point for city guide: {url}'
     path.write_text(page, encoding='utf-8')
-    reviewed_dates[url] = '2026-11-29'
+    reviewed_dates[url] = max(reviewed_dates.get(url, ''), '2026-11-29')
 
 for route, section_id in {
     '/markets/little-rock-ar.html': 'little-rock-furnishing-plan',
