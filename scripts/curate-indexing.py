@@ -1697,6 +1697,7 @@ reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-wayfair-furniture-package.html'
 new_canonical_paths += ('/compare/mybnbdesign-vs-wayfair-furniture-package.html',)
 
 reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-ikea-airbnb.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-furnishing-gatlinburg/'] = '2026-12-11'
 new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
 
 primary_sitemap = OUT / 'sitemap.xml'
