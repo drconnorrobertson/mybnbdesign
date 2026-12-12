@@ -2247,6 +2247,10 @@ reviewed_dates[ORIGIN + '/markets/fayetteville-ar.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/fort-myers-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+reviewed_dates[ORIGIN + '/blog/how-to-design-historic-home-for-airbnb.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-entryway/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-living-room/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
