@@ -1477,6 +1477,15 @@ new_canonical_paths += ('/compare/companies/laurie-mattson-interiors-vs-furnish4
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-moxie-and-co/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/acm-interiors-vs-moxie-and-co/',)
 
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-anna-le-pley-taylor/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-anna-le-pley-taylor/',)
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-navilize/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/curated-designs-studio-vs-navilize/',)
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-moxie-and-co/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/turnkey-bnb-design-vs-moxie-and-co/',)
+reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-enchanted-home-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/happy-place-interiors-vs-enchanted-home-studio/',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
