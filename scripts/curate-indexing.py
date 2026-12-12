@@ -2210,6 +2210,12 @@ reviewed_dates[ORIGIN + '/blog/how-to-convert-attic-into-an-airbnb/'] = '2026-12
 reviewed_dates[ORIGIN + '/blog/how-to-convert-triplex-into-an-airbnb/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/how-to-design-mountain-cabin-for-airbnb.html'] = '2026-12-12'
 
+new_canonical_paths += ('/alternatives/elevated-escapes-design-co-alternative/', '/alternatives/str-design-haus-alternative/')
+reviewed_dates[ORIGIN + '/alternatives/elevated-escapes-design-co-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/str-design-haus-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/elevated-escapes-design-co-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/virtual-interior-designer/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
