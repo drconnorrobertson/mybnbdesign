@@ -1942,6 +1942,11 @@ reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-interiors-by-
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-plan-it-ink-style/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-euphoria-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-magic-interiors/', '/compare/companies/doorstep-furnishing-vs-milan-premier-realty/', '/compare/companies/doorstep-furnishing-vs-studio-melencion/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-magic-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-milan-premier-realty/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-studio-melencion/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
