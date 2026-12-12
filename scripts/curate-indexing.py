@@ -2113,6 +2113,11 @@ reviewed_dates[ORIGIN + '/compare/just-assemble-services-pricing/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/alternatives/just-assemble-services-alternative/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-just-assemble-services/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/sanford-fl.html', '/markets/winter-garden-fl.html', '/markets/apopka-fl.html')
+reviewed_dates[ORIGIN + '/markets/sanford-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/winter-garden-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/apopka-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
