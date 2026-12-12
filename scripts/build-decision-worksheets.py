@@ -12,8 +12,12 @@ import xml.etree.ElementTree as ET
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
-OCCUPIED_REFRESH_ROUTE = f"/{SECTION}/furnishing-quote-occupied-refresh/"
-OCCUPIED_REFRESH_DATE = "2026-12-12"
+EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furnishing-quote-occupied-refresh/": ("design-occupied-refresh-quote.fragment", "2026-12-12"),
+    f"/{SECTION}/design-cost-townhouse/": ("design-cost-townhouse.fragment", "2026-12-12"),
+    f"/{SECTION}/design-cost-family-rental/": ("design-cost-family-rental.fragment", "2026-12-12"),
+    f"/{SECTION}/design-cost-waterfront-cabin/": ("design-cost-waterfront-cabin.fragment", "2026-12-12"),
+}
 START = "<!-- decision-worksheets:start -->"
 END = "<!-- decision-worksheets:end -->"
 
@@ -253,13 +257,15 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
     }).replace("<", "\\u003c")
     editorial = ""
     revision_schema = ""
-    if route(decision, scenario) == OCCUPIED_REFRESH_ROUTE:
-        fragment = Path(__file__).resolve().parent.parent / "content/design-occupied-refresh-quote.fragment"
+    worksheet_route = route(decision, scenario)
+    if worksheet_route in EDITORIAL_REVISIONS:
+        filename, modified = EDITORIAL_REVISIONS[worksheet_route]
+        fragment = Path(__file__).resolve().parent.parent / "content" / filename
         editorial = fragment.read_text(encoding="utf-8")
         revision = json.dumps({
             "@context": "https://schema.org", "@type": "WebPage",
-            "url": ORIGIN + OCCUPIED_REFRESH_ROUTE, "name": heading,
-            "dateModified": OCCUPIED_REFRESH_DATE,
+            "url": ORIGIN + worksheet_route, "name": heading,
+            "dateModified": modified,
         })
         revision_schema = f'<script type="application/ld+json">{revision}</script>'
     return f"""<!doctype html>
@@ -398,6 +404,8 @@ def add_sitemap(output, urls):
         ORIGIN + f"/{SECTION}/procurement-{slug}/"
         for slug in ("new-construction", "suburban-home", "lake-house", "ski-condo", "beach-house", "urban-condo", "a-frame", "tiny-home", "barn-conversion", "canal-home")
     }
+    revised_dates = {url: "2026-11-28" for url in revised_urls}
+    revised_dates.update({ORIGIN + path: date for path, (_, date) in EDITORIAL_REVISIONS.items()})
     entries = {node.findtext(tag("loc")): node for node in root.findall(tag("url"))}
     for url in urls:
         entry = entries.get(url)
@@ -405,7 +413,7 @@ def add_sitemap(output, urls):
             entry = ET.SubElement(root, tag("url"))
             ET.SubElement(entry, tag("loc")).text = url
             entries[url] = entry
-        modified = OCCUPIED_REFRESH_DATE if url == ORIGIN + OCCUPIED_REFRESH_ROUTE else "2026-11-28" if url in revised_urls else None
+        modified = revised_dates.get(url)
         if modified:
             lastmod = entry.find(tag("lastmod"))
             if lastmod is None:
