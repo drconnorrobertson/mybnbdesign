@@ -1724,6 +1724,10 @@ new_canonical_paths += (
     '/compare/companies/str-refresh-vs-hayes-and-co-interiors/',
     '/compare/companies/magic-interiors-vs-schieck-spaces/',
 )
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-furlow-stays/', '/compare/companies/staystyled-vs-navilize/', '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/')
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-furlow-stays/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-navilize/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-hayes-and-co-interiors/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-schieck-spaces/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/resources/rental-furniture-substitution-approval/'] = '2026-12-11'
