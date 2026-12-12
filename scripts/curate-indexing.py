@@ -1900,6 +1900,10 @@ new_canonical_paths += ('/markets/st-augustine-fl.html', '/markets/st-augustine-
 reviewed_dates[ORIGIN + '/markets/st-augustine-fl.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/st-augustine-beach-fl.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/indian-rocks-beach-fl.html', '/markets/treasure-island-fl.html')
+reviewed_dates[ORIGIN + '/markets/indian-rocks-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/treasure-island-fl.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
