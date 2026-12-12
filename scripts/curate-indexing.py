@@ -1892,6 +1892,10 @@ new_canonical_paths += ('/markets/village-of-oak-creek-az.html', '/markets/cotto
 reviewed_dates[ORIGIN + '/markets/village-of-oak-creek-az.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/cottonwood-az.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/sevierville-tn.html', '/markets/townsend-tn.html')
+reviewed_dates[ORIGIN + '/markets/sevierville-tn.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/townsend-tn.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
