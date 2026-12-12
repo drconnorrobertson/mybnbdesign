@@ -1696,6 +1696,9 @@ new_canonical_paths += ('/blog/airbnb-guest-bedroom-design.html',)
 reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-wayfair-furniture-package.html'] = '2026-12-11'
 new_canonical_paths += ('/compare/mybnbdesign-vs-wayfair-furniture-package.html',)
 
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-ikea-airbnb.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
