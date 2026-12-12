@@ -1860,6 +1860,7 @@ reviewed_dates[ORIGIN + '/blog/airbnb-cabin-designer-broken-bow/'] = '2026-12-11
 new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
 
 new_canonical_paths += ('/markets/orange-beach-al.html', '/markets/palm-springs-ca.html')
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/orange-beach-al.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/palm-springs-ca.html'] = '2026-12-12'
 
