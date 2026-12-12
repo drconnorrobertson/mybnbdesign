@@ -2088,6 +2088,11 @@ reviewed_dates[ORIGIN + '/markets/kennesaw-ga.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/rome-ga.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/cartersville-ga.html'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/mrmvr-pricing/', '/alternatives/mrmvr-alternative/', '/compare/companies/mybnbdesign-vs-mrmvr/')
+reviewed_dates[ORIGIN + '/compare/mrmvr-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/mrmvr-alternative/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-mrmvr/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
