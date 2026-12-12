@@ -122,6 +122,15 @@ def update_sitemap(root, dates):
 
 
 def build(root, entries):
+    for entry in entries:
+        if entry["slug"] == "how-much-does-an-airbnb-interior-designer-cost":
+            entry["modified"] = "2026-12-12"
+            entry["section_links"] = {
+                "Compare a design-only plan with a genuinely managed setup": (
+                    "/compare/furniture-package-vs-custom-plan/",
+                    "Compare a furniture package and a custom plan on the same installed scope",
+                ),
+            }
     by_topic = defaultdict(list)
     root_links = defaultdict(list)
     dates = {}
