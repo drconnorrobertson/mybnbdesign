@@ -1225,6 +1225,9 @@ reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-curated-designs-st
 new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-curated-designs-studio/',)
 
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/design-vision-studio-vs-extra-nest/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/resources/guides/five-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/resources/guides/six-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
 new_canonical_paths += ('/compare/best-airbnb-furniture-packages/',)
 
 reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-12-11'
