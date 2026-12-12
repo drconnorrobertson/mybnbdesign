@@ -1997,6 +1997,11 @@ reviewed_dates[ORIGIN + '/markets/corolla-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/kill-devil-hills-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/southern-shores-nc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/rodanthe-nc.html', '/markets/avon-nc.html', '/markets/buxton-nc.html')
+reviewed_dates[ORIGIN + '/markets/rodanthe-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/avon-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/buxton-nc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
