@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-a-frame/": ("design-cost-a-frame.fragment", "2026-12-12"),
+    f"/{SECTION}/furnishing-quote-townhouse/": ("furnishing-quote-townhouse.fragment", "2026-12-12"),
+    f"/{SECTION}/furniture-package-waterfront-cabin/": ("furniture-package-waterfront-cabin.fragment", "2026-12-12"),
     f"/{SECTION}/design-cost-ski-condo/": ("design-cost-ski-condo.fragment", "2026-12-12"),
     f"/{SECTION}/design-cost-beach-house/": ("design-cost-beach-house.fragment", "2026-12-12"),
     f"/{SECTION}/design-cost-historic-home/": ("design-cost-historic-home.fragment", "2026-12-12"),
