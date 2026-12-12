@@ -2022,6 +2022,11 @@ reviewed_dates[ORIGIN + '/markets/isle-of-palms-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/surfside-beach-sc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/murrells-inlet-sc.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/beaufort-sc.html', '/markets/mount-pleasant-sc.html', '/markets/edisto-beach-sc.html')
+reviewed_dates[ORIGIN + '/markets/beaufort-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/mount-pleasant-sc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/edisto-beach-sc.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
