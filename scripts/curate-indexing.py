@@ -1868,6 +1868,10 @@ new_canonical_paths += ('/markets/indio-ca.html', '/markets/palm-desert-ca.html'
 reviewed_dates[ORIGIN + '/markets/indio-ca.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/palm-desert-ca.html'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/heber-city-ut.html', '/markets/truckee-ca.html')
+reviewed_dates[ORIGIN + '/markets/heber-city-ut.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/truckee-ca.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
