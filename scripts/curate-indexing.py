@@ -1725,6 +1725,10 @@ new_canonical_paths += (
     '/compare/companies/magic-interiors-vs-schieck-spaces/',
 )
 new_canonical_paths += ('/compare/companies/acm-interiors-vs-furlow-stays/', '/compare/companies/staystyled-vs-navilize/', '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/')
+new_canonical_paths += ('/compare/companies/erica-ooh-designs-vs-toscano-interiors/', '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/', '/compare/companies/surge-vs-spruced-design-studio/')
+reviewed_dates[ORIGIN + '/compare/companies/erica-ooh-designs-vs-toscano-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/surge-vs-spruced-design-studio/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-furlow-stays/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-navilize/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/'] = '2026-12-11'
