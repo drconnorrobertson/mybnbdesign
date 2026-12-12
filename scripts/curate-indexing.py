@@ -2063,6 +2063,11 @@ reviewed_dates[ORIGIN + '/resources/guides/three-bedroom-airbnb-furnishing-packa
 reviewed_dates[ORIGIN + '/resources/guides/four-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
 
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-anna-le-pley-taylor/'] = '2026-12-12'
+new_canonical_paths += ('/markets/roswell-ga.html', '/markets/peachtree-city-ga.html', '/markets/carrollton-ga.html')
+reviewed_dates[ORIGIN + '/markets/roswell-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/peachtree-city-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/carrollton-ga.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
