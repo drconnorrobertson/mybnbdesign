@@ -289,6 +289,10 @@
         "Identify the allowance and what sits outside it. A furniture allowance may fund goods while professional fees, receiving, tax, and installation remain separately charged. Ask what happens if the selected goods cost less or more and who can approve each decision. Ask whether shipping credits or accepted substitutions change buying compensation or taxes. Put contractual assumptions and permissions beside the expected cost. Validate any credit rather than relying on available cash immediately.\n\nFor illustration, a proposed sofa and table in the $6,800 goods list are replaced after measurement. The revised sofa adds $210 and the table costs $165 less. A changed freight booking adds $70. The added scope is $115 before any other price or tax effect. If other terms are unchanged, the $9,250 setup estimate becomes $9,365. Confirm whether both old product orders are canceled or credited under their terms. An approved alternate changes the invoice line and installed room. Document both changes so the manager can verify the expected furnishings."
       ],
       [
+        "Compare a fixed quote with an allowance and a spend cap",
+        "Suppose both bids cover the same furniture list, receiving and assembly. Quote A fixes the price at $9,900 before tax and includes one delivery. Quote B has a $2,000 service fee plus $7,200 in estimated merchandise and freight, for an initial estimate of $9,200 before tax. The $700 gap is the amount the variable costs can grow before B matches A, provided the included work and any separate owner charges stay the same. If the merchandise and freight line grows to $8,150, Quote B rises to $10,150 and costs $250 more than Quote A.\n\nAsk what any stated cap actually controls. If you want Quote B to total no more than $9,900 before tax, the variable line can reach $7,900 with the $2,000 fee unchanged. State whether $7,900 is a firm cap or the point at which the provider must stop and request approval. Ask how the parties can proceed if the same scope no longer fits. The owner's choices might include approving an increase, selecting a substitute, postponing a nonessential purchase or asking for a revised fixed-price quote.\n\nCompare exclusions and risk before treating the fixed-price proposal as settled. If Quote A includes one delivery and charges $350 for a return trip, budget that charge if the supplier cannot place everything on the first visit. In that case its projected total is $10,250 before tax and Quote B at $10,150 would be lower by $100 if its receiving and installation scope still covers the whole job. Recalculate the difference whenever the scope changes and keep unpaid balances separate from cash required to place orders.\n\nPut the approved scope, exclusions, spending ceiling, and point at which the owner must approve a change in the same release email. Ask for a written breakdown showing which amount is known today, which lines are allowances, and who pays for work outside the proposal. A signed quote plus a defensible cost worksheet gives the owner and installer the same reference when an item changes."
+      ],
+      [
         "Keep the contingency tied to named risks",
         "Choose which risks you are protecting. A reserve may need to cover a paid second delivery, a necessary replacement, a receiving issue, or a part needed when an item arrives incomplete. Give every cost you know about its own forecast line. If a charge is probable and has a verified price, move it into the forecast rather than treating it as optional. Indicate which events might come together and whether the amount could be larger if the quote expires. Revisit the risk when providers confirm dates and scope.\n\nFor example, a hypothetical $500 reserve might be intended to cover a $150 delivery revisit and a $350 installed difference for a critical replacement. If the revisit becomes an approved invoice for $150, add it once to the forecast. The reserve has $350 uncommitted under that plan until the team decides to change it. If no other figures change, the combined setup and remaining contingency stays at $9,750 for the original $9,250 example. Confirm who can approve the next amount and what evidence they need."
       ],
@@ -344,7 +348,14 @@
       "how-to-decorate-airbnb-on-a-budget",
       "how-to-furnish-an-airbnb-apartment"
     ],
-    "long_form": true
+    "long_form": true,
+    "section_links": {
+      "Compare a fixed quote with an allowance and a spend cap": [
+        "/faq/pricing/",
+        "Find the quote checklist and worked budget for your property size"
+      ]
+    },
+    "modified": "2026-12-13"
   },
   {
     "slug": "how-to-furnish-an-airbnb-apartment",
