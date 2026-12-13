@@ -3307,6 +3307,13 @@ reviewed_dates[ORIGIN + '/compare/companies/dream-vacation-interiors-vs-fl-vacat
 reviewed_dates[ORIGIN + '/compare/dream-vacation-interiors-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/companies/dream-vacation-interiors-vs-sarah-nowak-interiors/', '/compare/restage-vs-reimaginehome/')
+reviewed_dates[ORIGIN + '/compare/companies/dream-vacation-interiors-vs-sarah-nowak-interiors/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/restage-vs-reimaginehome/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/dream-vacation-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/sarah-nowak-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/restage-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
