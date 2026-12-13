@@ -291,6 +291,12 @@ if __name__ == "__main__":
     if unknown:
         raise ValueError(f"Source references unknown answers: {sorted(unknown)}")
     for entry in entries:
+        if entry["slug"] == "cost-to-furnish-a-studio-for-short-term-stays":
+            entry.setdefault("section_links", {})["Treat apartment access as part of the budget"] = [
+                "/resources/guides/studio-airbnb-furnishing-package/",
+                "Use the studio furnishing package checklist to compare fixed and convertible layouts before requesting quotes",
+            ]
+            entry["modified"] = "2026-12-13"
         if entry["slug"] in source_links:
             entry["sources"] = entry.get("sources", []) + source_links[entry["slug"]]
     answers, new, parents = build(args.output, entries)
