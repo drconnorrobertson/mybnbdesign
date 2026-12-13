@@ -3031,6 +3031,12 @@ new_canonical_paths += ('/compare/denori-designs-pricing/',)
 reviewed_dates[ORIGIN + '/compare/denori-designs-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/missouri-city-tx.html', '/markets/schaumburg-il.html', '/markets/pawtucket-ri.html')
+reviewed_dates[ORIGIN + '/markets/missouri-city-tx.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/schaumburg-il.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/pawtucket-ri.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
