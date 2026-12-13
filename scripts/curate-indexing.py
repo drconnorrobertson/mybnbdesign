@@ -3314,6 +3314,9 @@ reviewed_dates[ORIGIN + '/compare/dream-vacation-interiors-pricing/'] = '2026-12
 reviewed_dates[ORIGIN + '/compare/sarah-nowak-interiors-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/restage-pricing/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/blog/real-cost-of-not-hiring-a-designer.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/one-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
