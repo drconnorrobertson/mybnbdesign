@@ -3392,6 +3392,11 @@ reviewed_dates[ORIGIN + '/blog/flagstaff-airbnb-winter-entry-design/'] = '2026-1
 reviewed_dates[ORIGIN + '/markets/flagstaff-az.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/tucson-historic-airbnb-furnishing/',)
+reviewed_dates[ORIGIN + '/blog/tucson-historic-airbnb-furnishing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/tucson-az.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
