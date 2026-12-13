@@ -3288,6 +3288,7 @@ reviewed_dates[ORIGIN + '/compare/thfo-commercial-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-decorilla/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/showplace-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-bee-setups/'] = '2026-12-13'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
