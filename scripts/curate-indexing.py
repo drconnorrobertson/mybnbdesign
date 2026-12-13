@@ -3196,6 +3196,10 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-furnishr/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-showplace/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-bee-setups/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-bee-setups/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-colormybnb/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
