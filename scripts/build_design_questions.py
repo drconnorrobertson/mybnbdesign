@@ -14,6 +14,9 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "what-to-check-before-ordering-airbnb-furniture-from-ikea": ("2026-12-13", "what-to-check-before-ordering-airbnb-furniture-from-ikea-decision-depth.fragment"),
+    "plan-costco-pickup-or-delivery-for-a-vacation-rental": ("2026-12-13", "plan-costco-pickup-or-delivery-for-a-vacation-rental-decision-depth.fragment"),
+    "outdoor-sofa-budget-airbnb": ("2026-12-13", "outdoor-sofa-budget-airbnb-decision-depth.fragment"),
     "tradeoffs-of-costco-furniture-for-an-airbnb": ("2026-12-13", "tradeoffs-of-costco-furniture-for-an-airbnb-decision-depth.fragment"),
     "compare-wayfair-with-other-rental-furniture-sources": ("2026-12-13", "compare-wayfair-with-other-rental-furniture-sources-decision-depth.fragment"),
     "patio-dining-set-budget-airbnb": ("2026-12-13", "patio-dining-set-budget-airbnb-decision-depth.fragment"),
