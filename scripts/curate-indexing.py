@@ -3440,6 +3440,12 @@ reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/blog/vacation-rental-design-on-1-000-budget/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/vacation-rental-design-on-3-000-budget/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/phoenix-casita-furnishing-quote/', '/compare/booked-visual-staging-pricing/')
+reviewed_dates[ORIGIN + '/blog/phoenix-casita-furnishing-quote/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/booked-visual-staging-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-company-phoenix/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
