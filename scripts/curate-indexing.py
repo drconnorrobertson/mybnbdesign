@@ -2585,6 +2585,11 @@ reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-hayes-and-co-int
 reviewed_dates[ORIGIN + '/compare/companies/sol-vibe-design-vs-str-launch/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-rank-one-stays/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/joseph-ellen-designs-vs-str-launch/', '/compare/companies/gio-design-company-vs-str-launch/', '/compare/companies/hostgpo-vs-hayes-and-co-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-str-launch/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-str-launch/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-hayes-and-co-interiors/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
