@@ -3454,6 +3454,12 @@ reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-gatlinburg/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/gatlinburg-airbnb-furnishing-provider-alternatives/',)
+reviewed_dates[ORIGIN + '/compare/gatlinburg-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/str-furnishing-gatlinburg/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-gatlinburg/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
