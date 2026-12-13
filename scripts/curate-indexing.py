@@ -3171,6 +3171,12 @@ reviewed_dates[ORIGIN + '/markets/jackson-tn.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/lodi-ca.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/madera-ca.html', '/markets/canton-oh.html', '/markets/baldwin-park-ca.html')
+reviewed_dates[ORIGIN + '/markets/madera-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/canton-oh.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/baldwin-park-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
