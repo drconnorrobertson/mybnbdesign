@@ -83,10 +83,17 @@ for a,b in PAIRS:
  related=[(x,y) for x,y in PAIRS if (x==a or y==a or x==b or y==b) and (x,y)!=(a,b)][:4]
  body+='<h2>Related company comparisons</h2><ul>'+''.join('<li>'+link(pair_url(x,y),x['name']+' vs '+y['name'])+'</li>' for x,y in related)+'</ul><p>'+link(alt(a),'Alternatives to '+a['name'])+' · '+link(alt(b),'Alternatives to '+b['name'])+'</p>' if a!=MYBNB else '<h2>Continue your shortlist</h2><p>'+link(alt(b),b['name']+' alternatives and service questions')+' · '+link('/compare/companies/','All STR company comparisons')+'</p>'
  body+='<h2>Include MyBnBDesign in your shortlist</h2><p>Review '+link('/services.html','our published service scope')+' and '+link('/portfolio.html','portfolio')+', then request an itemized proposal for the same property brief. Ask us the same coverage, cost and execution questions. Provider outcome claims and testimonials do not establish what your property will earn.</p><p><a class="cta" href="/book/">Discuss your STR design project</a></p>'
+ previous_date=DATE
+ if url == '/compare/companies/furnishr-vs-furnish4stay/':
+  DATE='2026-12-13'
+  body=body.replace('STR design companies · Source review dates below','STR design companies · Updated December 13, 2026 · Source review dates below',1)
+  editorial=(ROOT/'content/furnishr-furnish4stay-two-unit-install.fragment').read_text()
+  body=body.replace('<section class="worksheet"',editorial+'<section class="worksheet"',1)
  primary=a==MYBNB or {a['slug'],b['slug']}=={'showplace','somerled-designs'}
  evidence='Provider service scopes verified; pair-specific demand unmeasured' if INCREMENTAL else 'Direct brand comparison; commercial intent inferred; demand unmeasured'
  if {a['slug'],b['slug']}=={'showplace','somerled-designs'}:evidence='Provider-published comparison observed in public search; volume and ranking unmeasured'
  write(url,page(title,description,url,body,[('Home','/'),('Company comparisons','/compare/companies/'),(name,url)]),'company comparison',name.lower(), 'first wave' if primary else 'candidate',evidence)
+ DATE=previous_date
 for c in COMPANIES:
  if INCREMENTAL and (c['slug'] not in RECENT_SLUGS or (ROOT / alt(c).lstrip('/') / 'index.html').is_file()):
   continue
