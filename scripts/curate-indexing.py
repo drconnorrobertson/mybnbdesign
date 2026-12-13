@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 61356)
-Total output lines: 3426
-
 """Promote category guides; retain shared-protocol workbooks as usable worksheets."""
 from pathlib import Path
 from html import escape
@@ -1429,7 +1426,550 @@ reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-extra-nest/'] 
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-fulhaus/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-designed-by-ash/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-upliving-design/'] = '2026-12-12'
-reviewed_dates[ORIGI…11356 tokens truncated… = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-navilize/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-milan-premier-realty/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-madisyn-b-interior-design/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-fl-vacation-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-gio-design-company/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-milan-premier-realty/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-fl-vacation-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-the-design-bar-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-chady-property-management/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-moxie-and-co/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bella-palazzo-vs-chady-property-management/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-designed-by-ash/'] = '2026-12-12'
+
+
+reviewed_dates[ORIGIN + '/compare/companies/'] = '2026-12-12'
+
+reviewed_dates[ORIGIN + '/alternatives/str-design-companies/'] = '2026-12-12'
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lush-living-designs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-lush-living-designs/',)
+
+reviewed_dates[ORIGIN + '/alternatives/keeper-design-studio-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/keeper-design-studio-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/hayes-and-co-interiors-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/hayes-and-co-interiors-alternative/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-furlow-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-furlow-stays/',)
+reviewed_dates[ORIGIN + '/alternatives/lush-living-designs-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/lush-living-designs-alternative/',)
+
+reviewed_dates[ORIGIN + '/alternatives/interiors-by-studio-a-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/interiors-by-studio-a-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/anna-le-pley-taylor-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/anna-le-pley-taylor-alternative/',)
+reviewed_dates[ORIGIN + '/alternatives/blue-olive-property-alternative/'] = '2026-12-11'
+new_canonical_paths += ('/alternatives/blue-olive-property-alternative/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-navilize/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-navilize/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-vacay-rental-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-vacay-rental-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-upliving-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-upliving-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-staystyled/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-staystyled/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-bella-palazzo/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-bella-palazzo/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-curated-designs-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-curated-designs-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-turnkey-bnb-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-turnkey-bnb-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-colormybnb/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-colormybnb/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-tiffanys-design-co/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-tiffanys-design-co/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-enchanted-home-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-enchanted-home-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-envision-staging-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-envision-staging-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-plan-it-ink-style/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-plan-it-ink-style/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-michael-interieurs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-michael-interieurs/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-mg-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-mg-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-rae-rockwell-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-rae-rockwell-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-pineapple-coast/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-pineapple-coast/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-happy-place-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-happy-place-interiors/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-rankin-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-rankin-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-belo-home-styling/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-belo-home-styling/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-design-vision-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-design-vision-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designed-by-ash/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-designed-by-ash/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-euphoria-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-euphoria-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-laurie-mattson-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-laurie-mattson-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-madisyn-b-interior-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-madisyn-b-interior-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-design-bar-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-design-bar-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-nested-company/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-nested-company/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-on-design-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/becky-jones-vs-on-design-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/moxie-and-co-vs-parklin-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/moxie-and-co-vs-parklin-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-envision-staging-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-envision-staging-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-str-launch/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-str-launch/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-greylyn-wayne/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/magic-interiors-vs-greylyn-wayne/',)
+reviewed_dates[ORIGIN + '/compare/companies/rankin-design-vs-selah-collective/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/rankin-design-vs-selah-collective/',)
+reviewed_dates[ORIGIN + '/compare/companies/belo-home-styling-vs-well-hosted-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/belo-home-styling-vs-well-hosted-design/',)
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-foundhomeco/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/showplace-vs-foundhomeco/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-mg-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-mg-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-studio-melencion/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/madisyn-b-interior-design-vs-studio-melencion/',)
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-furnishr/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-furnishr/',)
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-bella-palazzo/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/michael-interieurs-vs-bella-palazzo/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-belo-home-styling/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/showplace-vs-belo-home-styling/',)
+reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-hayes-and-co-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/colormybnb-vs-hayes-and-co-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-fulhaus/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/turnkey-bnb-design-vs-fulhaus/',)
+reviewed_dates[ORIGIN + '/compare/companies/upliving-design-vs-mayker-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/upliving-design-vs-mayker-interiors/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-mayker-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/str-refresh-vs-mayker-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-str-design-lab/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/happy-place-interiors-vs-str-design-lab/',)
+reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-furnish4stay/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/laurie-mattson-interiors-vs-furnish4stay/',)
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-moxie-and-co/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-moxie-and-co/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-anna-le-pley-taylor/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-anna-le-pley-taylor/',)
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-navilize/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/curated-designs-studio-vs-navilize/',)
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-moxie-and-co/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/turnkey-bnb-design-vs-moxie-and-co/',)
+reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-enchanted-home-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/happy-place-interiors-vs-enchanted-home-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/amenistays-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/bee-setups-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/becky-jones-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/belo-home-styling-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/belo-home-styling-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/curated-designs-studio-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/erica-ooh-designs-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/erica-ooh-designs-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/foundhomeco-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/foundhomeco-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/furnishr-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/hostgpo-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/j-squared-home-designs-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/j-squared-home-designs-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/laurie-mattson-interiors-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/madisyn-b-interior-design-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/magic-interiors-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-awning/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-awning/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-azure-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-azure-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-bell-jar-designs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-bell-jar-designs/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-bella-palazzo/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-bella-palazzo/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-blue-beetle-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-blue-beetle-interiors/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-blue-olive-property/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-blue-olive-property/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-built-by-niki/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-built-by-niki/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-chady-property-management/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-chady-property-management/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-chill-hut-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-chill-hut-design/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-colormybnb/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-colormybnb/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-design-vision-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-design-vision-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-designed-by-ash/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-designed-by-ash/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-designs-by-lren/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-designs-by-lren/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-designs-to-amaze/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-designs-to-amaze/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-drift-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-drift-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-enchanted-home-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-enchanted-home-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-envision-staging-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-envision-staging-design/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-euphoria-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-euphoria-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-extra-nest/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-extra-nest/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-fl-vacation-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-fl-vacation-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-fulhaus/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-fulhaus/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-furlow-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-furlow-stays/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-furnish4stay/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-furnish4stay/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-gio-design-company/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-gio-design-company/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-greylyn-wayne/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-greylyn-wayne/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-happy-place-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-happy-place-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-hayes-and-co-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-hayes-and-co-interiors/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-interiors-by-studio-a/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-interiors-by-studio-a/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-jennifer-faris-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-jennifer-faris-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-joseph-ellen-designs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-joseph-ellen-designs/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-keeper-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-keeper-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-lush-living-designs/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-lush-living-designs/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-mayker-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-mayker-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-mg-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-mg-interiors/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-milan-premier-realty/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-milan-premier-realty/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-navilize/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-navilize/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-paper-and-onyx/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-paper-and-onyx/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-parklin-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-parklin-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-pineapple-coast/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-pineapple-coast/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-plan-it-ink-style/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-plan-it-ink-style/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-rae-rockwell-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-rae-rockwell-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-rank-one-stays/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-rank-one-stays/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-rankin-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-rankin-design/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-schieck-spaces/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-schieck-spaces/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-selah-collective/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-selah-collective/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-sensible-redesign/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-sensible-redesign/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-spruced-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-spruced-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-staystyled/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-staystyled/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-str-design-lab/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-str-design-lab/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-str-launch/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-str-launch/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-studio-host/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-studio-host/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-studio-melencion/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-studio-melencion/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-surge/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-surge/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-the-design-bar-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-the-design-bar-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/the-nested-company-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-tnt-staging/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-tnt-staging/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-toscano-interiors/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-toscano-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-upliving-design/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-upliving-design/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/maukaa-interior-design-studio-vs-yellowwood-atelier/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/maukaa-interior-design-studio-vs-yellowwood-atelier/',)
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/michael-interieurs-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/minoan-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/on-design-interiors-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/showplace-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/sol-vibe-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/sol-vibe-design-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/somerled-designs-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/str-cribs-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/str-refresh-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/tiffanys-design-co-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/tiffanys-design-co-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/toile-oak-interiors-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/toile-oak-interiors-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/turnkey-bnb-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/turnkey-bnb-design-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/vacay-rental-design-vs-maukaa-interior-design-studio/',)
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-maukaa-interior-design-studio/'] = '2026-12-11'
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-maukaa-interior-design-studio/',)
+
+reviewed_dates[ORIGIN + '/blog/airbnb-furniture-assembly-installation.html'] = '2026-12-11'
+new_canonical_paths += ('/blog/airbnb-furniture-assembly-installation.html',)
+
+reviewed_dates[ORIGIN + '/resources/rental-furnishing-quote-normalization/'] = '2026-12-11'
+new_canonical_paths += ('/resources/rental-furnishing-quote-normalization/',)
+
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design.html'] = '2026-12-11'
+new_canonical_paths += ('/blog/airbnb-guest-bedroom-design.html',)
+
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-wayfair-furniture-package.html'] = '2026-12-11'
+new_canonical_paths += ('/compare/mybnbdesign-vs-wayfair-furniture-package.html',)
+
+reviewed_dates[ORIGIN + '/compare/mybnbdesign-vs-ikea-airbnb.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-furnishing-gatlinburg/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-service-wisconsin-dells/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-design-service-poconos/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-designer-nashville/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-designer-savannah/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-staging-company-hilton-head/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-design-service-miami/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-furnishing-company-big-bear/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-furnishing-service-mammoth-lakes/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-company-lake-george/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-staging-orlando/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-company-phoenix/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-interior-design-san-diego/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-company-denver/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-designer-san-antonio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-studio-new-orleans/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-staging-service-moab/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-staging-cape-cod/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-interior-design-sedona/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-designer-lake-tahoe/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-furnishing-company-panama-city-beach/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-charleston/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-service-park-city/'] = '2026-12-11'
+new_canonical_paths += (
+    '/compare/companies/str-refresh-vs-hayes-and-co-interiors/',
+    '/compare/companies/magic-interiors-vs-schieck-spaces/',
+)
+new_canonical_paths += ('/compare/companies/acm-interiors-vs-furlow-stays/', '/compare/companies/staystyled-vs-navilize/', '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/')
+new_canonical_paths += ('/compare/companies/erica-ooh-designs-vs-toscano-interiors/', '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/', '/compare/companies/surge-vs-spruced-design-studio/')
+new_canonical_paths += ('/compare/companies/yellowwood-atelier-vs-blue-beetle-interiors/', '/compare/companies/staystyled-vs-enchanted-home-studio/', '/compare/companies/enchanted-home-studio-vs-extra-nest/')
+reviewed_dates[ORIGIN + '/compare/companies/yellowwood-atelier-vs-blue-beetle-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-enchanted-home-studio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/enchanted-home-studio-vs-extra-nest/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/erica-ooh-designs-vs-toscano-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-chill-hut-design/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/surge-vs-spruced-design-studio/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-furlow-stays/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-navilize/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/milan-premier-realty-vs-interiors-by-studio-a/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-hayes-and-co-interiors/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-schieck-spaces/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/rental-furniture-substitution-approval/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/resources/guides/substitution-approval-gates/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-rankin-design/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-staging-service-whitefish/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-staging-service-hawaii-big-island/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-service-smoky-mountains/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-designer-martha-s-vineyard/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-staging-company-clearwater/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-design-company-maui/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-furnishing-pigeon-forge/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-design-studio-napa-valley/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-designer-steamboat-springs/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-staging-key-west/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-interior-designer-gulf-shores/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-design-studio-kissimmee/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-design-scottsdale/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-staging-service-asheville/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-design-branson/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/vacation-rental-furnishing-bend/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-interior-designer-outer-banks/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-designer-joshua-tree/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-design-company-myrtle-beach/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/str-design-studio-fredericksburg/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-service-breckenridge/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-interior-design-service-bar-harbor/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-design-company-destin/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/blog/airbnb-cabin-designer-broken-bow/'] = '2026-12-11'
+new_canonical_paths += ('/compare/mybnbdesign-vs-ikea-airbnb.html',)
+
+new_canonical_paths += ('/markets/orange-beach-al.html', '/markets/palm-springs-ca.html')
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/orange-beach-al.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/palm-springs-ca.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/indio-ca.html', '/markets/palm-desert-ca.html')
+reviewed_dates[ORIGIN + '/markets/indio-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/palm-desert-ca.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/heber-city-ut.html', '/markets/truckee-ca.html')
+reviewed_dates[ORIGIN + '/markets/heber-city-ut.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/truckee-ca.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/fountain-hills-az.html', '/markets/flagstaff-az.html')
+reviewed_dates[ORIGIN + '/markets/fountain-hills-az.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/flagstaff-az.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/lake-harmony-pa.html', '/markets/jim-thorpe-pa.html')
+reviewed_dates[ORIGIN + '/markets/lake-harmony-pa.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/jim-thorpe-pa.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/canyon-lake-tx.html', '/markets/wimberley-tx.html')
+reviewed_dates[ORIGIN + '/markets/canyon-lake-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/wimberley-tx.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/tybee-island-ga.html', '/markets/st-simons-island-ga.html')
+reviewed_dates[ORIGIN + '/markets/tybee-island-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/st-simons-island-ga.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/village-of-oak-creek-az.html', '/markets/cottonwood-az.html')
+reviewed_dates[ORIGIN + '/markets/village-of-oak-creek-az.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/cottonwood-az.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/sevierville-tn.html', '/markets/townsend-tn.html')
+reviewed_dates[ORIGIN + '/markets/sevierville-tn.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/townsend-tn.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/st-augustine-fl.html', '/markets/st-augustine-beach-fl.html')
+reviewed_dates[ORIGIN + '/markets/st-augustine-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/st-augustine-beach-fl.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/indian-rocks-beach-fl.html', '/markets/treasure-island-fl.html')
+reviewed_dates[ORIGIN + '/markets/indian-rocks-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/treasure-island-fl.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/wrightsville-beach-nc.html', '/markets/carolina-beach-nc.html')
+reviewed_dates[ORIGIN + '/markets/wrightsville-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/carolina-beach-nc.html'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/design-intervention-pricing/', '/compare/companies/mybnbdesign-vs-design-intervention/')
+reviewed_dates[ORIGIN + '/compare/design-intervention-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-design-intervention/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/designs-by-lren-vs-doorstep-furnishing/', '/compare/companies/bnbready-rooms-vs-schieck-spaces/', '/compare/companies/chady-property-management-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/designs-by-lren-vs-doorstep-furnishing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-schieck-spaces/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-doorstep-furnishing/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-rae-rockwell-studio/', '/compare/companies/bnbready-rooms-vs-tiffanys-design-co/', '/compare/companies/curated-designs-studio-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-rae-rockwell-studio/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-tiffanys-design-co/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-doorstep-furnishing/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-navilize/', '/compare/companies/doorstep-furnishing-vs-tiffanys-design-co/', '/compare/companies/blue-olive-property-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-navilize/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-tiffanys-design-co/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/blue-olive-property-vs-doorstep-furnishing/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-upliving-design/', '/compare/companies/doorstep-furnishing-vs-greylyn-wayne/', '/compare/companies/doorstep-furnishing-vs-joseph-ellen-designs/')
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-upliving-design/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-greylyn-wayne/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-joseph-ellen-designs/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/bnbready-rooms-vs-sensible-redesign/', '/compare/companies/bnbready-rooms-vs-milan-premier-realty/', '/compare/companies/chill-hut-design-vs-doorstep-furnishing/')
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-milan-premier-realty/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/chill-hut-design-vs-doorstep-furnishing/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-interiors-by-studio-a/', '/compare/companies/doorstep-furnishing-vs-plan-it-ink-style/', '/compare/companies/doorstep-furnishing-vs-euphoria-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-interiors-by-studio-a/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-plan-it-ink-style/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-euphoria-interiors/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-magic-interiors/', '/compare/companies/doorstep-furnishing-vs-milan-premier-realty/', '/compare/companies/doorstep-furnishing-vs-studio-melencion/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-magic-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-milan-premier-realty/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-studio-melencion/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/companies/doorstep-furnishing-vs-sensible-redesign/', '/compare/companies/bnbready-rooms-vs-maukaa-interior-design-studio/', '/compare/companies/doorstep-furnishing-vs-maukaa-interior-design-studio/')
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-maukaa-interior-design-studio/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/doorstep-furnishing-vs-maukaa-interior-design-studio/'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/kure-beach-nc.html', '/markets/surf-city-nc.html', '/markets/oak-island-nc.html')
+reviewed_dates[ORIGIN + '/markets/kure-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/surf-city-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/oak-island-nc.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/topsail-beach-nc.html', '/markets/holden-beach-nc.html', '/markets/ocean-isle-beach-nc.html')
+reviewed_dates[ORIGIN + '/markets/topsail-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/holden-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/ocean-isle-beach-nc.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/north-topsail-beach-nc.html', '/markets/sunset-beach-nc.html', '/markets/southport-nc.html')
+reviewed_dates[ORIGIN + '/markets/north-topsail-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/sunset-beach-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/southport-nc.html'] = '2026-12-12'
+
+new_canonical_paths += ('/markets/bald-head-island-nc.html', '/markets/emerald-isle-nc.html', '/markets/atlantic-beach-nc.html')
+reviewed_dates[ORIGIN + '/markets/bald-head-island-nc.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/emerald-isle-nc.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/atlantic-beach-nc.html'] = '2026-12-12'
 
 new_canonical_paths += ('/markets/caswell-beach-nc.html', '/markets/beaufort-nc.html', '/markets/morehead-city-nc.html')
