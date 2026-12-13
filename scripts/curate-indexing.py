@@ -2620,6 +2620,11 @@ reviewed_dates['https://www.mybnbdesign.com/compare/rae-rockwell-studio-pricing/
 reviewed_dates['https://www.mybnbdesign.com/compare/somerled-pricing/'] = '2026-12-12'
 reviewed_dates['https://www.mybnbdesign.com/compare/staystyled-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/str-cribs-vs-minoan/', '/compare/companies/furnishr-vs-toile-oak-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-minoan/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-toile-oak-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/strcribs-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
