@@ -2832,6 +2832,12 @@ reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-parklin-interiors/'
 reviewed_dates[ORIGIN + '/compare/companies/design-vision-studio-vs-sensible-redesign/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-parklin-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/san-leandro-ca.html', '/markets/layton-ut.html', '/markets/auburn-al.html')
+reviewed_dates[ORIGIN + '/markets/san-leandro-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/layton-ut.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/auburn-al.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
