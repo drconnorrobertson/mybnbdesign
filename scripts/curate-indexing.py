@@ -3016,6 +3016,12 @@ reviewed_dates[ORIGIN + '/resources/guides/five-bedroom-airbnb-furnishing-packag
 reviewed_dates[ORIGIN + '/resources/guides/six-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/guides/seven-eight-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/pittsburg-ca.html', '/markets/rochester-hills-mi.html', '/markets/chino-hills-ca.html')
+reviewed_dates[ORIGIN + '/markets/pittsburg-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/rochester-hills-mi.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/chino-hills-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
