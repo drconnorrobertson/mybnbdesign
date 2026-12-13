@@ -3408,6 +3408,11 @@ reviewed_dates[ORIGIN + '/markets/chandler-az.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/gilbert-family-stay-furnishing-quote/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/gilbert-az.html'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/palm-springs-airbnb-window-treatment-quote/',)
+reviewed_dates[ORIGIN + '/blog/palm-springs-airbnb-window-treatment-quote/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/palm-springs-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
