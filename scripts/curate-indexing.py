@@ -3296,6 +3296,10 @@ reviewed_dates[ORIGIN + '/compare/sarah-nowak-interiors-pricing/'] = '2026-12-13
 reviewed_dates[ORIGIN + '/compare/restage-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/compare/ai-design-tools/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/orlando-fl.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/full-service-vs-design-only/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
