@@ -14,6 +14,8 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "repair-minor-porcelain-tile-wear-in-a-furnished-airbnb": ("2026-12-13", "porcelain-repair-rental-decision.fragment"),
+    "repair-minor-laminate-wear-in-a-furnished-airbnb": ("2026-12-13", "laminate-repair-rental-decision.fragment"),
     "repair-minor-quartz-wear-in-a-furnished-airbnb": ("2026-12-13", "quartz-repair-rental-decision.fragment"),
     "compare-costco-with-other-rental-furnishing-sources": ("2026-12-13", "costco-rental-furnishing-purchase-test.fragment"),
     'cost-to-furnish-a-one-bedroom-rental-apartment': ("2026-12-13", 'cost-to-furnish-a-one-bedroom-rental-apartment-depth.fragment'),
