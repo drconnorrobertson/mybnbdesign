@@ -2736,6 +2736,9 @@ reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-sensible-rede
 reviewed_dates[ORIGIN + '/compare/companies/studio-melencion-vs-sensible-redesign/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-sensible-redesign/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/best-airbnb-furniture-packages/', '/compare/furnishing-provider-pricing/')
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
