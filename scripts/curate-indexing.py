@@ -3187,6 +3187,12 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-furnishr/'] = '2026-12-
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-minoan/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-hostgpo/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/pflugerville-tx.html', '/markets/ames-ia.html', '/markets/madison-al.html')
+reviewed_dates[ORIGIN + '/markets/pflugerville-tx.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/ames-ia.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/madison-al.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
