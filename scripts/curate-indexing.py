@@ -2659,6 +2659,17 @@ reviewed_dates[ORIGIN + '/compare/strcribs-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/becky-jones-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/staystyled-vs-sensible-redesign/', '/compare/companies/str-refresh-vs-parklin-interiors/', '/compare/companies/acm-interiors-vs-sensible-redesign/')
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-parklin-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/staystyled-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/str-refresh-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/acm-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/bella-palazzo-alternative/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
