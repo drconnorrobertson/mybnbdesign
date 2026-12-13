@@ -84,6 +84,10 @@ for a,b in PAIRS:
  body+='<h2>Related company comparisons</h2><ul>'+''.join('<li>'+link(pair_url(x,y),x['name']+' vs '+y['name'])+'</li>' for x,y in related)+'</ul><p>'+link(alt(a),'Alternatives to '+a['name'])+' · '+link(alt(b),'Alternatives to '+b['name'])+'</p>' if a!=MYBNB else '<h2>Continue your shortlist</h2><p>'+link(alt(b),b['name']+' alternatives and service questions')+' · '+link('/compare/companies/','All STR company comparisons')+'</p>'
  body+='<h2>Include MyBnBDesign in your shortlist</h2><p>Review '+link('/services.html','our published service scope')+' and '+link('/portfolio.html','portfolio')+', then request an itemized proposal for the same property brief. Ask us the same coverage, cost and execution questions. Provider outcome claims and testimonials do not establish what your property will earn.</p><p><a class="cta" href="/book/">Discuss your STR design project</a></p>'
  previous_date=DATE
+ if url == '/compare/companies/acm-interiors-vs-awning/':
+  DATE='2026-12-13'
+  editorial=(ROOT/'content/acm-awning-installation-test.fragment').read_text()
+  body=body.replace('<section class="worksheet"',editorial+'<section class="worksheet"',1)
  if url == '/compare/companies/furnishr-vs-furnish4stay/':
   DATE='2026-12-13'
   body=body.replace('STR design companies · Source review dates below','STR design companies · Updated December 13, 2026 · Source review dates below',1)
