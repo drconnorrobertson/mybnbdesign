@@ -2731,6 +2731,11 @@ reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-studio-melencion/'] =
 reviewed_dates[ORIGIN + '/compare/companies/tiffanys-design-co-vs-sensible-redesign/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-sensible-redesign/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/on-design-interiors-vs-sensible-redesign/', '/compare/companies/studio-melencion-vs-sensible-redesign/', '/compare/companies/chady-property-management-vs-sensible-redesign/')
+reviewed_dates[ORIGIN + '/compare/companies/on-design-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/studio-melencion-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-sensible-redesign/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
