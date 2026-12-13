@@ -89,10 +89,12 @@ def render_answer(entry):
             + '</nav>'
         )
         section_links = entry.get("section_links", {})
+        section_fragments = entry.get("section_fragments", {})
         body = "".join(
             f'<section aria-labelledby="section-{index}"><h2 id="section-{index}">{ui.esc(heading)}</h2>'
             f'{ui.paragraphs(prose)}'
             + (f'<p>{ui.link(*section_links[heading])}.</p>' if heading in section_links else "")
+            + section_fragments.get(heading, "")
             + '</section>'
             for index, (heading, prose) in sections
         )
@@ -156,7 +158,11 @@ def update_sitemap(root, dates):
 def build(root, entries):
     for entry in entries:
         if entry["slug"] == "how-much-does-an-airbnb-interior-designer-cost":
-            entry["modified"] = "2026-12-12"
+            entry["modified"] = "2026-12-13"
+            example = Path(__file__).resolve().parent.parent / "content" / "designer-billable-room-quote-example.fragment"
+            entry["section_fragments"] = {
+                "Compare hourly and fixed fees with the same assignments": example.read_text(encoding="utf-8"),
+            }
             entry["section_links"] = {
                 "Compare a design-only plan with a genuinely managed setup": (
                     "/compare/furniture-package-vs-custom-plan/",
