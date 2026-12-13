@@ -3425,6 +3425,10 @@ new_canonical_paths += ('/compare/upstaged-denver-pricing/',)
 reviewed_dates[ORIGIN + '/compare/upstaged-denver-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/companies/upstaged-denver-vs-bee-setups/',)
+reviewed_dates[ORIGIN + '/compare/companies/upstaged-denver-vs-bee-setups/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/upstaged-denver-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
