@@ -2955,6 +2955,14 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-amenistays/'] = '2026-1
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-magic-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-str-refresh/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/mableton-ga.html', '/markets/bloomington-il.html', '/markets/milpitas-ca.html', '/compare/companies/somerled-design-light-vs-str-refresh/')
+reviewed_dates[ORIGIN + '/markets/mableton-ga.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/bloomington-il.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/milpitas-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/somerled-design-light-vs-str-refresh/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/somerled-design-light/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
