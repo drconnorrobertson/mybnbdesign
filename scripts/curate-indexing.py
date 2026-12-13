@@ -2748,6 +2748,11 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-furnish4stay/'] = '2026
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-parklin-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/becky-jones-vs-parklin-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/fl-vacation-interiors-vs-sensible-redesign/', '/compare/companies/milan-premier-realty-vs-sensible-redesign/', '/compare/companies/staystyled-vs-parklin-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/fl-vacation-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/milan-premier-realty-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-parklin-interiors/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
