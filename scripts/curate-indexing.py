@@ -2600,6 +2600,11 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-becky-jones/'] = '2026-
 reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-staystyled/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-str-refresh/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/somerled-designs-vs-curated-designs-studio/', '/compare/companies/amenistays-vs-minoan/', '/compare/companies/str-cribs-vs-bella-palazzo/')
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-curated-designs-studio/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-minoan/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-bella-palazzo/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
