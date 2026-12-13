@@ -2924,6 +2924,11 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/funkit-interiors-vs-chroma-home-designs/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/chroma-home-designs-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/amenistays-vs-furnishr/', '/compare/companies/furnishr-vs-awning/', '/compare/companies/furnishr-vs-bell-jar-designs/')
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-furnishr/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-awning/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-bell-jar-designs/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
