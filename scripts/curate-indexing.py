@@ -2989,6 +2989,11 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-funkit-interiors/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/funkit-interiors-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/companies/showplace-vs-studio-host/', '/compare/companies/furnishr-vs-studio-host/', '/compare/companies/somerled-designs-vs-studio-host/')
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-studio-host/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-studio-host/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-studio-host/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
