@@ -2738,6 +2738,11 @@ reviewed_dates[ORIGIN + '/compare/companies/chady-property-management-vs-sensibl
 
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
+new_canonical_paths += ('/compare/companies/enchanted-home-studio-vs-sensible-redesign/', '/compare/companies/rae-rockwell-studio-vs-sensible-redesign/', '/compare/companies/upliving-design-vs-parklin-interiors/')
+reviewed_dates[ORIGIN + '/compare/companies/enchanted-home-studio-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/rae-rockwell-studio-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/upliving-design-vs-parklin-interiors/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
