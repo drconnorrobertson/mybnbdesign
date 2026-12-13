@@ -3326,6 +3326,12 @@ reviewed_dates[ORIGIN + '/blog/hidden-cost-of-bad-airbnb-design.html'] = '2026-1
 reviewed_dates[ORIGIN + '/blog/how-bad-design-costs-you-10k-per-year.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-scottsdale.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/turnkey-vr-design/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
