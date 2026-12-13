@@ -3353,6 +3353,12 @@ reviewed_dates[ORIGIN + '/blog/best-airbnb-design-park-city.html'] = '2026-12-13
 reviewed_dates[ORIGIN + '/markets/park-city-ut.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-nashville.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/nashville-tn.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-sedona.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/sedona-az.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
