@@ -3337,6 +3337,14 @@ reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/rental-design-project-handover/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/turnkey-vr-design/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-savannah.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/savannah-ga.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-joshua-tree.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/joshua-tree-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/best-airbnb-design-destin.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/destin-fl.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
