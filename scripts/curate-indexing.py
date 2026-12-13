@@ -2605,6 +2605,22 @@ reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-curated-designs-
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-minoan/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-bella-palazzo/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/michael-interieurs-vs-furnishr/', '/compare/companies/str-cribs-vs-rae-rockwell-studio/', '/compare/companies/minoan-vs-staystyled/')
+reviewed_dates[ORIGIN + '/compare/companies/michael-interieurs-vs-furnishr/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-rae-rockwell-studio/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-staystyled/'] = '2026-12-12'
+
+new_canonical_paths += ('/compare/amenistays-pricing/', '/compare/bella-palazzo-pricing/', '/compare/curated-designs-studio-pricing/', '/compare/furnishr-pricing/', '/compare/michael-interieurs-pricing/', '/compare/minoan-pricing/', '/compare/rae-rockwell-studio-pricing/', '/compare/somerled-pricing/', '/compare/staystyled-pricing/')
+reviewed_dates['https://www.mybnbdesign.com/compare/amenistays-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/bella-palazzo-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/curated-designs-studio-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/furnishr-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/michael-interieurs-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/minoan-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/rae-rockwell-studio-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/somerled-pricing/'] = '2026-12-12'
+reviewed_dates['https://www.mybnbdesign.com/compare/staystyled-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
