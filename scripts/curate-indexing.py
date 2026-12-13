@@ -2695,6 +2695,11 @@ reviewed_dates[ORIGIN + '/compare/belo-home-styling-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/somerled-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/navilize-vs-parklin-interiors/', '/compare/companies/curated-designs-studio-vs-sensible-redesign/', '/compare/companies/extra-nest-vs-sensible-redesign/')
+reviewed_dates[ORIGIN + '/compare/companies/navilize-vs-parklin-interiors/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/curated-designs-studio-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/extra-nest-vs-sensible-redesign/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
