@@ -2815,6 +2815,12 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/auburn-wa.html', '/markets/homestead-fl.html', '/markets/san-ramon-ca.html')
+reviewed_dates[ORIGIN + '/markets/auburn-wa.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/homestead-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/san-ramon-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
