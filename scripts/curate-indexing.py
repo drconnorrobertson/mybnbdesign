@@ -2807,6 +2807,14 @@ reviewed_dates[ORIGIN + '/markets/medford-or.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/santa-barbara-ca.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/sioux-city-ia.html', '/markets/citrus-heights-ca.html', '/markets/lake-forest-ca.html')
+reviewed_dates[ORIGIN + '/markets/sioux-city-ia.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/citrus-heights-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/lake-forest-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
