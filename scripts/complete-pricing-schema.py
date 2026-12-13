@@ -12,6 +12,7 @@ ORIGIN = 'https://www.mybnbdesign.com'
 PRICING_ROUTE = re.compile(r'/compare/[a-z0-9-]+-pricing/')
 PAGE_TYPES = {'WebPage', 'Article', 'BlogPosting', 'NewsArticle'}
 ALTERNATIVE_ROUTE = re.compile(r'/alternatives/[a-z0-9-]+-alternative/')
+REVIEW_ROUTE = re.compile(r'/reviews/[a-z0-9-]+/')
 SCHEMA_BLOCK = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.I | re.S)
 
 
@@ -76,14 +77,14 @@ def add_pricing_schema(output):
     return updated
 
 
-def sync_alternative_schema(output):
+def sync_guide_schema(output, guide_route):
     sitemap = ET.parse(output / 'sitemap.xml')
     updated = []
     for entry in sitemap.getroot().findall('{*}url'):
         canonical = entry.findtext('{*}loc', '')
         route = urlsplit(canonical).path
         revision = entry.findtext('{*}lastmod', '')
-        if canonical != ORIGIN + route or not ALTERNATIVE_ROUTE.fullmatch(route) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision):
+        if canonical != ORIGIN + route or not guide_route.fullmatch(route) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision):
             continue
         page = output / route.strip('/') / 'index.html'
         markup = page.read_text(encoding='utf-8')
@@ -116,10 +117,13 @@ def sync_alternative_schema(output):
 if __name__ == '__main__':
     output = Path(sys.argv[1])
     pricing = add_pricing_schema(output)
-    alternatives = sync_alternative_schema(output)
+    alternatives = sync_guide_schema(output, ALTERNATIVE_ROUTE)
+    reviews = sync_guide_schema(output, REVIEW_ROUTE)
     print(json.dumps({
         'pricing_guides_with_schema_added': len(pricing),
         'updated_pricing_guides': pricing,
         'alternative_guides_with_schema_updated': len(alternatives),
         'updated_alternative_guides': alternatives,
+        'review_guides_with_schema_updated': len(reviews),
+        'updated_review_guides': reviews,
     }))
