@@ -2636,6 +2636,13 @@ reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-hostgpo/'] = '
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-laurie-mattson-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/franklin-tn.html'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/showplace-vs-sensible-redesign/', '/compare/companies/amenistays-vs-sensible-redesign/', '/compare/companies/str-refresh-vs-sensible-redesign/')
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/nashville-tn.html'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
