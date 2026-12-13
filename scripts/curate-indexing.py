@@ -2590,6 +2590,11 @@ reviewed_dates[ORIGIN + '/compare/companies/joseph-ellen-designs-vs-str-launch/'
 reviewed_dates[ORIGIN + '/compare/companies/gio-design-company-vs-str-launch/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-hayes-and-co-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/str-launch-vs-greylyn-wayne/', '/compare/companies/minoan-vs-furlow-stays/', '/compare/companies/showplace-vs-navilize/')
+reviewed_dates[ORIGIN + '/compare/companies/str-launch-vs-greylyn-wayne/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-furlow-stays/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-navilize/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
