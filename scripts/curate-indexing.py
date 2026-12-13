@@ -2937,6 +2937,11 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/havenly-vs-decorilla/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/decorilla-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/str-refresh-vs-furnishr/', '/compare/companies/magic-interiors-vs-furnishr/', '/compare/companies/furnishr-vs-str-design-lab/')
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-furnishr/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-furnishr/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-str-design-lab/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
