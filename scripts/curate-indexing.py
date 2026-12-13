@@ -3050,6 +3050,12 @@ reviewed_dates.update({ORIGIN + '/markets/' + city + '.html': '2026-12-11'
 reviewed_dates.update({ORIGIN + '/markets/' + city + '.html': '2026-12-11'
                        for city in ('costa-mesa-ca', 'st-george-ut', 'centennial-co', 'downey-ca', 'lakeland-fl')})
 
+reviewed_dates[ORIGIN + '/compare/acm-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/design-vision-studio-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-12'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
