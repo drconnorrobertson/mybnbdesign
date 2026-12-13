@@ -3518,6 +3518,8 @@ reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/colormybnb-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/alternatives/colormybnb-alternative/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-13'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
