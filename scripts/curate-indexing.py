@@ -3320,6 +3320,12 @@ reviewed_dates[ORIGIN + '/resources/guides/one-bedroom-airbnb-furnishing-package
 reviewed_dates[ORIGIN + '/blog/hidden-cost-of-bad-airbnb-design.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/case-studies/scottsdale-desert-modern.html'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/field-guides/installation-access-window-plan/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/case-studies/scottsdale-desert-modern.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/hidden-cost-of-bad-airbnb-design.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/how-bad-design-costs-you-10k-per-year.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
