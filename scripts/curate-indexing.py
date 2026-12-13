@@ -2558,6 +2558,8 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-somerled-designs/'] = '
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-str-launch/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-awning/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/minoan-vs-str-launch/', '/compare/companies/hostgpo-vs-awning/')
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
