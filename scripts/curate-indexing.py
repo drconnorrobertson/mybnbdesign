@@ -3157,6 +3157,8 @@ reviewed_dates[ORIGIN + '/markets/shawnee-ks.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/casa-grande-az.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/reviews/designaholic-reviews/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
