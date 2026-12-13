@@ -3290,6 +3290,7 @@ reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/showplace-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-bee-setups/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/la-chiq-staging-interiors-pricing/', '/compare/companies/str-cribs-vs-havenly/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -3504,6 +3505,12 @@ reviewed_dates[ORIGIN + '/resources/guides/nine-ten-bedroom-airbnb-furnishing-pa
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/best-vacation-rental-furnishing/'] = '2026-12-13'
+
+reviewed_dates[ORIGIN + '/compare/la-chiq-staging-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-havenly/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/strcribs-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/dallas-tx.html'] = '2026-12-13'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
