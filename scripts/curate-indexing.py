@@ -3496,6 +3496,15 @@ reviewed_dates[ORIGIN + '/compare/design-vision-studio-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/markets/phoenix-az.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/philadelphia-pa.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/orlando-fl.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/nine-ten-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/best-vacation-rental-furnishing/'] = '2026-12-13'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
