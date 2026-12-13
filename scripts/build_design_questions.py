@@ -119,11 +119,29 @@ def update_sitemap(root, dates):
         if row is None:
             row = ET.SubElement(tree.getroot(), tag("url"))
             ET.SubElement(row, tag("loc")).text = url
+            entries[url] = row
         lastmod = row.find(tag("lastmod"))
         if lastmod is None:
             lastmod = ET.SubElement(row, tag("lastmod"))
         if lastmod.text is None or lastmod.text < date:
             lastmod.text = date
+    blog_sitemap = root / "sitemap-blog.xml"
+    if blog_sitemap.is_file():
+        blog_tree = ET.parse(blog_sitemap)
+        blog_entries = {row.findtext(tag("loc")): row for row in blog_tree.getroot()}
+        for route in dates:
+            url = ui.ORIGIN + route
+            blog_row = blog_entries.get(url)
+            if blog_row is None:
+                continue
+            primary_date = entries[url].find(tag("lastmod"))
+            blog_date = blog_row.find(tag("lastmod"))
+            if blog_date is None:
+                blog_date = ET.SubElement(blog_row, tag("lastmod"))
+            latest_date = max(primary_date.text or "", blog_date.text or "")
+            blog_date.text = primary_date.text = latest_date
+        ET.indent(blog_tree)
+        blog_tree.write(blog_sitemap, encoding="utf-8", xml_declaration=True)
     ET.indent(tree)
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
 

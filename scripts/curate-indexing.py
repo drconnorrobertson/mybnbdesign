@@ -3277,6 +3277,12 @@ reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-cort/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/vacation-rental-in-a-box-pricing/', '/compare/companies/showplace-vs-afr/')
+reviewed_dates[ORIGIN + '/compare/vacation-rental-in-a-box-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-afr/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/showplace-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
