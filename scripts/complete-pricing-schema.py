@@ -13,6 +13,12 @@ PRICING_ROUTE = re.compile(r'/compare/[a-z0-9-]+-pricing/')
 PAGE_TYPES = {'WebPage', 'Article', 'BlogPosting', 'NewsArticle'}
 ALTERNATIVE_ROUTE = re.compile(r'/alternatives/[a-z0-9-]+-alternative/')
 REVIEW_ROUTE = re.compile(r'/reviews/[a-z0-9-]+/')
+CORE_COST_ROUTE = re.compile(
+    r'/(?:airbnb-furnishing-quotes-comparison-checklist\.html|faq/pricing/|'
+    r'compare/best-airbnb-furniture-packages/|resources/guides/(?:landed-furnishing-cost|'
+    r'(?:studio|one-bedroom|two-bedroom|three-bedroom|four-bedroom|five-bedroom|six-bedroom)-airbnb-furnishing-package)/)'
+)
+
 SCHEMA_BLOCK = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.I | re.S)
 
 
@@ -86,7 +92,9 @@ def sync_guide_schema(output, guide_route):
         revision = entry.findtext('{*}lastmod', '')
         if canonical != ORIGIN + route or not guide_route.fullmatch(route) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision):
             continue
-        page = output / route.strip('/') / 'index.html'
+        page = output / route.strip('/')
+        if route.endswith('/'):
+            page /= 'index.html'
         markup = page.read_text(encoding='utf-8')
         if markup.count(f'href="{canonical}"') == 0:
             continue
@@ -119,6 +127,7 @@ if __name__ == '__main__':
     pricing = add_pricing_schema(output)
     alternatives = sync_guide_schema(output, ALTERNATIVE_ROUTE)
     reviews = sync_guide_schema(output, REVIEW_ROUTE)
+    cost_guides = sync_guide_schema(output, CORE_COST_ROUTE)
     print(json.dumps({
         'pricing_guides_with_schema_added': len(pricing),
         'updated_pricing_guides': pricing,
@@ -126,4 +135,6 @@ if __name__ == '__main__':
         'updated_alternative_guides': alternatives,
         'review_guides_with_schema_updated': len(reviews),
         'updated_review_guides': reviews,
+        'cost_guides_with_schema_updated': len(cost_guides),
+        'updated_cost_guides': cost_guides,
     }))
