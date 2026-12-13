@@ -13,6 +13,7 @@ PRICING_ROUTE = re.compile(r'/compare/[a-z0-9-]+-pricing/')
 PAGE_TYPES = {'WebPage', 'Article', 'BlogPosting', 'NewsArticle'}
 ALTERNATIVE_ROUTE = re.compile(r'/alternatives/[a-z0-9-]+-alternative/')
 REVIEW_ROUTE = re.compile(r'/reviews/[a-z0-9-]+/')
+MARKET_ROUTE = re.compile(r'/markets/[a-z0-9-]+\.html')
 CORE_COST_ROUTE = re.compile(
     r'/(?:airbnb-furnishing-quotes-comparison-checklist\.html|faq/pricing/|'
     r'compare/best-airbnb-furniture-packages/|resources/guides/(?:landed-furnishing-cost|'
@@ -56,8 +57,9 @@ def add_webpage_schema(markup, canonical, revision):
         'name': unescape(title[1]).strip(),
         'description': unescape(summary[2]).strip(),
         'url': canonical,
-        'dateModified': revision,
     }
+    if revision:
+        schema['dateModified'] = revision
     block = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
     return markup.replace('</head>', f'<script type="application/ld+json">{block}</script>\n</head>', 1)
 
@@ -83,14 +85,16 @@ def add_pricing_schema(output):
     return updated
 
 
-def sync_guide_schema(output, guide_route):
+def sync_guide_schema(output, guide_route, *, allow_undated=False):
     sitemap = ET.parse(output / 'sitemap.xml')
     updated = []
     for entry in sitemap.getroot().findall('{*}url'):
         canonical = entry.findtext('{*}loc', '')
         route = urlsplit(canonical).path
         revision = entry.findtext('{*}lastmod', '')
-        if canonical != ORIGIN + route or not guide_route.fullmatch(route) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision):
+        if canonical != ORIGIN + route or not guide_route.fullmatch(route):
+            continue
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision) and not (allow_undated and not revision):
             continue
         page = output / route.strip('/')
         if route.endswith('/'):
@@ -109,7 +113,7 @@ def sync_guide_schema(output, guide_route):
             if len(matching) != 1:
                 continue
             block, value, node = matching[0]
-            if node.get('dateModified') == revision:
+            if not revision or node.get('dateModified') == revision:
                 continue
             node['dateModified'] = revision
             revised_block = json.dumps(value, ensure_ascii=False).replace('<', '\\u003c')
@@ -128,6 +132,7 @@ if __name__ == '__main__':
     alternatives = sync_guide_schema(output, ALTERNATIVE_ROUTE)
     reviews = sync_guide_schema(output, REVIEW_ROUTE)
     cost_guides = sync_guide_schema(output, CORE_COST_ROUTE)
+    markets = sync_guide_schema(output, MARKET_ROUTE, allow_undated=True)
     print(json.dumps({
         'pricing_guides_with_schema_added': len(pricing),
         'updated_pricing_guides': pricing,
@@ -137,4 +142,6 @@ if __name__ == '__main__':
         'updated_review_guides': reviews,
         'cost_guides_with_schema_updated': len(cost_guides),
         'updated_cost_guides': cost_guides,
+        'market_guides_with_schema_updated': len(markets),
+        'updated_market_guides': markets,
     }))
