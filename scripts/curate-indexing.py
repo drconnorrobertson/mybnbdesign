@@ -1,5 +1,5 @@
-Warning: truncated output (original token count: 61378)
-Total output lines: 3427
+Warning: truncated output (original token count: 61356)
+Total output lines: 3426
 
 """Promote category guides; retain shared-protocol workbooks as usable worksheets."""
 from pathlib import Path
@@ -1429,7 +1429,8 @@ reviewed_dates[ORIGIN + '/compare/companies/the-nested-company-vs-extra-nest/'] 
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-fulhaus/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/laurie-mattson-interiors-vs-designed-by-ash/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/happy-place-interiors-vs-upliving-design/'] = '2026-12-12'
-reviewed_dates[ORIGI…11378 tokens truncated…2'
+reviewed_dates[ORIGI…11356 tokens truncated… = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/atlantic-beach-nc.html'] = '2026-12-12'
 
 new_canonical_paths += ('/markets/caswell-beach-nc.html', '/markets/beaufort-nc.html', '/markets/morehead-city-nc.html')
 reviewed_dates[ORIGIN + '/markets/caswell-beach-nc.html'] = '2026-12-12'
@@ -2654,7 +2655,6 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-furnishr/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-showplace/'] = '2026-12-13'
-reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-furnish4stay/'] = '2026-12-13'
 
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
