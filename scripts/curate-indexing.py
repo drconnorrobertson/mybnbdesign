@@ -2712,6 +2712,15 @@ reviewed_dates[ORIGIN + '/compare/companies/vacay-rental-design-vs-parklin-inter
 reviewed_dates[ORIGIN + '/markets/queen-creek-az.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/well-hosted-design-vs-sensible-redesign/', '/compare/companies/euphoria-interiors-vs-sensible-redesign/', '/compare/companies/magic-interiors-vs-sensible-redesign/')
+reviewed_dates[ORIGIN + '/compare/companies/well-hosted-design-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/euphoria-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/magic-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/well-hosted-design-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/euphoria-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/magic-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
