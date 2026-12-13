@@ -3363,6 +3363,8 @@ new_canonical_paths += ('/compare/ornate-home-airbnb-package-pricing/',)
 reviewed_dates[ORIGIN + '/compare/ornate-home-airbnb-package-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
