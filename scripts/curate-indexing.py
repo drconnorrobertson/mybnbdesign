@@ -3446,6 +3446,12 @@ reviewed_dates[ORIGIN + '/compare/booked-visual-staging-pricing/'] = '2026-12-13
 reviewed_dates[ORIGIN + '/blog/airbnb-design-company-phoenix/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/boone-airbnb-interior-design-cost/', '/blog/boone-cabin-furnishing-packages/', '/compare/boone-airbnb-furnishing-provider-alternatives/')
+reviewed_dates[ORIGIN + '/blog/boone-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/boone-cabin-furnishing-packages/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/boone-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
