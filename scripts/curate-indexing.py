@@ -2753,6 +2753,12 @@ reviewed_dates[ORIGIN + '/compare/companies/fl-vacation-interiors-vs-sensible-re
 reviewed_dates[ORIGIN + '/compare/companies/milan-premier-realty-vs-sensible-redesign/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/staystyled-vs-parklin-interiors/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/norwalk-ca.html', '/markets/chino-ca.html', '/markets/newton-ma.html')
+reviewed_dates[ORIGIN + '/markets/norwalk-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/chino-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/newton-ma.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
