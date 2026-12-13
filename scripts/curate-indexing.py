@@ -3397,6 +3397,17 @@ reviewed_dates[ORIGIN + '/blog/tucson-historic-airbnb-furnishing/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/markets/tucson-az.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/chandler-airbnb-workspace-furnishing/', '/blog/gilbert-family-stay-furnishing-quote/')
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/landed-furnishing-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/quote-scope-comparison/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/chandler-airbnb-workspace-furnishing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/chandler-az.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/gilbert-family-stay-furnishing-quote/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/gilbert-az.html'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
