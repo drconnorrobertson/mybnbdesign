@@ -2994,6 +2994,14 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-studio-host/'] = '2026-
 reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-studio-host/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-studio-host/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/bismarck-nd.html', '/markets/racine-wi.html', '/markets/tustin-ca.html', '/compare/brianna-michele-interiors-pricing/')
+reviewed_dates[ORIGIN + '/markets/bismarck-nd.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/racine-wi.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/tustin-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/brianna-michele-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
