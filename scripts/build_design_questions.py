@@ -14,6 +14,7 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "sleeper-sofa-bedding-short-term-rental": ("2026-12-13", "sleeper-sofa-bedding-buyer-depth.fragment"),
     "repair-minor-solid-wood-wear-in-a-furnished-airbnb": ("2026-12-13", "solid-wood-repair-rental-decision.fragment"),
     "repair-minor-leather-wear-in-a-furnished-airbnb": ("2026-12-13", "leather-repair-rental-decision.fragment"),
     "repair-minor-stainless-steel-wear-in-a-furnished-airbnb": ("2026-12-13", "stainless-repair-rental-decision.fragment"),
