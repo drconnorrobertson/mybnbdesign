@@ -143,7 +143,6 @@ reviewed_dates.update({ORIGIN + path: '2026-11-29' for path in (
     '/compare/companies/the-design-bar-interiors-vs-extra-nest/',
     '/markets/west-palm-beach-fl.html',
 )})
-reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-11-29'
 reviewed_dates[ORIGIN + '/compare/bnbready-rooms-pricing/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-erica-ooh-designs/'] = '2026-12-11'
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-str-design-lab/'] = '2026-12-11'
@@ -1256,7 +1255,7 @@ reviewed_dates[ORIGIN + '/resources/guides/five-bedroom-airbnb-furnishing-packag
 reviewed_dates[ORIGIN + '/resources/guides/six-bedroom-airbnb-furnishing-package/'] = '2026-12-12'
 new_canonical_paths += ('/compare/best-airbnb-furniture-packages/',)
 
-reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/guides/landed-furnishing-cost/'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/jupiter-fl.html'] = '2026-12-11'
