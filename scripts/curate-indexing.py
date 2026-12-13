@@ -3002,6 +3002,11 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/brianna-michele-interiors-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/companies/showplace-vs-fulhaus/', '/compare/companies/furnishr-vs-fulhaus/', '/compare/companies/str-cribs-vs-fulhaus/')
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-fulhaus/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-fulhaus/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-fulhaus/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
