@@ -3254,6 +3254,12 @@ reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-bella-palazzo/'] = '20
 
 reviewed_dates[ORIGIN + '/compare/bee-setups-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/furniture-packages-usa-pricing/', '/compare/florida-furniture-packages-pricing/', '/alternatives/furniture-packages-usa-alternative/')
+reviewed_dates[ORIGIN + '/compare/furniture-packages-usa-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/florida-furniture-packages-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/furniture-packages-usa-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
