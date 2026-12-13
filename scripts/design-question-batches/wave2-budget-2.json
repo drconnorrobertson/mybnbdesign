@@ -165,7 +165,14 @@
       "three-bedroom-vacation-rental-house-furnishing-checklist",
       "what-to-buy-first-for-a-three-bedroom-airbnb"
     ],
-    "long_form": true
+    "long_form": true,
+    "section_links": {
+      "Add delivery, installation, charges and contingency": [
+        "/resources/guides/three-bedroom-airbnb-furnishing-package/",
+        "Use the three-bedroom furnishing package checklist to request itemized installation quotes"
+      ]
+    },
+    "modified": "2026-12-13"
   },
   {
     "slug": "three-bedroom-vacation-rental-house-furnishing-checklist",
@@ -577,7 +584,14 @@
       "where-to-cut-furnishing-costs-in-a-four-bedroom-rental",
       "what-to-buy-first-for-a-four-bedroom-airbnb"
     ],
-    "long_form": true
+    "long_form": true,
+    "section_links": {
+      "Add the separate costs between checkout and handoff": [
+        "/resources/guides/four-bedroom-airbnb-furnishing-package/",
+        "Use the four-bedroom furnishing package checklist to confirm placement and handoff"
+      ]
+    },
+    "modified": "2026-12-13"
   },
   {
     "slug": "four-bedroom-vacation-rental-house-furnishing-checklist",
