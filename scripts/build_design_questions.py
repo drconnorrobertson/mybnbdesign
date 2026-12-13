@@ -14,6 +14,9 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    'cost-to-furnish-a-large-group-rental': ("2026-12-13", 'cost-to-furnish-a-large-group-rental-depth.fragment'),
+    'cost-to-furnish-a-luxury-vacation-home': ("2026-12-13", 'cost-to-furnish-a-luxury-vacation-home-depth.fragment'),
+    'cost-to-furnish-a-two-bedroom-condo-for-short-term-stays': ("2026-12-13", 'cost-to-furnish-a-two-bedroom-condo-for-short-term-stays-depth.fragment'),
     "replacement-mattress-airbnb-sleeper-sofa": (
         "2026-12-12", "str-sleeper-mattress-replacement-depth.fragment"
     ),
