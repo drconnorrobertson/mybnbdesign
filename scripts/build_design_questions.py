@@ -170,6 +170,12 @@ def build(root, entries):
                     "Compare a furniture package and a custom plan on the same installed scope",
                 ),
             }
+        if entry["slug"] == "when-to-hire-an-interior-designer-for-a-short-term-rental":
+            entry["modified"] = "2026-12-13"
+            entry.setdefault("section_links", {})["Use design help before an expensive commitment"] = (
+                "/blog/real-cost-of-not-hiring-a-designer.html",
+                "Compare the extra design fee with time, rework and delayed bookings",
+            )
     by_topic = defaultdict(list)
     root_links = defaultdict(list)
     dates = {}
