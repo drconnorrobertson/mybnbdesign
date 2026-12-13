@@ -2916,6 +2916,14 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/chroma-home-designs-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/bethlehem-pa.html', '/markets/flower-mound-tx.html', '/markets/upland-ca.html', '/compare/companies/funkit-interiors-vs-chroma-home-designs/')
+reviewed_dates[ORIGIN + '/markets/bethlehem-pa.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/flower-mound-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/upland-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/funkit-interiors-vs-chroma-home-designs/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/chroma-home-designs-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
