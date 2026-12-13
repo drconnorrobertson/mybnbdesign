@@ -19,6 +19,7 @@ const stages = [
   ['python3',['scripts/build-decision-worksheets.py','dist']],
   ['python3',['scripts/sync-company-comparison-directory.py','dist']],
   [process.execPath,['scripts/check-indexability.mjs','dist']],
+  ['python3',['scripts/complete-pricing-schema.py','dist']],
   [process.execPath,['scripts/check-structured-data.mjs','dist']],
   [process.execPath,['scripts/brand-check.mjs','dist']],
   [process.execPath,['scripts/optimize-media.mjs','dist']],
