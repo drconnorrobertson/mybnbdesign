@@ -2968,6 +2968,14 @@ reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-amenistays/'] = 
 reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-magic-interiors/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-awning/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/wyoming-mi.html', '/markets/parma-oh.html', '/markets/st-george-la.html', '/compare/companies/mybnbdesign-vs-havenly/')
+reviewed_dates[ORIGIN + '/markets/wyoming-mi.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/parma-oh.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/st-george-la.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-havenly/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/havenly-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
