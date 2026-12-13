@@ -2900,6 +2900,14 @@ reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/decorilla-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/pharr-tx.html', '/markets/largo-fl.html', '/markets/rapid-city-sd.html', '/compare/funkit-interiors-pricing/')
+reviewed_dates[ORIGIN + '/markets/pharr-tx.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/largo-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/rapid-city-sd.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/funkit-interiors-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
