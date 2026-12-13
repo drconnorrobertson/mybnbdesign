@@ -2884,6 +2884,14 @@ reviewed_dates[ORIGIN + '/markets/newport-beach-ca.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/cicero-il.html'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
 
+new_canonical_paths += ('/markets/buena-park-ca.html', '/markets/doral-fl.html', '/markets/miami-beach-fl.html', '/compare/bohemian-bungalow-design-pricing/')
+reviewed_dates[ORIGIN + '/markets/buena-park-ca.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/doral-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/miami-beach-fl.html'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/bohemian-bungalow-design-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
