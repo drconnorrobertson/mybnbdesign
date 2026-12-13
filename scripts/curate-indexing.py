@@ -3022,6 +3022,11 @@ reviewed_dates[ORIGIN + '/markets/rochester-hills-mi.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/chino-hills-ca.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/inside-voices-interiors-pricing/', '/compare/interiors-by-amanda-pricing/')
+reviewed_dates[ORIGIN + '/compare/inside-voices-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/interiors-by-amanda-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
