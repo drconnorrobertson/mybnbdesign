@@ -11,22 +11,48 @@ from xml.etree import ElementTree as ET
 ORIGIN = 'https://www.mybnbdesign.com'
 PRICING_ROUTE = re.compile(r'/compare/[a-z0-9-]+-pricing/')
 PAGE_TYPES = {'WebPage', 'Article', 'BlogPosting', 'NewsArticle'}
+ALTERNATIVE_ROUTE = re.compile(r'/alternatives/[a-z0-9-]+-alternative/')
+SCHEMA_BLOCK = re.compile(r'(<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>)(.*?)(</script>)', re.I | re.S)
+
+
+
+def page_identity_matches(node, canonical):
+    types = node.get('@type', [])
+    if isinstance(types, str):
+        types = [types]
+    entity = node.get('mainEntityOfPage')
+    if isinstance(entity, dict):
+        entity = entity.get('@id') or entity.get('url')
+    return PAGE_TYPES.intersection(types) and canonical in (node.get('url'), entity, node.get('@id'))
 
 
 def has_page_schema(markup, canonical):
-    for block in re.findall(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', markup, re.I | re.S):
-        value = json.loads(block)
-        nodes = value if isinstance(value, list) else value.get('@graph', [value])
-        for node in nodes:
-            types = node.get('@type', [])
-            if isinstance(types, str):
-                types = [types]
-            entity = node.get('mainEntityOfPage')
-            if isinstance(entity, dict):
-                entity = entity.get('@id') or entity.get('url')
-            if PAGE_TYPES.intersection(types) and canonical in (node.get('url'), entity, node.get('@id')):
-                return True
+    for block in SCHEMA_BLOCK.finditer(markup):
+        nodes = schema_nodes(json.loads(block[2]))
+        if any(page_identity_matches(node, canonical) for node in nodes):
+            return True
     return False
+
+
+def schema_nodes(value):
+    return value if isinstance(value, list) else value.get('@graph', [value])
+
+
+def add_webpage_schema(markup, canonical, revision):
+    title = re.search(r'<title[^>]*>(.*?)</title>', markup, re.I | re.S)
+    summary = re.search(r'<meta\s+name=["\']description["\']\s+content=(["\'])(.*?)\1', markup, re.I | re.S)
+    if not title or not summary or '</head>' not in markup:
+        return markup
+    schema = {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        'name': unescape(title[1]).strip(),
+        'description': unescape(summary[2]).strip(),
+        'url': canonical,
+        'dateModified': revision,
+    }
+    block = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
+    return markup.replace('</head>', f'<script type="application/ld+json">{block}</script>\n</head>', 1)
 
 
 def add_pricing_schema(output):
@@ -42,25 +68,58 @@ def add_pricing_schema(output):
         markup = page.read_text(encoding='utf-8')
         if f'href="{canonical}"' not in markup or has_page_schema(markup, canonical):
             continue
-        title = re.search(r'<title[^>]*>(.*?)</title>', markup, re.I | re.S)
-        summary = re.search(r'<meta\s+name=["\']description["\']\s+content=(["\'])(.*?)\1', markup, re.I | re.S)
-        if not title or not summary or '</head>' not in markup:
+        revised = add_webpage_schema(markup, canonical, revision)
+        if revised == markup:
             continue
-        schema = {
-            '@context': 'https://schema.org',
-            '@type': 'WebPage',
-            'name': unescape(title[1]).strip(),
-            'description': unescape(summary[2]).strip(),
-            'url': canonical,
-            'dateModified': revision,
-        }
-        block = json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c')
-        markup = markup.replace('</head>', f'<script type="application/ld+json">{block}</script>\n</head>', 1)
-        page.write_text(markup, encoding='utf-8')
+        page.write_text(revised, encoding='utf-8')
         updated.append(canonical)
     return updated
 
 
+def sync_alternative_schema(output):
+    sitemap = ET.parse(output / 'sitemap.xml')
+    updated = []
+    for entry in sitemap.getroot().findall('{*}url'):
+        canonical = entry.findtext('{*}loc', '')
+        route = urlsplit(canonical).path
+        revision = entry.findtext('{*}lastmod', '')
+        if canonical != ORIGIN + route or not ALTERNATIVE_ROUTE.fullmatch(route) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', revision):
+            continue
+        page = output / route.strip('/') / 'index.html'
+        markup = page.read_text(encoding='utf-8')
+        if markup.count(f'href="{canonical}"') == 0:
+            continue
+        matching = []
+        for block in SCHEMA_BLOCK.finditer(markup):
+            value = json.loads(block[2])
+            for node in schema_nodes(value):
+                if page_identity_matches(node, canonical):
+                    matching.append((block, value, node))
+
+        if matching:
+            if len(matching) != 1:
+                continue
+            block, value, node = matching[0]
+            if node.get('dateModified') == revision:
+                continue
+            node['dateModified'] = revision
+            revised_block = json.dumps(value, ensure_ascii=False).replace('<', '\\u003c')
+            revised = markup[:block.start(2)] + revised_block + markup[block.end(2):]
+        else:
+            revised = add_webpage_schema(markup, canonical, revision)
+        if revised != markup:
+            page.write_text(revised, encoding='utf-8')
+            updated.append(canonical)
+    return updated
+
+
 if __name__ == '__main__':
-    routes = add_pricing_schema(Path(sys.argv[1]))
-    print(json.dumps({'pricing_guides_with_schema_added': len(routes), 'updated_pricing_guides': routes}))
+    output = Path(sys.argv[1])
+    pricing = add_pricing_schema(output)
+    alternatives = sync_alternative_schema(output)
+    print(json.dumps({
+        'pricing_guides_with_schema_added': len(pricing),
+        'updated_pricing_guides': pricing,
+        'alternative_guides_with_schema_updated': len(alternatives),
+        'updated_alternative_guides': alternatives,
+    }))

@@ -2670,6 +2670,11 @@ reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/acm-interiors-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/alternatives/bella-palazzo-alternative/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/furnishr-vs-sensible-redesign/', '/compare/companies/parklin-interiors-vs-sensible-redesign/', '/compare/companies/showplace-vs-studio-melencion/')
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/parklin-interiors-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-studio-melencion/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
