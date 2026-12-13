@@ -3481,7 +3481,7 @@ reviewed_dates[ORIGIN + '/compare/acm-interiors-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/parklin-interiors-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/design-vision-studio-pricing/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/sensible-redesign-pricing/'] = '2026-12-12'
-reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-13'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
