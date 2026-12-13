@@ -3413,6 +3413,9 @@ reviewed_dates[ORIGIN + '/blog/palm-springs-airbnb-window-treatment-quote/'] = '
 reviewed_dates[ORIGIN + '/markets/palm-springs-ca.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/markets/joshua-tree-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-joshua-tree/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
