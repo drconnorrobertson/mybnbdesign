@@ -14,6 +14,9 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "tradeoffs-of-costco-furniture-for-an-airbnb": ("2026-12-13", "tradeoffs-of-costco-furniture-for-an-airbnb-decision-depth.fragment"),
+    "compare-wayfair-with-other-rental-furniture-sources": ("2026-12-13", "compare-wayfair-with-other-rental-furniture-sources-decision-depth.fragment"),
+    "patio-dining-set-budget-airbnb": ("2026-12-13", "patio-dining-set-budget-airbnb-decision-depth.fragment"),
     "sleeper-sofa-bedding-short-term-rental": ("2026-12-13", "sleeper-sofa-bedding-buyer-depth.fragment"),
     "repair-minor-solid-wood-wear-in-a-furnished-airbnb": ("2026-12-13", "solid-wood-repair-rental-decision.fragment"),
     "repair-minor-leather-wear-in-a-furnished-airbnb": ("2026-12-13", "leather-repair-rental-decision.fragment"),
