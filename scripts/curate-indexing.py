@@ -3007,6 +3007,15 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-fulhaus/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-fulhaus/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-fulhaus/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/ankeny-ia.html', '/markets/san-marcos-tx.html', '/markets/marysville-wa.html')
+reviewed_dates[ORIGIN + '/markets/ankeny-ia.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/san-marcos-tx.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/marysville-wa.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/five-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/six-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/guides/seven-eight-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
