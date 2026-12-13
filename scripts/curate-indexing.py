@@ -3302,6 +3302,11 @@ reviewed_dates[ORIGIN + '/compare/full-service-vs-design-only/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/resources/guides/one-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/companies/dream-vacation-interiors-vs-fl-vacation-interiors/',)
+reviewed_dates[ORIGIN + '/compare/companies/dream-vacation-interiors-vs-fl-vacation-interiors/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/dream-vacation-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/fl-vacation-interiors-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
