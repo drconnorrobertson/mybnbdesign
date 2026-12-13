@@ -3200,6 +3200,12 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-bee-setups/'] = '2026-1
 reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-bee-setups/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-colormybnb/'] = '2026-12-13'
 
+new_canonical_paths += ('/markets/rowlett-tx.html', '/markets/decatur-il.html', '/markets/palo-alto-ca.html')
+reviewed_dates[ORIGIN + '/markets/rowlett-tx.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/decatur-il.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/palo-alto-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
