@@ -2575,6 +2575,11 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-hayes-and-co-interiors/
 reviewed_dates[ORIGIN + '/compare/companies/designed-by-ash-vs-awning/'] = '2026-12-12'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-str-launch/'] = '2026-12-12'
 
+new_canonical_paths += ('/compare/companies/somerled-designs-vs-sensible-redesign/', '/compare/companies/furnishr-vs-schieck-spaces/', '/compare/companies/madisyn-b-interior-design-vs-awning/')
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-sensible-redesign/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-schieck-spaces/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/compare/companies/madisyn-b-interior-design-vs-awning/'] = '2026-12-12'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
