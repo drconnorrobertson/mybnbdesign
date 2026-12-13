@@ -3248,6 +3248,10 @@ reviewed_dates[ORIGIN + '/markets/westfield-in.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/davis-ca.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-minoan/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-fulhaus/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/bee-setups-vs-bella-palazzo/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
