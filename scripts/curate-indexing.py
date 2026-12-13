@@ -3528,6 +3528,7 @@ reviewed_dates[ORIGIN + '/compare/full-service-vs-design-only/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/compare/companies/bnbready-rooms-vs-foundhomeco/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-awning/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/beach-house-airbnb-interior-design.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-colormybnb/'] = '2026-12-13'
 
 for file in OUT.glob('sitemap*.xml'):
