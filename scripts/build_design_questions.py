@@ -14,6 +14,7 @@ HUB = "/resources/design-questions/"
 DATE = "2026-11-29"
 MARKER = "design-question-library"
 EDITORIAL_UPDATES = {
+    "repair-minor-leather-wear-in-a-furnished-airbnb": ("2026-12-13", "leather-repair-rental-decision.fragment"),
     "repair-minor-stainless-steel-wear-in-a-furnished-airbnb": ("2026-12-13", "stainless-repair-rental-decision.fragment"),
     "repair-minor-porcelain-tile-wear-in-a-furnished-airbnb": ("2026-12-13", "porcelain-repair-rental-decision.fragment"),
     "repair-minor-laminate-wear-in-a-furnished-airbnb": ("2026-12-13", "laminate-repair-rental-decision.fragment"),
