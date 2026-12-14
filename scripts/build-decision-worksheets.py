@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_TITLES = {
+    '/decision-worksheets/design-cost-bungalow/': 'Bungalow Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-canal-home/': 'Canal Home Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-courtyard-property/': 'Courtyard Rental Interior Design Cost Worksheet',
     '/decision-worksheets/furniture-package-log-home/': 'Log Home Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-rural-farmhouse/': 'Rural Farmhouse Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-suburban-home/': 'Suburban Home Airbnb Furniture Package Worksheet',
@@ -24,6 +27,9 @@ EDITORIAL_TITLES = {
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
 }
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-bungalow/': 'Budget bungalow rental design by comparing retaining, refitting, and replacing furniture in compact rooms with fixed storage.',
+    '/decision-worksheets/design-cost-canal-home/': 'Compare canal-home furnishing costs by interior scope, actual outdoor exposure, managed receiving, and replacements.',
+    '/decision-worksheets/design-cost-courtyard-property/': 'Budget furnishing by separate entries and shared courtyard space. Compare design fees, delivery stops, and reserve allowances.',
     '/decision-worksheets/furniture-package-log-home/': 'Choose a log home rental furniture package around irregular walls, freestanding storage, accessible lighting, and replacement parts.',
     '/decision-worksheets/furniture-package-rural-farmhouse/': 'Compare rural farmhouse furnishing packages by room inventory, local substitutions, remote freight, and who receives and installs each shipment.',
     '/decision-worksheets/furniture-package-suburban-home/': 'Compare whole-home and room-by-room furnishing packages for a suburban rental, including retained furniture, shared parts, and bedroom signoff.',
@@ -50,6 +56,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-bungalow/": ("bungalow-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-canal-home/": ("canal-home-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-courtyard-property/": ("courtyard-property-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-log-home/": ("log-home-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-rural-farmhouse/": ("rural-farmhouse-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-suburban-home/": ("suburban-home-package.fragment", "2026-12-14"),
