@@ -3526,6 +3526,12 @@ reviewed_dates[ORIGIN + '/blog/nashville-airbnb-interior-design-cost/'] = '2026-
 reviewed_dates[ORIGIN + '/markets/nashville-tn.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-nashville/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/nashville-airbnb-furnishing-packages/', '/compare/nashville-airbnb-furnishing-provider-alternatives/')
+reviewed_dates[ORIGIN + '/blog/nashville-airbnb-furnishing-packages/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/nashville-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/nashville-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
