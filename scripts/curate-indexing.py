@@ -3637,6 +3637,15 @@ reviewed_dates[ORIGIN + '/compare/fort-lauderdale-airbnb-furnishing-provider-alt
 reviewed_dates[ORIGIN + '/markets/fort-lauderdale-fl.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/ftl-vacay-home-furnishing-pricing/', '/alternatives/ftl-vacay-home-alternative/', '/compare/companies/mybnbdesign-vs-ftl-vacay-home/', '/compare/elite-anywhere-fort-lauderdale-delivery-pricing/', '/compare/fins-furniture-fort-lauderdale-delivery-pricing/')
+reviewed_dates[ORIGIN + '/compare/ftl-vacay-home-furnishing-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/ftl-vacay-home-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-ftl-vacay-home/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/elite-anywhere-fort-lauderdale-delivery-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/fins-furniture-fort-lauderdale-delivery-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/fort-lauderdale-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
