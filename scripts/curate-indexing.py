@@ -3779,6 +3779,10 @@ for sioux_falls_path in ('/blog/sioux-falls-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/worcester-airbnb-interior-design-cost/', '/blog/worcester-airbnb-furnishing-packages/', '/compare/worcester-airbnb-furnishing-provider-alternatives/')
 for worcester_path in ('/blog/worcester-airbnb-interior-design-cost/', '/blog/worcester-airbnb-furnishing-packages/', '/compare/worcester-airbnb-furnishing-provider-alternatives/', '/markets/worcester-ma.html'):
     reviewed_dates[ORIGIN + worcester_path] = '2026-12-14'
+new_canonical_paths += ('/blog/savannah-airbnb-interior-design-cost/', '/blog/savannah-airbnb-furnishing-packages/', '/compare/savannah-airbnb-furnishing-provider-alternatives/')
+for savannah_path in ('/blog/savannah-airbnb-interior-design-cost/', '/blog/savannah-airbnb-furnishing-packages/', '/compare/savannah-airbnb-furnishing-provider-alternatives/', '/markets/savannah-ga.html'):
+    reviewed_dates[ORIGIN + savannah_path] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-savannah/'] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
