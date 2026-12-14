@@ -13,6 +13,10 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_TITLES = {
+    '/decision-worksheets/design-cost-sleeping-loft/': 'Sleeping Loft Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-suburban-home/': 'Suburban Home Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-tiny-home/': 'Tiny Home Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-work-retreat/': 'Work Retreat Vacation Rental Furnishing Cost Worksheet',
     '/decision-worksheets/design-cost-log-home/': 'Log Home Airbnb Interior Design Cost Worksheet',
     '/decision-worksheets/design-cost-outdoor-kitchen/': 'Airbnb Outdoor Kitchen Furnishing Cost Worksheet',
     '/decision-worksheets/design-cost-rural-farmhouse/': 'Rural Farmhouse Airbnb Interior Design Cost Worksheet',
@@ -33,6 +37,10 @@ EDITORIAL_TITLES = {
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
 }
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-sleeping-loft/': 'Budget a sleeping loft for installation, measured access, retained bedding, and future component replacements.',
+    '/decision-worksheets/design-cost-suburban-home/': 'Compare suburban rental furnishing budgets by what you keep, which rooms share stock, and when design and installation payments come due.',
+    '/decision-worksheets/design-cost-tiny-home/': 'Compare tiny home rental design and installed furnishing costs for fixed or convertible furniture, including delivery, repairs, and reset labor.',
+    '/decision-worksheets/design-cost-work-retreat/': 'Budget a work retreat for quiet calls, team collaboration, meals, and overnight stays. Compare design fees, installation, and recurring room resets.',
     '/decision-worksheets/design-cost-log-home/': 'Compare fitted and freestanding furnishing costs for a log home rental. Budget design, measured fit, repairs, and service access.',
     '/decision-worksheets/design-cost-outdoor-kitchen/': 'Build an Airbnb outdoor kitchen furniture budget. Separate movable furnishings, storage and delivery from fixed equipment and trade work.',
     '/decision-worksheets/design-cost-rural-farmhouse/': 'Compare rural farmhouse design costs for retained, local, and shipped pieces, including freight, receiving, and payment timing.',
@@ -68,6 +76,10 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-sleeping-loft/": ("sleeping-loft-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-suburban-home/": ("suburban-home-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-tiny-home/": ("tiny-home-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-work-retreat/": ("work-retreat-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-log-home/": ("log-home-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-outdoor-kitchen/": ("outdoor-kitchen-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-rural-farmhouse/": ("rural-farmhouse-design-cost.fragment", "2026-12-14"),
