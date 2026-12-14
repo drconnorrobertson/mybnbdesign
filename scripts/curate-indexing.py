@@ -3607,6 +3607,13 @@ reviewed_dates[ORIGIN + '/compare/tampa-airbnb-furnishing-provider-alternatives/
 reviewed_dates[ORIGIN + '/markets/tampa-fl.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/lumina-furnishing-pricing/', '/alternatives/lumina-furnishing-alternative/', '/compare/companies/mybnbdesign-vs-lumina/')
+reviewed_dates[ORIGIN + '/compare/lumina-furnishing-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/lumina-furnishing-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lumina/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/tampa-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
