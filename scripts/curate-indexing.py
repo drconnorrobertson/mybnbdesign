@@ -3883,12 +3883,10 @@ reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/orlando-fl.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/guides/nine-ten-bedroom-airbnb-furnishing-package/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-13'
-reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/best-vacation-rental-furnishing/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/compare/la-chiq-staging-interiors-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-havenly/'] = '2026-12-13'
-reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/strcribs-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/dallas-tx.html'] = '2026-12-13'
 
