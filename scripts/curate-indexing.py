@@ -3810,6 +3810,8 @@ for lake_worth_path in ('/compare/lake-worth-beach-airbnb-furnishing-provider-al
 new_canonical_paths += ('/blog/boca-raton-airbnb-interior-design-cost/', '/blog/boca-raton-airbnb-furnishing-packages/', '/compare/boca-raton-airbnb-furnishing-provider-alternatives/')
 for boca_raton_path in ('/blog/boca-raton-airbnb-interior-design-cost/', '/blog/boca-raton-airbnb-furnishing-packages/', '/compare/boca-raton-airbnb-furnishing-provider-alternatives/', '/markets/boca-raton-fl.html', '/'):
     reviewed_dates[ORIGIN + boca_raton_path] = '2026-12-14'
+for service_intent_path in ('/', '/services.html', '/blog/best-airbnb-furniture-sources.html', '/blog/airbnb-furniture-assembly-installation.html'):
+    reviewed_dates[ORIGIN + service_intent_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
