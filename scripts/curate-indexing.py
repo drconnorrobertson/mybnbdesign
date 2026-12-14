@@ -3761,6 +3761,12 @@ for hialeah_path in ('/blog/hialeah-airbnb-interior-design-cost/', '/blog/hialea
 new_canonical_paths += ('/blog/sarasota-airbnb-interior-design-cost/', '/blog/sarasota-airbnb-furnishing-packages/')
 for sarasota_path in ('/blog/sarasota-airbnb-interior-design-cost/', '/blog/sarasota-airbnb-furnishing-packages/', '/markets/sarasota-fl.html'):
     reviewed_dates[ORIGIN + sarasota_path] = '2026-12-14'
+new_canonical_paths += ('/blog/santa-clarita-airbnb-interior-design-cost/', '/blog/santa-clarita-airbnb-furnishing-packages/')
+for santa_clarita_path in ('/blog/santa-clarita-airbnb-interior-design-cost/', '/blog/santa-clarita-airbnb-furnishing-packages/', '/markets/santa-clarita-ca.html'):
+    reviewed_dates[ORIGIN + santa_clarita_path] = '2026-12-14'
+new_canonical_paths += ('/compare/sarasota-airbnb-furnishing-provider-alternatives/',)
+for sarasota_path in ('/compare/sarasota-airbnb-furnishing-provider-alternatives/', '/blog/sarasota-airbnb-interior-design-cost/', '/blog/sarasota-airbnb-furnishing-packages/', '/blog/vacation-rental-interior-designer-sarasota/', '/markets/sarasota-fl.html'):
+    reviewed_dates[ORIGIN + sarasota_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
