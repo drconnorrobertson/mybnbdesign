@@ -3918,6 +3918,10 @@ reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-awning/'] = '2026-1
 reviewed_dates[ORIGIN + '/blog/beach-house-airbnb-interior-design.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/companies/acm-interiors-vs-colormybnb/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/markets/austin-tx.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/miami-fl.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/portland-or.html'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
