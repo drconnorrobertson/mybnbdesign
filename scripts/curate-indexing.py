@@ -3789,6 +3789,9 @@ for moreno_valley_path in ('/blog/moreno-valley-airbnb-interior-design-cost/', '
 new_canonical_paths += ('/blog/providence-airbnb-interior-design-cost/', '/blog/providence-airbnb-furnishing-packages/', '/compare/providence-airbnb-furnishing-provider-alternatives/')
 for providence_path in ('/blog/providence-airbnb-interior-design-cost/', '/blog/providence-airbnb-furnishing-packages/', '/compare/providence-airbnb-furnishing-provider-alternatives/', '/markets/providence-ri.html'):
     reviewed_dates[ORIGIN + providence_path] = '2026-12-14'
+new_canonical_paths += ('/blog/san-bernardino-airbnb-interior-design-cost/', '/blog/san-bernardino-airbnb-furnishing-packages/', '/compare/san-bernardino-airbnb-furnishing-provider-alternatives/')
+for san_bernardino_path in ('/blog/san-bernardino-airbnb-interior-design-cost/', '/blog/san-bernardino-airbnb-furnishing-packages/', '/compare/san-bernardino-airbnb-furnishing-provider-alternatives/', '/markets/san-bernardino-ca.html'):
+    reviewed_dates[ORIGIN + san_bernardino_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
