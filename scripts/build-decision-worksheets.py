@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_TITLES = {
+    '/decision-worksheets/furniture-package-log-home/': 'Log Home Airbnb Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-rural-farmhouse/': 'Rural Farmhouse Airbnb Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-suburban-home/': 'Suburban Home Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-penthouse/': 'Penthouse Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-outdoor-kitchen/': 'Airbnb Outdoor Kitchen Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-golf-resort-condo/': 'Golf Resort Condo Airbnb Furniture Package Worksheet',
@@ -21,6 +24,9 @@ EDITORIAL_TITLES = {
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
 }
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/furniture-package-log-home/': 'Choose a log home rental furniture package around irregular walls, freestanding storage, accessible lighting, and replacement parts.',
+    '/decision-worksheets/furniture-package-rural-farmhouse/': 'Compare rural farmhouse furnishing packages by room inventory, local substitutions, remote freight, and who receives and installs each shipment.',
+    '/decision-worksheets/furniture-package-suburban-home/': 'Compare whole-home and room-by-room furnishing packages for a suburban rental, including retained furniture, shared parts, and bedroom signoff.',
     '/decision-worksheets/furniture-package-penthouse/': 'Compare penthouse furniture packages by modular fit, occupied seat height, views, receiving plans, and room-by-room signoff.',
     '/decision-worksheets/furniture-package-outdoor-kitchen/': 'Choose movable outdoor kitchen furniture for dining, serving and storage. Compare placement, outdoor exposure, care, and installed quotes.',
     '/decision-worksheets/furniture-package-golf-resort-condo/': 'Compare furniture packages for a golf condo by bag storage, wet gear, guest circulation, delivery access, and installed inventory.',
@@ -44,6 +50,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-log-home/": ("log-home-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-rural-farmhouse/": ("rural-farmhouse-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-suburban-home/": ("suburban-home-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-penthouse/": ("penthouse-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-outdoor-kitchen/": ("outdoor-kitchen-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-golf-resort-condo/": ("golf-resort-condo-package.fragment", "2026-12-14"),
