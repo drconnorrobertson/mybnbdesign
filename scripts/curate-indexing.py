@@ -3490,6 +3490,10 @@ reviewed_dates[ORIGIN + '/compare/blue-ridge-airbnb-furnishing-provider-alternat
 reviewed_dates[ORIGIN + '/blog/blue-ridge-airbnb-interior-design-cost/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/branson-airbnb-interior-design-cost/',)
+reviewed_dates[ORIGIN + '/blog/branson-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/branson-mo.html'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
