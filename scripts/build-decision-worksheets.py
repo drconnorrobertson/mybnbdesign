@@ -342,6 +342,76 @@ FURNISHING_QUOTE_FIELDS = (
 )
 
 
+FURNISHING_QUOTE_EVIDENCE = {'lake-house': (('Wet-entry reset',
+                 'Price drying storage, mat changes and cleanup using the same measured route.'),
+                ('Lake-house delivery route',
+                 'Confirm unloading location, inside carry and weather exposure for each shipment.'),
+                ('Care and room acceptance',
+                 'Provide care instructions, replacement part numbers and installer and manager '
+                 'sign-off.')),
+ 'game-room': (('Carton and play clearances',
+                'Provide packed dimensions, measured carry route and marked play and service zones.'),
+               ('Assembly and startup',
+                'Itemize staging, assembly, leveling, function tests and removal of packaging.'),
+               ('Acceptance and repeat visits',
+                'Name the person testing each game, handling claims and approving callback costs.')),
+ 'new-construction': (('Builder room release',
+                       'Provide written room-ready, delivery and occupancy milestones and name who '
+                       'confirms each one.'),
+                      ('Finished measurements',
+                       'Confirm actual finished openings and the route before releasing orders.'),
+                      ('Delay and acceptance',
+                       'Price storage, redelivery and repeat labor and name who accepts each completed '
+                       'room.')),
+ 'a-frame': (('Loft route and furniture fit',
+              'Provide dated stair and overhead measurements, carton dimensions and installer approval.'),
+             ('Crew hours and split delivery',
+              'State fixed inclusions or crew-hour rates, return trip cost and approval cap.'),
+             ('Loft installation acceptance',
+              'Provide installed placement photos, measured clearance and an owner and date for any '
+              'correction.')),
+ 'historic-home': (('Retained finish protection',
+                    'Document existing floor, trim and wall condition and approve the handling plan.'),
+                   ('Attachments and leveling',
+                    'Identify approved methods and separately quote any specialist or trade work.'),
+                   ('Damage claims and sign-off',
+                    'Provide before-and-after photos, reporting deadlines and written repair '
+                    'responsibility.')),
+ 'mountain-cabin': (('Vehicle and winter route',
+                     'Obtain carrier approval for vehicle, approach and turnaround and name the weather '
+                     'decision owner.'),
+                    ('Transfer and weather hold',
+                     'Provide the receiving location, custody record, storage rates and redelivery '
+                     'fees.'),
+                    ('Cabin room release',
+                     'Confirm access and staged cartons and name the person accepting rooms or booking a '
+                     'return visit.')),
+ 'pet-friendly': (('Care method and parts',
+                   'Confirm approved care instructions, spare part IDs, current availability and lead '
+                   'times.'),
+                  ('Service and reimbursement terms',
+                   'Document disclosed rental use, written warranty terms and who pays freight and '
+                   'labor.'),
+                  ('Reset-ready acceptance',
+                   'Demonstrate cover removal and refitting and document where the spare set is '
+                   'stored.')),
+ 'outdoor-kitchen': (('Equipment and qualified trade scope',
+                      'Record exact model numbers, quote exclusions and the person responsible for each '
+                      'trade.'),
+                     ('Exposure and service access',
+                      'Provide manufacturer restrictions and installer confirmation that service access '
+                      'is available.'),
+                     ('Installed handoff',
+                      'Request commissioning and applicable sign-off, care documents and a dated '
+                      'open-item list.')),
+ 'duplex': (('Room list by unit',
+             'Label goods, receiving zones and exceptions by unit and list shared inventory separately.'),
+            ('Shared and staggered costs',
+             'Separate shared costs, storage and repeat visit charges for staged installation.'),
+            ('Separate unit acceptance',
+             'Record what each unit needs before opening, including shared items and open claims.'))}
+
+
 def worksheet_download(decision, scenario, priorities):
     output = StringIO(newline="")
     writer = csv.writer(output)
@@ -353,6 +423,8 @@ def worksheet_download(decision, scenario, priorities):
     writer.writerow(["Scenario to test", scenario.complication, "", "", "", ""])
     if decision.slug == "furnishing-quote":
         for label, detail in FURNISHING_QUOTE_FIELDS:
+            writer.writerow([label, detail, "", "", "", ""])
+        for label, detail in FURNISHING_QUOTE_EVIDENCE.get(scenario.slug, ()):
             writer.writerow([label, detail, "", "", "", ""])
     writer.writerow(["Before committing", decision.deliverable, "", "", "", ""])
     data_url = "data:text/csv;charset=utf-8," + quote(output.getvalue(), safe="")
