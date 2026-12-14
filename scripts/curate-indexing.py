@@ -4052,6 +4052,10 @@ reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-1
 
 reviewed_dates[ORIGIN + '/learn/pet-friendly-furnishing-system/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/tools/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/tools/design-budget-calculator/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
