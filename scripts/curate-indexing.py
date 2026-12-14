@@ -3743,6 +3743,9 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-haven-home-staging/',
 new_canonical_paths += ('/compare/the-cozy-palette-pricing/', '/compare/nobo-interiors-pricing/', '/compare/short-stay-studio-pricing/')
 new_canonical_paths += ('/alternatives/the-cozy-palette-alternative/', '/alternatives/nobo-interiors-alternative/', '/alternatives/short-stay-studio-alternative/')
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-cozy-palette/', '/compare/companies/mybnbdesign-vs-nobo-interiors/', '/compare/companies/mybnbdesign-vs-short-stay-studio/')
+new_canonical_paths += ('/blog/norfolk-airbnb-interior-design-cost/', '/blog/norfolk-airbnb-furnishing-packages/')
+for norfolk_path in ('/blog/norfolk-airbnb-interior-design-cost/', '/blog/norfolk-airbnb-furnishing-packages/', '/markets/norfolk-va.html'):
+    reviewed_dates[ORIGIN + norfolk_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
