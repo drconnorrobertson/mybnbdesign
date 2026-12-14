@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-tiny-home/": ("tiny-home-package.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-studio-rental/": ("studio-rental-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-longer-stays/": ("longer-stays-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-new-construction/": ("new-construction-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-pool-rental/": ("pool-rental-package.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-duplex/": ("duplex-design-cost.fragment", "2026-12-14"),
