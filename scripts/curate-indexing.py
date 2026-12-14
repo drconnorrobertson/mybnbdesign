@@ -3899,8 +3899,8 @@ reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-havenly/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/compare/strcribs-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/dallas-tx.html'] = '2026-12-13'
 
-reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-13'
-reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/airbnb-balcony-ideas-2026/'] = '2026-12-14'
 
 reviewed_dates[ORIGIN + '/compare/colormybnb-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/alternatives/colormybnb-alternative/'] = '2026-12-13'
