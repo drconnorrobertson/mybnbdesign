@@ -112,6 +112,9 @@ WORKSHEET_PAIR_REVISIONS = {
 WORKSHEET_PAIR_REVIEW_DATE = "2026-12-14"
 
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furnishing-quote-lake-house/": ("furnishing-quote-lake-house.fragment", "2026-12-14"),
+    f"/{SECTION}/furnishing-quote-game-room/": ("furnishing-quote-game-room.fragment", "2026-12-14"),
+    f"/{SECTION}/furnishing-quote-new-construction/": ("furnishing-quote-new-construction.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-sleeping-loft/": ("sleeping-loft-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-suburban-home/": ("suburban-home-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-tiny-home/": ("tiny-home-design-cost.fragment", "2026-12-14"),
