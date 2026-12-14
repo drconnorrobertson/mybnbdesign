@@ -624,6 +624,21 @@ h1, h2, h3, h4, h5 {
   .swatches-panel, .palette-card-header, .palette-footer { padding-left: 20px; padding-right: 20px; }
   .proportion-bar { margin-left: 20px; margin-right: 20px; }
 }
+    .design-tool-skip {
+        position: fixed;
+        top: .75rem;
+        left: .75rem;
+        z-index: 2000;
+        padding: .75rem 1rem;
+        background: #fff;
+        color: #2c3e50;
+        transform: translateY(calc(-100% - 1.5rem));
+    }
+    .design-tool-skip:focus {
+        transform: none;
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
 </style>
   <meta property="og:title" content="Color Palette Recommendation Tool | MyBnBDesign">
   <meta property="og:description" content="Discover the perfect color palette for your short-term rental property. Get expert color recommendations based on your property type and desired market vibe.">
@@ -641,8 +656,10 @@ h1, h2, h3, h4, h5 {
   </script>
 </head>
 <body>
+<a href="#main" class="design-tool-skip">Skip to main content</a>
   <nav class="breadcrumbs" aria-label="Breadcrumb" style="padding:12px 20px;font-size:0.85rem;color:#666;max-width:1100px;margin:0 auto;"><a href="../../">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="../">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Color Palette Guide</span></nav>
 
+<main id="main" tabindex="-1">
 <header class="hero">
   <div class="container hero-content">
     <div class="badge">Free Design Tool</div>
@@ -651,7 +668,7 @@ h1, h2, h3, h4, h5 {
   </div>
 </header>
 
-<main>
+<div>
   <section class="section" id="step1-section">
     <div class="container">
       <div class="step-header">
@@ -696,7 +713,7 @@ h1, h2, h3, h4, h5 {
       <a href="/contact.html" class="cta-button">Book a Consultation</a>
     </div>
   </section>
-<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Test samples in the actual room at morning and evening light levels. Check them beside flooring, cabinets and retained furniture. A palette suggestion is a starting direction rather than a specification for purchasing paint or fabric.</p><p><a href="/resources/guides/dining-finish-sample-test/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --></main>
+<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Test samples in the actual room at morning and evening light levels. Check them beside flooring, cabinets and retained furniture. A palette suggestion is a starting direction rather than a specification for purchasing paint or fabric.</p><p><a href="/resources/guides/dining-finish-sample-test/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --></div>
 
 
 <!-- related-internal-links -->
@@ -706,6 +723,43 @@ h1, h2, h3, h4, h5 {
     <li><a href="../../blog/airbnb-bathroom-design-guide.html">Bathroom Design Guide</a></li><li><a href="../../blog/airbnb-design-roi-analysis.html">Design Roi Analysis</a></li><li><a href="/case-studies/gatlinburg-mountain-cabin.html">Mountain-cabin group stay planning example</a></li><li><a href="../../portfolio.html">Our Portfolio</a></li>
   </ul>
 </section>
+<div class="container" style="max-width:900px;margin:2rem auto;padding:0 1.25rem">
+<section id="tool-color-palette-depth" aria-labelledby="tool-color-palette-heading">
+  <h2 id="tool-color-palette-heading">Turn a color palette into a measured finish and furnishing quote</h2>
+  <p>Use the recommendation tool to shortlist colors, then approve actual paints, fabrics and finishes at the property. Select a property type and a market vibe to see five coordinated options. Each option displays color roles for the primary wall, accent wall, trim or ceiling, furniture and textiles or accessories. It includes a rendered room preview and hexadecimal swatches. Click an individual swatch to copy the hex value or use Save Palette to copy the palette details to your clipboard. Paste the result into your project notes and add the date, property and specific room. Treat the on-screen proportion bar as a visual composition guide. Painting quantities, matching finish systems and product orders need their own evidence.</p>
+  <p>Start with two possible palettes and the actual items the owner will keep. For each palette, write down which color role you expect to use and where. A furniture tone may correspond to a retained dining table rather than a new purchase, while an accent color may be used on a replaceable cushion rather than on a wall. Give all bidders the same scope when requesting preliminary prices and name the person who has final approval. Ask each provider to separate sampling, design time, measured product quantities, preparation, installation and any required return visit. Use the <a href="/airbnb-furnishing-quotes-comparison-checklist.html">furnishing quote comparison checklist</a> to build matching quote columns before final selections.</p>
+
+  <h3>Document the surfaces and light the real samples will meet</h3>
+  <p>Photograph and identify the flooring, countertop, trim, fixed window treatment and each retained piece that will sit near a new finish. In a furnished rental, the color clients see behind a sofa or beside an entry cabinet can matter more than the isolated image of a swatch. Note the room's actual lighting settings and which fixtures will remain. Record when daylight reaches the walls and when the room is lit mostly by installed lamps. A sample beside a large window can look different on an interior return, under a fixture or near retained floor finishes. Bring the design brief and the desired and retained products together before authorizing the full order.</p>
+  <p>Approve real samples from the vendors whose products you might buy. For paint, check the exact product system and sheen and follow the manufacturer's sample and application instructions. Ask the painter which substrate or existing surface they need to inspect before quoting preparation. For fabric, obtain a sample of the precise model or colorway, identify its care instructions and note its intended use. For cabinet or laminate finishes, request an actual piece and observe it alongside the material and lighting already in the room. The tool's hex code gives you a digital reference rather than a manufacturer match. Put the selected brand, line, color identification, sheen or finish and approved sample date into the purchase schedule.</p>
+  <p>Evaluate two alternatives on the same sites. First hold or place the samples next to the unchanged surfaces in diffuse daylight, then in the areas reached by direct light during actual use. In the evening, turn on the lamps and observe the same placements. Check at the seated and standing heights that matter. Have an owner or designated manager mark the approved sample and note where it will be used. Where images are shared remotely, record the sample's actual label and ask the local reviewer to make the comparison in person. Keep the photos for context and the approved physical sample for product approval, since screen settings and camera processing can change how the image looks.</p>
+
+  <h3>Decide which tone should be permanent and which should be replaceable</h3>
+  <p>Use the room to decide how much of a palette is practical on the walls, floor and larger furniture. In a high-use hallway with marked trim, maintenance could favor a known touch-up process and a finish product appropriate to that surface. A guest-facing bedroom accent might instead be delivered through a small cushion cover whose replacement can be bought independently. Ask the manager whether their team can clean, spot test or replace the approved materials using their regular supplies and process. For retained seating, check the actual fabric and manufacturer care instructions before picking a replacement or decorative covering. For new items, obtain the exact model and instructions rather than assuming a fabric description establishes what your cleaner can do.</p>
+  <p>Consider two concepts for a rental that keeps its oak dining table and dark stone counters. The first adds an accent color to a prominent wall and uses neutral upholstery. The second keeps the wall finish continuous and adds an accent in two independently replaceable dining-seat pads. Ask for the maintenance expectations and accepted materials under both models. For the wall, identify who can match touch-ups and where a small quantity of the correct leftover product can be kept under the maker's storage instructions. For accessories, check the exact shape, attachment and fabric care, identify a source for the replacement and decide whether to hold spare stock. Compare the full installed price as well as the actual time expected to restore the room after ordinary use.</p>
+
+  <h3>Measure product coverage instead of applying the proportion bar to gallons or yards</h3>
+  <p>Make a room-by-room list of surfaces included in the scope. Mark which walls and trim areas are included, which items will remain unchanged, and which rooms need preparation, a separate finish system or more than one coat under the painter's proposal and maker's guidance. For a wall estimate, enter measured lengths and heights, how the contractor treats openings, and the coverage per coat stated for the chosen product and conditions. Include primer or other prep only where it is separately required by the accepted system and quote. Confirm package sizes with the supplier. Adjacent surfaces such as trim, furniture and fabric use their own product specifications and should not be derived from the screen's color breakdown.</p>
+  <p>For an illustrative measurement, two proposed wall sections are 18 feet and 15 feet long and 8 feet high. Together they account for 264 square feet before deductions. If the agreed worksheet deducts 24 square feet of unpainted openings, the example measured area is 240 square feet. For a quoted allowance of two coats, that is 480 square feet of application. A separately agreed 10 percent allowance adds 48 square feet, totaling 528 square feet. If the selected product and the contractor confirm 350 square feet per gallon for the intended conditions, the calculation is about 1.51 gallons. Two one-gallon cans meet that modeled quantity if those are the accepted package sizes. Replace all inputs with the real measurements, manufacturer information and written painter scope. Keep prep materials and leftover stock visible elsewhere in the budget.</p>
+
+  <h3>Specify textile substitutes by model and usable quantity</h3>
+  <p>For a rug, curtain or cushion, record the current fabric or product code, working dimensions, usable width if applicable, repeat or orientation required by the design, matching trim and documented care terms. Ask the vendor or workroom to confirm the actual cut or finished quantity before ordering. Two fabrics in a similar color family may have different roll widths, repeat lengths, abrasion or finish characteristics, and different care requirements. The named swatch in the digital tool helps communicate the direction. The approved sample and specification determine which product and amount the installer or workroom needs.</p>
+  <p>Imagine six removable pads in a rental dining room. The fabricator's first quote uses three yards of the specified solid fabric at $42 per yard, or $126 for fabric. A proposed alternative with a pattern repeat requires four yards as verified by the workroom. At $37 per yard it comes to $148, or $22 more before any change to cutting, labor or delivery. Ask the workroom to specify whether both values include the approved replacement stock and how the pattern is expected to align across the set. If the alternate needs a different cleaning method, document whether the operator can maintain it and whether replacement pads can be made independently after the first order. Approve the substitution only after seeing the physical sample and current quantity estimate.</p>
+
+  <h3>Price the same installed finish in two quotes</h3>
+  <p>Use the same finish identifiers, coverage and rooms for pricing. Enter design and sample rounds, protection and prep, materials, labor, delivery and cleanup. Mark whether quotations include small leftover quantities, spare covers or independent visits for rework. Ask bidders what could change after they see the existing surface or where their costs already include materials. Compare quotes after putting any smaller allowance or excluded work back into the relevant column. Use the <a href="/resources/guides/landed-furnishing-cost/">landed furnishing cost worksheet</a> to keep materials, returns, installation and reserve amounts traceable.</p>
+  <p>In a hypothetical room refresh, Bid A quotes $240 for sampling and finish coordination, $630 for specified materials, $920 for protection, preparation and application, and $440 for textiles and placement. Those items total $2,230. Bid B quotes $320, $580, $1,010 and $380 for the same verified scope, totaling $2,290. A begins $60 lower. Suppose a documented $180 return for the agreed finish review is outside A and included with B. A would then reach $2,410, or $120 more than B. Before approving a new visit, check its purpose, responsibility and whether the other price includes equivalent work. These figures illustrate quote comparison; obtain actual bids and applicable taxes for your own project. Keep repair, construction changes or a held contingency outside the base painting and furnishing scope unless authorized and priced.</p>
+  <p>When the revised bid changes color or material, ask the vendor to update every affected quantity, labor line and replacement instruction. A change from a solid to a patterned fabric can require different goods and workroom time. A paint or trim change may affect preparation or the number of visits under the contractor's documented system. Ask which charges already incurred would remain due if a change is approved. Write down which named person authorizes updated quantities, how the order will be delivered and who needs to receive the new document. Maintain older versions with dates and show which sample approval they relate to so a manager can identify a late substitution before installation.</p>
+
+  <p>Run a final ordering check before the deposit. Confirm that the sample owner and estimator are looking at the same room revision and identify which suppliers can honor the verified quantity and date. Ask the team to flag whether the original price allowed for testing under the installed lighting or assumed acceptance of a paper swatch. If repainting or replacement would make a booked room temporarily unavailable, give the operator the dates and confirm the room release conditions in writing. Put the appropriate preparation and cleanup in the schedule and identify who checks final touch points such as handles, doorways and any retained furniture that needs protection. Discuss whether a staged approval of one area is possible before spending the full amount. Keep the tentative cost for any rejected alternative on a separate line so it does not become an accidental commitment.</p>
+
+  <h3>Hand the operator the approved finish, product record and a touch-up plan</h3>
+  <p>At acceptance, view installed choices under normal room lighting and against the retained furniture. Compare the result to the approved sample and the written expectations, and identify any change with a specific area, finish or product code. Ask the painter or installer to label leftover materials where appropriate using the exact room, surface, batch or finish identifier and applicable storage instructions. Confirm with the operator where labeled material and textile spares can be kept and who will obtain more. Keep samples with the photographed room layout so the next buyer or manager can request the right product rather than finding only a hex code or a generic color name. The <a href="/resources/rental-design-project-handover/">rental design handover guide</a> can hold the approved product identifiers, care instructions and decisions on follow-up work.</p>
+  <p>Check a typical reset after the rooms go back into use. Ask the cleaner which surfaces or textiles take extra time, whether the approved products are accessible and who has authority to decide if a mark needs regular cleaning, a qualified repair or replacement. If the spare cover or curtain no longer matches the final product, correct the inventory while the supplier details are still available. Use the purchase record to trace the exact original materials, labor and later changes. A future repair can then match the palette in use at the specific property without assuming that every room carrying the same color name was finished with the same product.</p>
+</section>
+
+</div>
+</main>
 <footer class="site-footer">
   <div class="container">
     <p>Created by the MyBnBDesign Team | <a href="https://www.mybnbdesign.com">mybnbdesign.com</a></p>

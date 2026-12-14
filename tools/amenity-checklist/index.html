@@ -182,6 +182,21 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
   .container { max-width: 100%; }
   .category-items.collapsed { max-height: none !important; border: 2px solid var(--border) !important; border-top: none !important; display: block !important; }
 }
+    .design-tool-skip {
+        position: fixed;
+        top: .75rem;
+        left: .75rem;
+        z-index: 2000;
+        padding: .75rem 1rem;
+        background: #fff;
+        color: #2c3e50;
+        transform: translateY(calc(-100% - 1.5rem));
+    }
+    .design-tool-skip:focus {
+        transform: none;
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
 </style>
   <meta property="og:title" content="Amenity Checklist for Short-Term Rentals | MyBnBDesign">
   <meta property="og:description" content="Interactive amenity checklist tailored by guest type. Make sure your short-term rental has everything Business Travelers, Families, Couples, Solo Travelers, Pet Owners, and Adventure Seekers need.">
@@ -199,6 +214,7 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
   </script>
 </head>
 <body>
+<a href="#main" class="design-tool-skip">Skip to main content</a>
 
 <!-- NAV -->
 <nav class="nav">
@@ -222,13 +238,14 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
   <nav class="breadcrumbs" aria-label="Breadcrumb" style="padding:12px 20px;font-size:0.85rem;color:#666;max-width:1100px;margin:0 auto;"><a href="../../">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="../">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Amenity Checklist</span></nav>
 
 <!-- HERO -->
+<main id="main" tabindex="-1">
 <header class="hero">
   <h1>Amenity Checklist <span class="accent">by Guest Type</span></h1>
   <p>Stock your short-term rental with exactly what your target guests need. Select a guest type below, check off what you have, and track your progress.</p>
 </header>
 
 <!-- MAIN -->
-<main class="container">
+<div class="container">
 
   <!-- TABS -->
   <section class="tabs-section">
@@ -285,7 +302,7 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
     <a href="/book/" class="btn-cta">Get a Free Consultation</a>
   </section>
 
-<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Separate essential guest tasks from optional amenities. Assign a reset owner, spare supply and maintenance record to every item. Check local requirements and exact product instructions before installation.</p><p><a href="/resources/guides/guest-feedback-design-triage/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --></main>
+<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Separate essential guest tasks from optional amenities. Assign a reset owner, spare supply and maintenance record to every item. Check local requirements and exact product instructions before installation.</p><p><a href="/resources/guides/guest-feedback-design-triage/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --></div>
 
 <!-- CELEBRATION OVERLAY -->
 <div class="celebration-overlay" id="celebrationOverlay"></div>
@@ -299,6 +316,38 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
     <li><a href="../../blog/airbnb-kitchen-design-guide.html">Kitchen Design Guide</a></li><li><a href="../../blog/airbnb-lighting-guide.html">Airbnb Lighting Guide</a></li><li><a href="/case-studies/sedona-red-rock-villa.html">Sedona-inspired retreat design planning example</a></li><li><a href="../../services.html">Our Design Services</a></li>
   </ul>
 </section>
+<div class="container" style="max-width:900px;margin:2rem auto;padding:0 1.25rem">
+<section id="tool-amenity-depth" aria-labelledby="amenity-checklist-use-room-verification">
+  <h2 id="amenity-checklist-use-room-verification">Use the amenity checklist to verify what guests can actually use</h2>
+  <p>Choose a guest type as the starting point for a property walk. A couple arriving late, a family cooking together and someone working during the day may ask different things of the same rental. Read the suggestions in one checklist, then switch to another relevant guest type if the property serves both. The labels on the tool organize ideas. They do not establish requirements for every property or verify a listing. Print or download the checklist if a physical walk-through is easier with notes. Keep a separate property record for approved quantities, condition, costs, responsible people and dates. A checked box in the tool is not a substitute for recording those details with your property team.</p>
+  <p>First describe the actual guest arrangement the property intends to offer and verify it with the appropriate people. Use the guest count, available rooms and entry route you can support rather than building an inventory around amenities in another rental’s photos. Decide whether the property is opening for the first time or operating during a refresh. For an existing listing, record existing descriptions and photos before changing the rooms, and identify stays already booked under those promises. A retained item should pass an operating check before the manager counts it as available. An optional item should remain off the guest promise until it can be delivered, used and reset consistently.</p>
+  <h3>Begin at the arrival route and verify the tools guests need there</h3>
+  <p>Walk from the actual parking, unloading or other verified arrival point to the correct door. Use a representative bag or piece of equipment and test whether guests can stop to read directions without blocking the route. At the entry, check whether there is enough light to see the lock or handle, a place for wet shoes, and a useful position for luggage while someone else opens a door. If you supply a rack or a bench, record its location and what size of equipment it can actually support. Ask the responsible building contact to confirm any shared storage or entry feature your listing would mention. Do not assume a room or facility belongs to guests because it appears in a common corridor or site photograph.</p>
+  <p>Test the property manager’s arrival instructions against that route and identify who will check them when the method changes. Keep credentials and security details in the appropriate operator system rather than in a furnishing inventory shared with suppliers. In the working amenity record, mark where a guest can find the approved instructions, which entry they apply to and who follows up if access fails. Request a quote for an added light, a new protective mat or a separate storage item only after the route is confirmed. If you already have useful pieces at the entry, record their condition and verify whether they can stay in the new positions before paying to replace them.</p>
+  <h3>Verify each sleeping room as it will be presented to guests</h3>
+  <p>List the actual bed size, usable bedding, storage, window coverings and lighting in each guest room. Check a bedside light from the normal place a guest will sleep. Have a person place luggage in its intended spot and open a closet or door while the other side of the room is in use. If you promise two usable nighttime surfaces, confirm they still work when the room is made up as advertised. Check that the available spare bedding matches the beds it is supposed to service. Use the <a href="/blog/airbnb-bedroom-setup-checklist/">bedroom setup checklist</a> to turn those observations into room-level acceptance instructions.</p>
+  <p>Apply the same logic to amenities with variable availability. If a secondary sleeping arrangement depends on a convertible piece, ask the manager to demonstrate it and identify the required bedding and instructions. If a work seat is advertised in a bedroom, use the normal room arrangement to see whether the chair and surface can actually be used. Distinguish something the guest needs to request in advance from something always present in the unit. Keep the relevant operating information with the manager. Until the owner can verify that a feature is functioning and ready, price fixes in the work plan and coordinate any necessary listing updates through the designated operator.</p>
+  <h3>Count kitchen, dining and bathroom inventory in usable quantities</h3>
+  <p>Look at the kitchen with a realistic meal in mind. Count usable settings and functional items, not just unopened boxes or a supplier invoice. Check where guests can access the things available to them and where staff will keep separate reserves. Ask who confirms that clean stock, ordinary utensils and other offered items are available after a busy turnover. If a larger item depends on approved equipment or manufacturer guidance, identify who verifies that it is ready for the intended use. Avoid using a photo of an appliance or a stocked pantry to promise an item the property does not consistently supply. Enter the resulting purchase quantities or replacements into the <a href="/tools/furniture-shopping-list/">furniture shopping list</a> after counting what the owner already has.</p>
+  <p>In the dining area, set out the actual number of chairs and check that the table still works while people move nearby. In bathrooms, review the usable towels, storage locations, basic supplies included in the guest stay and the intended refill process. Ask the cleaner to show how replenishment happens from the operator’s stock and which part of that work is billable separately. A feature can be present at first opening but missing on ordinary turns if nobody owns replenishment. Add a restock threshold, exact size or model where helpful, and a clearly assigned buyer for the next order. Keep specialty fixtures and independent trade work on the right contractor scope rather than expecting a furnishing vendor to resolve them.</p>
+  <h3>Keep optional amenities off the guest promise until they are supportable</h3>
+  <p>For a work-oriented offer, test work surfaces, chairs, light and the connection the guest can actually use at the address. Ask the appropriate provider or operator to verify what can be offered instead of assuming an old service bill reflects the connection a new owner can provide. For family, pet or outdoor amenities, verify what is actually in the rooms and what the owner is authorized to let guests use. Ask who gives the guest current instructions, who confirms an item is in service and who updates the offer if it is withdrawn. If the feature involves installation, maintenance, licensing or safety requirements, have the responsible qualified parties verify the particular property and intended use.</p>
+  <p>Separate projects into ready, repair or verify, planned and intentionally omitted in your operator document. Do not read every suggestion as an item you need to buy. A property without an authorized outdoor area can still provide useful equipment or luggage storage indoors when it fits the verified route. A work setup may be adequate in a dining corner without a second dedicated workstation if that matches the actual use. If you add an outside amenity, set the removal and storage routine before it goes in the public listing. Use the <a href="/field-guides/outdoor-furniture-storage-handoff/">outdoor storage handoff guide</a> to record what actually stays available and what the manager should do when conditions change.</p>
+  <h3>Price a defined opening setup before an optional upgrade</h3>
+  <p>Imagine an existing rental has a functioning kitchen and usable sleeping furniture, but observation shows missing dining seats, an inadequate bedside setup and nowhere sensible for luggage. In this fictional example, the owner requests $240 for the approved dining additions, $185 for lighting, $310 for linen and guest stock, and $145 for luggage storage and its placement. The installed and stocked baseline totals $880. A second proposal contains the same baseline plus $360 for an outdoor assortment, $165 for placement and $125 for its cover and storage materials. That raises the opening version to $1,530. These numbers are invented and unrelated to market prices. Confirm the actual item quantities, billable labor, delivery charges, tax and exclusions on the vendor quote.</p>
+  <p>If the owner postpones the optional $650 outdoor scope and later needs $95 of extra receiving and a $55 return visit, the eventual cost of both phases under those assumptions is $1,680. That is $150 more than completing the stated scope together. Delaying may still be sensible if the site, approval or owner’s cash is not ready. With $2,100 available in this example, the opening-only version leaves $1,220, while both phases completed immediately leave $570. If the owner wants to hold $750 for other obligations, the larger immediate purchase is $180 below that floor. These are comparisons of cash timing, not an estimate of return on any amenity. Use the <a href="/resources/guides/landed-furnishing-cost/">landed furnishing cost guide</a> to capture owner-paid work and keep an unspent reserve separate from an installation charge.</p>
+  <p>For an existing listing, make one redacted discrepancy list for the owner and operator. Put the current public promise beside the equipment or room you can verify today, rather than copying the most favorable description into a new design brief. If the owner can immediately replace a missing lamp, record who will check the new item and when. If an outdated photo shows a feature outside the planned property, have the responsible operator review how to correct the listing and address any affected stays. Track that public correction as its own action; buying a different piece does not update the information guests read.</p>
+  <p>Ask the vendor to show whether a line covers delivery only, room placement, assembly or putting supplies into service. Confirm any work that the manager has agreed to take on during its usual schedule. A second fee for the same task should be resolved before the buyer approves the amount.</p>
+  <h3>Give each open item a responsible person and an acceptance date</h3>
+  <p>Ask for evidence that the item does what you intended. A receipt confirms a charge, an installed photo shows a location, and an operating check tells the manager whether it works for the stay. For example, the person accepting a newly placed lamp should check that its normal control works from the intended guest position. The person accepting a set of dining pieces should inspect condition and count them. Where equipment requires specialist review or approval, get that confirmation from the right party. Record which items are essential to the advertised setup and which can remain open while the rest of the work is finished.</p>
+  <p>Give every unfinished item an owner, decision date, known cost and status. The buyer may approve a matching replacement, while the installer should acknowledge a damage claim and the operator verifies when the room can be used again. Record who contacts guests and updates booking or listing information if something no longer matches the agreed property offer. A team member should be able to open the inventory and know whether a missing item is temporarily unavailable or no longer part of the rental. Keep the accepted product identifier and source so another person can perform the next reorder without relying on a private message thread. If a provider quotes setup and restocking together, verify where responsibility passes from the installer to the ongoing manager before settling the balance.</p>
+  <h3>Recheck the result after a typical occupied stay</h3>
+  <p>Have the person who handles the turnover show how they restore the rooms. Check where they take used linens, whether they can get a spare without moving a guest item, and what they inspect before an arrival. If a patio needs to be cleared depending on conditions or a work light has moved to another room, make sure the written instructions and active inventory agree. Ask the operator to report the moment a physical feature is unavailable and which listing or booking decision follows. Keep sensitive booking information out of the inventory. Use dated photos, quantities and clear status notes instead.</p>
+  <p>At the next review, compare the actual receipts and time spent with the amounts approved before opening. Separate a one-time improvement from the ordinary effort to clean, stock and confirm it. If the same amenity repeatedly fails the reset, ask whether a more durable replacement, different location or removal from the guest offer solves the issue. Update the written brief when a feature, supplier or responsible operator changes. The checklist begins the conversation about what the guest might need. The completed property record should make it possible for the owner and operator to explain what is available, what still needs verification and who can get it back into a usable condition.</p>
+</section>
+
+</div>
+</main>
 <footer class="footer">
   <div class="footer-inner">
     <p>&copy; 2026 MyBnBDesign. All rights reserved.</p>
