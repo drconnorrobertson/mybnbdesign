@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/furniture-package-lake-house/': 'Compare a lake house furniture package for indoor living, porch seating, wet-gear storage, off-season care and installed delivery costs.',
+    '/decision-worksheets/furniture-package-occupied-refresh/': 'Choose a furniture package for an occupied rental refresh. Check what to keep, when replacements can arrive, and how to accept rooms between stays.',
+    '/decision-worksheets/furniture-package-two-bedroom-refresh/': 'Compare packages for a two-bedroom refresh by exact bed dimensions, bedding and spare compatibility, retained pieces and return terms.',
     '/decision-worksheets/design-cost-desert-retreat/': 'Budget a desert vacation rental around outdoor exposure, usable shade, remote receiving, and the cost of replacing worn pieces.',
     '/decision-worksheets/design-cost-group-retreat/': 'Compare group retreat furnishing costs by sleeping, dining, and meeting capacity. Price installation, retained furniture, and reserve needs.',
     '/decision-worksheets/design-cost-pet-friendly/': 'Compare pet-friendly rental design fees, installed furniture, and the recurring cost of laundering covers or replacing pieces.',
@@ -24,6 +27,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-lake-house/": ("lake-house-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-occupied-refresh/": ("occupied-refresh-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-two-bedroom-refresh/": ("two-bedroom-refresh-package.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-desert-retreat/": ("desert-retreat-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-group-retreat/": ("group-retreat-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-pet-friendly/": ("pet-friendly-design-cost.fragment", "2026-12-14"),
