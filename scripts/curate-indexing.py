@@ -3963,6 +3963,20 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-milan-premier-realty/
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-selah-collective/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-moxie-and-co/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-becky-jones/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designed-by-ash/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-designs-to-amaze/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-extra-nest/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-gio-design-company/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-j-squared-home-designs/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-joseph-ellen-designs/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-laurie-mattson-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-maukaa-interior-design-studio/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-on-design-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-sol-vibe-design/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-design-bar-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-nested-company/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
