@@ -3561,6 +3561,13 @@ reviewed_dates[ORIGIN + '/markets/scottsdale-az.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-scottsdale/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/lbh-design-pricing/', '/alternatives/lbh-design-alternative/', '/compare/companies/mybnbdesign-vs-lbh-design/')
+reviewed_dates[ORIGIN + '/compare/lbh-design-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/lbh-design-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lbh-design/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/scottsdale-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
