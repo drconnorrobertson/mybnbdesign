@@ -3817,6 +3817,9 @@ for pompano_beach_path in ('/blog/pompano-beach-airbnb-interior-design-cost/', '
     reviewed_dates[ORIGIN + pompano_beach_path] = '2026-12-14'
 for hostgpo_buyer_path in ('/compare/companies/hostgpo-vs-designs-to-amaze/', '/compare/companies/hostgpo-vs-navilize/'):
     reviewed_dates[ORIGIN + hostgpo_buyer_path] = '2026-12-14'
+new_canonical_paths += ('/blog/fontana-airbnb-interior-design-cost/', '/blog/fontana-airbnb-furnishing-packages/', '/compare/fontana-airbnb-furnishing-provider-alternatives/')
+for fontana_path in ('/blog/fontana-airbnb-interior-design-cost/', '/blog/fontana-airbnb-furnishing-packages/', '/compare/fontana-airbnb-furnishing-provider-alternatives/', '/markets/fontana-ca.html'):
+    reviewed_dates[ORIGIN + fontana_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
