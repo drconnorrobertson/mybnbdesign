@@ -3577,6 +3577,14 @@ reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
 reviewed_dates[ORIGIN + '/blog/str-interior-design-austin/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/san-diego-airbnb-interior-design-cost/', '/blog/san-diego-airbnb-furnishing-packages/', '/compare/san-diego-airbnb-furnishing-provider-alternatives/')
+reviewed_dates[ORIGIN + '/blog/san-diego-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/san-diego-airbnb-furnishing-packages/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/san-diego-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/san-diego-ca.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-interior-design-san-diego/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
