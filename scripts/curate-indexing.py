@@ -3755,6 +3755,12 @@ for tacoma_path in ('/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-a
 new_canonical_paths += ('/blog/baton-rouge-airbnb-interior-design-cost/', '/blog/baton-rouge-airbnb-furnishing-packages/')
 for baton_rouge_path in ('/blog/baton-rouge-airbnb-interior-design-cost/', '/blog/baton-rouge-airbnb-furnishing-packages/', '/markets/baton-rouge-la.html'):
     reviewed_dates[ORIGIN + baton_rouge_path] = '2026-12-14'
+new_canonical_paths += ('/blog/hialeah-airbnb-interior-design-cost/', '/blog/hialeah-airbnb-furnishing-packages/')
+for hialeah_path in ('/blog/hialeah-airbnb-interior-design-cost/', '/blog/hialeah-airbnb-furnishing-packages/', '/markets/hialeah-fl.html'):
+    reviewed_dates[ORIGIN + hialeah_path] = '2026-12-14'
+new_canonical_paths += ('/blog/sarasota-airbnb-interior-design-cost/', '/blog/sarasota-airbnb-furnishing-packages/')
+for sarasota_path in ('/blog/sarasota-airbnb-interior-design-cost/', '/blog/sarasota-airbnb-furnishing-packages/', '/markets/sarasota-fl.html'):
+    reviewed_dates[ORIGIN + sarasota_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
