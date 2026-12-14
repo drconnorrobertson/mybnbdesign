@@ -112,6 +112,9 @@ WORKSHEET_PAIR_REVISIONS = {
 WORKSHEET_PAIR_REVIEW_DATE = "2026-12-14"
 
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/designer-scope-beach-house/": ("designer-scope-beach-house.fragment", "2026-12-14"),
+    f"/{SECTION}/designer-scope-ski-condo/": ("designer-scope-ski-condo.fragment", "2026-12-14"),
+    f"/{SECTION}/designer-scope-urban-condo/": ("designer-scope-urban-condo.fragment", "2026-12-14"),
     f"/{SECTION}/designer-scope-occupied-refresh/": ("designer-scope-occupied-refresh.fragment", "2026-12-14"),
     f"/{SECTION}/designer-scope-lake-house/": ("designer-scope-lake-house.fragment", "2026-12-14"),
     f"/{SECTION}/designer-scope-new-construction/": ("designer-scope-new-construction.fragment", "2026-12-14"),
