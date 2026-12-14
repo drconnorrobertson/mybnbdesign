@@ -4046,6 +4046,10 @@ reviewed_dates[ORIGIN + '/compare/showplace-pricing/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/furnishr-pricing/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/hostgpo-pricing/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/tools/design-budget-calculator/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/resources/guides/quote-scope-comparison/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
