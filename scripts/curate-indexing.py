@@ -3654,6 +3654,15 @@ reviewed_dates[ORIGIN + '/markets/destin-fl.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-destin/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/kings-furniture-destin-furnishing-pricing/', '/alternatives/kings-furniture-destin-alternative/', '/compare/companies/mybnbdesign-vs-kings-furniture-destin/', '/compare/sugar-beach-interiors-pricing/', '/compare/destin-moving-and-storage-delivery-pricing/')
+reviewed_dates[ORIGIN + '/compare/kings-furniture-destin-furnishing-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/kings-furniture-destin-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-kings-furniture-destin/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/sugar-beach-interiors-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/destin-moving-and-storage-delivery-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/destin-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
