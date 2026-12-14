@@ -3776,6 +3776,9 @@ for modesto_path in ('/blog/modesto-airbnb-interior-design-cost/', '/blog/modest
 new_canonical_paths += ('/blog/sioux-falls-airbnb-interior-design-cost/', '/blog/sioux-falls-airbnb-furnishing-packages/', '/compare/sioux-falls-airbnb-furnishing-provider-alternatives/')
 for sioux_falls_path in ('/blog/sioux-falls-airbnb-interior-design-cost/', '/blog/sioux-falls-airbnb-furnishing-packages/', '/compare/sioux-falls-airbnb-furnishing-provider-alternatives/', '/markets/sioux-falls-sd.html'):
     reviewed_dates[ORIGIN + sioux_falls_path] = '2026-12-14'
+new_canonical_paths += ('/blog/worcester-airbnb-interior-design-cost/', '/blog/worcester-airbnb-furnishing-packages/', '/compare/worcester-airbnb-furnishing-provider-alternatives/')
+for worcester_path in ('/blog/worcester-airbnb-interior-design-cost/', '/blog/worcester-airbnb-furnishing-packages/', '/compare/worcester-airbnb-furnishing-provider-alternatives/', '/markets/worcester-ma.html'):
+    reviewed_dates[ORIGIN + worcester_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
