@@ -138,17 +138,30 @@ def get_relative_path(file_path, repo_root):
 
 
 def add_crosslinks(html, self_path, max_links=5):
-    # Script/style bodies are raw text, not visible copy. Preserve them byte for byte.
+    # Mask comments and raw-text elements before looking for the real body.
     protected = []
+
     def protect(match):
         protected.append(match.group(0))
         return f'<bnb-protected-{len(protected) - 1}></bnb-protected-{len(protected) - 1}>'
-    masked = re.sub(r'<(script|style)\b[^>]*>.*?</\1\s*>', protect, html, flags=re.I | re.S)
-    linked, count = _add_visible_crosslinks(masked, self_path, max_links)
+
+    masked = re.sub(
+        r'<!--.*?-->|<(script|style|title|textarea)\b[^>]*>.*?</\1\s*>',
+        protect,
+        html,
+        flags=re.I | re.S,
+    )
+    body = re.search(r'<body\b[^>]*>(.*?)</body\s*>', masked, flags=re.I | re.S)
+    if body is None:
+        return html, 0
+
+    contents, count = _add_visible_crosslinks(body.group(1), self_path, max_links)
+    if not count:
+        return html, 0
+    linked = masked[:body.start(1)] + contents + masked[body.end(1):]
     for i, original in enumerate(protected):
         linked = linked.replace(f'<bnb-protected-{i}></bnb-protected-{i}>', original)
     return linked, count
-
 
 def _add_visible_crosslinks(html, self_path, max_links=5):
     links_added = 0
