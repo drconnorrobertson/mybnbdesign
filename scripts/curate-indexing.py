@@ -3807,6 +3807,9 @@ for jupiter_path in ('/blog/jupiter-airbnb-interior-design-cost/', '/blog/jupite
 new_canonical_paths += ('/compare/lake-worth-beach-airbnb-furnishing-provider-alternatives/',)
 for lake_worth_path in ('/compare/lake-worth-beach-airbnb-furnishing-provider-alternatives/', '/markets/lake-worth-beach-fl.html', '/blog/lake-worth-beach-airbnb-interior-design-cost/', '/blog/lake-worth-beach-airbnb-furnishing-packages/', '/markets/delray-beach-fl.html', '/markets/south-florida.html'):
     reviewed_dates[ORIGIN + lake_worth_path] = '2026-12-14'
+new_canonical_paths += ('/blog/boca-raton-airbnb-interior-design-cost/', '/blog/boca-raton-airbnb-furnishing-packages/', '/compare/boca-raton-airbnb-furnishing-provider-alternatives/')
+for boca_raton_path in ('/blog/boca-raton-airbnb-interior-design-cost/', '/blog/boca-raton-airbnb-furnishing-packages/', '/compare/boca-raton-airbnb-furnishing-provider-alternatives/', '/markets/boca-raton-fl.html', '/'):
+    reviewed_dates[ORIGIN + boca_raton_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
