@@ -3943,6 +3943,17 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-showplace/'] = '2026-
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-furnishr/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-str-refresh/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-somerled-designs/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-foundhomeco/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-euphoria-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-madisyn-b-interior-design/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-fl-vacation-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-bee-setups/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-jennifer-faris-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-str-launch/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-well-hosted-design/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-yellowwood-atelier/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
