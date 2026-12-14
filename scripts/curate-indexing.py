@@ -3593,6 +3593,13 @@ reviewed_dates[ORIGIN + '/markets/miami-fl.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/blog/str-design-service-miami/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/brickell-line-pricing/', '/alternatives/brickell-line-alternative/', '/compare/jt-miami-design-pricing/')
+reviewed_dates[ORIGIN + '/compare/brickell-line-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/brickell-line-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/jt-miami-design-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/miami-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
