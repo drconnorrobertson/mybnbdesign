@@ -3767,7 +3767,7 @@ for route, section_id in {
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
-reviewed_dates[ORIGIN + '/markets/austin-tx.html'] = '2026-12-11'
+reviewed_dates[ORIGIN + '/markets/austin-tx.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/markets/atlanta-ga.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/denver-co.html'] = '2026-12-11'
