@@ -3741,6 +3741,7 @@ new_canonical_paths += ('/compare/haven-home-staging-pricing/', '/compare/vacay-
 new_canonical_paths += ('/alternatives/haven-home-staging-alternative/', '/alternatives/vacay-in-tucson-alternative/', '/alternatives/kb-design-757-alternative/')
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-haven-home-staging/', '/compare/companies/mybnbdesign-vs-vacay-in-tucson/', '/compare/companies/mybnbdesign-vs-kb-design-757/')
 new_canonical_paths += ('/compare/the-cozy-palette-pricing/', '/compare/nobo-interiors-pricing/', '/compare/short-stay-studio-pricing/')
+new_canonical_paths += ('/alternatives/the-cozy-palette-alternative/', '/alternatives/nobo-interiors-alternative/', '/alternatives/short-stay-studio-alternative/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4321,6 +4322,12 @@ reviewed_dates[ORIGIN + '/compare/los-angeles-airbnb-furnishing-provider-alterna
 reviewed_dates[ORIGIN + '/compare/nobo-interiors-pricing/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/portland-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/short-stay-studio-pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/seattle-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/the-cozy-palette-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/los-angeles-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/nobo-interiors-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/portland-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/short-stay-studio-alternative/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/seattle-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
