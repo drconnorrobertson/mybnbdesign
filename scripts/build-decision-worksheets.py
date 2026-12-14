@@ -13,6 +13,7 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/turnkey-furnishing-ski-condo/": ("ski-condo-turnkey-furnishing-depth.fragment", "2026-12-14"),
     f"/{SECTION}/turnkey-furnishing-urban-condo/": ("urban-condo-turnkey-furnishing-depth.fragment", "2026-12-14"),
     f"/{SECTION}/furnishing-quote-two-bedroom-refresh/": ("two-bedroom-refresh-furnishing-quote-depth.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-group-retreat/": ("group-retreat-furniture-package-depth.fragment", "2026-12-14"),
