@@ -3575,6 +3575,8 @@ reviewed_dates[ORIGIN + '/compare/austin-airbnb-furnishing-provider-alternatives
 reviewed_dates[ORIGIN + '/markets/austin-tx.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+reviewed_dates[ORIGIN + '/blog/str-interior-design-austin/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
