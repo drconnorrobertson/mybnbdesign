@@ -4345,6 +4345,109 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-nobo-interiors/'] = '
 reviewed_dates[ORIGIN + '/alternatives/nobo-interiors-alternative/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-short-stay-studio/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/alternatives/short-stay-studio-alternative/'] = '2026-12-14'
+# Connect reviewed city service pages with their matched buyer guides.
+city_package_guides = (
+    ('/markets/los-angeles-ca.html', '/blog/los-angeles-airbnb-interior-design-cost/', '/blog/los-angeles-airbnb-furnishing-packages/', 'Los Angeles'),
+    ('/markets/chicago-il.html', '/blog/chicago-airbnb-interior-design-cost/', '/blog/chicago-airbnb-furnishing-packages/', 'Chicago'),
+    ('/markets/houston-tx.html', '/blog/houston-airbnb-interior-design-cost/', '/blog/houston-airbnb-furnishing-packages/', 'Houston'),
+    ('/markets/philadelphia-pa.html', '/blog/philadelphia-airbnb-interior-design-cost/', '/blog/philadelphia-airbnb-furnishing-packages/', 'Philadelphia'),
+    ('/markets/san-antonio-tx.html', '/blog/san-antonio-airbnb-interior-design-cost/', '/blog/san-antonio-airbnb-furnishing-packages/', 'San Antonio'),
+    ('/markets/dallas-tx.html', '/blog/dallas-airbnb-interior-design-cost/', '/blog/dallas-airbnb-furnishing-packages/', 'Dallas'),
+    ('/markets/jacksonville-fl.html', '/blog/jacksonville-airbnb-interior-design-cost/', '/blog/jacksonville-airbnb-furnishing-packages/', 'Jacksonville'),
+    ('/markets/charlotte-nc.html', '/blog/charlotte-airbnb-interior-design-cost/', '/blog/charlotte-airbnb-furnishing-packages/', 'Charlotte'),
+    ('/markets/columbus-oh.html', '/blog/columbus-ohio-airbnb-interior-design-cost/', '/blog/columbus-ohio-airbnb-furnishing-packages/', 'Columbus'),
+    ('/markets/indianapolis-in.html', '/blog/indianapolis-airbnb-interior-design-cost/', '/blog/indianapolis-airbnb-furnishing-packages/', 'Indianapolis'),
+    ('/markets/seattle-wa.html', '/blog/seattle-airbnb-interior-design-cost/', '/blog/seattle-airbnb-furnishing-packages/', 'Seattle'),
+    ('/markets/denver-co.html', '/blog/denver-airbnb-interior-design-cost/', '/blog/denver-airbnb-furnishing-packages/', 'Denver'),
+    ('/markets/nashville-tn.html', '/blog/nashville-airbnb-interior-design-cost/', '/blog/nashville-airbnb-furnishing-packages/', 'Nashville'),
+    ('/markets/oklahoma-city-ok.html', '/blog/oklahoma-city-airbnb-interior-design-cost/', '/blog/oklahoma-city-airbnb-furnishing-packages/', 'Oklahoma City'),
+    ('/markets/detroit-mi.html', '/blog/detroit-airbnb-interior-design-cost/', '/blog/detroit-airbnb-furnishing-packages/', 'Detroit'),
+    ('/markets/louisville-ky.html', '/blog/louisville-airbnb-interior-design-cost/', '/blog/louisville-airbnb-furnishing-packages/', 'Louisville'),
+    ('/markets/portland-or.html', '/blog/portland-airbnb-interior-design-cost/', '/blog/portland-airbnb-furnishing-packages/', 'Portland'),
+    ('/markets/memphis-tn.html', '/blog/memphis-airbnb-interior-design-cost/', '/blog/memphis-airbnb-furnishing-packages/', 'Memphis'),
+    ('/markets/baltimore-md.html', '/blog/baltimore-airbnb-interior-design-cost/', '/blog/baltimore-airbnb-furnishing-packages/', 'Baltimore'),
+    ('/markets/milwaukee-wi.html', '/blog/milwaukee-airbnb-interior-design-cost/', '/blog/milwaukee-airbnb-furnishing-packages/', 'Milwaukee'),
+    ('/markets/albuquerque-nm.html', '/blog/albuquerque-airbnb-interior-design-cost/', '/blog/albuquerque-airbnb-furnishing-packages/', 'Albuquerque'),
+    ('/markets/fresno-ca.html', '/blog/fresno-airbnb-interior-design-cost/', '/blog/fresno-airbnb-furnishing-packages/', 'Fresno'),
+    ('/markets/tucson-az.html', '/blog/tucson-airbnb-interior-design-cost/', '/blog/tucson-airbnb-furnishing-packages/', 'Tucson'),
+    ('/markets/sacramento-ca.html', '/blog/sacramento-airbnb-interior-design-cost/', '/blog/sacramento-airbnb-furnishing-packages/', 'Sacramento'),
+    ('/markets/atlanta-ga.html', '/blog/atlanta-airbnb-interior-design-cost/', '/blog/atlanta-airbnb-furnishing-packages/', 'Atlanta'),
+    ('/markets/kansas-city-mo.html', '/blog/kansas-city-airbnb-interior-design-cost/', '/blog/kansas-city-airbnb-furnishing-packages/', 'Kansas City'),
+    ('/markets/raleigh-nc.html', '/blog/raleigh-airbnb-interior-design-cost/', '/blog/raleigh-airbnb-furnishing-packages/', 'Raleigh'),
+    ('/markets/virginia-beach-va.html', '/blog/virginia-beach-airbnb-interior-design-cost/', '/blog/virginia-beach-airbnb-furnishing-packages/', 'Virginia Beach'),
+    ('/markets/minneapolis-mn.html', '/blog/minneapolis-airbnb-interior-design-cost/', '/blog/minneapolis-airbnb-furnishing-packages/', 'Minneapolis'),
+    ('/markets/tulsa-ok.html', '/blog/tulsa-airbnb-interior-design-cost/', '/blog/tulsa-airbnb-furnishing-packages/', 'Tulsa'),
+    ('/markets/cleveland-oh.html', '/blog/cleveland-airbnb-interior-design-cost/', '/blog/cleveland-airbnb-furnishing-packages/', 'Cleveland'),
+    ('/markets/new-orleans-la.html', '/blog/new-orleans-airbnb-interior-design-cost/', '/blog/new-orleans-airbnb-furnishing-packages/', 'New Orleans'),
+    ('/markets/anaheim-ca.html', '/blog/anaheim-airbnb-interior-design-cost/', '/blog/anaheim-airbnb-furnishing-packages/', 'Anaheim'),
+    ('/markets/orlando-fl.html', '/blog/orlando-airbnb-interior-design-cost/', '/blog/orlando-airbnb-furnishing-packages/', 'Orlando'),
+    ('/markets/cincinnati-oh.html', '/blog/cincinnati-airbnb-interior-design-cost/', '/blog/cincinnati-airbnb-furnishing-packages/', 'Cincinnati'),
+    ('/markets/pittsburgh-pa.html', '/blog/pittsburgh-airbnb-interior-design-cost/', '/blog/pittsburgh-airbnb-furnishing-packages/', 'Pittsburgh'),
+    ('/markets/reno-nv.html', '/blog/reno-airbnb-interior-design-cost/', '/blog/reno-airbnb-furnishing-packages/', 'Reno'),
+    ('/markets/st-louis-mo.html', '/blog/st-louis-airbnb-interior-design-cost/', '/blog/st-louis-airbnb-furnishing-packages/', 'St. Louis'),
+    ('/markets/buffalo-ny.html', '/blog/buffalo-airbnb-interior-design-cost/', '/blog/buffalo-airbnb-furnishing-packages/', 'Buffalo'),
+    ('/markets/boise-id.html', '/blog/boise-airbnb-interior-design-cost/', '/blog/boise-airbnb-furnishing-packages/', 'Boise'),
+    ('/markets/richmond-va.html', '/blog/richmond-airbnb-interior-design-cost/', '/blog/richmond-airbnb-furnishing-packages/', 'Richmond'),
+)
+city_service_backlinks = (
+    ('/blog/san-diego-airbnb-interior-design-cost/', '/markets/san-diego-ca.html', 'San Diego'),
+    ('/blog/san-diego-airbnb-furnishing-packages/', '/markets/san-diego-ca.html', 'San Diego'),
+    ('/blog/jacksonville-airbnb-furnishing-packages/', '/markets/jacksonville-fl.html', 'Jacksonville'),
+    ('/blog/austin-airbnb-interior-design-cost/', '/markets/austin-tx.html', 'Austin'),
+    ('/blog/austin-airbnb-furnishing-packages/', '/markets/austin-tx.html', 'Austin'),
+    ('/blog/las-vegas-airbnb-interior-design-cost/', '/markets/las-vegas-nv.html', 'Las Vegas'),
+    ('/blog/las-vegas-airbnb-furnishing-packages/', '/markets/las-vegas-nv.html', 'Las Vegas'),
+    ('/blog/miami-airbnb-interior-design-cost/', '/markets/miami-fl.html', 'Miami'),
+    ('/blog/miami-airbnb-furnishing-packages/', '/markets/miami-fl.html', 'Miami'),
+    ('/blog/tampa-airbnb-interior-design-cost/', '/markets/tampa-fl.html', 'Tampa'),
+    ('/blog/tampa-airbnb-furnishing-packages/', '/markets/tampa-fl.html', 'Tampa'),
+    ('/blog/scottsdale-airbnb-interior-design-cost/', '/markets/scottsdale-az.html', 'Scottsdale'),
+)
+
+def add_city_buyer_link(source_path, destination, paragraph, related_path=None):
+    source_file = OUT / source_path.lstrip('/')
+    if source_path.endswith('/'):
+        source_file /= 'index.html'
+    destination_file = OUT / destination.lstrip('/')
+    if destination.endswith('/'):
+        destination_file /= 'index.html'
+    assert destination_file.is_file(), f'Missing city link destination: {destination}'
+    page = source_file.read_text(encoding='utf-8')
+    paths = {
+        urlsplit(urljoin(ORIGIN + source_path, href)).path
+        for href in re.findall(r"""<a\b[^>]*\bhref\s*=\s*["']([^"']+)["']""", page, re.I)
+    }
+    if destination in paths:
+        return
+    # Keep package selection beside the existing installed-budget guidance when possible.
+    anchor = None
+    if related_path:
+        for match in re.finditer(r'<p\b[^>]*>.*?</p>', page, re.S | re.I):
+            if related_path in match.group():
+                anchor = match.end()
+                break
+    if anchor is None:
+        tail = re.search(r'</main>|<footer\b', page, re.I)
+        assert tail, f'No editorial insertion point for {source_path}'
+        anchor = tail.start()
+    source_file.write_text(page[:anchor] + '\n' + paragraph + '\n' + page[anchor:], encoding='utf-8')
+    reviewed_dates[ORIGIN + source_path] = max(reviewed_dates.get(ORIGIN + source_path, ''), '2026-12-14')
+
+for hub, cost_guide, package_guide, city in city_package_guides:
+    add_city_buyer_link(
+        hub, package_guide,
+        f'<p>Compare room inventory, installation and handoff in the '
+        f'<a href="{package_guide}">{escape(city)} Airbnb furnishing package guide</a>.</p>',
+        cost_guide,
+    )
+
+for guide, hub, city in city_service_backlinks:
+    add_city_buyer_link(
+        guide, hub,
+        f'<p>For help planning an installation at your property, see our '
+        f'<a href="{hub}">{escape(city)} vacation rental design service</a>.</p>',
+    )
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
