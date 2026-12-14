@@ -3804,6 +3804,9 @@ for palm_beach_gardens_path in ('/blog/palm-beach-gardens-airbnb-interior-design
 new_canonical_paths += ('/blog/jupiter-airbnb-interior-design-cost/', '/blog/jupiter-airbnb-furnishing-packages/', '/compare/jupiter-airbnb-furnishing-provider-alternatives/')
 for jupiter_path in ('/blog/jupiter-airbnb-interior-design-cost/', '/blog/jupiter-airbnb-furnishing-packages/', '/compare/jupiter-airbnb-furnishing-provider-alternatives/', '/markets/jupiter-fl.html', '/'):
     reviewed_dates[ORIGIN + jupiter_path] = '2026-12-14'
+new_canonical_paths += ('/compare/lake-worth-beach-airbnb-furnishing-provider-alternatives/',)
+for lake_worth_path in ('/compare/lake-worth-beach-airbnb-furnishing-provider-alternatives/', '/markets/lake-worth-beach-fl.html', '/blog/lake-worth-beach-airbnb-interior-design-cost/', '/blog/lake-worth-beach-airbnb-furnishing-packages/', '/markets/delray-beach-fl.html', '/markets/south-florida.html'):
+    reviewed_dates[ORIGIN + lake_worth_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
