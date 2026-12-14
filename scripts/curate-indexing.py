@@ -3663,6 +3663,14 @@ reviewed_dates[ORIGIN + '/compare/destin-moving-and-storage-delivery-pricing/'] 
 reviewed_dates[ORIGIN + '/compare/destin-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/charleston-airbnb-interior-design-cost/', '/blog/charleston-airbnb-furnishing-packages/', '/compare/charleston-airbnb-furnishing-provider-alternatives/')
+reviewed_dates[ORIGIN + '/blog/charleston-airbnb-interior-design-cost/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/charleston-airbnb-furnishing-packages/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/charleston-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/charleston-sc.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-charleston/'] = '2026-12-14'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
