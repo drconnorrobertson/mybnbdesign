@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-barn-conversion/': 'Compare barn conversion rental design costs, including measurement, furniture fit around irregular walls and lofts, labor and reserve.',
+    '/decision-worksheets/design-cost-basement-suite/': 'Budget basement-suite rental design around carry-in dimensions, readiness checks, retained furniture, and staged installation costs.',
+    '/decision-worksheets/design-cost-carriage-house/': 'Compare carriage house design fees and installed furnishing costs for ground-floor receiving, upstairs transfers, and modular alternatives.',
     '/decision-worksheets/furniture-package-lake-house/': 'Compare a lake house furniture package for indoor living, porch seating, wet-gear storage, off-season care and installed delivery costs.',
     '/decision-worksheets/furniture-package-occupied-refresh/': 'Choose a furniture package for an occupied rental refresh. Check what to keep, when replacements can arrive, and how to accept rooms between stays.',
     '/decision-worksheets/furniture-package-two-bedroom-refresh/': 'Compare packages for a two-bedroom refresh by exact bed dimensions, bedding and spare compatibility, retained pieces and return terms.',
@@ -27,6 +30,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-barn-conversion/": ("barn-conversion-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-basement-suite/": ("basement-suite-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-carriage-house/": ("carriage-house-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-lake-house/": ("lake-house-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-occupied-refresh/": ("occupied-refresh-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-two-bedroom-refresh/": ("two-bedroom-refresh-package.fragment", "2026-12-14"),
