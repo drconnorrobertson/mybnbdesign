@@ -19565,7 +19565,8 @@
   <url><loc>https://www.mybnbdesign.com/markets/houston-tx.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.mybnbdesign.com/markets/philadelphia-pa.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.mybnbdesign.com/markets/dallas-tx.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://www.mybnbdesign.com/markets/fort-worth-tx.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://www.mybnbdesign.com/markets/fort-worth-tx.html</loc>
+    <lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.mybnbdesign.com/markets/jacksonville-fl.html</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://www.mybnbdesign.com/compare/furnishing-provider-pricing/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://www.mybnbdesign.com/compare/furnishr-pricing/</loc><lastmod>2026-11-28</lastmod></url>
@@ -19660,6 +19661,23 @@
   </url>
   <url>
     <loc>https://www.mybnbdesign.com/blog/phoenix-airbnb-furnishing-packages/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mybnbdesign.com/blog/colorado-springs-airbnb-interior-design-cost/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mybnbdesign.com/blog/colorado-springs-airbnb-furnishing-packages/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url><loc>https://www.mybnbdesign.com/markets/colorado-springs-co.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url>
+    <loc>https://www.mybnbdesign.com/blog/fort-worth-airbnb-interior-design-cost/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://www.mybnbdesign.com/blog/fort-worth-airbnb-furnishing-packages/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
