@@ -3812,6 +3812,9 @@ for boca_raton_path in ('/blog/boca-raton-airbnb-interior-design-cost/', '/blog/
     reviewed_dates[ORIGIN + boca_raton_path] = '2026-12-14'
 for service_intent_path in ('/', '/services.html', '/blog/best-airbnb-furniture-sources.html', '/blog/airbnb-furniture-assembly-installation.html'):
     reviewed_dates[ORIGIN + service_intent_path] = '2026-12-14'
+new_canonical_paths += ('/blog/pompano-beach-airbnb-interior-design-cost/', '/blog/pompano-beach-airbnb-furnishing-packages/', '/compare/pompano-beach-airbnb-furnishing-provider-alternatives/')
+for pompano_beach_path in ('/blog/pompano-beach-airbnb-interior-design-cost/', '/blog/pompano-beach-airbnb-furnishing-packages/', '/compare/pompano-beach-airbnb-furnishing-provider-alternatives/', '/markets/pompano-beach-fl.html'):
+    reviewed_dates[ORIGIN + pompano_beach_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
