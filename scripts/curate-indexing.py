@@ -3689,7 +3689,6 @@ new_canonical_paths += ('/blog/houston-airbnb-interior-design-cost/', '/blog/jac
 reviewed_dates[ORIGIN + '/blog/houston-airbnb-interior-design-cost/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/houston-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/jacksonville-airbnb-interior-design-cost/'] = '2026-12-14'
-reviewed_dates[ORIGIN + '/markets/jacksonville-fl.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/columbus-ohio-airbnb-interior-design-cost/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/columbus-oh.html'] = '2026-12-14'
 
@@ -4067,6 +4066,7 @@ reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-1
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-furnish4stay/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-str-design-lab/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/awning-vs-tnt-staging/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/jacksonville-fl.html'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
