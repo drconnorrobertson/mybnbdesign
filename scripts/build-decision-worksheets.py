@@ -12,7 +12,15 @@ import xml.etree.ElementTree as ET
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
+EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-new-construction/': 'Budget a new-build rental furnishing project. Compare design fees, deposit dates, and what a delayed handover can cost before you approve orders.',
+    '/decision-worksheets/design-cost-luxury-rental/': 'Compare installed costs by room for a luxury rental, including finish upgrades, design fees, and an allowance for replacing hard-to-match items.',
+    '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
+}
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-new-construction/": ("new-construction-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-luxury-rental/": ("luxury-rental-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-penthouse/": ("penthouse-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-tiny-home/": ("tiny-home-package.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-studio-rental/": ("studio-rental-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-longer-stays/": ("longer-stays-design-cost.fragment", "2026-12-14"),
@@ -218,6 +226,7 @@ def worksheet_download(decision, scenario, priorities):
 def article(decision, scenario, next_decision, next_scenario, reference, notes):
     heading = title(decision, scenario)
     meta = f"Use this worksheet to compare {decision.title.lower()} for {scenario.description}. Review {scenario.priorities} and record what changes your decision."
+    meta = EDITORIAL_DESCRIPTIONS.get(route(decision, scenario), meta)
     other = [
         link(route(next_decision, scenario), title(next_decision, scenario)) if scenario.slug in ORIGINAL_SCENARIO_SLUGS else link(HUB + '#decision-worksheets', HUB_LABEL),
         link(route(decision, next_scenario), title(decision, next_scenario)),
