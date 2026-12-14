@@ -3671,6 +3671,15 @@ reviewed_dates[ORIGIN + '/markets/charleston-sc.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-charleston/'] = '2026-12-14'
 
+new_canonical_paths += ('/compare/linden-creek-charleston-pricing/', '/alternatives/linden-creek-charleston-alternative/', '/compare/companies/mybnbdesign-vs-linden-creek-charleston/', '/compare/hai-home-charleston-furnishing-pricing/', '/compare/first-and-final-charleston-receiving-pricing/')
+reviewed_dates[ORIGIN + '/compare/linden-creek-charleston-pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/linden-creek-charleston-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-linden-creek-charleston/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/hai-home-charleston-furnishing-pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/first-and-final-charleston-receiving-pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/charleston-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-14'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
