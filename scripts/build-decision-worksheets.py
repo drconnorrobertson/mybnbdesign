@@ -13,11 +13,17 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_TITLES = {
+    '/decision-worksheets/furniture-package-penthouse/': 'Penthouse Airbnb Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-outdoor-kitchen/': 'Airbnb Outdoor Kitchen Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-golf-resort-condo/': 'Golf Resort Condo Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-townhouse/': 'Townhouse Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-work-retreat/': 'Work Retreat Airbnb Furniture Package Worksheet',
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
 }
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/furniture-package-penthouse/': 'Compare penthouse furniture packages by modular fit, occupied seat height, views, receiving plans, and room-by-room signoff.',
+    '/decision-worksheets/furniture-package-outdoor-kitchen/': 'Choose movable outdoor kitchen furniture for dining, serving and storage. Compare placement, outdoor exposure, care, and installed quotes.',
+    '/decision-worksheets/furniture-package-golf-resort-condo/': 'Compare furniture packages for a golf condo by bag storage, wet gear, guest circulation, delivery access, and installed inventory.',
     '/decision-worksheets/furniture-package-townhouse/': 'Choose a townhouse rental furniture package floor by floor. Compare carton clearances, stair carry, staged delivery, and placement costs.',
     '/decision-worksheets/furniture-package-work-retreat/': 'Compare work retreat furniture packages for quiet calls, collaboration and meals. Specify what stays in place and what staff must reset.',
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Choose a sleeping-loft furniture package by checking carton fit, bed assembly, clearance for linen changes, and replacement access.',
@@ -38,6 +44,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-penthouse/": ("penthouse-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-outdoor-kitchen/": ("outdoor-kitchen-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-golf-resort-condo/": ("golf-resort-condo-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-townhouse/": ("townhouse-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-work-retreat/": ("work-retreat-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-sleeping-loft/": ("sleeping-loft-package.fragment", "2026-12-14"),
