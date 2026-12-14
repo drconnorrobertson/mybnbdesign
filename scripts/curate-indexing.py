@@ -3542,6 +3542,11 @@ reviewed_dates[ORIGIN + '/compare/orlando-airbnb-furnishing-provider-alternative
 reviewed_dates[ORIGIN + '/blog/orlando-airbnb-interior-design-cost/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/park-city-airbnb-interior-design-cost/',)
+reviewed_dates[ORIGIN + '/blog/park-city-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/markets/park-city-ut.html'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-park-city/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
