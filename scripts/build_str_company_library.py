@@ -8,6 +8,7 @@ import json,re,sys,xml.etree.ElementTree as E
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from content.str_design_companies import COMPANIES,MYBNB,RECENT_PROVIDERS
 BASE='https://www.mybnbdesign.com';DATE='2026-10-13';ROUTES=[];MANIFEST=[]
+PAIR_EDITORIAL_REVISIONS={'/compare/companies/awning-vs-furnish4stay/': 'awning-furnish4stay.fragment', '/compare/companies/awning-vs-str-design-lab/': 'awning-str-design-lab.fragment', '/compare/companies/awning-vs-tnt-staging/': 'awning-tnt-staging.fragment'}
 ALT_EXISTING={'str-cribs':'strcribs-alternative','showplace':'showplace-alternative','somerled-designs':'somerled-alternative','bee-setups':'bee-setups-alternative','vacay-rental-design':'vacay-rental-design-alternative'}
 def alt(c):return '/alternatives/'+ALT_EXISTING.get(c['slug'],c['slug']+'-alternative')+'/'
 def route(a,b):
@@ -84,6 +85,10 @@ for a,b in PAIRS:
  body+='<h2>Related company comparisons</h2><ul>'+''.join('<li>'+link(pair_url(x,y),x['name']+' vs '+y['name'])+'</li>' for x,y in related)+'</ul><p>'+link(alt(a),'Alternatives to '+a['name'])+' · '+link(alt(b),'Alternatives to '+b['name'])+'</p>' if a!=MYBNB else '<h2>Continue your shortlist</h2><p>'+link(alt(b),b['name']+' alternatives and service questions')+' · '+link('/compare/companies/','All STR company comparisons')+'</p>'
  body+='<h2>Include MyBnBDesign in your shortlist</h2><p>Review '+link('/services.html','our published service scope')+' and '+link('/portfolio.html','portfolio')+', then request an itemized proposal for the same property brief. Ask us the same coverage, cost and execution questions. Provider outcome claims and testimonials do not establish what your property will earn.</p><p><a class="cta" href="/book/">Discuss your STR design project</a></p>'
  previous_date=DATE
+ if url in PAIR_EDITORIAL_REVISIONS:
+  DATE='2026-12-14'
+  editorial=(ROOT/'content'/PAIR_EDITORIAL_REVISIONS[url]).read_text()
+  body=body.replace('<section class="worksheet"',editorial+'<section class="worksheet"',1)
  if url == '/compare/companies/acm-interiors-vs-awning/':
   DATE='2026-12-13'
   editorial=(ROOT/'content/acm-awning-installation-test.fragment').read_text()
