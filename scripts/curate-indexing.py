@@ -3680,6 +3680,11 @@ reviewed_dates[ORIGIN + '/compare/first-and-final-charleston-receiving-pricing/'
 reviewed_dates[ORIGIN + '/compare/charleston-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-14'
 
+new_canonical_paths += ('/compare/companies/showplace-vs-surge/', '/compare/companies/furnishr-vs-surge/', '/compare/companies/hostgpo-vs-surge/')
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-surge/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-surge/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-surge/'] = '2026-12-14'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
