@@ -3994,6 +3994,11 @@ reviewed_dates[ORIGIN + '/markets/rochester-mn.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/san-angelo-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/san-marcos-ca.html'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-furnishr/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-minoan/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-showplace/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-furnishr/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
