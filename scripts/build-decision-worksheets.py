@@ -75,6 +75,42 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-luxury-rental/': 'Compare installed costs by room for a luxury rental, including finish upgrades, design fees, and an allowance for replacing hard-to-match items.',
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
+WORKSHEET_PAIR_REVISIONS = {
+    f"/{SECTION}/design-cost-a-frame/": (f"/{SECTION}/furniture-package-a-frame/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-beach-house/": (f"/{SECTION}/furniture-package-beach-house/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-family-rental/": (f"/{SECTION}/furniture-package-family-rental/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-game-room/": (f"/{SECTION}/furniture-package-game-room/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-historic-home/": (f"/{SECTION}/furniture-package-historic-home/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-occupied-refresh/": (f"/{SECTION}/furniture-package-occupied-refresh/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-penthouse/": (f"/{SECTION}/furniture-package-penthouse/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-pool-rental/": (f"/{SECTION}/furniture-package-pool-rental/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-ski-condo/": (f"/{SECTION}/furniture-package-ski-condo/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-townhouse/": (f"/{SECTION}/furniture-package-townhouse/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-two-bedroom-refresh/": (f"/{SECTION}/furniture-package-two-bedroom-refresh/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-urban-condo/": (f"/{SECTION}/furniture-package-urban-condo/", 'Plan the furniture package for '),
+    f"/{SECTION}/design-cost-waterfront-cabin/": (f"/{SECTION}/furniture-package-waterfront-cabin/", 'Plan the furniture package for '),
+    f"/{SECTION}/furniture-package-accessible-layout/": (f"/{SECTION}/design-cost-accessible-layout/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-barn-conversion/": (f"/{SECTION}/design-cost-barn-conversion/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-basement-suite/": (f"/{SECTION}/design-cost-basement-suite/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-beach-house/": (f"/{SECTION}/design-cost-beach-house/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-canal-home/": (f"/{SECTION}/design-cost-canal-home/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-converted-garage/": (f"/{SECTION}/design-cost-converted-garage/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-duplex/": (f"/{SECTION}/design-cost-duplex/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-golf-resort-condo/": (f"/{SECTION}/design-cost-golf-resort-condo/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-group-retreat/": (f"/{SECTION}/design-cost-group-retreat/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-hillside-home/": (f"/{SECTION}/design-cost-hillside-home/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-historic-home/": (f"/{SECTION}/design-cost-historic-home/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-luxury-rental/": (f"/{SECTION}/design-cost-luxury-rental/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-new-construction/": (f"/{SECTION}/design-cost-new-construction/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-pet-friendly/": (f"/{SECTION}/design-cost-pet-friendly/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-sleeping-loft/": (f"/{SECTION}/design-cost-sleeping-loft/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-studio-rental/": (f"/{SECTION}/design-cost-studio-rental/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-suburban-home/": (f"/{SECTION}/design-cost-suburban-home/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-tiny-home/": (f"/{SECTION}/design-cost-tiny-home/", 'Estimate design and furnishing costs for '),
+    f"/{SECTION}/furniture-package-work-retreat/": (f"/{SECTION}/design-cost-work-retreat/", 'Estimate design and furnishing costs for '),
+}
+WORKSHEET_PAIR_REVIEW_DATE = "2026-12-14"
+
 EDITORIAL_REVISIONS = {
     f"/{SECTION}/design-cost-sleeping-loft/": ("sleeping-loft-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-suburban-home/": ("suburban-home-design-cost.fragment", "2026-12-14"),
@@ -412,12 +448,20 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
         filename, modified = EDITORIAL_REVISIONS[worksheet_route]
         fragment = Path(__file__).resolve().parent.parent / "content" / filename
         editorial = fragment.read_text(encoding="utf-8")
+        if worksheet_route in WORKSHEET_PAIR_REVISIONS:
+            modified = WORKSHEET_PAIR_REVIEW_DATE
         revision = json.dumps({
             "@context": "https://schema.org", "@type": "WebPage",
             "url": ORIGIN + worksheet_route, "name": heading,
             "dateModified": modified,
         })
         revision_schema = f'<script type="application/ld+json">{revision}</script>'
+    counterpart = WORKSHEET_PAIR_REVISIONS.get(worksheet_route)
+    if counterpart:
+        counterpart_route, counterpart_label = counterpart
+        href = f'href="{counterpart_route}"'
+        if href not in editorial and not any(href in item for item in other):
+            other.insert(0, link(counterpart_route, counterpart_label + scenario.description))
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -556,6 +600,7 @@ def add_sitemap(output, urls):
     }
     revised_dates = {url: "2026-11-28" for url in revised_urls}
     revised_dates.update({ORIGIN + path: date for path, (_, date) in EDITORIAL_REVISIONS.items()})
+    revised_dates.update({ORIGIN + path: WORKSHEET_PAIR_REVIEW_DATE for path in WORKSHEET_PAIR_REVISIONS})
     entries = {node.findtext(tag("loc")): node for node in root.findall(tag("url"))}
     for url in urls:
         entry = entries.get(url)
