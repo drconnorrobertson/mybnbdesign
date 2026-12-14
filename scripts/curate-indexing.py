@@ -3795,6 +3795,9 @@ for san_bernardino_path in ('/blog/san-bernardino-airbnb-interior-design-cost/',
 new_canonical_paths += ('/blog/west-palm-beach-airbnb-interior-design-cost/', '/blog/west-palm-beach-airbnb-furnishing-packages/', '/compare/west-palm-beach-airbnb-furnishing-provider-alternatives/')
 for west_palm_beach_path in ('/blog/west-palm-beach-airbnb-interior-design-cost/', '/blog/west-palm-beach-airbnb-furnishing-packages/', '/compare/west-palm-beach-airbnb-furnishing-provider-alternatives/', '/markets/west-palm-beach-fl.html', '/'):
     reviewed_dates[ORIGIN + west_palm_beach_path] = '2026-12-14'
+new_canonical_paths += ('/blog/delray-beach-airbnb-interior-design-cost/', '/blog/delray-beach-airbnb-furnishing-packages/', '/compare/delray-beach-airbnb-furnishing-provider-alternatives/')
+for delray_beach_path in ('/blog/delray-beach-airbnb-interior-design-cost/', '/blog/delray-beach-airbnb-furnishing-packages/', '/compare/delray-beach-airbnb-furnishing-provider-alternatives/', '/markets/delray-beach-fl.html'):
+    reviewed_dates[ORIGIN + delray_beach_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
