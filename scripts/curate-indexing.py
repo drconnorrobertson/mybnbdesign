@@ -3621,6 +3621,15 @@ reviewed_dates[ORIGIN + '/compare/las-vegas-airbnb-furnishing-provider-alternati
 reviewed_dates[ORIGIN + '/markets/las-vegas-nv.html'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/compare/casamana-construction-furnishing-pricing/', '/alternatives/casamana-construction-alternative/', '/compare/companies/mybnbdesign-vs-casamana-construction/', '/compare/cort-las-vegas-furniture-rental-pricing/', '/compare/quorum-and-co-furnishing-pricing/')
+reviewed_dates[ORIGIN + '/compare/casamana-construction-furnishing-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/alternatives/casamana-construction-alternative/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-casamana-construction/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/cort-las-vegas-furniture-rental-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/quorum-and-co-furnishing-pricing/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/las-vegas-airbnb-furnishing-provider-alternatives/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
