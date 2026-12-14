@@ -3999,6 +3999,14 @@ reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-minoan/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-showplace/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/minoan-vs-furnishr/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-minoan/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-minoan/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/somerled-designs-vs-furnishr/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-furnishr/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-hostgpo/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-furnishr/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-fulhaus/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
