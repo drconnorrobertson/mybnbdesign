@@ -3926,6 +3926,12 @@ reviewed_dates[ORIGIN + '/alternatives/awning-alternative/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/alternatives/parklin-interiors-alternative/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/alternatives/str-design-lab-alternative/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/alternatives/amenistays-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/euphoria-interiors-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/madisyn-b-interior-design-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/milan-premier-realty-alternative/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/alternatives/toile-oak-interiors-alternative/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
