@@ -3685,6 +3685,14 @@ reviewed_dates[ORIGIN + '/compare/companies/showplace-vs-surge/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/furnishr-vs-surge/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-surge/'] = '2026-12-14'
 
+new_canonical_paths += ('/blog/houston-airbnb-interior-design-cost/', '/blog/jacksonville-airbnb-interior-design-cost/', '/blog/columbus-ohio-airbnb-interior-design-cost/')
+reviewed_dates[ORIGIN + '/blog/houston-airbnb-interior-design-cost/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/houston-tx.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/jacksonville-airbnb-interior-design-cost/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/jacksonville-fl.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/columbus-ohio-airbnb-interior-design-cost/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/columbus-oh.html'] = '2026-12-14'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
