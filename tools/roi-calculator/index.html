@@ -851,7 +851,22 @@
                 width: 100%;
             }
         }
-    </style>
+        .design-tool-skip {
+        position: fixed;
+        top: .75rem;
+        left: .75rem;
+        z-index: 2000;
+        padding: .75rem 1rem;
+        background: #fff;
+        color: #2c3e50;
+        transform: translateY(calc(-100% - 1.5rem));
+    }
+    .design-tool-skip:focus {
+        transform: none;
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+</style>
   <meta property="og:title" content="Design Investment Scenario Calculator | MyBnBDesign">
   <meta property="og:description" content="Test your own assumed Airbnb nightly-rate change and gross-revenue payback after a design project. Occupancy stays constant; expenses are not included.">
   <meta property="og:type" content="website">
@@ -868,6 +883,7 @@
   </script>
 </head>
 <body>
+<a href="#main" class="design-tool-skip">Skip to main content</a>
 
     <!-- Navigation -->
     <nav class="nav">
@@ -890,7 +906,8 @@
   <nav class="breadcrumbs" aria-label="Breadcrumb" style="padding:12px 20px;font-size:0.85rem;color:#666;max-width:1100px;margin:0 auto;"><a href="../../">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="../">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Roi Calculator</span></nav>
 
     <!-- Hero -->
-    <section class="hero">
+    <main id="main" tabindex="-1">
+<section class="hero">
         <h1>Design Investment Scenario Calculator</h1>
         <p>Test a hypothetical nightly-rate change after a design project. Enter your own assumption; this model does not predict bookings or profit.</p>
     </section>
@@ -1100,7 +1117,53 @@
     <li><a href="../../blog/airbnb-living-room-design-guide.html">Living Room Design</a></li><li><a href="../../blog/airbnb-bathroom-design-guide.html">Bathroom Design Guide</a></li><li><a href="/case-studies/nashville-urban-loft.html">Urban-loft rental zoning planning example</a></li><li><a href="../../portfolio.html">Our Portfolio</a></li>
   </ul>
 </section>
-<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Treat the assumed rate change as a hypothesis. Gross revenue uplift does not equal profit. Management fees, turnover costs, replacements and any nights lost during the project can reduce the amount available to recover the investment.</p><p><a href="/resources/guides/furniture-cost-per-use/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --><footer class="footer">
+<!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Treat the assumed rate change as a hypothesis. Gross revenue uplift does not equal profit. Management fees, turnover costs, replacements and any nights lost during the project can reduce the amount available to recover the investment.</p><p><a href="/resources/guides/furniture-cost-per-use/">Open the supporting worksheet</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --><div class="container" style="max-width:900px;margin:2rem auto;padding:0 1.25rem">
+<section id="tool-roi-depth" aria-labelledby="tool-roi-use-heading">
+<h2 id="tool-roi-use-heading">Compare a furnishing investment with the revenue change it would need</h2>
+<p>Use this calculator to test a rate assumption for a short-term rental you already understand. Enter an installed design budget, a baseline average nightly rate, an occupancy assumption, and a proposed percentage change in rate. The result shows the mathematical effect of that rate change at the same occupancy on a 30-night month. Treat the comparison as a way to price a decision. It is an estimate of gross room revenue before expenses, and the inputs belong to the buyer. A positive display by itself does not establish what the property can charge or whether the project will pay back in actual cash.</p>
+<p>Start with a concrete proposal: for example, refresh two outdated bedrooms and leave the kitchen, living area, and outdoor seating as they stand. Write down which rooms would change, which guest tasks are improved, when the work can be finished, and which owner or vendor obligations affect that date. Track the design project as a separate decision from purchasing the property or changing how it is operated. If you are also changing rules, photos, a listing manager, or the allowed calendar at the same time, a simple before-and-after change in revenue cannot tell you what the furniture contributed on its own.</p>
+
+<h3>Use an installed project cost and document the baseline</h3>
+<p>Enter a figure that covers the scope you are actually deciding whether to approve. If the furniture cart excludes freight, receiving, assembly, placement, tax, packaging removal, or a second delivery window, reconcile those items before entering the project cost. Credit existing furniture only after someone has signed off on its usefulness under the chosen plan. Price any repair that makes the item usable. A purchased spare increases project cost when it is part of the approved order. Money set aside for a possible future expenditure belongs in your funding plan and becomes expense only if used. Use the <a href="/tools/design-budget-calculator/">design budget calculator</a> to build a merchandise screen, then the <a href="/resources/guides/landed-furnishing-cost/">landed furnishing cost guide</a> to include installed obligations.</p>
+<p>Derive the baseline average nightly rate from the same measured period as occupancy. A simple baseline is rent for booked nights divided by the count of those nights. Use one basis for both the before and after rates. For example, if your baseline omits cleaning charges, booking tax, refunds, and optional extras, use a scenario that also excludes those items. Compare like periods when you can. Using a peak-season rate with a year-round occupancy percentage can make a monthly scenario difficult to interpret. If you have several seasonal patterns, record separate runs with the period, assumptions, and why you expect each to apply.</p>
+<p>Record available nights, booked nights, and nights intentionally withheld for the owner or work in separate lines in your own worksheet. The calculator applies the occupancy input to 30 nights; it does not read an actual calendar. If you are comparing a month with several planned closures, translate the expected booked-night count into a percentage of the 30-night model or run an explicit calendar outside the tool. The monthly bookings entry is distinct from booked nights. In this calculator the rate-and-occupancy calculation drives room revenue; changing the bookings field alone does not change those revenue outputs. If bookings are relevant to cleaning or restocking, keep them as an expense driver on your companion cost sheet.</p>
+
+<h3>Compare zero, modest, and stronger assumptions before approving a project</h3>
+<p>Record a zero-uplift run first. It gives the owner the gross result if the renovation changes neither rate nor occupancy. Then ask what evidence supports a modest difference. Evidence could include the current property’s own performance under documented prices and layout constraints, or another quote scenario built from properties with similar availability and guest capacity. Treat observations as inputs that may be revised after launch. The worked example below assumes an installed scope of $12,000, a $160 baseline nightly rate, and 60% occupancy in each run. These amounts are illustrative, and the scenario holds occupancy flat to isolate the arithmetic of the proposed rate.</p>
+<table>
+<caption>Hypothetical fixed-occupancy comparison based on an 18-night month</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">No nightly increase</th><th scope="col">10% nightly increase</th><th scope="col">20% nightly increase</th></tr></thead>
+<tbody>
+<tr><th scope="row">Scenario nightly rate</th><td>$160</td><td>$176</td><td>$192</td></tr>
+<tr><th scope="row">Gross monthly room revenue</th><td>$2,880</td><td>$3,168</td><td>$3,456</td></tr>
+<tr><th scope="row">Added gross revenue per month</th><td>$0</td><td>$288</td><td>$576</td></tr>
+<tr><th scope="row">Added gross revenue over 12 equal months</th><td>$0</td><td>$3,456</td><td>$6,912</td></tr>
+<tr><th scope="row">Time for gross gain to equal $12,000, rounded up</th><td>None</td><td>42 months</td><td>21 months</td></tr>
+</tbody>
+</table>
+<p>The first run shows no gross revenue payback. The middle run produces $288 of monthly gross gain and still falls $8,544 short of the installed cost after 12 equal months. The last run reaches the installed cost in the model faster because the rate assumption is twice as large, with the same nights in both cases. The gaps are useful when deciding whether the expense is justified for other reasons, such as replacing failed furnishings or keeping part of the home usable. Record those reasons explicitly. They are a separate decision from the proposed change in nightly revenue.</p>
+<p>Test the assumption when booking behavior changes. If the $176 rate comes with only 16 booked nights, gross revenue is $2,816 instead of the fixed-occupancy scenario’s $3,168. It is also $64 below the original $2,880 baseline. At the same rate, 17 booked nights would produce $2,992. Compare these as separate runs rather than treating the result of the 60% occupancy scenario as the likely combined outcome. Use bookings, average stay length, and actual calendar availability together in your operating model if the project changes who books the property or how long they stay.</p>
+
+<h3>Turn incremental gross receipts into an operating cash comparison</h3>
+<p>Build a separate line for each expense that changes between the baseline and the proposal. Fees that scale with guest rent can reduce the amount the owner receives. An added cleaning visit, linens that take longer to replace, service calls for a feature, and additional maintenance can absorb part of the rate improvement. If the listing is intentionally left closed during installation, estimate the lost contribution using the bookings or availability you actually expect to lose and the variable costs avoided. Compare the before and after figures against the same operating scope so ordinary costs present in both scenarios do not become an extra charge for the furnishings.</p>
+<p>For a simple continuation of the 10% example, assume incremental provider fees total $32 per month and additional supplies and reset labor total $46 per month. The $288 gross gain then becomes $210 in illustrative monthly contribution before other costs. If there are no other changes, $12,000 divided by $210 rounds up to 58 months, compared with the tool’s 42-month gross comparison. If the owner also expects a one-time $360 of documented lost contribution during installation, the funding comparison would start at $12,360 and still needs separate treatment of timing. Replace every assumption with your written charges and operating evidence. This difference matters even when the calculator itself correctly displays the gross increase.</p>
+<p>Keep an owner-held operating reserve out of the initial project cost unless the owner has actually allocated part of it to the work. Write down the cash needed for the installation, the reserve remaining after invoices clear, and the latest point when you could cancel or stage the order. A healthy-looking gross comparison is insufficient if the property cannot be operated while the work is done. Set a clear spending and reopening condition with the people who manage the property. The <a href="/airbnb-furnishing-quotes-comparison-checklist.html">furnishing quote comparison checklist</a> helps reconcile timing, retained inventory, and service responsibility before you commit.</p>
+
+<h3>Check what a delayed start does to the first year</h3>
+<p>A gross gain displayed in the calculator starts with a modeled active month. Test your own calendar before applying that gain to the next twelve months. Suppose the same $288 monthly example cannot start until month three because quotes, delivery, and assembly use the first two months. Ten active months would produce $2,880 of additional gross room revenue in the first twelve calendar months, rather than $3,456 from twelve active months. At the modeled $210 monthly contribution, ten active months would produce $2,100 before any cost unique to the delay. This example only delays the start. It does not assume that the property stops taking bookings while awaiting installation.</p>
+<p>Now put that calculation next to the payment plan. A seller may need a deposit before the change can be measured, and an installer may need payment before the property can use the furnishing results. List the due day, amount, and acceptance condition for each payment. If the premium buys a coordinated delivery, ask for the date and scope in writing and compare it against a genuinely comparable staged alternative. Keep possible credits separate from committed costs until they are confirmed. Use the worst scheduled cash date in the funding check; a monthly average cannot tell you whether you can make a single large payment on time.</p>
+<p>Availability also determines whether the months are comparable. If you plan to use the home yourself during the busiest weeks, keep those periods off both sets of rental assumptions. If a guest-facing improvement is completed in one part of the property while another remains unavailable, check whether the published listing and resulting rent describe the service guests actually received. Record the property reset or change date with your pricing notes. This establishes the first date when a bookings comparison could reasonably begin.</p>
+<h3>Describe the evidence that would justify changing the plan</h3>
+<p>Give each proposed scope a decision date and project owner. Put the guest problem, the proposed work, and the affected room in one row. In another row list the output you will verify, such as actual delivery costs, revised photos that match the room, or fewer service requests for a retained bed. Avoid attributing a future booking-rate change to a project without an observation plan. Decide before installation which reports to save from the existing period and who will record changes in pricing, availability, the listing, or property management through the test. Having the same definitions before and after gives the owner usable evidence even if the revenue effect is mixed.</p>
+<p>When reviewing the first period after the work, compare the same room-night calculation and note which nights were never open, which were booked, and which had refunds. Compare proceeds on a consistent basis before including fees that might have shifted for unrelated reasons. An early improvement during a busy weekend may not carry over to the rest of the year. Record the range actually seen rather than writing down the initial scenario as the measured result. If the data is too sparse, continue the observation and keep the gross calculator outputs as scenarios until appropriate comparisons are possible.</p>
+<p>Give the property manager a copy of the accepted scope and a short change log. If an item is delayed, identify whether the rental still offers the expected guest setup without it. Record the revised available date, the fee or reserve being used, and the actual amount due. Recalculate the project against that new cost before adding a separate purchase to the budget. If a vendor says installation is included, keep the written acceptance checklist with the invoice so the operator knows which missing or damaged items are still open after the first stay.</p>
+<p>Decide if there is a smaller scope that addresses the same guest problem. For example, if the proposed budget is primarily justified by a photographed seating area, document whether a repair, a retained item, or a targeted lighting update can deliver the same usable experience with less work. Price both scopes at the same level of readiness and state what the larger scope adds. Then compare each one against a range of plausible gross revenue changes and its own incremental operating expenses. A lower gross break-even point can be easier to test, although you still need to decide whether the smaller scope fulfills the actual guest promise.</p>
+<p>Finally, write the decision for the next person who will operate the property. State which inputs in the calculator were measured and which were assumptions, the version of the installed quote, and the reason the buyer selected the scope. List the important expenses and dates modeled outside the tool. Keep the decision readable for someone who has no access to the design proposal. A later review can then tell whether the work met its original objective or whether a different question needs to be tested.</p>
+</section>
+
+</div>
+</main>
+<footer class="footer">
         <div class="footer-inner">
             <div class="footer-logo">MyBnB<span>Design</span></div>
             <p>Professional interior design for short-term rentals. We help hosts boost their revenue through design that guests love.</p>
