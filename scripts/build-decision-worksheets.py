@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_TITLES = {
+    '/decision-worksheets/design-cost-log-home/': 'Log Home Airbnb Interior Design Cost Worksheet',
+    '/decision-worksheets/design-cost-outdoor-kitchen/': 'Airbnb Outdoor Kitchen Furnishing Cost Worksheet',
+    '/decision-worksheets/design-cost-rural-farmhouse/': 'Rural Farmhouse Airbnb Interior Design Cost Worksheet',
     '/decision-worksheets/design-cost-converted-garage/': 'Garage Conversion Airbnb Furnishing Cost Worksheet',
     '/decision-worksheets/design-cost-hillside-home/': 'Hillside Home Airbnb Interior Design Cost Worksheet',
     '/decision-worksheets/design-cost-golf-resort-condo/': 'Golf Resort Condo Airbnb Interior Design Cost Worksheet',
@@ -30,6 +33,9 @@ EDITORIAL_TITLES = {
     '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
 }
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-log-home/': 'Compare fitted and freestanding furnishing costs for a log home rental. Budget design, measured fit, repairs, and service access.',
+    '/decision-worksheets/design-cost-outdoor-kitchen/': 'Build an Airbnb outdoor kitchen furniture budget. Separate movable furnishings, storage and delivery from fixed equipment and trade work.',
+    '/decision-worksheets/design-cost-rural-farmhouse/': 'Compare rural farmhouse design costs for retained, local, and shipped pieces, including freight, receiving, and payment timing.',
     '/decision-worksheets/design-cost-converted-garage/': 'Compare furnishing costs for a garage conversion rental. Separate design fees, storage and furniture installation from building work.',
     '/decision-worksheets/design-cost-hillside-home/': 'Budget hillside rental design by comparing transfer trucks, carrying labor, modular pieces, and the cost of a return trip.',
     '/decision-worksheets/design-cost-golf-resort-condo/': 'Compare golf condo furnishing costs for retained and new pieces, equipment storage, building delivery, and recurring replacements.',
@@ -62,6 +68,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-log-home/": ("log-home-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-outdoor-kitchen/": ("outdoor-kitchen-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-rural-farmhouse/": ("rural-farmhouse-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-converted-garage/": ("converted-garage-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-hillside-home/": ("hillside-home-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-golf-resort-condo/": ("golf-resort-condo-design-cost.fragment", "2026-12-14"),
