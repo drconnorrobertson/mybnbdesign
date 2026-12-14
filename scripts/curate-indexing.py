@@ -3820,6 +3820,9 @@ for hostgpo_buyer_path in ('/compare/companies/hostgpo-vs-designs-to-amaze/', '/
 new_canonical_paths += ('/blog/fontana-airbnb-interior-design-cost/', '/blog/fontana-airbnb-furnishing-packages/', '/compare/fontana-airbnb-furnishing-provider-alternatives/')
 for fontana_path in ('/blog/fontana-airbnb-interior-design-cost/', '/blog/fontana-airbnb-furnishing-packages/', '/compare/fontana-airbnb-furnishing-provider-alternatives/', '/markets/fontana-ca.html'):
     reviewed_dates[ORIGIN + fontana_path] = '2026-12-14'
+new_canonical_paths += ('/blog/yonkers-airbnb-interior-design-cost/', '/blog/yonkers-airbnb-furnishing-packages/', '/compare/yonkers-airbnb-furnishing-provider-alternatives/')
+for yonkers_path in ('/blog/yonkers-airbnb-interior-design-cost/', '/blog/yonkers-airbnb-furnishing-packages/', '/compare/yonkers-airbnb-furnishing-provider-alternatives/', '/markets/yonkers-ny.html'):
+    reviewed_dates[ORIGIN + yonkers_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
