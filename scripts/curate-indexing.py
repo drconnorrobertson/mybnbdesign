@@ -3954,6 +3954,15 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-str-launch/'] = '2026
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-well-hosted-design/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-yellowwood-atelier/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-chady-property-management/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-magic-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-belo-home-styling/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-erica-ooh-designs/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-toile-oak-interiors/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-milan-premier-realty/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-selah-collective/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-moxie-and-co/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
