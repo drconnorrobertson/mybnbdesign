@@ -3732,6 +3732,7 @@ new_canonical_paths += ('/blog/los-angeles-airbnb-furnishing-packages/', '/blog/
 new_canonical_paths += ('/compare/los-angeles-airbnb-furnishing-provider-alternatives/', '/compare/portland-airbnb-furnishing-provider-alternatives/', '/compare/raleigh-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/salt-lake-city-airbnb-interior-design-cost/', '/blog/seattle-airbnb-interior-design-cost/', '/blog/virginia-beach-airbnb-interior-design-cost/')
 new_canonical_paths += ('/blog/salt-lake-city-airbnb-furnishing-packages/', '/blog/seattle-airbnb-furnishing-packages/', '/blog/virginia-beach-airbnb-furnishing-packages/')
+new_canonical_paths += ('/compare/salt-lake-city-airbnb-furnishing-provider-alternatives/', '/compare/seattle-airbnb-furnishing-provider-alternatives/', '/compare/virginia-beach-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4262,6 +4263,9 @@ reviewed_dates[ORIGIN + '/markets/virginia-beach-va.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/salt-lake-city-airbnb-furnishing-packages/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/seattle-airbnb-furnishing-packages/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/virginia-beach-airbnb-furnishing-packages/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/salt-lake-city-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/seattle-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/virginia-beach-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
