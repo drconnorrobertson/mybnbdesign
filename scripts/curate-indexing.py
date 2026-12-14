@@ -3783,6 +3783,9 @@ new_canonical_paths += ('/blog/savannah-airbnb-interior-design-cost/', '/blog/sa
 for savannah_path in ('/blog/savannah-airbnb-interior-design-cost/', '/blog/savannah-airbnb-furnishing-packages/', '/compare/savannah-airbnb-furnishing-provider-alternatives/', '/markets/savannah-ga.html'):
     reviewed_dates[ORIGIN + savannah_path] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-savannah/'] = '2026-12-14'
+new_canonical_paths += ('/blog/moreno-valley-airbnb-interior-design-cost/', '/blog/moreno-valley-airbnb-furnishing-packages/', '/compare/moreno-valley-airbnb-furnishing-provider-alternatives/')
+for moreno_valley_path in ('/blog/moreno-valley-airbnb-interior-design-cost/', '/blog/moreno-valley-airbnb-furnishing-packages/', '/compare/moreno-valley-airbnb-furnishing-provider-alternatives/', '/markets/moreno-valley-ca.html'):
+    reviewed_dates[ORIGIN + moreno_valley_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
