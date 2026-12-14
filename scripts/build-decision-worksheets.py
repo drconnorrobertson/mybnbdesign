@@ -12,7 +12,15 @@ import xml.etree.ElementTree as ET
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
+EDITORIAL_TITLES = {
+    '/decision-worksheets/furniture-package-townhouse/': 'Townhouse Airbnb Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-work-retreat/': 'Work Retreat Airbnb Furniture Package Worksheet',
+    '/decision-worksheets/furniture-package-sleeping-loft/': 'Airbnb Sleeping Loft Furniture Package Worksheet',
+}
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/furniture-package-townhouse/': 'Choose a townhouse rental furniture package floor by floor. Compare carton clearances, stair carry, staged delivery, and placement costs.',
+    '/decision-worksheets/furniture-package-work-retreat/': 'Compare work retreat furniture packages for quiet calls, collaboration and meals. Specify what stays in place and what staff must reset.',
+    '/decision-worksheets/furniture-package-sleeping-loft/': 'Choose a sleeping-loft furniture package by checking carton fit, bed assembly, clearance for linen changes, and replacement access.',
     '/decision-worksheets/design-cost-barn-conversion/': 'Compare barn conversion rental design costs, including measurement, furniture fit around irregular walls and lofts, labor and reserve.',
     '/decision-worksheets/design-cost-basement-suite/': 'Budget basement-suite rental design around carry-in dimensions, readiness checks, retained furniture, and staged installation costs.',
     '/decision-worksheets/design-cost-carriage-house/': 'Compare carriage house design fees and installed furnishing costs for ground-floor receiving, upstairs transfers, and modular alternatives.',
@@ -30,6 +38,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-townhouse/": ("townhouse-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-work-retreat/": ("work-retreat-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-sleeping-loft/": ("sleeping-loft-package.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-barn-conversion/": ("barn-conversion-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-basement-suite/": ("basement-suite-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-carriage-house/": ("carriage-house-design-cost.fragment", "2026-12-14"),
@@ -355,7 +366,7 @@ def article(decision, scenario, next_decision, next_scenario, reference, notes):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{e(heading)} | {BRAND}</title>
+  <title>{e(EDITORIAL_TITLES.get(worksheet_route, heading))} | {BRAND}</title>
   <meta name="description" content="{e(meta, quote=True)}">
   <link rel="canonical" href="{ORIGIN}{route(decision, scenario)}">
   <script type="application/ld+json">{breadcrumb}</script>{revision_schema}
