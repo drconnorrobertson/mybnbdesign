@@ -3936,6 +3936,13 @@ reviewed_dates[ORIGIN + '/markets/washington-dc.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/miami-beach-fl.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/salem-or.html'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-awning/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-azure-design-studio/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-anna-le-pley-taylor/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-showplace/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-furnishr/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-str-refresh/'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
