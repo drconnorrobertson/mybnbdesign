@@ -3746,6 +3746,12 @@ new_canonical_paths += ('/compare/companies/mybnbdesign-vs-the-cozy-palette/', '
 new_canonical_paths += ('/blog/norfolk-airbnb-interior-design-cost/', '/blog/norfolk-airbnb-furnishing-packages/')
 for norfolk_path in ('/blog/norfolk-airbnb-interior-design-cost/', '/blog/norfolk-airbnb-furnishing-packages/', '/markets/norfolk-va.html'):
     reviewed_dates[ORIGIN + norfolk_path] = '2026-12-14'
+new_canonical_paths += ('/blog/spokane-airbnb-interior-design-cost/', '/blog/spokane-airbnb-furnishing-packages/', '/compare/spokane-airbnb-furnishing-provider-alternatives/')
+for spokane_path in ('/blog/spokane-airbnb-interior-design-cost/', '/blog/spokane-airbnb-furnishing-packages/', '/compare/spokane-airbnb-furnishing-provider-alternatives/', '/markets/spokane-wa.html'):
+    reviewed_dates[ORIGIN + spokane_path] = '2026-12-14'
+new_canonical_paths += ('/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-airbnb-furnishing-packages/')
+for tacoma_path in ('/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-airbnb-furnishing-packages/', '/markets/tacoma-wa.html'):
+    reviewed_dates[ORIGIN + tacoma_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
