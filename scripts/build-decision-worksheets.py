@@ -13,6 +13,9 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/design-cost-desert-retreat/': 'Budget a desert vacation rental around outdoor exposure, usable shade, remote receiving, and the cost of replacing worn pieces.',
+    '/decision-worksheets/design-cost-group-retreat/': 'Compare group retreat furnishing costs by sleeping, dining, and meeting capacity. Price installation, retained furniture, and reserve needs.',
+    '/decision-worksheets/design-cost-pet-friendly/': 'Compare pet-friendly rental design fees, installed furniture, and the recurring cost of laundering covers or replacing pieces.',
     '/decision-worksheets/furniture-package-game-room/': 'Compare game room furniture packages by playing clearance, exact equipment, assembly, replacement parts, and installed bid cost.',
     '/decision-worksheets/furniture-package-hillside-home/': 'Choose a hillside rental furniture package by testing carton dimensions and comparing modular pieces, transfer delivery, and room-by-room placement.',
     '/decision-worksheets/furniture-package-mountain-cabin/': 'Choose a mountain cabin furniture package for winter arrivals, group meals, and room resets. Compare remote delivery, spares, and installed costs.',
@@ -21,6 +24,9 @@ EDITORIAL_DESCRIPTIONS = {
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/design-cost-desert-retreat/": ("desert-retreat-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-group-retreat/": ("group-retreat-design-cost.fragment", "2026-12-14"),
+    f"/{SECTION}/design-cost-pet-friendly/": ("pet-friendly-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-game-room/": ("game-room-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-hillside-home/": ("hillside-home-package.fragment", "2026-12-14"),
     f"/{SECTION}/furniture-package-mountain-cabin/": ("mountain-cabin-package.fragment", "2026-12-14"),
