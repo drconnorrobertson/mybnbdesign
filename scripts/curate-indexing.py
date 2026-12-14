@@ -3698,6 +3698,7 @@ new_canonical_paths += ('/blog/san-antonio-airbnb-interior-design-cost/', '/blog
 new_canonical_paths += ('/blog/san-antonio-airbnb-furnishing-packages/', '/blog/philadelphia-airbnb-furnishing-packages/', '/blog/indianapolis-airbnb-furnishing-packages/')
 new_canonical_paths += ('/compare/san-antonio-airbnb-furnishing-provider-alternatives/', '/compare/philadelphia-airbnb-furnishing-provider-alternatives/', '/compare/indianapolis-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/oklahoma-city-airbnb-interior-design-cost/', '/blog/kansas-city-airbnb-interior-design-cost/', '/blog/sacramento-airbnb-interior-design-cost/')
+new_canonical_paths += ('/blog/oklahoma-city-airbnb-furnishing-packages/', '/blog/kansas-city-airbnb-furnishing-packages/', '/blog/sacramento-airbnb-furnishing-packages/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4097,6 +4098,9 @@ reviewed_dates[ORIGIN + '/blog/kansas-city-airbnb-interior-design-cost/'] = '202
 reviewed_dates[ORIGIN + '/markets/kansas-city-mo.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/sacramento-airbnb-interior-design-cost/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/sacramento-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/oklahoma-city-airbnb-furnishing-packages/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/kansas-city-airbnb-furnishing-packages/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/sacramento-airbnb-furnishing-packages/'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
