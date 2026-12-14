@@ -4026,6 +4026,10 @@ reviewed_dates[ORIGIN + '/tools/color-palette-guide/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/tools/furniture-shopping-list/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/tools/roi-calculator/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/tools/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/faq/pricing/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/faq-pricing.html'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
