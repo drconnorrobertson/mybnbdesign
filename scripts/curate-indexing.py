@@ -4012,6 +4012,11 @@ reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-fulhaus/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-hostgpo/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/str-refresh-vs-minoan/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design-ideas.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/airbnb-master-bedroom-design-ideas.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/blog/airbnb-primary-bedroom-design.html'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
