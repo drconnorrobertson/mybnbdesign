@@ -3977,6 +3977,23 @@ reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-sol-vibe-design/'] = 
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-design-bar-interiors/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-the-nested-company/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/markets/alhambra-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/cicero-il.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/doral-fl.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/erie-pa.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/fall-river-ma.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/fort-smith-ar.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/frederick-md.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/lake-charles-la.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/milpitas-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/quincy-ma.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/rapid-city-sd.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/reading-pa.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/redding-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/rochester-mn.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/san-angelo-tx.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/san-marcos-ca.html'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
