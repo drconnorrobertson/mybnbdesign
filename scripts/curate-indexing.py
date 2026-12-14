@@ -3932,6 +3932,10 @@ reviewed_dates[ORIGIN + '/alternatives/madisyn-b-interior-design-alternative/'] 
 reviewed_dates[ORIGIN + '/alternatives/milan-premier-realty-alternative/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/alternatives/toile-oak-interiors-alternative/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/markets/washington-dc.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/miami-beach-fl.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/salem-or.html'] = '2026-12-14'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
