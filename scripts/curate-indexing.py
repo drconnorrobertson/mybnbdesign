@@ -3500,6 +3500,10 @@ reviewed_dates[ORIGIN + '/compare/branson-airbnb-furnishing-provider-alternative
 reviewed_dates[ORIGIN + '/blog/branson-airbnb-interior-design-cost/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/compare/furnishing-provider-pricing/'] = '2026-12-13'
 
+new_canonical_paths += ('/blog/broken-bow-airbnb-interior-design-cost/',)
+reviewed_dates[ORIGIN + '/blog/broken-bow-airbnb-interior-design-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/blog/airbnb-cabin-designer-broken-bow/'] = '2026-12-13'
+
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
