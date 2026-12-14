@@ -3720,6 +3720,7 @@ new_canonical_paths += ('/blog/new-orleans-airbnb-furnishing-packages/', '/blog/
 new_canonical_paths += ('/compare/new-orleans-airbnb-furnishing-provider-alternatives/', '/compare/boise-airbnb-furnishing-provider-alternatives/', '/compare/tucson-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/st-louis-airbnb-interior-design-cost/', '/blog/cincinnati-airbnb-interior-design-cost/')
 new_canonical_paths += ('/blog/st-louis-airbnb-furnishing-packages/', '/blog/cincinnati-airbnb-furnishing-packages/')
+new_canonical_paths += ('/compare/st-louis-airbnb-furnishing-provider-alternatives/', '/compare/cincinnati-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4203,6 +4204,8 @@ reviewed_dates[ORIGIN + '/blog/cincinnati-airbnb-interior-design-cost/'] = '2026
 reviewed_dates[ORIGIN + '/markets/cincinnati-oh.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/st-louis-airbnb-furnishing-packages/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/cincinnati-airbnb-furnishing-packages/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/st-louis-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/cincinnati-airbnb-furnishing-provider-alternatives/'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
