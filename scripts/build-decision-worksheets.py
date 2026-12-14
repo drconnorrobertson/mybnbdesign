@@ -13,11 +13,17 @@ NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", NS)
 SECTION = "decision-worksheets"
 EDITORIAL_DESCRIPTIONS = {
+    '/decision-worksheets/furniture-package-game-room/': 'Compare game room furniture packages by playing clearance, exact equipment, assembly, replacement parts, and installed bid cost.',
+    '/decision-worksheets/furniture-package-hillside-home/': 'Choose a hillside rental furniture package by testing carton dimensions and comparing modular pieces, transfer delivery, and room-by-room placement.',
+    '/decision-worksheets/furniture-package-mountain-cabin/': 'Choose a mountain cabin furniture package for winter arrivals, group meals, and room resets. Compare remote delivery, spares, and installed costs.',
     '/decision-worksheets/design-cost-new-construction/': 'Budget a new-build rental furnishing project. Compare design fees, deposit dates, and what a delayed handover can cost before you approve orders.',
     '/decision-worksheets/design-cost-luxury-rental/': 'Compare installed costs by room for a luxury rental, including finish upgrades, design fees, and an allowance for replacing hard-to-match items.',
     '/decision-worksheets/design-cost-penthouse/': 'Budget penthouse furnishing around elevator reservations, dedicated crews, modular delivery, and outdoor selections suited to the actual exposure.',
 }
 EDITORIAL_REVISIONS = {
+    f"/{SECTION}/furniture-package-game-room/": ("game-room-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-hillside-home/": ("hillside-home-package.fragment", "2026-12-14"),
+    f"/{SECTION}/furniture-package-mountain-cabin/": ("mountain-cabin-package.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-new-construction/": ("new-construction-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-luxury-rental/": ("luxury-rental-design-cost.fragment", "2026-12-14"),
     f"/{SECTION}/design-cost-penthouse/": ("penthouse-design-cost.fragment", "2026-12-14"),
