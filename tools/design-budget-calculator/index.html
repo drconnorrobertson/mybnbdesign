@@ -880,6 +880,21 @@
                 grid-template-columns: 1fr;
             }
         }
+        .skip-link {
+            position: fixed;
+            top: .75rem;
+            left: .75rem;
+            z-index: 2000;
+            padding: .75rem 1rem;
+            background: #fff;
+            color: #2c3e50;
+            transform: translateY(calc(-100% - 1.5rem));
+        }
+        .skip-link:focus {
+            transform: none;
+            outline: 2px solid currentColor;
+            outline-offset: 2px;
+        }
     </style>
   <meta property="og:title" content="Design Budget Calculator | MyBnBDesign">
   <meta property="og:description" content="Estimate your short-term rental interior design budget. Get a detailed breakdown by category with our free STR design budget calculator.">
@@ -897,6 +912,7 @@
   </script>
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
 
     <!-- Navigation -->
     <nav class="nav">
@@ -925,6 +941,7 @@
     </nav>
   <nav class="breadcrumbs" aria-label="Breadcrumb" style="padding:12px 20px;font-size:0.85rem;color:#666;max-width:1100px;margin:0 auto;"><a href="../../">Home</a> <span aria-hidden="true">&rsaquo;</span> <a href="../">Tools</a> <span aria-hidden="true">&rsaquo;</span> <span>Design Budget Calculator</span></nav>
 
+    <main id="main" tabindex="-1">
     <!-- Hero -->
     <section class="hero">
         <div class="hero-content">
@@ -1002,6 +1019,7 @@
                         <h3>Your estimated furnishings cost</h3>
                         <p id="resultsSummary"></p>
                         <p>Design fees, sales tax, freight, receiving, assembly and installation are separate.</p>
+                        <p>Category amounts and percentages are rounded individually.</p>
                     </div>
                     <div class="estimate-summary" id="estimatePills"></div>
                 </div>
@@ -1079,7 +1097,18 @@
 <!-- TOOL_PLANNING_CONTEXT:start --><section class="container" style="padding:32px 24px;max-width:900px;margin:auto"><h2>Use this result in your design brief</h2><p>Add freight, tax, assembly and receiving to the furniture price. Keep repair allowances and launch reserves separate so a shopping budget does not become your entire opening budget.</p><p><a href="/resources/guides/landed-furnishing-cost/">Open the supporting worksheet</a> · <a href="/resources/guides/quote-scope-comparison/#itemized-quote-matrix">Compare two itemized furnishing bids</a> · <a href="/tools/">Compare all design planning tools</a> · <a href="/book/">Discuss your measured brief</a></p></section><!-- TOOL_PLANNING_CONTEXT:end --><section class="container" id="budget-quote-check" style="padding:0 24px 32px;max-width:900px;margin:auto"><h2>How the calculator estimates a furnishing budget</h2><p>The calculator multiplies square footage by a preset low, middle and high cost per square foot for the market type, then adjusts each figure for the selected design style. For a 1,000-square-foot suburban rental with modern design, the model shows $20,000, $27,500 and $35,000. The category breakdown divides the middle estimate among furniture, décor, lighting, textiles, kitchen, bathroom and outdoor items.</p><p>These are illustrative merchandise estimates in U.S. dollars. The calculator has no separate inputs for design fees, sales tax, freight, receiving, assembly or installation. Add those charges from written quotes, counting each cost once if a provider bundles it into the price.</p><h2>Choose a furnishing checklist by bedroom count</h2>
 <p>Use the matching checklist to turn the merchandise estimate into a room inventory. Then ask the installer to price the work required to get those rooms ready for guests.</p>
 <ul><li><a href="/resources/guides/studio-airbnb-furnishing-package/">Studio furnishing checklist</a></li><li><a href="/resources/guides/one-bedroom-airbnb-furnishing-package/">1 bedroom furnishing checklist</a></li><li><a href="/resources/guides/two-bedroom-airbnb-furnishing-package/">2 bedrooms furnishing checklist</a></li><li><a href="/resources/guides/three-bedroom-airbnb-furnishing-package/">3 bedrooms furnishing checklist</a></li><li><a href="/resources/guides/four-bedroom-airbnb-furnishing-package/">4 bedrooms furnishing checklist</a></li><li><a href="/resources/guides/five-bedroom-airbnb-furnishing-package/">5 bedrooms furnishing checklist</a></li><li><a href="/resources/guides/six-bedroom-airbnb-furnishing-package/">6 bedrooms furnishing checklist</a></li></ul>
-<h2>Check the estimate against a written quote</h2><p>Take the calculator’s estimate and enter the figure from each proposal beside the same scope. If a quote leaves receiving, placement or styling to you, price the task separately and add it once. Use the <a href="/faq/pricing/">two-bedroom design cost example</a> to see how fees and furniture add up, then use the <a href="/airbnb-furnishing-quotes-comparison-checklist.html">furnishing quote checklist</a> to compare the work each vendor includes.</p></section><footer class="footer">
+<h2>Check the estimate against a written quote</h2><p>Take the calculator’s estimate and enter the figure from each proposal beside the same scope. If a quote leaves receiving, placement or styling to you, price the task separately and add it once. Use the <a href="/faq/pricing/">two-bedroom design cost example</a> to see how fees and furniture add up, then use the <a href="/airbnb-furnishing-quotes-comparison-checklist.html">furnishing quote checklist</a> to compare the work each vendor includes.</p></section><section id="design-budget-reverse-cash" aria-labelledby="design-budget-reverse-cash-heading">
+  <h2 id="design-budget-reverse-cash-heading">Work backward from your cash limit to a furniture order ceiling</h2>
+  <p>If the calculator gives you a merchandise range but your available cash is fixed, work backward before choosing a cart. Start with the cash available through installation. Set aside money kept for operating needs and the furnishing contingency you want to protect. Then subtract fees that stay the same at the order size you are considering, such as a fixed design fee or an agreed crew visit. What remains must cover both the merchandise and any charge calculated on it.</p>
+  <p>Use the supplier's written charge basis. A percentage might apply to the entire approved merchandise subtotal, only some items or a different amount entirely. Ask whether the charge is already included in the item prices, and whether a change in quantity also changes freight, discounts or handling. Record those answers before treating a cost as fixed. The <a href="/resources/guides/quote-scope-comparison/">quote scope comparison guide</a> gives you a place to match the charge and the underlying work across providers.</p>
+  <p>In a hypothetical example, $24,000 of cash is available. The owner protects $4,000 for operations and $1,000 for furnishing contingency. Written proposals add $3,300 of fixed design and installation costs. That leaves $15,700 for merchandise plus a verified 8% charge on the entire merchandise subtotal, with all other costs accounted for in the stated scope. Divide $15,700 by 1.08 and round the merchandise ceiling down to $14,537.03. The 8% figure is an invented input, and any actual tax, purchasing fee or other charge must use its own confirmed basis.</p>
+  <p>A $14,500 merchandise choice adds $1,160 in the example charge. With fixed services and the two protected amounts, the funding requirement becomes $23,960. A $15,000 cart adds $1,200, bringing that requirement to $24,500 and exceeding the cash limit by $500. If another quote changes freight above a specific order size or charges its percentage only on selected goods, calculate those lines separately. Use the <a href="/resources/guides/landed-furnishing-cost/">landed furnishing cost guide</a> to make sure none of those costs has already been included elsewhere.</p>
+  <p>At $14,500 in merchandise, the margin is only $40. Recheck the written quote before checkout and track any temporary building or receiving deposit on the actual payment dates while that money is tied up.</p>
+  <p>Compare that ceiling with the priced room inventory and the calculator's merchandise range. If the essential items come in higher, ask for an approved substitute, a different service quote or a clearly priced later phase. Keep the planned opening scope and the cash due dates together. The <a href="/resources/design-questions/cost-to-furnish-airbnb-estimate-from-itemized-quotes/">itemized furnishing estimate guide</a> shows how to carry the chosen merchandise and dated payments into the complete project estimate.</p>
+</section>
+
+    </main>
+    <footer class="footer">
         <div class="footer-inner">
             <div class="footer-brand">
                 <div class="footer-logo-icon">
