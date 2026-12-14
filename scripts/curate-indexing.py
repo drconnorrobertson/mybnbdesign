@@ -3752,6 +3752,9 @@ for spokane_path in ('/blog/spokane-airbnb-interior-design-cost/', '/blog/spokan
 new_canonical_paths += ('/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-airbnb-furnishing-packages/')
 for tacoma_path in ('/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-airbnb-furnishing-packages/', '/markets/tacoma-wa.html'):
     reviewed_dates[ORIGIN + tacoma_path] = '2026-12-14'
+new_canonical_paths += ('/blog/baton-rouge-airbnb-interior-design-cost/', '/blog/baton-rouge-airbnb-furnishing-packages/')
+for baton_rouge_path in ('/blog/baton-rouge-airbnb-interior-design-cost/', '/blog/baton-rouge-airbnb-furnishing-packages/', '/markets/baton-rouge-la.html'):
+    reviewed_dates[ORIGIN + baton_rouge_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
