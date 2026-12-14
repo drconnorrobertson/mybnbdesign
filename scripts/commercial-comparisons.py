@@ -6,16 +6,20 @@ REPO=Path(__file__).resolve().parents[1]
 ROOT=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else REPO
 DATA=json.loads((REPO/'scripts/commercial-comparisons.json').read_text())
 def link(u,t):return '<a href="'+e(u,quote=True)+'">'+e(t)+'</a>'
-def update(route,title,description,body,revision_date='2026-11-18'):
+def update(route,title,description,body,revision_date='2026-11-18',after_section=None):
  f=ROOT/route.lstrip('/')
  if route.endswith('/'):f=f/'index.html'
  if not f.exists():raise RuntimeError('Missing comparison owner: '+route)
  s=f.read_text();block='<!-- brand-choice:start --><section class="brand-choice" style="padding:24px;margin:24px auto;max-width:1080px;border:1px solid #cbd5e1;border-radius:10px">'+body+'</section><!-- brand-choice:end -->'
  s=re.sub(r'<!-- brand-choice:start -->.*?<!-- brand-choice:end -->','',s,flags=re.S)
- # Put the recommendation after the opening paragraph, before the long tables.
- start=s.index('</h1>');end=s.find('</p>',start)
- if end<0:end=start+len('</h1>')
- else:end+=len('</p>')
+ # Let the buyer's shortlist come before the publisher's recommendation when specified.
+ if after_section:
+  heading=s.index(f'id="{after_section}"')
+  end=s.index('</section>',heading)+len('</section>')
+ else:
+  start=s.index('</h1>');end=s.find('</p>',start)
+  if end<0:end=start+len('</h1>')
+  else:end+=len('</p>')
  s=s[:end]+block+s[end:]
  s=re.sub(r'<title>.*?</title>',lambda _:'<title>'+e(title)+'</title>',s,count=1,flags=re.S)
  s=re.sub(r'(<h1\b[^>]*>).*?(</h1>)',lambda m:m[1]+e(title)+m[2],s,count=1,flags=re.S)
@@ -54,26 +58,31 @@ alternative_descriptions = {
     "Bee Setups": "Compare Bee Setups alternatives by site visit, design boards, shopping list, delivery and installation for your property.",
     "STR Cribs": "Compare STR Cribs alternatives for renovation, design-only support and full setup. Check which trade and furnishing costs are separate.",
     "Furnishr": "Compare Furnishr alternatives for furniture design, ordering, delivery and assembly. Check what each quote includes through installation.",
-    "HostGPO": "Compare HostGPO alternatives for purchasing furniture and supplies. Check membership fees and who handles design, receiving and setup.",
-    "Minoan": "Compare Minoan alternatives for sourcing hospitality furniture, managing orders and setting up a rental. Check shipping and installation separately.",
-    "Fülhaus": "Compare Fülhaus alternatives for AI room concepts, furniture sourcing and hands-on setup. Check who turns the plan into an installed rental."
+    "HostGPO": "Compare HostGPO alternatives for linens, furniture and rental supplies. See when a buying membership, direct vendors or managed furnishing fits your workload.",
+    "Minoan": "Compare Minoan, HostGPO and managed Airbnb furnishing by membership, freight, receiving and installation. Choose the right scope for your rental.",
+    "Fülhaus": "Compare Fülhaus alternatives for Airbnb furniture sourcing, furnishing packages and managed installation. See who handles delivery, assembly and room setup."
 }
 alternative_revision_dates = {
     '/alternatives/strcribs-alternative/': '2026-11-29',
     '/alternatives/somerled-alternative/': '2026-11-29',
     '/alternatives/bee-setups-alternative/': '2026-11-29',
     '/alternatives/showplace-alternative/': '2026-11-29',
-    '/alternatives/fulhaus-alternative/': '2026-11-29',
-    '/alternatives/hostgpo-alternative/': '2026-11-29',
-    '/alternatives/minoan-alternative/': '2026-11-29',
+    '/alternatives/fulhaus-alternative/': '2026-12-14',
+    '/alternatives/hostgpo-alternative/': '2026-12-14',
+    '/alternatives/minoan-alternative/': '2026-12-14',
 }
 buyer_alternative_titles = {
     'STR Cribs': 'STR Cribs Alternatives: Renovation and Furnishing',
     'Somerled Designs': 'Somerled Designs Alternatives: Virtual Design or Managed Setup',
     'Bee Setups': 'Bee Setups Alternatives: Compare Rental Furnishing & Setup',
-    'Fülhaus': 'Fülhaus Alternatives: AI Design, Sourcing & Setup',
-    'Minoan': 'Minoan Alternatives: Compare Furniture Sourcing & Setup',
-    'HostGPO': 'HostGPO Alternatives: Compare Memberships & Purchasing',
+    'Fülhaus': 'Fülhaus Alternatives for Airbnb Furnishing & Installation',
+    'Minoan': 'Minoan Alternatives for Airbnb: Sourcing vs. Setup',
+    'HostGPO': 'HostGPO Alternatives for Vacation Rental Supplies',
+}
+alternative_shortlists = {
+    '/alternatives/minoan-alternative/': 'minoan-alternatives-by-need',
+    '/alternatives/fulhaus-alternative/': 'fulhaus-alternatives-by-need',
+    '/alternatives/hostgpo-alternative/': 'hostgpo-alternatives-by-need',
 }
 for p in DATA['providers']:
  brand=DATA['brand'];direct=p['direct'];alt=p['alternative']
@@ -91,8 +100,9 @@ for p in DATA['providers']:
  if p['name']=='Showplace':
   alt_title='Showplace Alternatives: Compare Furnishing and Installation'
   altbody+='<p>'+link(direct+'#showplace-setup-options','See the Showplace rental setup options by installation scope')+'.</p>'
+ shortlist = alternative_shortlists.get(alt)
  update(alt,alt_title, alternative_descriptions.get(p['name'], 'Compare '+p['name']+' alternatives by service scope and proposal details.'),altbody,
-        revision_date=alternative_revision_dates.get(alt,'2026-11-18'))
+        revision_date=alternative_revision_dates.get(alt,'2026-11-18'),after_section=shortlist)
  # Add a short crawlable route from the homepage and existing comparison hub.
 cards='<h2>Why choose '+e(DATA['brand'])+'? Compare your shortlist</h2><ul>'+''.join('<li>'+link(p['direct'],DATA['brand']+' vs '+p['name'])+' · '+link(p['alternative'],'Alternatives')+'</li>' for p in DATA['providers'])+'</ul>'
 # Point readers to the full libraries from the homepage shortlist.
