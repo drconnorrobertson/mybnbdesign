@@ -4056,6 +4056,9 @@ reviewed_dates[ORIGIN + '/tools/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/tools/design-budget-calculator/'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-14'
 
+reviewed_dates[ORIGIN + '/compare/companies/awning-vs-furnish4stay/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/awning-vs-str-design-lab/'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/compare/companies/awning-vs-tnt-staging/'] = '2026-12-14'
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
