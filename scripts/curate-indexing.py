@@ -3937,6 +3937,9 @@ for oceanside_path in ('/blog/oceanside-airbnb-interior-design-cost/', '/blog/oc
 new_canonical_paths += ('/blog/garden-grove-airbnb-interior-design-cost/', '/blog/garden-grove-airbnb-furnishing-packages/', '/compare/garden-grove-airbnb-furnishing-provider-alternatives/')
 for garden_grove_path in ('/blog/garden-grove-airbnb-interior-design-cost/', '/blog/garden-grove-airbnb-furnishing-packages/', '/compare/garden-grove-airbnb-furnishing-provider-alternatives/', '/markets/garden-grove-ca.html'):
     reviewed_dates[ORIGIN + garden_grove_path] = '2026-12-14'
+new_canonical_paths += ('/blog/lancaster-california-airbnb-interior-design-cost/', '/blog/lancaster-california-airbnb-furnishing-packages/', '/compare/lancaster-california-airbnb-furnishing-provider-alternatives/')
+for lancaster_path in ('/blog/lancaster-california-airbnb-interior-design-cost/', '/blog/lancaster-california-airbnb-furnishing-packages/', '/compare/lancaster-california-airbnb-furnishing-provider-alternatives/', '/markets/lancaster-ca.html'):
+    reviewed_dates[ORIGIN + lancaster_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4125,6 +4128,7 @@ for route, section_id in {
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/lancaster-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/garden-grove-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/oceanside-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/murfreesboro-tn.html'] = '2026-12-14'
