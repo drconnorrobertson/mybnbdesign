@@ -4149,6 +4149,7 @@ new_canonical_paths += ('/blog/lansing-mi-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/tyler-tx-airbnb-interior-design-cost/', '/blog/tyler-tx-airbnb-furnishing-packages/', '/compare/tyler-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/miami-gardens-fl-airbnb-interior-design-cost/', '/blog/miami-gardens-fl-airbnb-furnishing-packages/', '/compare/miami-gardens-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/everett-wa-airbnb-interior-design-cost/', '/blog/everett-wa-airbnb-furnishing-packages/', '/compare/everett-wa-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/allen-tx-airbnb-interior-design-cost/', '/blog/allen-tx-airbnb-furnishing-packages/', '/compare/allen-tx-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5171,6 +5172,9 @@ for city_buyer_path in ('/blog/miami-gardens-fl-airbnb-interior-design-cost/', '
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/everett-wa-airbnb-interior-design-cost/', '/blog/everett-wa-airbnb-furnishing-packages/', '/compare/everett-wa-airbnb-furnishing-provider-alternatives/', '/markets/everett-wa.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/allen-tx-airbnb-interior-design-cost/', '/blog/allen-tx-airbnb-furnishing-packages/', '/compare/allen-tx-airbnb-furnishing-provider-alternatives/', '/markets/allen-tx.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
