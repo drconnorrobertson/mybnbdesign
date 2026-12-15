@@ -68,6 +68,7 @@ for key, c in CATEGORIES.items():
 NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 ET.register_namespace('', NS)
 reviewed_dates = {ORIGIN + '/learn/reference/' + key + '/': '2026-10-19' for key in EDITORIAL}
+reviewed_dates[ORIGIN + '/blog/best-lighting-for-airbnb/'] = '2026-12-15'
 reviewed_dates.update({ORIGIN + path: '2026-11-28' for path in (
     '/markets/big-bear-ca.html',
     '/markets/breckenridge-co.html',
