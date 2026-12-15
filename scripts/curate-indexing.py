@@ -4075,6 +4075,7 @@ new_canonical_paths += ('/compare/toledo-airbnb-furnishing-provider-alternatives
 new_canonical_paths += ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/compare/garland-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/companies/str-cribs-vs-anna-le-pley-taylor/',)
 new_canonical_paths += ('/compare/frisco-airbnb-furnishing-provider-alternatives/', '/compare/cape-coral-airbnb-furnishing-provider-alternatives/', '/compare/mckinney-airbnb-furnishing-provider-alternatives/', '/compare/huntsville-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/reviews/colormybnb-reviews/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4867,6 +4868,9 @@ reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-anna-le-pley-taylor/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-colormybnb/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/lake-worth-beach-fl.html'] = '2026-12-15'
+
+for colormybnb_review_path in ('/reviews/colormybnb-reviews/', '/reviews/', '/compare/colormybnb-pricing/', '/alternatives/colormybnb-alternative/'):
+    reviewed_dates[ORIGIN + colormybnb_review_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
