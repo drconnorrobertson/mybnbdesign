@@ -4172,6 +4172,7 @@ new_canonical_paths += ('/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boy
 new_canonical_paths += ('/compare/vista-ca-airbnb-furnishing-provider-alternatives/', '/compare/boynton-beach-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/companies/colormybnb-vs-schieck-spaces/',)
 new_canonical_paths += ('/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/')
+new_canonical_paths += ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5272,6 +5273,9 @@ for city_buyer_path in ('/compare/vista-ca-airbnb-furnishing-provider-alternativ
 reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-schieck-spaces/'] = '2026-12-15'
 
 for city_buyer_path in ('/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/', '/markets/rogers-ar.html', '/markets/ofallon-mo.html'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/', '/markets/rogers-ar.html', '/markets/ofallon-mo.html', '/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
