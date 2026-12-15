@@ -4167,6 +4167,7 @@ new_canonical_paths += ('/compare/lees-summit-mo-airbnb-furnishing-provider-alte
 new_canonical_paths += ('/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-interior-design-cost/')
 new_canonical_paths += ('/compare/sugar-land-tx-airbnb-furnishing-provider-alternatives/', '/compare/spokane-valley-wa-airbnb-furnishing-provider-alternatives/', '/blog/fayetteville-ar-airbnb-furnishing-packages/')
 new_canonical_paths += ('/compare/fayetteville-ar-airbnb-furnishing-provider-alternatives/', '/blog/lees-summit-mo-airbnb-furnishing-packages/', '/blog/lakewood-ca-furnished-rental-interior-design-cost/')
+new_canonical_paths += ('/blog/vista-ca-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/lakewood-ca-furnished-rental-furnishing-packages/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5250,6 +5251,9 @@ for city_buyer_path in ('/compare/sugar-land-tx-airbnb-furnishing-provider-alter
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/compare/fayetteville-ar-airbnb-furnishing-provider-alternatives/', '/blog/lees-summit-mo-airbnb-furnishing-packages/', '/blog/lakewood-ca-furnished-rental-interior-design-cost/', '/markets/fayetteville-ar.html', '/markets/lees-summit-mo.html', '/markets/lakewood-ca.html', '/blog/fayetteville-ar-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/vista-ca-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/lakewood-ca-furnished-rental-furnishing-packages/', '/markets/vista-ca.html', '/markets/boynton-beach-fl.html', '/markets/lakewood-ca.html', '/blog/lakewood-ca-furnished-rental-interior-design-cost/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
