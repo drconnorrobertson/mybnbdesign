@@ -4157,6 +4157,7 @@ new_canonical_paths += ('/blog/sparks-nv-airbnb-interior-design-cost/', '/blog/s
 new_canonical_paths += ('/blog/gresham-or-airbnb-interior-design-cost/', '/blog/gresham-or-airbnb-furnishing-packages/', '/compare/gresham-or-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/santa-maria-ca-airbnb-interior-design-cost/', '/blog/santa-maria-ca-airbnb-furnishing-packages/', '/compare/santa-maria-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/hillsboro-or-airbnb-interior-design-cost/', '/blog/hillsboro-or-airbnb-furnishing-packages/', '/compare/hillsboro-or-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/davie-fl-airbnb-interior-design-cost/', '/blog/davie-fl-airbnb-furnishing-packages/', '/compare/davie-fl-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5203,6 +5204,9 @@ for city_buyer_path in ('/blog/santa-maria-ca-airbnb-interior-design-cost/', '/b
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/hillsboro-or-airbnb-interior-design-cost/', '/blog/hillsboro-or-airbnb-furnishing-packages/', '/compare/hillsboro-or-airbnb-furnishing-provider-alternatives/', '/markets/hillsboro-or.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/davie-fl-airbnb-interior-design-cost/', '/blog/davie-fl-airbnb-furnishing-packages/', '/compare/davie-fl-airbnb-furnishing-provider-alternatives/', '/markets/davie-fl.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
