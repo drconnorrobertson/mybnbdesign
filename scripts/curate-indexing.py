@@ -3880,6 +3880,9 @@ for chattanooga_path in ('/blog/chattanooga-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/brownsville-airbnb-interior-design-cost/', '/blog/brownsville-airbnb-furnishing-packages/', '/compare/brownsville-airbnb-furnishing-provider-alternatives/')
 for brownsville_path in ('/blog/brownsville-airbnb-interior-design-cost/', '/blog/brownsville-airbnb-furnishing-packages/', '/compare/brownsville-airbnb-furnishing-provider-alternatives/', '/markets/brownsville-tx.html'):
     reviewed_dates[ORIGIN + brownsville_path] = '2026-12-14'
+new_canonical_paths += ('/blog/huntington-beach-airbnb-interior-design-cost/', '/blog/huntington-beach-airbnb-furnishing-packages/', '/compare/huntington-beach-airbnb-furnishing-provider-alternatives/')
+for huntington_beach_path in ('/blog/huntington-beach-airbnb-interior-design-cost/', '/blog/huntington-beach-airbnb-furnishing-packages/', '/compare/huntington-beach-airbnb-furnishing-provider-alternatives/', '/markets/huntington-beach-ca.html'):
+    reviewed_dates[ORIGIN + huntington_beach_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
