@@ -4182,6 +4182,7 @@ new_canonical_paths += ('/blog/panama-city-beach-fl-airbnb-interior-design-cost/
 new_canonical_paths += ('/blog/panama-city-beach-fl-airbnb-furnishing-packages/', '/compare/panama-city-beach-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/breckenridge-co-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/breckenridge-co-airbnb-furnishing-packages/', '/compare/breckenridge-co-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/st-augustine-fl-airbnb-interior-design-cost/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5327,6 +5328,9 @@ for install_purchase_path in ('/blog/breckenridge-co-airbnb-interior-design-cost
 
 for breck_buyer_path in ('/blog/breckenridge-co-airbnb-furnishing-packages/', '/compare/breckenridge-co-airbnb-furnishing-provider-alternatives/', '/markets/breckenridge-co.html', '/blog/breckenridge-co-airbnb-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + breck_buyer_path] = '2026-12-15'
+
+for rental_purchase_path in ('/blog/st-augustine-fl-airbnb-interior-design-cost/', '/markets/st-augustine-fl.html', '/compare/str-design-studio/', '/blog/', '/compare/'):
+    reviewed_dates[ORIGIN + rental_purchase_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
