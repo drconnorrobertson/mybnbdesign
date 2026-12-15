@@ -3865,6 +3865,9 @@ for peoria_path in ('/blog/peoria-arizona-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/mobile-alabama-airbnb-interior-design-cost/', '/blog/mobile-alabama-airbnb-furnishing-packages/', '/compare/mobile-alabama-airbnb-furnishing-provider-alternatives/')
 for mobile_path in ('/blog/mobile-alabama-airbnb-interior-design-cost/', '/blog/mobile-alabama-airbnb-furnishing-packages/', '/compare/mobile-alabama-airbnb-furnishing-provider-alternatives/', '/markets/mobile-al.html'):
     reviewed_dates[ORIGIN + mobile_path] = '2026-12-14'
+new_canonical_paths += ('/blog/vancouver-washington-airbnb-interior-design-cost/', '/blog/vancouver-washington-airbnb-furnishing-packages/', '/compare/vancouver-washington-airbnb-furnishing-provider-alternatives/')
+for vancouver_path in ('/blog/vancouver-washington-airbnb-interior-design-cost/', '/blog/vancouver-washington-airbnb-furnishing-packages/', '/compare/vancouver-washington-airbnb-furnishing-provider-alternatives/', '/markets/vancouver-wa.html'):
+    reviewed_dates[ORIGIN + vancouver_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
