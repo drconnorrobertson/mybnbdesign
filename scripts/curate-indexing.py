@@ -3916,6 +3916,9 @@ for eugene_path in ('/blog/eugene-airbnb-interior-design-cost/', '/blog/eugene-a
 new_canonical_paths += ('/blog/rancho-cucamonga-airbnb-interior-design-cost/', '/blog/rancho-cucamonga-airbnb-furnishing-packages/', '/compare/rancho-cucamonga-airbnb-furnishing-provider-alternatives/')
 for rancho_cucamonga_path in ('/blog/rancho-cucamonga-airbnb-interior-design-cost/', '/blog/rancho-cucamonga-airbnb-furnishing-packages/', '/compare/rancho-cucamonga-airbnb-furnishing-provider-alternatives/', '/markets/rancho-cucamonga-ca.html'):
     reviewed_dates[ORIGIN + rancho_cucamonga_path] = '2026-12-14'
+new_canonical_paths += ('/blog/pembroke-pines-airbnb-interior-design-cost/', '/blog/pembroke-pines-airbnb-furnishing-packages/', '/compare/pembroke-pines-airbnb-furnishing-provider-alternatives/')
+for pembroke_pines_path in ('/blog/pembroke-pines-airbnb-interior-design-cost/', '/blog/pembroke-pines-airbnb-furnishing-packages/', '/compare/pembroke-pines-airbnb-furnishing-provider-alternatives/', '/markets/pembroke-pines-fl.html'):
+    reviewed_dates[ORIGIN + pembroke_pines_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4104,6 +4107,7 @@ for route, section_id in {
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/pembroke-pines-fl.html'] = '2026-12-14'
 
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
