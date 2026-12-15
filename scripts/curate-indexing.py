@@ -4122,6 +4122,7 @@ new_canonical_paths += ('/blog/lafayette-la-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/concord-ca-furnished-rental-interior-design-cost/', '/blog/concord-ca-furnished-rental-furnishing-packages/', '/compare/concord-ca-furnished-rental-provider-alternatives/', '/blog/arvada-co-airbnb-interior-design-cost/', '/blog/arvada-co-airbnb-furnishing-packages/', '/compare/arvada-co-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/odessa-tx-airbnb-furnishing-packages/', '/compare/odessa-tx-airbnb-furnishing-provider-alternatives/', '/blog/cambridge-ma-airbnb-interior-design-cost/', '/blog/cambridge-ma-airbnb-furnishing-packages/', '/compare/cambridge-ma-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/new-braunfels-tx-airbnb-interior-design-cost/', '/blog/new-braunfels-tx-airbnb-furnishing-packages/', '/compare/new-braunfels-tx-airbnb-furnishing-provider-alternatives/', '/blog/fairfield-ca-furnished-rental-interior-design-cost/', '/blog/fairfield-ca-furnished-rental-furnishing-packages/', '/compare/fairfield-ca-furnished-rental-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5063,6 +5064,9 @@ for city_buyer_path in ('/blog/concord-ca-furnished-rental-interior-design-cost/
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/odessa-tx-airbnb-furnishing-packages/', '/compare/odessa-tx-airbnb-furnishing-provider-alternatives/', '/blog/cambridge-ma-airbnb-interior-design-cost/', '/blog/cambridge-ma-airbnb-furnishing-packages/', '/compare/cambridge-ma-airbnb-furnishing-provider-alternatives/', '/markets/odessa-tx.html', '/markets/cambridge-ma.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/new-braunfels-tx-airbnb-interior-design-cost/', '/blog/new-braunfels-tx-airbnb-furnishing-packages/', '/compare/new-braunfels-tx-airbnb-furnishing-provider-alternatives/', '/blog/fairfield-ca-furnished-rental-interior-design-cost/', '/blog/fairfield-ca-furnished-rental-furnishing-packages/', '/compare/fairfield-ca-furnished-rental-provider-alternatives/', '/markets/new-braunfels-tx.html', '/markets/fairfield-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
