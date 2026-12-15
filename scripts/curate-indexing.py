@@ -4120,6 +4120,7 @@ new_canonical_paths += ('/blog/broken-arrow-ok-airbnb-interior-design-cost/', '/
 new_canonical_paths += ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/blog/simi-valley-ca-airbnb-furnishing-packages/', '/compare/simi-valley-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/lafayette-la-airbnb-interior-design-cost/', '/blog/lafayette-la-airbnb-furnishing-packages/', '/compare/lafayette-la-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/concord-ca-furnished-rental-interior-design-cost/', '/blog/concord-ca-furnished-rental-furnishing-packages/', '/compare/concord-ca-furnished-rental-provider-alternatives/', '/blog/arvada-co-airbnb-interior-design-cost/', '/blog/arvada-co-airbnb-furnishing-packages/', '/compare/arvada-co-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5057,6 +5058,9 @@ for lafayette_buyer_path in ('/blog/lafayette-la-airbnb-interior-design-cost/', 
 for vallejo_buyer_path in ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/', '/markets/vallejo-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + vallejo_buyer_path] = '2026-12-15'
 
+for city_buyer_path in ('/blog/concord-ca-furnished-rental-interior-design-cost/', '/blog/concord-ca-furnished-rental-furnishing-packages/', '/compare/concord-ca-furnished-rental-provider-alternatives/', '/blog/arvada-co-airbnb-interior-design-cost/', '/blog/arvada-co-airbnb-furnishing-packages/', '/compare/arvada-co-airbnb-furnishing-provider-alternatives/', '/markets/concord-ca.html', '/markets/arvada-co.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
@@ -5079,7 +5083,7 @@ if comparison_hub.is_file():
     hub_html = comparison_hub.read_text(encoding='utf-8')
     directory_start = '<!-- city-provider-directory:start -->'
     directory_end = '<!-- city-provider-directory:end -->'
-    city_suffix = '-airbnb-furnishing-provider-alternatives/'
+    city_suffix = r'-(?:airbnb-furnishing|furnished-rental)-provider-alternatives/'
     city_links = []
     for loc in ET.parse(primary_sitemap).getroot().findall('./{*}url/{*}loc'):
         path = loc.text.removeprefix(ORIGIN)
