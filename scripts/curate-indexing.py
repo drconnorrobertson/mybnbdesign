@@ -5275,7 +5275,7 @@ reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-schieck-spaces/'] = '2
 for city_buyer_path in ('/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/', '/markets/rogers-ar.html', '/markets/ofallon-mo.html'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
-for city_buyer_path in ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/', '/markets/rogers-ar.html', '/markets/ofallon-mo.html', '/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/'):
+for city_buyer_path in ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/', '/markets/rogers-ar.html', '/markets/ofallon-mo.html', '/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
