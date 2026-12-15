@@ -4103,6 +4103,8 @@ for route, section_id in {
             '/markets/carrollton-tx.html',
         } else '2026-12-10'
 
+reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+
 reviewed_dates[ORIGIN + '/markets/new-york-ny.html'] = '2026-12-11'
 
 reviewed_dates[ORIGIN + '/markets/boston-ma.html'] = '2026-12-11'
