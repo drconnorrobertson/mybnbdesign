@@ -4121,6 +4121,7 @@ new_canonical_paths += ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/lafayette-la-airbnb-interior-design-cost/', '/blog/lafayette-la-airbnb-furnishing-packages/', '/compare/lafayette-la-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/concord-ca-furnished-rental-interior-design-cost/', '/blog/concord-ca-furnished-rental-furnishing-packages/', '/compare/concord-ca-furnished-rental-provider-alternatives/', '/blog/arvada-co-airbnb-interior-design-cost/', '/blog/arvada-co-airbnb-furnishing-packages/', '/compare/arvada-co-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/odessa-tx-airbnb-furnishing-packages/', '/compare/odessa-tx-airbnb-furnishing-provider-alternatives/', '/blog/cambridge-ma-airbnb-interior-design-cost/', '/blog/cambridge-ma-airbnb-furnishing-packages/', '/compare/cambridge-ma-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5059,6 +5060,9 @@ for vallejo_buyer_path in ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/bl
     reviewed_dates[ORIGIN + vallejo_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/concord-ca-furnished-rental-interior-design-cost/', '/blog/concord-ca-furnished-rental-furnishing-packages/', '/compare/concord-ca-furnished-rental-provider-alternatives/', '/blog/arvada-co-airbnb-interior-design-cost/', '/blog/arvada-co-airbnb-furnishing-packages/', '/compare/arvada-co-airbnb-furnishing-provider-alternatives/', '/markets/concord-ca.html', '/markets/arvada-co.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/odessa-tx-airbnb-furnishing-packages/', '/compare/odessa-tx-airbnb-furnishing-provider-alternatives/', '/blog/cambridge-ma-airbnb-interior-design-cost/', '/blog/cambridge-ma-airbnb-furnishing-packages/', '/compare/cambridge-ma-airbnb-furnishing-provider-alternatives/', '/markets/odessa-tx.html', '/markets/cambridge-ma.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
