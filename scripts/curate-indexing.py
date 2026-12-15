@@ -4108,6 +4108,8 @@ new_canonical_paths += ('/blog/norman-ok-airbnb-interior-design-cost/', '/blog/n
 new_canonical_paths += ('/blog/pearland-tx-airbnb-interior-design-cost/', '/blog/pearland-tx-airbnb-furnishing-packages/', '/compare/pearland-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/clovis-ca-airbnb-interior-design-cost/', '/blog/clovis-ca-airbnb-furnishing-packages/', '/compare/clovis-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/north-charleston-sc-airbnb-interior-design-cost/', '/blog/north-charleston-sc-airbnb-furnishing-packages/', '/compare/north-charleston-sc-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/athens-ga-airbnb-interior-design-cost/', '/blog/athens-ga-airbnb-furnishing-packages/', '/compare/athens-ga-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/college-station-tx-airbnb-interior-design-cost/', '/blog/college-station-tx-airbnb-furnishing-packages/', '/compare/college-station-tx-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5004,6 +5006,12 @@ for clovis_buyer_path in ('/blog/clovis-ca-airbnb-interior-design-cost/', '/blog
 
 for north_charleston_buyer_path in ('/blog/north-charleston-sc-airbnb-interior-design-cost/', '/blog/north-charleston-sc-airbnb-furnishing-packages/', '/compare/north-charleston-sc-airbnb-furnishing-provider-alternatives/', '/markets/north-charleston-sc.html', '/compare/'):
     reviewed_dates[ORIGIN + north_charleston_buyer_path] = '2026-12-15'
+
+for athens_buyer_path in ('/blog/athens-ga-airbnb-interior-design-cost/', '/blog/athens-ga-airbnb-furnishing-packages/', '/compare/athens-ga-airbnb-furnishing-provider-alternatives/', '/markets/athens-ga.html', '/compare/'):
+    reviewed_dates[ORIGIN + athens_buyer_path] = '2026-12-15'
+
+for college_station_buyer_path in ('/blog/college-station-tx-airbnb-interior-design-cost/', '/blog/college-station-tx-airbnb-furnishing-packages/', '/compare/college-station-tx-airbnb-furnishing-provider-alternatives/', '/markets/college-station-tx.html', '/compare/'):
+    reviewed_dates[ORIGIN + college_station_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
