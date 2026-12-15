@@ -4056,6 +4056,7 @@ for victorville_path in ('/blog/victorville-airbnb-interior-design-cost/', '/blo
     reviewed_dates[ORIGIN + victorville_path] = '2026-12-15'
 new_canonical_paths += ('/compare/norfolk-airbnb-furnishing-provider-alternatives/', '/compare/hialeah-airbnb-furnishing-provider-alternatives/', '/compare/tacoma-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/santa-clarita-airbnb-furnishing-provider-alternatives/', '/compare/baton-rouge-airbnb-furnishing-provider-alternatives/', '/compare/glendale-airbnb-furnishing-provider-alternatives/', '/compare/aurora-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/glendale-ca-airbnb-interior-design-cost/', '/blog/glendale-ca-airbnb-furnishing-packages/', '/blog/aurora-il-airbnb-interior-design-cost/', '/blog/aurora-il-airbnb-furnishing-packages/', '/blog/kansas-city-ks-airbnb-interior-design-cost/', '/blog/kansas-city-ks-airbnb-furnishing-packages/', '/compare/kansas-city-ks-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4806,6 +4807,9 @@ for guide, hub, city in city_service_backlinks:
 
 for city_link_repair_path in ('/markets/salt-lake-city-ut.html', '/blog/salt-lake-city-airbnb-interior-design-cost/', '/markets/birmingham-al.html', '/blog/birmingham-airbnb-interior-design-cost/', '/markets/fort-lauderdale-fl.html', '/blog/fort-lauderdale-airbnb-interior-design-cost/', '/blog/fort-lauderdale-airbnb-furnishing-packages/', '/compare/fort-lauderdale-airbnb-furnishing-provider-alternatives/', '/markets/charleston-sc.html', '/blog/charleston-airbnb-interior-design-cost/', '/blog/charleston-airbnb-furnishing-packages/', '/compare/charleston-airbnb-furnishing-provider-alternatives/', '/blog/glendale-airbnb-interior-design-cost/', '/blog/glendale-airbnb-furnishing-packages/', '/compare/glendale-airbnb-furnishing-provider-alternatives/', '/blog/aurora-airbnb-interior-design-cost/', '/blog/aurora-airbnb-furnishing-packages/', '/compare/aurora-airbnb-furnishing-provider-alternatives/'):
     reviewed_dates[ORIGIN + city_link_repair_path] = '2026-12-15'
+
+for state_specific_guide_path in ('/compare/glendale-airbnb-furnishing-provider-alternatives/', '/markets/glendale-ca.html', '/blog/glendale-ca-airbnb-interior-design-cost/', '/blog/glendale-ca-airbnb-furnishing-packages/', '/compare/aurora-airbnb-furnishing-provider-alternatives/', '/markets/aurora-il.html', '/blog/aurora-il-airbnb-interior-design-cost/', '/blog/aurora-il-airbnb-furnishing-packages/', '/compare/kansas-city-ks-airbnb-furnishing-provider-alternatives/', '/markets/kansas-city-ks.html', '/blog/kansas-city-ks-airbnb-interior-design-cost/', '/blog/kansas-city-ks-airbnb-furnishing-packages/', '/blog/glendale-airbnb-interior-design-cost/', '/blog/glendale-airbnb-furnishing-packages/', '/blog/aurora-airbnb-interior-design-cost/', '/blog/aurora-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + state_specific_guide_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
