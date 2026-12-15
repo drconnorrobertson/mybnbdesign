@@ -4073,6 +4073,7 @@ new_canonical_paths += ('/compare/chula-vista-airbnb-furnishing-provider-alterna
 new_canonical_paths += ('/compare/laredo-airbnb-furnishing-provider-alternatives/', '/compare/port-st-lucie-airbnb-furnishing-provider-alternatives/', '/compare/st-petersburg-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/compare/garland-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/companies/str-cribs-vs-anna-le-pley-taylor/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
