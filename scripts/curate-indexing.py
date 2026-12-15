@@ -4072,6 +4072,8 @@ new_canonical_paths += ('/compare/anchorage-airbnb-furnishing-provider-alternati
 new_canonical_paths += ('/compare/chula-vista-airbnb-furnishing-provider-alternatives/', '/compare/fort-wayne-airbnb-furnishing-provider-alternatives/', '/compare/lubbock-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/laredo-airbnb-furnishing-provider-alternatives/', '/compare/port-st-lucie-airbnb-furnishing-provider-alternatives/', '/compare/st-petersburg-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/compare/garland-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/companies/str-cribs-vs-anna-le-pley-taylor/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4855,8 +4857,11 @@ for fourteenth_priority_provider_path in ('/compare/laredo-airbnb-furnishing-pro
     reviewed_dates[ORIGIN + fourteenth_priority_provider_path] = '2026-12-15'
 for fifteenth_priority_provider_path in ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/markets/toledo-oh.html', '/blog/toledo-airbnb-interior-design-cost/', '/blog/toledo-airbnb-furnishing-packages/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/markets/glendale-az.html', '/blog/glendale-airbnb-interior-design-cost/', '/blog/glendale-airbnb-furnishing-packages/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/', '/markets/winston-salem-nc.html', '/blog/winston-salem-airbnb-interior-design-cost/', '/blog/winston-salem-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + fifteenth_priority_provider_path] = '2026-12-15'
+for sixteenth_priority_provider_path in ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/markets/irving-tx.html', '/blog/irving-airbnb-interior-design-cost/', '/blog/irving-airbnb-furnishing-packages/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/markets/chesapeake-va.html', '/blog/chesapeake-airbnb-interior-design-cost/', '/blog/chesapeake-airbnb-furnishing-packages/', '/compare/garland-airbnb-furnishing-provider-alternatives/', '/markets/garland-tx.html', '/blog/garland-airbnb-interior-design-cost/', '/blog/garland-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + sixteenth_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-anna-le-pley-taylor/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-colormybnb/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/lake-worth-beach-fl.html'] = '2026-12-15'
 
