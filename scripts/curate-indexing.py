@@ -3940,6 +3940,9 @@ for garden_grove_path in ('/blog/garden-grove-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/lancaster-california-airbnb-interior-design-cost/', '/blog/lancaster-california-airbnb-furnishing-packages/', '/compare/lancaster-california-airbnb-furnishing-provider-alternatives/')
 for lancaster_path in ('/blog/lancaster-california-airbnb-interior-design-cost/', '/blog/lancaster-california-airbnb-furnishing-packages/', '/compare/lancaster-california-airbnb-furnishing-provider-alternatives/', '/markets/lancaster-ca.html'):
     reviewed_dates[ORIGIN + lancaster_path] = '2026-12-14'
+new_canonical_paths += ('/blog/springfield-missouri-airbnb-interior-design-cost/', '/blog/springfield-missouri-airbnb-furnishing-packages/', '/compare/springfield-missouri-airbnb-furnishing-provider-alternatives/')
+for springfield_path in ('/blog/springfield-missouri-airbnb-interior-design-cost/', '/blog/springfield-missouri-airbnb-furnishing-packages/', '/compare/springfield-missouri-airbnb-furnishing-provider-alternatives/', '/markets/springfield-mo.html'):
+    reviewed_dates[ORIGIN + springfield_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4128,6 +4131,7 @@ for route, section_id in {
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/springfield-mo.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/lancaster-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/garden-grove-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/oceanside-ca.html'] = '2026-12-14'
