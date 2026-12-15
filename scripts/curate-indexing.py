@@ -3946,6 +3946,9 @@ for springfield_path in ('/blog/springfield-missouri-airbnb-interior-design-cost
 new_canonical_paths += ('/blog/denton-airbnb-interior-design-cost/', '/blog/denton-airbnb-furnishing-packages/', '/compare/denton-airbnb-furnishing-provider-alternatives/')
 for denton_path in ('/blog/denton-airbnb-interior-design-cost/', '/blog/denton-airbnb-furnishing-packages/', '/compare/denton-airbnb-furnishing-provider-alternatives/', '/markets/denton-tx.html'):
     reviewed_dates[ORIGIN + denton_path] = '2026-12-14'
+new_canonical_paths += ('/blog/roseville-airbnb-interior-design-cost/', '/blog/roseville-airbnb-furnishing-packages/', '/compare/roseville-airbnb-furnishing-provider-alternatives/')
+for roseville_path in ('/blog/roseville-airbnb-interior-design-cost/', '/blog/roseville-airbnb-furnishing-packages/', '/compare/roseville-airbnb-furnishing-provider-alternatives/', '/markets/roseville-ca.html'):
+    reviewed_dates[ORIGIN + roseville_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4134,6 +4137,7 @@ for route, section_id in {
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/roseville-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/denton-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/springfield-mo.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/lancaster-ca.html'] = '2026-12-14'
