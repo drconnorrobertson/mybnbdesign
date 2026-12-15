@@ -4066,6 +4066,7 @@ new_canonical_paths += ('/compare/arlington-airbnb-furnishing-provider-alternati
 new_canonical_paths += ('/compare/honolulu-airbnb-furnishing-provider-alternatives/', '/compare/lexington-airbnb-furnishing-provider-alternatives/', '/compare/stockton-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/newark-airbnb-furnishing-provider-alternatives/', '/compare/riverside-airbnb-furnishing-provider-alternatives/', '/compare/irvine-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/corpus-christi-airbnb-furnishing-provider-alternatives/', '/compare/santa-ana-airbnb-furnishing-provider-alternatives/', '/compare/greensboro-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/st-paul-airbnb-furnishing-provider-alternatives/', '/compare/jersey-city-airbnb-furnishing-provider-alternatives/', '/compare/lincoln-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4837,6 +4838,8 @@ for eighth_priority_provider_path in ('/compare/newark-airbnb-furnishing-provide
     reviewed_dates[ORIGIN + eighth_priority_provider_path] = '2026-12-15'
 for ninth_priority_provider_path in ('/compare/corpus-christi-airbnb-furnishing-provider-alternatives/', '/markets/corpus-christi-tx.html', '/blog/corpus-christi-airbnb-interior-design-cost/', '/blog/corpus-christi-airbnb-furnishing-packages/', '/compare/santa-ana-airbnb-furnishing-provider-alternatives/', '/markets/santa-ana-ca.html', '/blog/santa-ana-airbnb-interior-design-cost/', '/blog/santa-ana-airbnb-furnishing-packages/', '/compare/greensboro-airbnb-furnishing-provider-alternatives/', '/markets/greensboro-nc.html', '/blog/greensboro-airbnb-interior-design-cost/', '/blog/greensboro-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + ninth_priority_provider_path] = '2026-12-15'
+for tenth_priority_provider_path in ('/compare/st-paul-airbnb-furnishing-provider-alternatives/', '/markets/st-paul-mn.html', '/blog/st-paul-airbnb-interior-design-cost/', '/blog/st-paul-airbnb-furnishing-packages/', '/compare/jersey-city-airbnb-furnishing-provider-alternatives/', '/markets/jersey-city-nj.html', '/blog/jersey-city-airbnb-interior-design-cost/', '/blog/jersey-city-airbnb-furnishing-packages/', '/compare/lincoln-airbnb-furnishing-provider-alternatives/', '/markets/lincoln-ne.html', '/blog/lincoln-airbnb-interior-design-cost/', '/blog/lincoln-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + tenth_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 
