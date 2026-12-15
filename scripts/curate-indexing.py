@@ -4024,6 +4024,9 @@ for waco_path in ('/blog/waco-airbnb-interior-design-cost/', '/blog/waco-airbnb-
 new_canonical_paths += ('/blog/thornton-airbnb-interior-design-cost/', '/blog/thornton-airbnb-furnishing-packages/', '/compare/thornton-airbnb-furnishing-provider-alternatives/')
 for thornton_path in ('/blog/thornton-airbnb-interior-design-cost/', '/blog/thornton-airbnb-furnishing-packages/', '/compare/thornton-airbnb-furnishing-provider-alternatives/', '/markets/thornton-co.html'):
     reviewed_dates[ORIGIN + thornton_path] = '2026-12-14'
+new_canonical_paths += ('/blog/midland-airbnb-interior-design-cost/', '/blog/midland-airbnb-furnishing-packages/', '/compare/midland-airbnb-furnishing-provider-alternatives/')
+for midland_path in ('/blog/midland-airbnb-interior-design-cost/', '/blog/midland-airbnb-furnishing-packages/', '/compare/midland-airbnb-furnishing-provider-alternatives/', '/markets/midland-tx.html'):
+    reviewed_dates[ORIGIN + midland_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4232,6 +4235,7 @@ reviewed_dates[ORIGIN + '/markets/palm-bay-fl.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/pomona-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/waco-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/thornton-co.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/midland-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/alexandria-va.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/corona-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/paterson-nj.html'] = '2026-12-14'
