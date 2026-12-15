@@ -4804,6 +4804,9 @@ for guide, hub, city in city_service_backlinks:
         f'<a href="{hub}">{escape(city)} vacation rental design service</a>.</p>',
     )
 
+for city_link_repair_path in ('/markets/salt-lake-city-ut.html', '/blog/salt-lake-city-airbnb-interior-design-cost/', '/markets/birmingham-al.html', '/blog/birmingham-airbnb-interior-design-cost/', '/markets/fort-lauderdale-fl.html', '/blog/fort-lauderdale-airbnb-interior-design-cost/', '/blog/fort-lauderdale-airbnb-furnishing-packages/', '/compare/fort-lauderdale-airbnb-furnishing-provider-alternatives/', '/markets/charleston-sc.html', '/blog/charleston-airbnb-interior-design-cost/', '/blog/charleston-airbnb-furnishing-packages/', '/compare/charleston-airbnb-furnishing-provider-alternatives/', '/blog/glendale-airbnb-interior-design-cost/', '/blog/glendale-airbnb-furnishing-packages/', '/compare/glendale-airbnb-furnishing-provider-alternatives/', '/blog/aurora-airbnb-interior-design-cost/', '/blog/aurora-airbnb-furnishing-packages/', '/compare/aurora-airbnb-furnishing-provider-alternatives/'):
+    reviewed_dates[ORIGIN + city_link_repair_path] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
