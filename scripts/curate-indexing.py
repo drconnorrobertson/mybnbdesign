@@ -3847,6 +3847,9 @@ for tallahassee_path in ('/blog/tallahassee-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/overland-park-airbnb-interior-design-cost/', '/blog/overland-park-airbnb-furnishing-packages/', '/compare/overland-park-airbnb-furnishing-provider-alternatives/')
 for overland_park_path in ('/blog/overland-park-airbnb-interior-design-cost/', '/blog/overland-park-airbnb-furnishing-packages/', '/compare/overland-park-airbnb-furnishing-provider-alternatives/', '/markets/overland-park-ks.html'):
     reviewed_dates[ORIGIN + overland_park_path] = '2026-12-14'
+new_canonical_paths += ('/blog/columbus-georgia-airbnb-interior-design-cost/', '/blog/columbus-georgia-airbnb-furnishing-packages/', '/compare/columbus-georgia-airbnb-furnishing-provider-alternatives/')
+for columbus_ga_path in ('/blog/columbus-georgia-airbnb-interior-design-cost/', '/blog/columbus-georgia-airbnb-furnishing-packages/', '/compare/columbus-georgia-airbnb-furnishing-provider-alternatives/', '/markets/columbus-ga.html'):
+    reviewed_dates[ORIGIN + columbus_ga_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
