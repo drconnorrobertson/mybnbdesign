@@ -5336,6 +5336,8 @@ for rental_purchase_path in ('/blog/st-augustine-fl-airbnb-interior-design-cost/
 for augustine_buyer_path in ('/blog/st-augustine-fl-airbnb-furnishing-packages/', '/compare/st-augustine-fl-airbnb-furnishing-provider-alternatives/', '/markets/st-augustine-fl.html', '/blog/st-augustine-fl-airbnb-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + augustine_buyer_path] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/how-to-design-lake-house-for-airbnb.html'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
