@@ -4178,6 +4178,7 @@ new_canonical_paths += ('/blog/palm-springs-ca-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/compare/palm-springs-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/key-west-fl-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/key-west-fl-airbnb-furnishing-packages/', '/compare/key-west-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/panama-city-beach-fl-airbnb-interior-design-cost/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5311,6 +5312,9 @@ reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
 
 for key_west_buyer_path in ('/blog/key-west-fl-airbnb-furnishing-packages/', '/compare/key-west-fl-airbnb-furnishing-provider-alternatives/', '/markets/key-west-fl.html', '/blog/key-west-fl-airbnb-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + key_west_buyer_path] = '2026-12-15'
+
+for install_purchase_path in ('/blog/panama-city-beach-fl-airbnb-interior-design-cost/', '/markets/panama-city-beach-fl.html', '/blog/vacation-rental-furnishing-company-panama-city-beach/', '/compare/facebook-marketplace-furnishing/', '/blog/', '/compare/'):
+    reviewed_dates[ORIGIN + install_purchase_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
