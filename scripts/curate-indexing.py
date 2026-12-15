@@ -4174,6 +4174,7 @@ new_canonical_paths += ('/compare/companies/colormybnb-vs-schieck-spaces/',)
 new_canonical_paths += ('/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/rogers-ar-airbnb-furnishing-packages/', '/blog/ofallon-mo-furnished-rental-interior-design-cost/')
 new_canonical_paths += ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/')
 new_canonical_paths += ('/compare/ofallon-mo-furnished-rental-provider-alternatives/',)
+new_canonical_paths += ('/blog/palm-springs-ca-airbnb-interior-design-cost/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5287,6 +5288,9 @@ reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/blog/when-to-hire-professional-str-designer.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
+
+for city_buyer_path in ('/blog/palm-springs-ca-airbnb-interior-design-cost/', '/markets/palm-springs-ca.html', '/blog/palm-springs-airbnb-window-treatment-quote/', '/blog/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
