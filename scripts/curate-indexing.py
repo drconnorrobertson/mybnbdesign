@@ -4082,6 +4082,7 @@ new_canonical_paths += ('/blog/round-rock-tx-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/jackson-ms-airbnb-interior-design-cost/', '/blog/jackson-ms-airbnb-furnishing-packages/', '/compare/jackson-ms-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/pasadena-ca-airbnb-interior-design-cost/', '/blog/pasadena-ca-airbnb-furnishing-packages/', '/compare/pasadena-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/richmond-ca-airbnb-interior-design-cost/', '/blog/richmond-ca-airbnb-furnishing-packages/', '/compare/richmond-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/columbia-mo-airbnb-interior-design-cost/', '/blog/columbia-mo-airbnb-furnishing-packages/', '/compare/columbia-mo-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4895,6 +4896,9 @@ for pasadena_buyer_path in ('/blog/pasadena-ca-airbnb-interior-design-cost/', '/
 
 for richmond_buyer_path in ('/blog/richmond-ca-airbnb-interior-design-cost/', '/blog/richmond-ca-airbnb-furnishing-packages/', '/compare/richmond-ca-airbnb-furnishing-provider-alternatives/', '/markets/richmond-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + richmond_buyer_path] = '2026-12-15'
+
+for columbia_buyer_path in ('/blog/columbia-mo-airbnb-interior-design-cost/', '/blog/columbia-mo-airbnb-furnishing-packages/', '/compare/columbia-mo-airbnb-furnishing-provider-alternatives/', '/markets/columbia-mo.html', '/compare/'):
+    reviewed_dates[ORIGIN + columbia_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
