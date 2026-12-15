@@ -14,6 +14,12 @@ ROUTE = re.compile(
     + r'/blog/(?P<city>[a-z0-9]+(?:-[a-z0-9]+)*)-(?P<state>[a-z]{2})-'
     + r'(?:airbnb|furnished-rental)-(?P<intent>interior-design-cost|furnishing-packages)/'
 )
+# These live guides predate the state-qualified URL convention.
+LEGACY_CITY_STATES = {'eugene': 'or', 'norfolk': 'va', 'victorville': 'ca'}
+LEGACY_ROUTE = re.compile(
+    re.escape(ORIGIN) + r'/blog/(?P<city>eugene|norfolk|victorville)-'
+    r'airbnb-(?P<intent>interior-design-cost|furnishing-packages)/'
+)
 START = '<!-- city-buying-guides:start -->'
 END = '<!-- city-buying-guides:end -->'
 FILTER = '<label for="blog-filter">Find a guide</label>'
@@ -70,15 +76,17 @@ def main(out):
     cities = defaultdict(dict)
     for row in primary.getroot().findall(sitemap_tag('url')):
         url = row.findtext(sitemap_tag('loc'), default='')
-        match = ROUTE.fullmatch(url)
+        match = ROUTE.fullmatch(url) or LEGACY_ROUTE.fullmatch(url)
         if not match:
             continue
+        city = match['city']
+        state = match.groupdict().get('state') or LEGACY_CITY_STATES[city]
+        intent = match['intent']
         path = url.removeprefix(ORIGIN)
         meta = IndexMetadata()
         meta.feed((out / path.strip('/') / 'index.html').read_text())
         if meta.noindex or meta.canonical != url:
             continue
-        city, state, intent = (match[group] for group in ('city', 'state', 'intent'))
         cities[(city, state)].setdefault(intent, path)
         if url not in existing:
             entry = ET.SubElement(blog_root, sitemap_tag('url'))
