@@ -3829,6 +3829,9 @@ for des_moines_path in ('/blog/des-moines-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/grand-prairie-airbnb-interior-design-cost/', '/blog/grand-prairie-airbnb-furnishing-packages/', '/compare/grand-prairie-airbnb-furnishing-provider-alternatives/')
 for grand_prairie_path in ('/blog/grand-prairie-airbnb-interior-design-cost/', '/blog/grand-prairie-airbnb-furnishing-packages/', '/compare/grand-prairie-airbnb-furnishing-provider-alternatives/', '/markets/grand-prairie-tx.html'):
     reviewed_dates[ORIGIN + grand_prairie_path] = '2026-12-14'
+new_canonical_paths += ('/blog/fayetteville-airbnb-interior-design-cost/', '/blog/fayetteville-airbnb-furnishing-packages/', '/compare/fayetteville-airbnb-furnishing-provider-alternatives/')
+for fayetteville_path in ('/blog/fayetteville-airbnb-interior-design-cost/', '/blog/fayetteville-airbnb-furnishing-packages/', '/compare/fayetteville-airbnb-furnishing-provider-alternatives/', '/markets/fayetteville-nc.html'):
+    reviewed_dates[ORIGIN + fayetteville_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
