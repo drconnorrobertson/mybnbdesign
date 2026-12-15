@@ -53,7 +53,7 @@ def render_directory(cities):
         START,
         '<section aria-labelledby="city-buying-guides-title">',
         '<h2 id="city-buying-guides-title">Design costs and furnishing packages by city</h2>',
-        '<p>Plan an installed budget or compare what a furnishing package covers in the city where your rental is located.</p>',
+        '<p>Plan an installed budget or compare what a furnishing package covers in the city where your rental is located. To price the design work separately from furniture and installation, <a href="/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/">compare Airbnb interior designer fees</a>.</p>',
         f'<details><summary>Browse {len(cities)} cities</summary><ul>',
         *rows,
         '</ul></details></section>',

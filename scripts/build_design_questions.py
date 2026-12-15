@@ -168,9 +168,10 @@ def update_sitemap(root, dates):
 def build(root, entries):
     for entry in entries:
         if entry["slug"] == "how-much-does-an-airbnb-interior-designer-cost":
-            entry["modified"] = "2026-12-13"
+            entry["modified"] = "2026-12-15"
             example = Path(__file__).resolve().parent.parent / "content" / "designer-billable-room-quote-example.fragment"
             entry["section_fragments"] = {
+                "Put each fee on the correct line": example.with_name("designer-measurement-credit-example.fragment").read_text(encoding="utf-8"),
                 "Compare hourly and fixed fees with the same assignments": example.read_text(encoding="utf-8"),
             }
             entry["section_links"] = {
