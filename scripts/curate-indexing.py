@@ -5292,6 +5292,8 @@ reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
 for city_buyer_path in ('/blog/palm-springs-ca-airbnb-interior-design-cost/', '/markets/palm-springs-ca.html', '/blog/palm-springs-airbnb-window-treatment-quote/', '/blog/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/best-airbnb-design-companies/'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
