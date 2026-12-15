@@ -4036,6 +4036,9 @@ for columbia_path in ('/blog/columbia-airbnb-interior-design-cost/', '/blog/colu
 new_canonical_paths += ('/blog/visalia-airbnb-interior-design-cost/', '/blog/visalia-airbnb-furnishing-packages/', '/compare/visalia-airbnb-furnishing-provider-alternatives/')
 for visalia_path in ('/blog/visalia-airbnb-interior-design-cost/', '/blog/visalia-airbnb-furnishing-packages/', '/compare/visalia-airbnb-furnishing-provider-alternatives/', '/markets/visalia-ca.html'):
     reviewed_dates[ORIGIN + visalia_path] = '2026-12-15'
+new_canonical_paths += ('/blog/escondido-airbnb-interior-design-cost/', '/blog/escondido-airbnb-furnishing-packages/', '/compare/escondido-airbnb-furnishing-provider-alternatives/')
+for escondido_path in ('/blog/escondido-airbnb-interior-design-cost/', '/blog/escondido-airbnb-furnishing-packages/', '/compare/escondido-airbnb-furnishing-provider-alternatives/', '/markets/escondido-ca.html'):
+    reviewed_dates[ORIGIN + escondido_path] = '2026-12-15'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4248,6 +4251,7 @@ reviewed_dates[ORIGIN + '/markets/midland-tx.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/rockford-il.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/columbia-sc.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/visalia-ca.html'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/markets/escondido-ca.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/alexandria-va.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/corona-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/paterson-nj.html'] = '2026-12-14'
