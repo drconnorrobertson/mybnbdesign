@@ -171,6 +171,7 @@ def build(root, entries):
             entry["modified"] = "2026-12-15"
             example = Path(__file__).resolve().parent.parent / "content" / "designer-billable-room-quote-example.fragment"
             entry["section_fragments"] = {
+                "Set a rule for purchasing changes and returns": example.with_name("designer-fee-correction.fragment").read_text(encoding="utf-8"),
                 "Put each fee on the correct line": example.with_name("designer-measurement-credit-example.fragment").read_text(encoding="utf-8"),
                 "Compare hourly and fixed fees with the same assignments": example.read_text(encoding="utf-8"),
             }
