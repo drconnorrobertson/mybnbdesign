@@ -313,3 +313,46 @@ body.studio-home .hero-studio .image-note {
     transform: none;
   }
 }
+
+.premium-about .about-editorial {
+  max-width: 56rem;
+  margin-inline: auto;
+  padding: clamp(3rem, 7vw, 6rem) clamp(1.25rem, 5vw, 3rem);
+}
+
+.premium-about .about-editorial p {
+  margin-block: 1rem;
+  color: #43362c;
+  line-height: 1.75;
+}
+
+.premium-about .about-editorial a {
+  color: var(--editorial-bronze);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.premium-about .about-editorial-intro p:first-child {
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+}
+
+.premium-about .about-editorial figure {
+  margin: clamp(1.75rem, 4vw, 3rem) 0;
+}
+
+.premium-about .about-editorial figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.premium-about .about-editorial section {
+  border-top: 1px solid var(--editorial-line);
+  padding-block: clamp(1.75rem, 4vw, 3rem);
+}
+
+.premium-about .about-editorial h2 {
+  font: 400 clamp(2.15rem, 4vw, 3.3rem)/1 var(--studio-serif);
+  color: var(--editorial-ink);
+  text-wrap: balance;
+}
