@@ -4163,6 +4163,7 @@ new_canonical_paths += ('/blog/ventura-ca-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/costa-mesa-ca-furnished-rental-interior-design-cost/', '/blog/costa-mesa-ca-furnished-rental-furnishing-packages/', '/compare/costa-mesa-ca-furnished-rental-provider-alternatives/', '/blog/st-george-ut-airbnb-interior-design-cost/', '/blog/st-george-ut-airbnb-furnishing-packages/', '/compare/st-george-ut-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/centennial-co-airbnb-interior-design-cost/', '/blog/centennial-co-airbnb-furnishing-packages/', '/compare/centennial-co-airbnb-furnishing-provider-alternatives/', '/blog/downey-ca-furnished-rental-interior-design-cost/', '/blog/downey-ca-furnished-rental-furnishing-packages/', '/compare/downey-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/spokane-valley-wa-airbnb-furnishing-packages/', '/blog/sugar-land-tx-airbnb-interior-design-cost/')
+new_canonical_paths += ('/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/', '/blog/spokane-valley-wa-airbnb-interior-design-cost/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5228,6 +5229,11 @@ for city_buyer_path in ('/blog/centennial-co-airbnb-interior-design-cost/', '/bl
 
 for city_buyer_path in ('/blog/spokane-valley-wa-airbnb-furnishing-packages/', '/blog/sugar-land-tx-airbnb-interior-design-cost/', '/markets/spokane-valley-wa.html', '/markets/sugar-land-tx.html'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/', '/blog/spokane-valley-wa-airbnb-interior-design-cost/', '/markets/lees-summit-mo.html', '/markets/spokane-valley-wa.html', '/blog/spokane-valley-wa-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-enchanted-home-studio/'] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
