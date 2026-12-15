@@ -4088,6 +4088,8 @@ new_canonical_paths += ('/blog/springfield-il-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/peoria-il-airbnb-interior-design-cost/', '/blog/peoria-il-airbnb-furnishing-packages/', '/compare/peoria-il-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/stamford-ct-airbnb-interior-design-cost/', '/blog/stamford-ct-airbnb-furnishing-packages/', '/compare/stamford-ct-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/lewisville-tx-airbnb-interior-design-cost/', '/blog/lewisville-tx-airbnb-furnishing-packages/', '/compare/lewisville-tx-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/coral-springs-fl-airbnb-interior-design-cost/', '/blog/coral-springs-fl-airbnb-furnishing-packages/', '/compare/coral-springs-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/new-haven-ct-airbnb-interior-design-cost/', '/blog/new-haven-ct-airbnb-furnishing-packages/', '/compare/new-haven-ct-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4919,6 +4921,12 @@ for stamford_buyer_path in ('/blog/stamford-ct-airbnb-interior-design-cost/', '/
 
 for lewisville_buyer_path in ('/blog/lewisville-tx-airbnb-interior-design-cost/', '/blog/lewisville-tx-airbnb-furnishing-packages/', '/compare/lewisville-tx-airbnb-furnishing-provider-alternatives/', '/markets/lewisville-tx.html', '/compare/'):
     reviewed_dates[ORIGIN + lewisville_buyer_path] = '2026-12-15'
+
+for coral_springs_buyer_path in ('/blog/coral-springs-fl-airbnb-interior-design-cost/', '/blog/coral-springs-fl-airbnb-furnishing-packages/', '/compare/coral-springs-fl-airbnb-furnishing-provider-alternatives/', '/markets/coral-springs-fl.html', '/compare/'):
+    reviewed_dates[ORIGIN + coral_springs_buyer_path] = '2026-12-15'
+
+for new_haven_buyer_path in ('/blog/new-haven-ct-airbnb-interior-design-cost/', '/blog/new-haven-ct-airbnb-furnishing-packages/', '/compare/new-haven-ct-airbnb-furnishing-provider-alternatives/', '/markets/new-haven-ct.html', '/compare/'):
+    reviewed_dates[ORIGIN + new_haven_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
