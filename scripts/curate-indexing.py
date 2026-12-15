@@ -4077,6 +4077,7 @@ new_canonical_paths += ('/compare/companies/str-cribs-vs-anna-le-pley-taylor/',)
 new_canonical_paths += ('/compare/frisco-airbnb-furnishing-provider-alternatives/', '/compare/cape-coral-airbnb-furnishing-provider-alternatives/', '/compare/mckinney-airbnb-furnishing-provider-alternatives/', '/compare/huntsville-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/reviews/colormybnb-reviews/',)
 new_canonical_paths += ('/reviews/euphoria-interiors-reviews/',)
+new_canonical_paths += ('/reviews/hostgpo-reviews/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4875,6 +4876,9 @@ for colormybnb_review_path in ('/reviews/colormybnb-reviews/', '/reviews/', '/co
 
 for euphoria_review_path in ('/reviews/euphoria-interiors-reviews/', '/reviews/', '/compare/euphoria-interiors-pricing/', '/alternatives/euphoria-interiors-alternative/'):
     reviewed_dates[ORIGIN + euphoria_review_path] = '2026-12-15'
+
+for hostgpo_review_path in ('/reviews/hostgpo-reviews/', '/reviews/', '/compare/hostgpo-pricing/', '/alternatives/hostgpo-alternative/'):
+    reviewed_dates[ORIGIN + hostgpo_review_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
