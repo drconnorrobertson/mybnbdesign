@@ -4112,6 +4112,8 @@ new_canonical_paths += ('/blog/athens-ga-airbnb-interior-design-cost/', '/blog/a
 new_canonical_paths += ('/blog/college-station-tx-airbnb-interior-design-cost/', '/blog/college-station-tx-airbnb-furnishing-packages/', '/compare/college-station-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/wilmington-nc-airbnb-interior-design-cost/', '/blog/wilmington-nc-airbnb-furnishing-packages/', '/compare/wilmington-nc-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/allentown-pa-airbnb-interior-design-cost/', '/blog/allentown-pa-airbnb-furnishing-packages/', '/compare/allentown-pa-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/topeka-ks-airbnb-interior-design-cost/', '/blog/topeka-ks-airbnb-furnishing-packages/', '/compare/topeka-ks-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/blog/lakeland-fl-airbnb-furnishing-packages/', '/compare/lakeland-fl-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5020,6 +5022,12 @@ for wilmington_buyer_path in ('/blog/wilmington-nc-airbnb-interior-design-cost/'
 
 for allentown_buyer_path in ('/blog/allentown-pa-airbnb-interior-design-cost/', '/blog/allentown-pa-airbnb-furnishing-packages/', '/compare/allentown-pa-airbnb-furnishing-provider-alternatives/', '/markets/allentown-pa.html', '/compare/'):
     reviewed_dates[ORIGIN + allentown_buyer_path] = '2026-12-15'
+
+for topeka_buyer_path in ('/blog/topeka-ks-airbnb-interior-design-cost/', '/blog/topeka-ks-airbnb-furnishing-packages/', '/compare/topeka-ks-airbnb-furnishing-provider-alternatives/', '/markets/topeka-ks.html', '/compare/'):
+    reviewed_dates[ORIGIN + topeka_buyer_path] = '2026-12-15'
+
+for lakeland_buyer_path in ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/blog/lakeland-fl-airbnb-furnishing-packages/', '/compare/lakeland-fl-airbnb-furnishing-provider-alternatives/', '/markets/lakeland-fl.html', '/compare/'):
+    reviewed_dates[ORIGIN + lakeland_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
