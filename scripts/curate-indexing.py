@@ -5344,6 +5344,8 @@ reviewed_dates[ORIGIN + '/blog/keypad-vs-smart-lock-comparison.html'] = '2026-12
 
 reviewed_dates[ORIGIN + '/blog/modern-design-for-short-term-rentals.html'] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/airbnb-design-for-studio-properties/'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
