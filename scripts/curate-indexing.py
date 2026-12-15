@@ -4154,6 +4154,7 @@ new_canonical_paths += ('/blog/beaumont-tx-airbnb-interior-design-cost/', '/blog
 new_canonical_paths += ('/blog/south-fulton-ga-airbnb-interior-design-cost/', '/blog/south-fulton-ga-airbnb-furnishing-packages/', '/compare/south-fulton-ga-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/carlsbad-ca-airbnb-interior-design-cost/', '/blog/carlsbad-ca-airbnb-furnishing-packages/', '/compare/carlsbad-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/sparks-nv-airbnb-interior-design-cost/', '/blog/sparks-nv-airbnb-furnishing-packages/', '/compare/sparks-nv-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/gresham-or-airbnb-interior-design-cost/', '/blog/gresham-or-airbnb-furnishing-packages/', '/compare/gresham-or-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5191,6 +5192,9 @@ for city_buyer_path in ('/blog/carlsbad-ca-airbnb-interior-design-cost/', '/blog
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/sparks-nv-airbnb-interior-design-cost/', '/blog/sparks-nv-airbnb-furnishing-packages/', '/compare/sparks-nv-airbnb-furnishing-provider-alternatives/', '/markets/sparks-nv.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/gresham-or-airbnb-interior-design-cost/', '/blog/gresham-or-airbnb-furnishing-packages/', '/compare/gresham-or-airbnb-furnishing-provider-alternatives/', '/markets/gresham-or.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
