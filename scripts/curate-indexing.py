@@ -4100,6 +4100,8 @@ new_canonical_paths += ('/blog/warren-mi-airbnb-interior-design-cost/', '/blog/w
 new_canonical_paths += ('/blog/dayton-oh-airbnb-interior-design-cost/', '/blog/dayton-oh-airbnb-furnishing-packages/', '/compare/dayton-oh-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/fargo-nd-airbnb-interior-design-cost/', '/blog/fargo-nd-airbnb-furnishing-packages/', '/compare/fargo-nd-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/kent-wa-airbnb-interior-design-cost/', '/blog/kent-wa-airbnb-furnishing-packages/', '/compare/kent-wa-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/carrollton-tx-airbnb-interior-design-cost/', '/blog/carrollton-tx-airbnb-furnishing-packages/', '/compare/carrollton-tx-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/sterling-heights-mi-airbnb-interior-design-cost/', '/blog/sterling-heights-mi-airbnb-furnishing-packages/', '/compare/sterling-heights-mi-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4972,6 +4974,12 @@ for fargo_buyer_path in ('/blog/fargo-nd-airbnb-interior-design-cost/', '/blog/f
 
 for kent_buyer_path in ('/blog/kent-wa-airbnb-interior-design-cost/', '/blog/kent-wa-airbnb-furnishing-packages/', '/compare/kent-wa-airbnb-furnishing-provider-alternatives/', '/markets/kent-wa.html', '/compare/'):
     reviewed_dates[ORIGIN + kent_buyer_path] = '2026-12-15'
+
+for carrollton_buyer_path in ('/blog/carrollton-tx-airbnb-interior-design-cost/', '/blog/carrollton-tx-airbnb-furnishing-packages/', '/compare/carrollton-tx-airbnb-furnishing-provider-alternatives/', '/markets/carrollton-tx.html', '/compare/'):
+    reviewed_dates[ORIGIN + carrollton_buyer_path] = '2026-12-15'
+
+for sterling_heights_buyer_path in ('/blog/sterling-heights-mi-airbnb-interior-design-cost/', '/blog/sterling-heights-mi-airbnb-furnishing-packages/', '/compare/sterling-heights-mi-airbnb-furnishing-provider-alternatives/', '/markets/sterling-heights-mi.html', '/compare/'):
+    reviewed_dates[ORIGIN + sterling_heights_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
