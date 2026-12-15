@@ -5029,6 +5029,10 @@ for topeka_buyer_path in ('/blog/topeka-ks-airbnb-interior-design-cost/', '/blog
 for lakeland_buyer_path in ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/blog/lakeland-fl-airbnb-furnishing-packages/', '/compare/lakeland-fl-airbnb-furnishing-provider-alternatives/', '/markets/lakeland-fl.html', '/compare/'):
     reviewed_dates[ORIGIN + lakeland_buyer_path] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/blog/airbnb-furniture-budget-50k.html'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/blog/airbnb-furniture-budget-100k.html'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
