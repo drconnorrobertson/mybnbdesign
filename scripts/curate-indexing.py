@@ -3823,6 +3823,9 @@ for fontana_path in ('/blog/fontana-airbnb-interior-design-cost/', '/blog/fontan
 new_canonical_paths += ('/blog/yonkers-airbnb-interior-design-cost/', '/blog/yonkers-airbnb-furnishing-packages/', '/compare/yonkers-airbnb-furnishing-provider-alternatives/')
 for yonkers_path in ('/blog/yonkers-airbnb-interior-design-cost/', '/blog/yonkers-airbnb-furnishing-packages/', '/compare/yonkers-airbnb-furnishing-provider-alternatives/', '/markets/yonkers-ny.html'):
     reviewed_dates[ORIGIN + yonkers_path] = '2026-12-14'
+new_canonical_paths += ('/blog/des-moines-airbnb-interior-design-cost/', '/blog/des-moines-airbnb-furnishing-packages/', '/compare/des-moines-airbnb-furnishing-provider-alternatives/')
+for des_moines_path in ('/blog/des-moines-airbnb-interior-design-cost/', '/blog/des-moines-airbnb-furnishing-packages/', '/compare/des-moines-airbnb-furnishing-provider-alternatives/', '/markets/des-moines-ia.html'):
+    reviewed_dates[ORIGIN + des_moines_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
