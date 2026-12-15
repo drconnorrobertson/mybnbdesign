@@ -4102,6 +4102,8 @@ new_canonical_paths += ('/blog/fargo-nd-airbnb-interior-design-cost/', '/blog/fa
 new_canonical_paths += ('/blog/kent-wa-airbnb-interior-design-cost/', '/blog/kent-wa-airbnb-furnishing-packages/', '/compare/kent-wa-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/carrollton-tx-airbnb-interior-design-cost/', '/blog/carrollton-tx-airbnb-furnishing-packages/', '/compare/carrollton-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/sterling-heights-mi-airbnb-interior-design-cost/', '/blog/sterling-heights-mi-airbnb-furnishing-packages/', '/compare/sterling-heights-mi-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/santa-clara-ca-airbnb-interior-design-cost/', '/blog/santa-clara-ca-airbnb-furnishing-packages/', '/compare/santa-clara-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/abilene-tx-airbnb-interior-design-cost/', '/blog/abilene-tx-airbnb-furnishing-packages/', '/compare/abilene-tx-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4980,6 +4982,12 @@ for carrollton_buyer_path in ('/blog/carrollton-tx-airbnb-interior-design-cost/'
 
 for sterling_heights_buyer_path in ('/blog/sterling-heights-mi-airbnb-interior-design-cost/', '/blog/sterling-heights-mi-airbnb-furnishing-packages/', '/compare/sterling-heights-mi-airbnb-furnishing-provider-alternatives/', '/markets/sterling-heights-mi.html', '/compare/'):
     reviewed_dates[ORIGIN + sterling_heights_buyer_path] = '2026-12-15'
+
+for santa_clara_buyer_path in ('/blog/santa-clara-ca-airbnb-interior-design-cost/', '/blog/santa-clara-ca-airbnb-furnishing-packages/', '/compare/santa-clara-ca-airbnb-furnishing-provider-alternatives/', '/markets/santa-clara-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + santa_clara_buyer_path] = '2026-12-15'
+
+for abilene_buyer_path in ('/blog/abilene-tx-airbnb-interior-design-cost/', '/blog/abilene-tx-airbnb-furnishing-packages/', '/compare/abilene-tx-airbnb-furnishing-provider-alternatives/', '/markets/abilene-tx.html', '/compare/'):
+    reviewed_dates[ORIGIN + abilene_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
