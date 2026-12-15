@@ -1,7 +1,8 @@
 {
-  "reason": "Non-content automation and network-capture test stubs. Retain source files, exclude from production output.",
+  "reason": "Retain test stubs and retired page sources in Git while excluding them from production output.",
   "paths": [
     "blog/api-test-2.html",
+    "blog/best-lighting-for-airbnb-2026.html",
     "blog/intercept-test.html",
     "blog/smart-lock-guide-airbnb-2026.html",
     "blog/smart-lock-guide-for-airbnb/blog/smart-lock-guide-for-airbnb/index.html",
