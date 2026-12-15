@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/blog/best-lighting-for-airbnb-2026.html",
+      "destination": "/blog/best-lighting-for-airbnb/",
+      "permanent": true
+    },
+    {
       "source": "/blog/keypad-vs-smart-lock-comparison",
       "destination": "/blog/keypad-vs-smart-lock-comparison.html",
       "permanent": true
