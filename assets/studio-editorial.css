@@ -63,6 +63,7 @@ body.studio-home .hero-studio .hero-image img {
 }
 
 body.studio-home .hero-studio .image-note {
+  z-index: 1;
   inset: auto .85rem .8rem auto;
   width: fit-content;
   background: #25211de8;
