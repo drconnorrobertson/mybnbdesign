@@ -4124,6 +4124,7 @@ new_canonical_paths += ('/blog/concord-ca-furnished-rental-interior-design-cost/
 new_canonical_paths += ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/odessa-tx-airbnb-furnishing-packages/', '/compare/odessa-tx-airbnb-furnishing-provider-alternatives/', '/blog/cambridge-ma-airbnb-interior-design-cost/', '/blog/cambridge-ma-airbnb-furnishing-packages/', '/compare/cambridge-ma-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/new-braunfels-tx-airbnb-interior-design-cost/', '/blog/new-braunfels-tx-airbnb-furnishing-packages/', '/compare/new-braunfels-tx-airbnb-furnishing-provider-alternatives/', '/blog/fairfield-ca-furnished-rental-interior-design-cost/', '/blog/fairfield-ca-furnished-rental-furnishing-packages/', '/compare/fairfield-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/ann-arbor-mi-airbnb-interior-design-cost/', '/blog/ann-arbor-mi-airbnb-furnishing-packages/', '/compare/ann-arbor-mi-airbnb-furnishing-provider-alternatives/', '/blog/thousand-oaks-ca-furnished-rental-interior-design-cost/', '/blog/thousand-oaks-ca-furnished-rental-furnishing-packages/', '/compare/thousand-oaks-ca-furnished-rental-provider-alternatives/')
+new_canonical_paths += ('/blog/hartford-ct-airbnb-interior-design-cost/', '/blog/hartford-ct-airbnb-furnishing-packages/', '/compare/hartford-ct-airbnb-furnishing-provider-alternatives/', '/blog/berkeley-ca-airbnb-interior-design-cost/', '/blog/berkeley-ca-airbnb-furnishing-packages/', '/compare/berkeley-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5071,6 +5072,9 @@ for city_buyer_path in ('/blog/new-braunfels-tx-airbnb-interior-design-cost/', '
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/ann-arbor-mi-airbnb-interior-design-cost/', '/blog/ann-arbor-mi-airbnb-furnishing-packages/', '/compare/ann-arbor-mi-airbnb-furnishing-provider-alternatives/', '/blog/thousand-oaks-ca-furnished-rental-interior-design-cost/', '/blog/thousand-oaks-ca-furnished-rental-furnishing-packages/', '/compare/thousand-oaks-ca-furnished-rental-provider-alternatives/', '/markets/ann-arbor-mi.html', '/markets/thousand-oaks-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/hartford-ct-airbnb-interior-design-cost/', '/blog/hartford-ct-airbnb-furnishing-packages/', '/compare/hartford-ct-airbnb-furnishing-provider-alternatives/', '/blog/berkeley-ca-airbnb-interior-design-cost/', '/blog/berkeley-ca-airbnb-furnishing-packages/', '/compare/berkeley-ca-airbnb-furnishing-provider-alternatives/', '/markets/hartford-ct.html', '/markets/berkeley-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
