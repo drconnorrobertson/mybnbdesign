@@ -3889,6 +3889,9 @@ for tempe_path in ('/blog/tempe-airbnb-interior-design-cost/', '/blog/tempe-airb
 new_canonical_paths += ('/blog/akron-airbnb-interior-design-cost/', '/blog/akron-airbnb-furnishing-packages/', '/compare/akron-airbnb-furnishing-provider-alternatives/')
 for akron_path in ('/blog/akron-airbnb-interior-design-cost/', '/blog/akron-airbnb-furnishing-packages/', '/compare/akron-airbnb-furnishing-provider-alternatives/', '/markets/akron-oh.html'):
     reviewed_dates[ORIGIN + akron_path] = '2026-12-14'
+new_canonical_paths += ('/blog/clarksville-airbnb-interior-design-cost/', '/blog/clarksville-airbnb-furnishing-packages/', '/compare/clarksville-airbnb-furnishing-provider-alternatives/')
+for clarksville_path in ('/blog/clarksville-airbnb-interior-design-cost/', '/blog/clarksville-airbnb-furnishing-packages/', '/compare/clarksville-airbnb-furnishing-provider-alternatives/', '/markets/clarksville-tn.html'):
+    reviewed_dates[ORIGIN + clarksville_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
