@@ -3901,6 +3901,9 @@ for elk_grove_path in ('/blog/elk-grove-airbnb-interior-design-cost/', '/blog/el
 new_canonical_paths += ('/blog/cary-airbnb-interior-design-cost/', '/blog/cary-airbnb-furnishing-packages/', '/compare/cary-airbnb-furnishing-provider-alternatives/')
 for cary_path in ('/blog/cary-airbnb-interior-design-cost/', '/blog/cary-airbnb-furnishing-packages/', '/compare/cary-airbnb-furnishing-provider-alternatives/', '/markets/cary-nc.html'):
     reviewed_dates[ORIGIN + cary_path] = '2026-12-14'
+new_canonical_paths += ('/blog/newport-news-airbnb-interior-design-cost/', '/blog/newport-news-airbnb-furnishing-packages/', '/compare/newport-news-airbnb-furnishing-provider-alternatives/')
+for newport_news_path in ('/blog/newport-news-airbnb-interior-design-cost/', '/blog/newport-news-airbnb-furnishing-packages/', '/compare/newport-news-airbnb-furnishing-provider-alternatives/', '/markets/newport-news-va.html'):
+    reviewed_dates[ORIGIN + newport_news_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
