@@ -3832,6 +3832,9 @@ for grand_prairie_path in ('/blog/grand-prairie-airbnb-interior-design-cost/', '
 new_canonical_paths += ('/blog/fayetteville-airbnb-interior-design-cost/', '/blog/fayetteville-airbnb-furnishing-packages/', '/compare/fayetteville-airbnb-furnishing-provider-alternatives/')
 for fayetteville_path in ('/blog/fayetteville-airbnb-interior-design-cost/', '/blog/fayetteville-airbnb-furnishing-packages/', '/compare/fayetteville-airbnb-furnishing-provider-alternatives/', '/markets/fayetteville-nc.html'):
     reviewed_dates[ORIGIN + fayetteville_path] = '2026-12-14'
+new_canonical_paths += ('/blog/little-rock-airbnb-interior-design-cost/', '/blog/little-rock-airbnb-furnishing-packages/', '/compare/little-rock-airbnb-furnishing-provider-alternatives/')
+for little_rock_path in ('/blog/little-rock-airbnb-interior-design-cost/', '/blog/little-rock-airbnb-furnishing-packages/', '/compare/little-rock-airbnb-furnishing-provider-alternatives/', '/markets/little-rock-ar.html'):
+    reviewed_dates[ORIGIN + little_rock_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
