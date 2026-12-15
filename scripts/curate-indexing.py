@@ -4069,6 +4069,7 @@ new_canonical_paths += ('/compare/corpus-christi-airbnb-furnishing-provider-alte
 new_canonical_paths += ('/compare/st-paul-airbnb-furnishing-provider-alternatives/', '/compare/jersey-city-airbnb-furnishing-provider-alternatives/', '/compare/lincoln-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/north-las-vegas-airbnb-furnishing-provider-alternatives/', '/compare/plano-airbnb-furnishing-provider-alternatives/', '/compare/gilbert-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/anchorage-airbnb-furnishing-provider-alternatives/', '/compare/madison-airbnb-furnishing-provider-alternatives/', '/compare/chandler-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/chula-vista-airbnb-furnishing-provider-alternatives/', '/compare/fort-wayne-airbnb-furnishing-provider-alternatives/', '/compare/lubbock-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4846,6 +4847,8 @@ for eleventh_priority_provider_path in ('/compare/north-las-vegas-airbnb-furnish
     reviewed_dates[ORIGIN + eleventh_priority_provider_path] = '2026-12-15'
 for twelfth_priority_provider_path in ('/compare/anchorage-airbnb-furnishing-provider-alternatives/', '/markets/anchorage-ak.html', '/blog/anchorage-airbnb-interior-design-cost/', '/blog/anchorage-airbnb-furnishing-packages/', '/compare/madison-airbnb-furnishing-provider-alternatives/', '/markets/madison-wi.html', '/blog/madison-airbnb-interior-design-cost/', '/blog/madison-airbnb-furnishing-packages/', '/compare/chandler-airbnb-furnishing-provider-alternatives/', '/markets/chandler-az.html', '/blog/chandler-airbnb-interior-design-cost/', '/blog/chandler-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + twelfth_priority_provider_path] = '2026-12-15'
+for thirteenth_priority_provider_path in ('/compare/chula-vista-airbnb-furnishing-provider-alternatives/', '/markets/chula-vista-ca.html', '/blog/chula-vista-airbnb-interior-design-cost/', '/blog/chula-vista-airbnb-furnishing-packages/', '/compare/fort-wayne-airbnb-furnishing-provider-alternatives/', '/markets/fort-wayne-in.html', '/blog/fort-wayne-airbnb-interior-design-cost/', '/blog/fort-wayne-airbnb-furnishing-packages/', '/compare/lubbock-airbnb-furnishing-provider-alternatives/', '/markets/lubbock-tx.html', '/blog/lubbock-airbnb-interior-design-cost/', '/blog/lubbock-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + thirteenth_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/lake-worth-beach-fl.html'] = '2026-12-15'
