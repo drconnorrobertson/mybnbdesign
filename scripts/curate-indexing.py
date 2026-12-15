@@ -5305,6 +5305,9 @@ for outdoor_purchase_path in ('/blog/best-outdoor-furniture-for-airbnb/', '/blog
 for rental_purchase_path in ('/blog/key-west-fl-airbnb-interior-design-cost/', '/markets/key-west-fl.html', '/compare/professional-stager/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + rental_purchase_path] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/how-to-design-airbnb-in-key-west/'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
