@@ -4098,6 +4098,8 @@ new_canonical_paths += ('/blog/west-valley-city-ut-airbnb-interior-design-cost/'
 new_canonical_paths += ('/blog/hampton-va-airbnb-interior-design-cost/', '/blog/hampton-va-airbnb-furnishing-packages/', '/compare/hampton-va-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/warren-mi-airbnb-interior-design-cost/', '/blog/warren-mi-airbnb-furnishing-packages/', '/compare/warren-mi-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/dayton-oh-airbnb-interior-design-cost/', '/blog/dayton-oh-airbnb-furnishing-packages/', '/compare/dayton-oh-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/fargo-nd-airbnb-interior-design-cost/', '/blog/fargo-nd-airbnb-furnishing-packages/', '/compare/fargo-nd-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/kent-wa-airbnb-interior-design-cost/', '/blog/kent-wa-airbnb-furnishing-packages/', '/compare/kent-wa-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4964,6 +4966,12 @@ for warren_buyer_path in ('/blog/warren-mi-airbnb-interior-design-cost/', '/blog
 
 for dayton_buyer_path in ('/blog/dayton-oh-airbnb-interior-design-cost/', '/blog/dayton-oh-airbnb-furnishing-packages/', '/compare/dayton-oh-airbnb-furnishing-provider-alternatives/', '/markets/dayton-oh.html', '/compare/'):
     reviewed_dates[ORIGIN + dayton_buyer_path] = '2026-12-15'
+
+for fargo_buyer_path in ('/blog/fargo-nd-airbnb-interior-design-cost/', '/blog/fargo-nd-airbnb-furnishing-packages/', '/compare/fargo-nd-airbnb-furnishing-provider-alternatives/', '/markets/fargo-nd.html', '/compare/'):
+    reviewed_dates[ORIGIN + fargo_buyer_path] = '2026-12-15'
+
+for kent_buyer_path in ('/blog/kent-wa-airbnb-interior-design-cost/', '/blog/kent-wa-airbnb-furnishing-packages/', '/compare/kent-wa-airbnb-furnishing-provider-alternatives/', '/markets/kent-wa.html', '/compare/'):
+    reviewed_dates[ORIGIN + kent_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
