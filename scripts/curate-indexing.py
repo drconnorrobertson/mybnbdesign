@@ -3838,6 +3838,9 @@ for little_rock_path in ('/blog/little-rock-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/rochester-airbnb-interior-design-cost/', '/blog/rochester-airbnb-furnishing-packages/', '/compare/rochester-airbnb-furnishing-provider-alternatives/')
 for rochester_path in ('/blog/rochester-airbnb-interior-design-cost/', '/blog/rochester-airbnb-furnishing-packages/', '/compare/rochester-airbnb-furnishing-provider-alternatives/', '/markets/rochester-ny.html'):
     reviewed_dates[ORIGIN + rochester_path] = '2026-12-14'
+new_canonical_paths += ('/blog/amarillo-airbnb-interior-design-cost/', '/blog/amarillo-airbnb-furnishing-packages/', '/compare/amarillo-airbnb-furnishing-provider-alternatives/')
+for amarillo_path in ('/blog/amarillo-airbnb-interior-design-cost/', '/blog/amarillo-airbnb-furnishing-packages/', '/compare/amarillo-airbnb-furnishing-provider-alternatives/', '/markets/amarillo-tx.html'):
+    reviewed_dates[ORIGIN + amarillo_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
