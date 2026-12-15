@@ -220,7 +220,7 @@
   "buildCommand": "node scripts/build-release.cjs",
   "headers": [
     {
-      "source": "/assets/(education-next-worksheets|keyword-design-worksheets|reviewed-legacy-worksheets|longform-batch06|longform-batch42)/(.*\\.csv)",
+      "source": "/assets/(.*\\.csv)",
       "headers": [
         {
           "key": "X-Robots-Tag",
