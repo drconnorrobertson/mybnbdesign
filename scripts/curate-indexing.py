@@ -4176,6 +4176,7 @@ new_canonical_paths += ('/compare/rogers-ar-airbnb-furnishing-provider-alternati
 new_canonical_paths += ('/compare/ofallon-mo-furnished-rental-provider-alternatives/',)
 new_canonical_paths += ('/blog/palm-springs-ca-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/compare/palm-springs-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/key-west-fl-airbnb-interior-design-cost/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5300,6 +5301,9 @@ for palm_buyer_path in ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/c
 
 for outdoor_purchase_path in ('/blog/best-outdoor-furniture-for-airbnb/', '/blog/'):
     reviewed_dates[ORIGIN + outdoor_purchase_path] = '2026-12-15'
+
+for rental_purchase_path in ('/blog/key-west-fl-airbnb-interior-design-cost/', '/markets/key-west-fl.html', '/compare/professional-stager/', '/blog/', '/compare/'):
+    reviewed_dates[ORIGIN + rental_purchase_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
