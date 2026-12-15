@@ -4074,6 +4074,7 @@ new_canonical_paths += ('/compare/laredo-airbnb-furnishing-provider-alternatives
 new_canonical_paths += ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/compare/garland-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/companies/str-cribs-vs-anna-le-pley-taylor/',)
+new_canonical_paths += ('/compare/frisco-airbnb-furnishing-provider-alternatives/', '/compare/cape-coral-airbnb-furnishing-provider-alternatives/', '/compare/mckinney-airbnb-furnishing-provider-alternatives/', '/compare/huntsville-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4859,6 +4860,8 @@ for fifteenth_priority_provider_path in ('/compare/toledo-airbnb-furnishing-prov
     reviewed_dates[ORIGIN + fifteenth_priority_provider_path] = '2026-12-15'
 for sixteenth_priority_provider_path in ('/compare/irving-airbnb-furnishing-provider-alternatives/', '/markets/irving-tx.html', '/blog/irving-airbnb-interior-design-cost/', '/blog/irving-airbnb-furnishing-packages/', '/compare/chesapeake-airbnb-furnishing-provider-alternatives/', '/markets/chesapeake-va.html', '/blog/chesapeake-airbnb-interior-design-cost/', '/blog/chesapeake-airbnb-furnishing-packages/', '/compare/garland-airbnb-furnishing-provider-alternatives/', '/markets/garland-tx.html', '/blog/garland-airbnb-interior-design-cost/', '/blog/garland-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + sixteenth_priority_provider_path] = '2026-12-15'
+for seventeenth_priority_provider_path in ('/compare/frisco-airbnb-furnishing-provider-alternatives/', '/markets/frisco-tx.html', '/blog/frisco-airbnb-interior-design-cost/', '/blog/frisco-airbnb-furnishing-packages/', '/compare/cape-coral-airbnb-furnishing-provider-alternatives/', '/markets/cape-coral-fl.html', '/blog/cape-coral-airbnb-interior-design-cost/', '/blog/cape-coral-airbnb-furnishing-packages/', '/compare/mckinney-airbnb-furnishing-provider-alternatives/', '/markets/mckinney-tx.html', '/blog/mckinney-airbnb-interior-design-cost/', '/blog/mckinney-airbnb-furnishing-packages/', '/compare/huntsville-airbnb-furnishing-provider-alternatives/', '/markets/huntsville-al.html', '/blog/huntsville-airbnb-interior-design-cost/', '/blog/huntsville-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + seventeenth_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-anna-le-pley-taylor/'] = '2026-12-15'
