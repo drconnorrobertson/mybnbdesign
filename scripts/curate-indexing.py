@@ -5347,6 +5347,18 @@ reviewed_dates[ORIGIN + '/blog/modern-design-for-short-term-rentals.html'] = '20
 
 reviewed_dates[ORIGIN + '/blog/airbnb-design-for-studio-properties/'] = '2026-12-15'
 
+retired_lighting_url = ORIGIN + '/blog/best-lighting-for-airbnb-2026.html'
+excluded.add(retired_lighting_url)
+blog_directory = OUT / 'blog/index.html'
+blog_markup = blog_directory.read_text(encoding='utf-8')
+lighting_card = re.compile(
+    r'<article class="card">(?:(?!</article>).)*href="' + re.escape(retired_lighting_url)
+    + r'"(?:(?!</article>).)*</article>', re.S
+)
+replacement = lighting_card.sub('', blog_markup)
+if replacement != blog_markup:
+    blog_directory.write_text(replacement, encoding='utf-8')
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
