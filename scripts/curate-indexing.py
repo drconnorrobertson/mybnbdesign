@@ -4094,6 +4094,8 @@ new_canonical_paths += ('/blog/fullerton-ca-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/torrance-ca-airbnb-interior-design-cost/', '/blog/torrance-ca-airbnb-furnishing-packages/', '/compare/torrance-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/orange-ca-airbnb-interior-design-cost/', '/blog/orange-ca-airbnb-furnishing-packages/', '/compare/orange-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/cedar-rapids-ia-airbnb-interior-design-cost/', '/blog/cedar-rapids-ia-airbnb-furnishing-packages/', '/compare/cedar-rapids-ia-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/west-valley-city-ut-airbnb-interior-design-cost/', '/blog/west-valley-city-ut-airbnb-furnishing-packages/', '/compare/west-valley-city-ut-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/hampton-va-airbnb-interior-design-cost/', '/blog/hampton-va-airbnb-furnishing-packages/', '/compare/hampton-va-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4943,6 +4945,15 @@ for orange_buyer_path in ('/blog/orange-ca-airbnb-interior-design-cost/', '/blog
 
 for cedar_rapids_buyer_path in ('/blog/cedar-rapids-ia-airbnb-interior-design-cost/', '/blog/cedar-rapids-ia-airbnb-furnishing-packages/', '/compare/cedar-rapids-ia-airbnb-furnishing-provider-alternatives/', '/markets/cedar-rapids-ia.html', '/compare/'):
     reviewed_dates[ORIGIN + cedar_rapids_buyer_path] = '2026-12-15'
+
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-ideas-2026/'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design-ideas.html'] = '2026-12-15'
+
+for west_valley_city_buyer_path in ('/blog/west-valley-city-ut-airbnb-interior-design-cost/', '/blog/west-valley-city-ut-airbnb-furnishing-packages/', '/compare/west-valley-city-ut-airbnb-furnishing-provider-alternatives/', '/markets/west-valley-city-ut.html', '/compare/'):
+    reviewed_dates[ORIGIN + west_valley_city_buyer_path] = '2026-12-15'
+
+for hampton_buyer_path in ('/blog/hampton-va-airbnb-interior-design-cost/', '/blog/hampton-va-airbnb-furnishing-packages/', '/compare/hampton-va-airbnb-furnishing-provider-alternatives/', '/markets/hampton-va.html', '/compare/'):
+    reviewed_dates[ORIGIN + hampton_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
