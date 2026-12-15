@@ -30,7 +30,9 @@ const block=`<!-- decision-guides:start --><section class="dg-discovery" style="
 for(const parent of c.parents){
  const f=path.join(root,parent);if(!fs.existsSync(f))throw new Error('Missing discovery parent '+parent);
  let h=fs.readFileSync(f,'utf8').replace(/<!-- decision-guides:start -->[\s\S]*?<!-- decision-guides:end -->/g,'');
- if(h.includes('</main>'))h=h.replace('</main>',block+'</main>');else if(/<footer\b/.test(h))h=h.replace(/<footer\b/,block+'<footer');else throw new Error('No insertion point '+parent);
+ const inquiry='<!-- studio-inquiry:start -->';
+ if(h.includes(inquiry))h=h.replace(inquiry,block+inquiry);
+ else if(h.includes('</main>'))h=h.replace('</main>',block+'</main>');else if(/<footer\b/.test(h))h=h.replace(/<footer\b/,block+'<footer');else throw new Error('No insertion point '+parent);
  fs.writeFileSync(f,h);
 }
 const urls=['decision-guides',...c.pages.map(p=>p.slug)].map(s=>c.origin+route(s));
