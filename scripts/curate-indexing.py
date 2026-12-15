@@ -3856,6 +3856,9 @@ for knoxville_path in ('/blog/knoxville-airbnb-interior-design-cost/', '/blog/kn
 new_canonical_paths += ('/blog/augusta-airbnb-interior-design-cost/', '/blog/augusta-airbnb-furnishing-packages/', '/compare/augusta-airbnb-furnishing-provider-alternatives/')
 for augusta_path in ('/blog/augusta-airbnb-interior-design-cost/', '/blog/augusta-airbnb-furnishing-packages/', '/compare/augusta-airbnb-furnishing-provider-alternatives/', '/markets/augusta-ga.html'):
     reviewed_dates[ORIGIN + augusta_path] = '2026-12-14'
+new_canonical_paths += ('/blog/grand-rapids-airbnb-interior-design-cost/', '/blog/grand-rapids-airbnb-furnishing-packages/', '/compare/grand-rapids-airbnb-furnishing-provider-alternatives/')
+for grand_rapids_path in ('/blog/grand-rapids-airbnb-interior-design-cost/', '/blog/grand-rapids-airbnb-furnishing-packages/', '/compare/grand-rapids-airbnb-furnishing-provider-alternatives/', '/markets/grand-rapids-mi.html'):
+    reviewed_dates[ORIGIN + grand_rapids_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
