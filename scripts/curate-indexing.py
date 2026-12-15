@@ -4062,6 +4062,7 @@ new_canonical_paths += ('/compare/san-jose-airbnb-furnishing-provider-alternativ
 new_canonical_paths += ('/compare/el-paso-airbnb-furnishing-provider-alternatives/', '/compare/boston-airbnb-furnishing-provider-alternatives/', '/compare/mesa-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/colorado-springs-airbnb-furnishing-provider-alternatives/', '/compare/omaha-airbnb-furnishing-provider-alternatives/', '/compare/long-beach-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/oakland-airbnb-furnishing-provider-alternatives/', '/compare/bakersfield-airbnb-furnishing-provider-alternatives/', '/compare/aurora-co-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/arlington-airbnb-furnishing-provider-alternatives/', '/compare/wichita-airbnb-furnishing-provider-alternatives/', '/compare/henderson-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4825,6 +4826,8 @@ for fourth_priority_provider_path in ('/compare/colorado-springs-airbnb-furnishi
     reviewed_dates[ORIGIN + fourth_priority_provider_path] = '2026-12-15'
 for fifth_priority_provider_path in ('/compare/oakland-airbnb-furnishing-provider-alternatives/', '/markets/oakland-ca.html', '/blog/oakland-airbnb-interior-design-cost/', '/blog/oakland-airbnb-furnishing-packages/', '/compare/bakersfield-airbnb-furnishing-provider-alternatives/', '/markets/bakersfield-ca.html', '/blog/bakersfield-airbnb-interior-design-cost/', '/blog/bakersfield-airbnb-furnishing-packages/', '/compare/aurora-co-airbnb-furnishing-provider-alternatives/', '/markets/aurora-co.html', '/blog/aurora-airbnb-interior-design-cost/', '/blog/aurora-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + fifth_priority_provider_path] = '2026-12-15'
+for sixth_priority_provider_path in ('/compare/arlington-airbnb-furnishing-provider-alternatives/', '/markets/arlington-tx.html', '/blog/arlington-airbnb-interior-design-cost/', '/blog/arlington-airbnb-furnishing-packages/', '/compare/wichita-airbnb-furnishing-provider-alternatives/', '/markets/wichita-ks.html', '/blog/wichita-airbnb-interior-design-cost/', '/blog/wichita-airbnb-furnishing-packages/', '/compare/henderson-airbnb-furnishing-provider-alternatives/', '/markets/henderson-nv.html', '/blog/henderson-airbnb-interior-design-cost/', '/blog/henderson-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + sixth_priority_provider_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
