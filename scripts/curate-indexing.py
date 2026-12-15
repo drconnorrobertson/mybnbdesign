@@ -1,6 +1,6 @@
 """Promote category guides; retain shared-protocol workbooks as usable worksheets."""
 from pathlib import Path
-from html import escape
+from html import escape, unescape
 import json
 import re
 import sys
@@ -4065,6 +4065,7 @@ new_canonical_paths += ('/compare/oakland-airbnb-furnishing-provider-alternative
 new_canonical_paths += ('/compare/arlington-airbnb-furnishing-provider-alternatives/', '/compare/wichita-airbnb-furnishing-provider-alternatives/', '/compare/henderson-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/honolulu-airbnb-furnishing-provider-alternatives/', '/compare/lexington-airbnb-furnishing-provider-alternatives/', '/compare/stockton-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/newark-airbnb-furnishing-provider-alternatives/', '/compare/riverside-airbnb-furnishing-provider-alternatives/', '/compare/irvine-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/corpus-christi-airbnb-furnishing-provider-alternatives/', '/compare/santa-ana-airbnb-furnishing-provider-alternatives/', '/compare/greensboro-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4834,6 +4835,10 @@ for seventh_priority_provider_path in ('/compare/honolulu-airbnb-furnishing-prov
     reviewed_dates[ORIGIN + seventh_priority_provider_path] = '2026-12-15'
 for eighth_priority_provider_path in ('/compare/newark-airbnb-furnishing-provider-alternatives/', '/markets/newark-nj.html', '/blog/newark-airbnb-interior-design-cost/', '/blog/newark-airbnb-furnishing-packages/', '/compare/riverside-airbnb-furnishing-provider-alternatives/', '/markets/riverside-ca.html', '/blog/riverside-airbnb-interior-design-cost/', '/blog/riverside-airbnb-furnishing-packages/', '/compare/irvine-airbnb-furnishing-provider-alternatives/', '/markets/irvine-ca.html', '/blog/irvine-airbnb-interior-design-cost/', '/blog/irvine-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + eighth_priority_provider_path] = '2026-12-15'
+for ninth_priority_provider_path in ('/compare/corpus-christi-airbnb-furnishing-provider-alternatives/', '/markets/corpus-christi-tx.html', '/blog/corpus-christi-airbnb-interior-design-cost/', '/blog/corpus-christi-airbnb-furnishing-packages/', '/compare/santa-ana-airbnb-furnishing-provider-alternatives/', '/markets/santa-ana-ca.html', '/blog/santa-ana-airbnb-interior-design-cost/', '/blog/santa-ana-airbnb-furnishing-packages/', '/compare/greensboro-airbnb-furnishing-provider-alternatives/', '/markets/greensboro-nc.html', '/blog/greensboro-airbnb-interior-design-cost/', '/blog/greensboro-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + ninth_priority_provider_path] = '2026-12-15'
+
+reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
@@ -4851,6 +4856,44 @@ for file in OUT.glob('sitemap*.xml'):
             changed = True
     if changed:
         tree.write(file, encoding='utf-8', xml_declaration=True)
+
+comparison_hub = OUT / 'compare/index.html'
+if comparison_hub.is_file():
+    hub_html = comparison_hub.read_text(encoding='utf-8')
+    directory_start = '<!-- city-provider-directory:start -->'
+    directory_end = '<!-- city-provider-directory:end -->'
+    city_suffix = '-airbnb-furnishing-provider-alternatives/'
+    city_links = []
+    for loc in ET.parse(primary_sitemap).getroot().findall('./{*}url/{*}loc'):
+        path = loc.text.removeprefix(ORIGIN)
+        if not re.fullmatch(r'/compare/[a-z0-9-]+' + city_suffix, path):
+            continue
+        article = (OUT / path.strip('/') / 'index.html').read_text(encoding='utf-8')
+        heading = re.search(r'<h1\b[^>]*>(.*?)</h1>', article, re.S)
+        label = unescape(re.sub(r'<[^>]+>', '', heading.group(1))).strip()
+        label = re.sub(r'^(?:Compare Airbnb Furnishing Providers|Airbnb Furnishing Companies and Alternatives) in ', '', label, flags=re.I)
+        label = re.split(r' (?:Airbnb|furnished rental) ', label, maxsplit=1, flags=re.I)[0]
+        city_links.append((label, path))
+
+    items = '\n'.join(
+        f'<li><a href="{escape(path)}">{escape(label)}</a></li>'
+        for label, path in sorted(city_links, key=lambda link: link[0].casefold())
+    )
+    directory = (
+        '<section aria-labelledby="city-provider-comparisons">'
+        '<h2 id="city-provider-comparisons">Compare furnishing companies by city</h2>'
+        '<p>Choose the city where the property is located. Each guide compares options for sourcing, receiving and installation, with local questions to ask before requesting a quote.</p>'
+        f'<details><summary>Browse {len(city_links)} city comparisons</summary>'
+        f'<ul style="columns:14rem">{items}</ul></details></section>'
+    )
+    replaced_hub, count = re.subn(
+        re.escape(directory_start) + r'.*?' + re.escape(directory_end),
+        lambda _: f'{directory_start}\n{directory}\n{directory_end}',
+        hub_html,
+        flags=re.S,
+    )
+    assert count == 1 and city_links, 'City comparison directory could not be built'
+    comparison_hub.write_text(replaced_hub, encoding='utf-8')
 
 submitted = {loc.text for sitemap in OUT.glob('sitemap*.xml') for loc in ET.parse(sitemap).getroot().findall('.//{*}loc')}
 assert not excluded & submitted, 'Utility workbook leaked into a sitemap'
