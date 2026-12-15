@@ -3922,6 +3922,9 @@ for pembroke_pines_path in ('/blog/pembroke-pines-airbnb-interior-design-cost/',
 new_canonical_paths += ('/blog/shreveport-airbnb-interior-design-cost/', '/blog/shreveport-airbnb-furnishing-packages/', '/compare/shreveport-airbnb-furnishing-provider-alternatives/')
 for shreveport_path in ('/blog/shreveport-airbnb-interior-design-cost/', '/blog/shreveport-airbnb-furnishing-packages/', '/compare/shreveport-airbnb-furnishing-provider-alternatives/', '/markets/shreveport-la.html'):
     reviewed_dates[ORIGIN + shreveport_path] = '2026-12-14'
+new_canonical_paths += ('/blog/surprise-airbnb-interior-design-cost/', '/blog/surprise-airbnb-furnishing-packages/', '/compare/surprise-airbnb-furnishing-provider-alternatives/')
+for surprise_path in ('/blog/surprise-airbnb-interior-design-cost/', '/blog/surprise-airbnb-furnishing-packages/', '/compare/surprise-airbnb-furnishing-provider-alternatives/', '/markets/surprise-az.html'):
+    reviewed_dates[ORIGIN + surprise_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4110,6 +4113,7 @@ for route, section_id in {
         } else '2026-12-10'
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/surprise-az.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/shreveport-la.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/pembroke-pines-fl.html'] = '2026-12-14'
 
