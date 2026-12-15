@@ -3871,6 +3871,9 @@ for vancouver_path in ('/blog/vancouver-washington-airbnb-interior-design-cost/'
 new_canonical_paths += ('/blog/oxnard-airbnb-interior-design-cost/', '/blog/oxnard-airbnb-furnishing-packages/', '/compare/oxnard-airbnb-furnishing-provider-alternatives/')
 for oxnard_path in ('/blog/oxnard-airbnb-interior-design-cost/', '/blog/oxnard-airbnb-furnishing-packages/', '/compare/oxnard-airbnb-furnishing-provider-alternatives/', '/markets/oxnard-ca.html'):
     reviewed_dates[ORIGIN + oxnard_path] = '2026-12-14'
+new_canonical_paths += ('/blog/montgomery-airbnb-interior-design-cost/', '/blog/montgomery-airbnb-furnishing-packages/', '/compare/montgomery-airbnb-furnishing-provider-alternatives/')
+for montgomery_path in ('/blog/montgomery-airbnb-interior-design-cost/', '/blog/montgomery-airbnb-furnishing-packages/', '/compare/montgomery-airbnb-furnishing-provider-alternatives/', '/markets/montgomery-al.html'):
+    reviewed_dates[ORIGIN + montgomery_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
