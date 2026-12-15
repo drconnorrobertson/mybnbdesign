@@ -3895,6 +3895,9 @@ for clarksville_path in ('/blog/clarksville-airbnb-interior-design-cost/', '/blo
 new_canonical_paths += ('/blog/ontario-california-airbnb-interior-design-cost/', '/blog/ontario-california-airbnb-furnishing-packages/', '/compare/ontario-california-airbnb-furnishing-provider-alternatives/')
 for ontario_path in ('/blog/ontario-california-airbnb-interior-design-cost/', '/blog/ontario-california-airbnb-furnishing-packages/', '/compare/ontario-california-airbnb-furnishing-provider-alternatives/', '/markets/ontario-ca.html'):
     reviewed_dates[ORIGIN + ontario_path] = '2026-12-14'
+new_canonical_paths += ('/blog/elk-grove-airbnb-interior-design-cost/', '/blog/elk-grove-airbnb-furnishing-packages/', '/compare/elk-grove-airbnb-furnishing-provider-alternatives/')
+for elk_grove_path in ('/blog/elk-grove-airbnb-interior-design-cost/', '/blog/elk-grove-airbnb-furnishing-packages/', '/compare/elk-grove-airbnb-furnishing-provider-alternatives/', '/markets/elk-grove-ca.html'):
+    reviewed_dates[ORIGIN + elk_grove_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
