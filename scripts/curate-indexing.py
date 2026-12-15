@@ -1441,7 +1441,7 @@ reviewed_dates[ORIGIN + '/compare/companies/str-cribs-vs-designed-by-ash/'] = '2
 
 reviewed_dates[ORIGIN + '/compare/companies/'] = '2026-12-12'
 
-reviewed_dates[ORIGIN + '/alternatives/str-design-companies/'] = '2026-12-12'
+reviewed_dates[ORIGIN + '/alternatives/str-design-companies/'] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/companies/mybnbdesign-vs-lush-living-designs/'] = '2026-12-11'
 new_canonical_paths += ('/compare/companies/mybnbdesign-vs-lush-living-designs/',)
