@@ -4134,6 +4134,7 @@ new_canonical_paths += ('/blog/las-cruces-nm-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/manchester-nh-airbnb-interior-design-cost/', '/blog/manchester-nh-airbnb-furnishing-packages/', '/compare/manchester-nh-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/west-jordan-ut-airbnb-interior-design-cost/', '/blog/west-jordan-ut-airbnb-furnishing-packages/', '/compare/west-jordan-ut-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/westminster-co-airbnb-interior-design-cost/', '/blog/westminster-co-airbnb-furnishing-packages/', '/compare/westminster-co-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/evansville-in-airbnb-interior-design-cost/', '/blog/evansville-in-airbnb-furnishing-packages/', '/compare/evansville-in-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5111,6 +5112,9 @@ for city_buyer_path in ('/blog/west-jordan-ut-airbnb-interior-design-cost/', '/b
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/westminster-co-airbnb-interior-design-cost/', '/blog/westminster-co-airbnb-furnishing-packages/', '/compare/westminster-co-airbnb-furnishing-provider-alternatives/', '/markets/westminster-co.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/evansville-in-airbnb-interior-design-cost/', '/blog/evansville-in-airbnb-furnishing-packages/', '/compare/evansville-in-airbnb-furnishing-provider-alternatives/', '/markets/evansville-in.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
