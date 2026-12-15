@@ -114,9 +114,13 @@ directories = [
 homepage_cards = cards + '<ul>' + ''.join('<li>' + link(url, label) + '</li>' for url, label in directories) + '</ul>'
 for route in ['index.html','compare/index.html']:
  page_cards = homepage_cards if route == 'index.html' else cards
- f=ROOT/route;s=f.read_text();block='<!-- brand-comparison-links:start --><section style="padding:32px 24px;max-width:1080px;margin:auto">'+page_cards+'</section><!-- brand-comparison-links:end -->'
+ f=ROOT/route;s=f.read_text()
+ style='class="studio-comparisons" aria-label="Commercial design comparisons"' if route == "index.html" else 'style="padding:32px 24px;max-width:1080px;margin:auto"'
+ block='<!-- brand-comparison-links:start --><section '+style+'><div>'+page_cards+'</div></section><!-- brand-comparison-links:end -->'
  s=re.sub(r'<!-- brand-comparison-links:start -->.*?<!-- brand-comparison-links:end -->','',s,flags=re.S)
- if '</main>' in s:s=s.replace('</main>',block+'</main>',1)
+ inquiry='<!-- studio-inquiry:start -->'
+ if inquiry in s:s=s.replace(inquiry,block+inquiry,1)
+ elif '</main>' in s:s=s.replace('</main>',block+'</main>',1)
  else:s=s.replace('<footer',block+'<footer',1)
  f.write_text(s)
 print(DATA['brand']+': updated '+str(2*len(DATA['providers']))+' comparison/alternative pages and two discovery routes')
