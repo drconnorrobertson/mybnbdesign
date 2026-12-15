@@ -4106,6 +4106,8 @@ new_canonical_paths += ('/blog/santa-clara-ca-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/abilene-tx-airbnb-interior-design-cost/', '/blog/abilene-tx-airbnb-furnishing-packages/', '/compare/abilene-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/norman-ok-airbnb-interior-design-cost/', '/blog/norman-ok-airbnb-furnishing-packages/', '/compare/norman-ok-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/pearland-tx-airbnb-interior-design-cost/', '/blog/pearland-tx-airbnb-furnishing-packages/', '/compare/pearland-tx-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/clovis-ca-airbnb-interior-design-cost/', '/blog/clovis-ca-airbnb-furnishing-packages/', '/compare/clovis-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/north-charleston-sc-airbnb-interior-design-cost/', '/blog/north-charleston-sc-airbnb-furnishing-packages/', '/compare/north-charleston-sc-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4996,6 +4998,12 @@ for norman_buyer_path in ('/blog/norman-ok-airbnb-interior-design-cost/', '/blog
 
 for pearland_buyer_path in ('/blog/pearland-tx-airbnb-interior-design-cost/', '/blog/pearland-tx-airbnb-furnishing-packages/', '/compare/pearland-tx-airbnb-furnishing-provider-alternatives/', '/markets/pearland-tx.html', '/compare/'):
     reviewed_dates[ORIGIN + pearland_buyer_path] = '2026-12-15'
+
+for clovis_buyer_path in ('/blog/clovis-ca-airbnb-interior-design-cost/', '/blog/clovis-ca-airbnb-furnishing-packages/', '/compare/clovis-ca-airbnb-furnishing-provider-alternatives/', '/markets/clovis-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + clovis_buyer_path] = '2026-12-15'
+
+for north_charleston_buyer_path in ('/blog/north-charleston-sc-airbnb-interior-design-cost/', '/blog/north-charleston-sc-airbnb-furnishing-packages/', '/compare/north-charleston-sc-airbnb-furnishing-provider-alternatives/', '/markets/north-charleston-sc.html', '/compare/'):
+    reviewed_dates[ORIGIN + north_charleston_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
