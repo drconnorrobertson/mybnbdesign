@@ -4096,6 +4096,8 @@ new_canonical_paths += ('/blog/orange-ca-airbnb-interior-design-cost/', '/blog/o
 new_canonical_paths += ('/blog/cedar-rapids-ia-airbnb-interior-design-cost/', '/blog/cedar-rapids-ia-airbnb-furnishing-packages/', '/compare/cedar-rapids-ia-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/west-valley-city-ut-airbnb-interior-design-cost/', '/blog/west-valley-city-ut-airbnb-furnishing-packages/', '/compare/west-valley-city-ut-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/hampton-va-airbnb-interior-design-cost/', '/blog/hampton-va-airbnb-furnishing-packages/', '/compare/hampton-va-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/warren-mi-airbnb-interior-design-cost/', '/blog/warren-mi-airbnb-furnishing-packages/', '/compare/warren-mi-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/dayton-oh-airbnb-interior-design-cost/', '/blog/dayton-oh-airbnb-furnishing-packages/', '/compare/dayton-oh-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4954,6 +4956,14 @@ for west_valley_city_buyer_path in ('/blog/west-valley-city-ut-airbnb-interior-d
 
 for hampton_buyer_path in ('/blog/hampton-va-airbnb-interior-design-cost/', '/blog/hampton-va-airbnb-furnishing-packages/', '/compare/hampton-va-airbnb-furnishing-provider-alternatives/', '/markets/hampton-va.html', '/compare/'):
     reviewed_dates[ORIGIN + hampton_buyer_path] = '2026-12-15'
+
+reviewed_dates[ORIGIN + '/resources/guides/small-balcony-functional-plan/'] = '2026-12-15'
+
+for warren_buyer_path in ('/blog/warren-mi-airbnb-interior-design-cost/', '/blog/warren-mi-airbnb-furnishing-packages/', '/compare/warren-mi-airbnb-furnishing-provider-alternatives/', '/markets/warren-mi.html', '/compare/'):
+    reviewed_dates[ORIGIN + warren_buyer_path] = '2026-12-15'
+
+for dayton_buyer_path in ('/blog/dayton-oh-airbnb-interior-design-cost/', '/blog/dayton-oh-airbnb-furnishing-packages/', '/compare/dayton-oh-airbnb-furnishing-provider-alternatives/', '/markets/dayton-oh.html', '/compare/'):
+    reviewed_dates[ORIGIN + dayton_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
