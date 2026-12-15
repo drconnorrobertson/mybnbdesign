@@ -4180,6 +4180,7 @@ new_canonical_paths += ('/blog/key-west-fl-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/key-west-fl-airbnb-furnishing-packages/', '/compare/key-west-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/panama-city-beach-fl-airbnb-interior-design-cost/',)
 new_canonical_paths += ('/blog/panama-city-beach-fl-airbnb-furnishing-packages/', '/compare/panama-city-beach-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/breckenridge-co-airbnb-interior-design-cost/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5319,6 +5320,9 @@ for install_purchase_path in ('/blog/panama-city-beach-fl-airbnb-interior-design
 
 for pcb_buyer_path in ('/blog/panama-city-beach-fl-airbnb-furnishing-packages/', '/compare/panama-city-beach-fl-airbnb-furnishing-provider-alternatives/', '/markets/panama-city-beach-fl.html', '/blog/panama-city-beach-fl-airbnb-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + pcb_buyer_path] = '2026-12-15'
+
+for install_purchase_path in ('/blog/breckenridge-co-airbnb-interior-design-cost/', '/markets/breckenridge-co.html', '/blog/airbnb-design-service-breckenridge/', '/blog/how-to-decorate-airbnb-on-a-budget/', '/blog/'):
+    reviewed_dates[ORIGIN + install_purchase_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
