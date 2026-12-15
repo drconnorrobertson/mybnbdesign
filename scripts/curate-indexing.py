@@ -4071,6 +4071,7 @@ new_canonical_paths += ('/compare/north-las-vegas-airbnb-furnishing-provider-alt
 new_canonical_paths += ('/compare/anchorage-airbnb-furnishing-provider-alternatives/', '/compare/madison-airbnb-furnishing-provider-alternatives/', '/compare/chandler-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/chula-vista-airbnb-furnishing-provider-alternatives/', '/compare/fort-wayne-airbnb-furnishing-provider-alternatives/', '/compare/lubbock-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/laredo-airbnb-furnishing-provider-alternatives/', '/compare/port-st-lucie-airbnb-furnishing-provider-alternatives/', '/compare/st-petersburg-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4852,8 +4853,11 @@ for thirteenth_priority_provider_path in ('/compare/chula-vista-airbnb-furnishin
     reviewed_dates[ORIGIN + thirteenth_priority_provider_path] = '2026-12-15'
 for fourteenth_priority_provider_path in ('/compare/laredo-airbnb-furnishing-provider-alternatives/', '/markets/laredo-tx.html', '/blog/laredo-airbnb-interior-design-cost/', '/blog/laredo-airbnb-furnishing-packages/', '/compare/port-st-lucie-airbnb-furnishing-provider-alternatives/', '/markets/port-st-lucie-fl.html', '/blog/port-st-lucie-airbnb-interior-design-cost/', '/blog/port-st-lucie-airbnb-furnishing-packages/', '/compare/st-petersburg-airbnb-furnishing-provider-alternatives/', '/markets/st-petersburg-fl.html', '/blog/st-petersburg-airbnb-interior-design-cost/', '/blog/st-petersburg-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + fourteenth_priority_provider_path] = '2026-12-15'
+for fifteenth_priority_provider_path in ('/compare/toledo-airbnb-furnishing-provider-alternatives/', '/markets/toledo-oh.html', '/blog/toledo-airbnb-interior-design-cost/', '/blog/toledo-airbnb-furnishing-packages/', '/compare/glendale-az-airbnb-furnishing-provider-alternatives/', '/markets/glendale-az.html', '/blog/glendale-airbnb-interior-design-cost/', '/blog/glendale-airbnb-furnishing-packages/', '/compare/winston-salem-airbnb-furnishing-provider-alternatives/', '/markets/winston-salem-nc.html', '/blog/winston-salem-airbnb-interior-design-cost/', '/blog/winston-salem-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + fifteenth_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/compare/companies/amenistays-vs-colormybnb/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/lake-worth-beach-fl.html'] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
