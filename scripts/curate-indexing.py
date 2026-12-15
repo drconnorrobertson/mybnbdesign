@@ -4118,6 +4118,8 @@ new_canonical_paths += ('/blog/buckeye-az-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/goodyear-az-airbnb-interior-design-cost/', '/blog/goodyear-az-airbnb-furnishing-packages/', '/compare/goodyear-az-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/broken-arrow-ok-airbnb-interior-design-cost/', '/blog/broken-arrow-ok-airbnb-furnishing-packages/', '/compare/broken-arrow-ok-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/blog/simi-valley-ca-airbnb-furnishing-packages/', '/compare/simi-valley-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/lafayette-la-airbnb-interior-design-cost/', '/blog/lafayette-la-airbnb-furnishing-packages/', '/compare/lafayette-la-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5048,6 +5050,12 @@ for broken_arrow_buyer_path in ('/blog/broken-arrow-ok-airbnb-interior-design-co
 
 for simi_valley_buyer_path in ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/blog/simi-valley-ca-airbnb-furnishing-packages/', '/compare/simi-valley-ca-airbnb-furnishing-provider-alternatives/', '/markets/simi-valley-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + simi_valley_buyer_path] = '2026-12-15'
+
+for lafayette_buyer_path in ('/blog/lafayette-la-airbnb-interior-design-cost/', '/blog/lafayette-la-airbnb-furnishing-packages/', '/compare/lafayette-la-airbnb-furnishing-provider-alternatives/', '/markets/lafayette-la.html', '/compare/'):
+    reviewed_dates[ORIGIN + lafayette_buyer_path] = '2026-12-15'
+
+for vallejo_buyer_path in ('/blog/vallejo-ca-airbnb-interior-design-cost/', '/blog/vallejo-ca-airbnb-furnishing-packages/', '/compare/vallejo-ca-airbnb-furnishing-provider-alternatives/', '/markets/vallejo-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + vallejo_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
