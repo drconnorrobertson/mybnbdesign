@@ -4175,6 +4175,7 @@ new_canonical_paths += ('/blog/rogers-ar-airbnb-interior-design-cost/', '/blog/r
 new_canonical_paths += ('/compare/rogers-ar-airbnb-furnishing-provider-alternatives/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/')
 new_canonical_paths += ('/compare/ofallon-mo-furnished-rental-provider-alternatives/',)
 new_canonical_paths += ('/blog/palm-springs-ca-airbnb-interior-design-cost/',)
+new_canonical_paths += ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/compare/palm-springs-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5293,6 +5294,9 @@ for city_buyer_path in ('/blog/palm-springs-ca-airbnb-interior-design-cost/', '/
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/best-airbnb-design-companies/'] = '2026-12-15'
+
+for palm_buyer_path in ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/compare/palm-springs-ca-airbnb-furnishing-provider-alternatives/', '/markets/palm-springs-ca.html', '/blog/palm-springs-ca-airbnb-interior-design-cost/', '/blog/', '/compare/'):
+    reviewed_dates[ORIGIN + palm_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
