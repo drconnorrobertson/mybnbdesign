@@ -4158,6 +4158,7 @@ new_canonical_paths += ('/blog/gresham-or-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/santa-maria-ca-airbnb-interior-design-cost/', '/blog/santa-maria-ca-airbnb-furnishing-packages/', '/compare/santa-maria-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/hillsboro-or-airbnb-interior-design-cost/', '/blog/hillsboro-or-airbnb-furnishing-packages/', '/compare/hillsboro-or-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/davie-fl-airbnb-interior-design-cost/', '/blog/davie-fl-airbnb-furnishing-packages/', '/compare/davie-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/edinburg-tx-airbnb-interior-design-cost/', '/blog/edinburg-tx-airbnb-furnishing-packages/', '/compare/edinburg-tx-airbnb-furnishing-provider-alternatives/', '/blog/pueblo-co-airbnb-interior-design-cost/', '/blog/pueblo-co-airbnb-furnishing-packages/', '/compare/pueblo-co-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5207,6 +5208,9 @@ for city_buyer_path in ('/blog/hillsboro-or-airbnb-interior-design-cost/', '/blo
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/davie-fl-airbnb-interior-design-cost/', '/blog/davie-fl-airbnb-furnishing-packages/', '/compare/davie-fl-airbnb-furnishing-provider-alternatives/', '/markets/davie-fl.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/edinburg-tx-airbnb-interior-design-cost/', '/blog/edinburg-tx-airbnb-furnishing-packages/', '/compare/edinburg-tx-airbnb-furnishing-provider-alternatives/', '/blog/pueblo-co-airbnb-interior-design-cost/', '/blog/pueblo-co-airbnb-furnishing-packages/', '/compare/pueblo-co-airbnb-furnishing-provider-alternatives/', '/markets/edinburg-tx.html', '/markets/pueblo-co.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
