@@ -4125,6 +4125,7 @@ new_canonical_paths += ('/blog/odessa-tx-airbnb-interior-design-cost/', '/blog/o
 new_canonical_paths += ('/blog/new-braunfels-tx-airbnb-interior-design-cost/', '/blog/new-braunfels-tx-airbnb-furnishing-packages/', '/compare/new-braunfels-tx-airbnb-furnishing-provider-alternatives/', '/blog/fairfield-ca-furnished-rental-interior-design-cost/', '/blog/fairfield-ca-furnished-rental-furnishing-packages/', '/compare/fairfield-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/ann-arbor-mi-airbnb-interior-design-cost/', '/blog/ann-arbor-mi-airbnb-furnishing-packages/', '/compare/ann-arbor-mi-airbnb-furnishing-provider-alternatives/', '/blog/thousand-oaks-ca-furnished-rental-interior-design-cost/', '/blog/thousand-oaks-ca-furnished-rental-furnishing-packages/', '/compare/thousand-oaks-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/hartford-ct-airbnb-interior-design-cost/', '/blog/hartford-ct-airbnb-furnishing-packages/', '/compare/hartford-ct-airbnb-furnishing-provider-alternatives/', '/blog/berkeley-ca-airbnb-interior-design-cost/', '/blog/berkeley-ca-airbnb-furnishing-packages/', '/compare/berkeley-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/independence-mo-airbnb-interior-design-cost/', '/blog/independence-mo-airbnb-furnishing-packages/', '/compare/independence-mo-airbnb-furnishing-provider-alternatives/', '/blog/billings-mt-airbnb-interior-design-cost/', '/blog/billings-mt-airbnb-furnishing-packages/', '/compare/billings-mt-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5075,6 +5076,9 @@ for city_buyer_path in ('/blog/ann-arbor-mi-airbnb-interior-design-cost/', '/blo
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/hartford-ct-airbnb-interior-design-cost/', '/blog/hartford-ct-airbnb-furnishing-packages/', '/compare/hartford-ct-airbnb-furnishing-provider-alternatives/', '/blog/berkeley-ca-airbnb-interior-design-cost/', '/blog/berkeley-ca-airbnb-furnishing-packages/', '/compare/berkeley-ca-airbnb-furnishing-provider-alternatives/', '/markets/hartford-ct.html', '/markets/berkeley-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/independence-mo-airbnb-interior-design-cost/', '/blog/independence-mo-airbnb-furnishing-packages/', '/compare/independence-mo-airbnb-furnishing-provider-alternatives/', '/blog/billings-mt-airbnb-interior-design-cost/', '/blog/billings-mt-airbnb-furnishing-packages/', '/compare/billings-mt-airbnb-furnishing-provider-alternatives/', '/markets/independence-mo.html', '/markets/billings-mt.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
