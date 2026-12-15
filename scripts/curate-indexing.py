@@ -3967,6 +3967,9 @@ for alexandria_path in ('/blog/alexandria-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/salinas-airbnb-interior-design-cost/', '/blog/salinas-airbnb-furnishing-packages/', '/compare/salinas-airbnb-furnishing-provider-alternatives/')
 for salinas_path in ('/blog/salinas-airbnb-interior-design-cost/', '/blog/salinas-airbnb-furnishing-packages/', '/compare/salinas-airbnb-furnishing-provider-alternatives/', '/markets/salinas-ca.html'):
     reviewed_dates[ORIGIN + salinas_path] = '2026-12-14'
+new_canonical_paths += ('/blog/macon-airbnb-interior-design-cost/', '/blog/macon-airbnb-furnishing-packages/', '/compare/macon-airbnb-furnishing-provider-alternatives/')
+for macon_path in ('/blog/macon-airbnb-interior-design-cost/', '/blog/macon-airbnb-furnishing-packages/', '/compare/macon-airbnb-furnishing-provider-alternatives/', '/markets/macon-ga.html'):
+    reviewed_dates[ORIGIN + macon_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4156,6 +4159,7 @@ for route, section_id in {
 
 reviewed_dates[ORIGIN + '/markets/rancho-cucamonga-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/salinas-ca.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/markets/macon-ga.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/alexandria-va.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/corona-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/paterson-nj.html'] = '2026-12-14'
