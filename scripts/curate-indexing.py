@@ -5338,6 +5338,8 @@ for augustine_buyer_path in ('/blog/st-augustine-fl-airbnb-furnishing-packages/'
 
 reviewed_dates[ORIGIN + '/blog/how-to-design-lake-house-for-airbnb.html'] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/a-frame-airbnb-interior-design.html'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
