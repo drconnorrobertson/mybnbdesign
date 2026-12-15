@@ -4104,6 +4104,8 @@ new_canonical_paths += ('/blog/carrollton-tx-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/sterling-heights-mi-airbnb-interior-design-cost/', '/blog/sterling-heights-mi-airbnb-furnishing-packages/', '/compare/sterling-heights-mi-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/santa-clara-ca-airbnb-interior-design-cost/', '/blog/santa-clara-ca-airbnb-furnishing-packages/', '/compare/santa-clara-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/abilene-tx-airbnb-interior-design-cost/', '/blog/abilene-tx-airbnb-furnishing-packages/', '/compare/abilene-tx-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/norman-ok-airbnb-interior-design-cost/', '/blog/norman-ok-airbnb-furnishing-packages/', '/compare/norman-ok-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/pearland-tx-airbnb-interior-design-cost/', '/blog/pearland-tx-airbnb-furnishing-packages/', '/compare/pearland-tx-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4988,6 +4990,12 @@ for santa_clara_buyer_path in ('/blog/santa-clara-ca-airbnb-interior-design-cost
 
 for abilene_buyer_path in ('/blog/abilene-tx-airbnb-interior-design-cost/', '/blog/abilene-tx-airbnb-furnishing-packages/', '/compare/abilene-tx-airbnb-furnishing-provider-alternatives/', '/markets/abilene-tx.html', '/compare/'):
     reviewed_dates[ORIGIN + abilene_buyer_path] = '2026-12-15'
+
+for norman_buyer_path in ('/blog/norman-ok-airbnb-interior-design-cost/', '/blog/norman-ok-airbnb-furnishing-packages/', '/compare/norman-ok-airbnb-furnishing-provider-alternatives/', '/markets/norman-ok.html', '/compare/'):
+    reviewed_dates[ORIGIN + norman_buyer_path] = '2026-12-15'
+
+for pearland_buyer_path in ('/blog/pearland-tx-airbnb-interior-design-cost/', '/blog/pearland-tx-airbnb-furnishing-packages/', '/compare/pearland-tx-airbnb-furnishing-provider-alternatives/', '/markets/pearland-tx.html', '/compare/'):
+    reviewed_dates[ORIGIN + pearland_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
