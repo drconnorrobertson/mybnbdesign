@@ -3868,6 +3868,9 @@ for mobile_path in ('/blog/mobile-alabama-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/vancouver-washington-airbnb-interior-design-cost/', '/blog/vancouver-washington-airbnb-furnishing-packages/', '/compare/vancouver-washington-airbnb-furnishing-provider-alternatives/')
 for vancouver_path in ('/blog/vancouver-washington-airbnb-interior-design-cost/', '/blog/vancouver-washington-airbnb-furnishing-packages/', '/compare/vancouver-washington-airbnb-furnishing-provider-alternatives/', '/markets/vancouver-wa.html'):
     reviewed_dates[ORIGIN + vancouver_path] = '2026-12-14'
+new_canonical_paths += ('/blog/oxnard-airbnb-interior-design-cost/', '/blog/oxnard-airbnb-furnishing-packages/', '/compare/oxnard-airbnb-furnishing-provider-alternatives/')
+for oxnard_path in ('/blog/oxnard-airbnb-interior-design-cost/', '/blog/oxnard-airbnb-furnishing-packages/', '/compare/oxnard-airbnb-furnishing-provider-alternatives/', '/markets/oxnard-ca.html'):
+    reviewed_dates[ORIGIN + oxnard_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
