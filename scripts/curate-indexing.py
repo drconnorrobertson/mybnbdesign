@@ -4137,6 +4137,7 @@ new_canonical_paths += ('/blog/westminster-co-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/evansville-in-airbnb-interior-design-cost/', '/blog/evansville-in-airbnb-furnishing-packages/', '/compare/evansville-in-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/waterbury-ct-airbnb-interior-design-cost/', '/blog/waterbury-ct-airbnb-furnishing-packages/', '/compare/waterbury-ct-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/elgin-il-airbnb-interior-design-cost/', '/blog/elgin-il-airbnb-furnishing-packages/', '/compare/elgin-il-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/greeley-co-airbnb-interior-design-cost/', '/blog/greeley-co-airbnb-furnishing-packages/', '/compare/greeley-co-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5123,6 +5124,9 @@ for city_buyer_path in ('/blog/waterbury-ct-airbnb-interior-design-cost/', '/blo
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/elgin-il-airbnb-interior-design-cost/', '/blog/elgin-il-airbnb-furnishing-packages/', '/compare/elgin-il-airbnb-furnishing-provider-alternatives/', '/markets/elgin-il.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/greeley-co-airbnb-interior-design-cost/', '/blog/greeley-co-airbnb-furnishing-packages/', '/compare/greeley-co-airbnb-furnishing-provider-alternatives/', '/markets/greeley-co.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
