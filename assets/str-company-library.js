@@ -3,16 +3,31 @@ const search = document.getElementById('comparison-search');
 if (search) {
   const cards = [...document.querySelectorAll('#comparison-results [data-comparison]')];
   const normalize = value => value.toLowerCase().replace(/\bmy\s*bnb\s*design\b/g, 'mybnbdesign').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  search.addEventListener('input', () => {
+  const searchCount = document.getElementById('search-count');
+  const noComparisons = document.getElementById('no-comparisons');
+  const resultsScroller = search.closest('.company-directory-search')?.querySelector('.company-directory-scroll');
+  const cardIndex = cards.map(card => ({ card, name: normalize(card.textContent) }));
+  const formatCount = new Intl.NumberFormat('en-US');
+  let pendingSearch;
+
+  function filterComparisons() {
     const words = normalize(search.value).split(/\s+/).filter(word => word && word !== 'vs' && word !== 'versus');
     let count = 0;
-    cards.forEach(card => {
-      card.hidden = !words.every(word => normalize(card.textContent).includes(word));
-      if (!card.hidden) count++;
-    });
-    document.getElementById('search-count').textContent = `${count} comparison${count === 1 ? '' : 's'}`;
-    document.getElementById('no-comparisons').hidden = count !== 0;
+    for (const { card, name } of cardIndex) {
+      const matches = words.every(word => name.includes(word));
+      if (card.hidden === matches) card.hidden = !matches;
+      if (matches) count++;
+    }
+    searchCount.textContent = `${formatCount.format(count)} comparison${count === 1 ? '' : 's'}`;
+    noComparisons.hidden = count !== 0;
+    if (resultsScroller) resultsScroller.scrollTop = 0;
+  }
+
+  search.addEventListener('input', () => {
+    window.clearTimeout(pendingSearch);
+    pendingSearch = window.setTimeout(filterComparisons, 100);
   });
+  filterComparisons();
 }
 const quoteInputs = [...document.querySelectorAll('[data-quote]')];
 if (quoteInputs.length) {

@@ -186,3 +186,127 @@ dt{font-weight:bold;margin-top:16px}dd{margin-left:0}nav a{display:inline-block;
     font-size: .8125rem;
   }
 }
+
+/* Search and browse at the company comparison directory. */
+@media screen {
+  body.company-comparison-directory {
+    --directory-ink: #262d24;
+    --directory-paper: #faf7f0;
+    --directory-linen: #f0e8da;
+    --directory-line: #d7cbbb;
+    --directory-bronze: #795235;
+    --directory-gutter: clamp(1.125rem, 5vw, 4.75rem);
+    --directory-display: var(--studio-serif, "Instrument Serif", Georgia, serif);
+    background: var(--directory-paper);
+    color: var(--directory-ink);
+    font: 1rem/1.65 var(--studio-sans, "DM Sans", Arial, sans-serif);
+  }
+
+  .company-comparison-directory > :is(header, main, footer) {
+    box-sizing: border-box;
+    width: min(100%, 78rem);
+    max-width: none;
+    padding-inline: var(--directory-gutter);
+  }
+
+  .company-comparison-directory > header {
+    justify-content: space-between;
+    align-items: center;
+    gap: .5rem 1.5rem;
+    border-color: var(--directory-line);
+  }
+
+  .company-comparison-directory > header > a {
+    color: var(--directory-ink);
+    font: 1.85rem/1 var(--directory-display);
+    text-decoration: none;
+  }
+
+  .company-comparison-directory :is(h1, h2, h3) {
+    color: var(--directory-ink);
+    font-family: var(--directory-display);
+    font-weight: 400;
+  }
+
+  .company-comparison-directory h1 {
+    max-width: 19ch;
+    margin: clamp(1.5rem, 5vw, 3.75rem) 0 .35em;
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: .99;
+  }
+
+  .company-comparison-directory h2 {
+    font-size: clamp(2rem, 4vw, 3.35rem);
+    line-height: 1.05;
+  }
+
+  .company-comparison-directory main > :is(p, section:not(.company-directory-search) p) {
+    max-width: 76ch;
+  }
+
+  .company-directory-search {
+    margin: clamp(1.5rem, 5vw, 3.5rem) 0;
+    padding: clamp(1rem, 4vw, 2rem);
+    border: 1px solid var(--directory-line);
+    background: var(--directory-linen);
+  }
+
+  .company-directory-search h2 {
+    margin: 0 0 .65em;
+  }
+
+  .company-directory-search label {
+    margin: 0 0 .35rem;
+    font-weight: 700;
+  }
+
+  .company-directory-search input {
+    max-width: min(100%, 36rem);
+    border-color: var(--directory-bronze);
+    background: var(--directory-paper);
+  }
+
+  .company-directory-search [role="status"] {
+    margin-block: .7rem;
+  }
+
+  .company-directory-scroll {
+    max-height: 28rem;
+    overflow: auto;
+    overscroll-behavior: contain;
+    border-top: 1px solid var(--directory-line);
+    scrollbar-gutter: stable;
+  }
+
+  .company-directory-search #comparison-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: 0 1.25rem;
+  }
+
+  .company-directory-search #comparison-results article {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 5rem;
+    padding: .8rem .35rem;
+    border: 0;
+    border-bottom: 1px solid var(--directory-line);
+    background: transparent;
+  }
+
+  .company-directory-search #comparison-results :is(h3, p) {
+    margin: 0;
+  }
+
+  .company-directory-search h3 {
+    font-size: 1.45rem;
+  }
+
+  .company-directory-search #comparison-results p {
+    font-size: .85rem;
+  }
+
+  .company-directory-scroll:focus-visible {
+    outline: 2px solid var(--directory-bronze);
+    outline-offset: 3px;
+  }
+}
