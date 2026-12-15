@@ -4169,6 +4169,7 @@ new_canonical_paths += ('/compare/sugar-land-tx-airbnb-furnishing-provider-alter
 new_canonical_paths += ('/compare/fayetteville-ar-airbnb-furnishing-provider-alternatives/', '/blog/lees-summit-mo-airbnb-furnishing-packages/', '/blog/lakewood-ca-furnished-rental-interior-design-cost/')
 new_canonical_paths += ('/blog/vista-ca-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/lakewood-ca-furnished-rental-furnishing-packages/')
 new_canonical_paths += ('/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boynton-beach-fl-airbnb-furnishing-packages/', '/compare/lakewood-ca-furnished-rental-provider-alternatives/')
+new_canonical_paths += ('/compare/vista-ca-airbnb-furnishing-provider-alternatives/', '/compare/boynton-beach-fl-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5262,6 +5263,9 @@ for city_buyer_path in ('/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boy
 
 for comparison_path in ('/compare/companies/pineapple-coast-vs-colormybnb/', '/compare/companies/belo-home-styling-vs-colormybnb/'):
     reviewed_dates[ORIGIN + comparison_path] = '2026-12-15'
+
+for city_buyer_path in ('/compare/vista-ca-airbnb-furnishing-provider-alternatives/', '/compare/boynton-beach-fl-airbnb-furnishing-provider-alternatives/', '/markets/vista-ca.html', '/markets/boynton-beach-fl.html', '/blog/vista-ca-airbnb-interior-design-cost/', '/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
