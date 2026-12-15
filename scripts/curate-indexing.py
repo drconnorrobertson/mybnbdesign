@@ -5282,6 +5282,8 @@ for city_buyer_path in ('/compare/rogers-ar-airbnb-furnishing-provider-alternati
 for city_buyer_path in ('/compare/ofallon-mo-furnished-rental-provider-alternatives/', '/markets/ofallon-mo.html', '/blog/ofallon-mo-furnished-rental-interior-design-cost/', '/blog/ofallon-mo-furnished-rental-furnishing-packages/', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/problem-with-generic-amazon-furnishing-packages.html'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
