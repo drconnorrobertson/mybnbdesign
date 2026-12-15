@@ -266,13 +266,13 @@ body.studio-home .hero-studio .image-note {
   min-height: clamp(26rem, 45vw, 42rem);
   display: grid;
   align-items: end;
-  padding-block: clamp(3rem, 7vw, 6.5rem);
-  background-color: #30261e;
+  padding-block: clamp(3rem, 7vw, 6.5rem) !important;
 }
 
 .studio-commercial .page-header::before {
   background: linear-gradient(90deg, #211913f5, #21191328),
-    linear-gradient(0deg, #211913b3, transparent 75%);
+    linear-gradient(0deg, #211913b3, transparent 75%),
+    var(--masthead-photo) center 54% / cover;
 }
 
 .studio-commercial .page-header h1 {
