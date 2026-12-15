@@ -4084,6 +4084,8 @@ new_canonical_paths += ('/blog/pasadena-ca-airbnb-interior-design-cost/', '/blog
 new_canonical_paths += ('/blog/richmond-ca-airbnb-interior-design-cost/', '/blog/richmond-ca-airbnb-furnishing-packages/', '/compare/richmond-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/columbia-mo-airbnb-interior-design-cost/', '/blog/columbia-mo-airbnb-furnishing-packages/', '/compare/columbia-mo-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/rochester-mn-airbnb-interior-design-cost/', '/blog/rochester-mn-airbnb-furnishing-packages/', '/compare/rochester-mn-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/springfield-il-airbnb-interior-design-cost/', '/blog/springfield-il-airbnb-furnishing-packages/', '/compare/springfield-il-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/peoria-il-airbnb-interior-design-cost/', '/blog/peoria-il-airbnb-furnishing-packages/', '/compare/peoria-il-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4903,6 +4905,12 @@ for columbia_buyer_path in ('/blog/columbia-mo-airbnb-interior-design-cost/', '/
 
 for rochester_buyer_path in ('/blog/rochester-mn-airbnb-interior-design-cost/', '/blog/rochester-mn-airbnb-furnishing-packages/', '/compare/rochester-mn-airbnb-furnishing-provider-alternatives/', '/markets/rochester-mn.html', '/compare/'):
     reviewed_dates[ORIGIN + rochester_buyer_path] = '2026-12-15'
+
+for springfield_buyer_path in ('/blog/springfield-il-airbnb-interior-design-cost/', '/blog/springfield-il-airbnb-furnishing-packages/', '/compare/springfield-il-airbnb-furnishing-provider-alternatives/', '/markets/springfield-il.html', '/compare/'):
+    reviewed_dates[ORIGIN + springfield_buyer_path] = '2026-12-15'
+
+for peoria_buyer_path in ('/blog/peoria-il-airbnb-interior-design-cost/', '/blog/peoria-il-airbnb-furnishing-packages/', '/compare/peoria-il-airbnb-furnishing-provider-alternatives/', '/markets/peoria-il.html', '/compare/'):
+    reviewed_dates[ORIGIN + peoria_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
