@@ -3844,6 +3844,9 @@ for amarillo_path in ('/blog/amarillo-airbnb-interior-design-cost/', '/blog/amar
 new_canonical_paths += ('/blog/tallahassee-airbnb-interior-design-cost/', '/blog/tallahassee-airbnb-furnishing-packages/', '/compare/tallahassee-airbnb-furnishing-provider-alternatives/')
 for tallahassee_path in ('/blog/tallahassee-airbnb-interior-design-cost/', '/blog/tallahassee-airbnb-furnishing-packages/', '/compare/tallahassee-airbnb-furnishing-provider-alternatives/', '/markets/tallahassee-fl.html'):
     reviewed_dates[ORIGIN + tallahassee_path] = '2026-12-14'
+new_canonical_paths += ('/blog/overland-park-airbnb-interior-design-cost/', '/blog/overland-park-airbnb-furnishing-packages/', '/compare/overland-park-airbnb-furnishing-provider-alternatives/')
+for overland_park_path in ('/blog/overland-park-airbnb-interior-design-cost/', '/blog/overland-park-airbnb-furnishing-packages/', '/compare/overland-park-airbnb-furnishing-provider-alternatives/', '/markets/overland-park-ks.html'):
+    reviewed_dates[ORIGIN + overland_park_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
