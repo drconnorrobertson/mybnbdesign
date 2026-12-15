@@ -4165,6 +4165,7 @@ new_canonical_paths += ('/blog/centennial-co-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/spokane-valley-wa-airbnb-furnishing-packages/', '/blog/sugar-land-tx-airbnb-interior-design-cost/')
 new_canonical_paths += ('/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/', '/blog/spokane-valley-wa-airbnb-interior-design-cost/')
 new_canonical_paths += ('/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-interior-design-cost/')
+new_canonical_paths += ('/compare/sugar-land-tx-airbnb-furnishing-provider-alternatives/', '/compare/spokane-valley-wa-airbnb-furnishing-provider-alternatives/', '/blog/fayetteville-ar-airbnb-furnishing-packages/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5242,6 +5243,9 @@ for comparison_path in ('/compare/companies/minoan-vs-navilize/', '/compare/comp
     reviewed_dates[ORIGIN + comparison_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-interior-design-cost/', '/markets/sugar-land-tx.html', '/markets/lees-summit-mo.html', '/markets/fayetteville-ar.html', '/blog/sugar-land-tx-airbnb-interior-design-cost/', '/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/compare/sugar-land-tx-airbnb-furnishing-provider-alternatives/', '/compare/spokane-valley-wa-airbnb-furnishing-provider-alternatives/', '/blog/fayetteville-ar-airbnb-furnishing-packages/', '/markets/sugar-land-tx.html', '/markets/spokane-valley-wa.html', '/markets/fayetteville-ar.html', '/blog/sugar-land-tx-airbnb-interior-design-cost/', '/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/spokane-valley-wa-airbnb-interior-design-cost/', '/blog/spokane-valley-wa-airbnb-furnishing-packages/', '/blog/fayetteville-ar-airbnb-interior-design-cost/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
