@@ -4080,6 +4080,7 @@ new_canonical_paths += ('/reviews/euphoria-interiors-reviews/',)
 new_canonical_paths += ('/reviews/hostgpo-reviews/',)
 new_canonical_paths += ('/blog/round-rock-tx-airbnb-interior-design-cost/', '/blog/round-rock-tx-airbnb-furnishing-packages/', '/compare/round-rock-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/jackson-ms-airbnb-interior-design-cost/', '/blog/jackson-ms-airbnb-furnishing-packages/', '/compare/jackson-ms-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/pasadena-ca-airbnb-interior-design-cost/', '/blog/pasadena-ca-airbnb-furnishing-packages/', '/compare/pasadena-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4887,6 +4888,9 @@ for round_rock_buyer_path in ('/blog/round-rock-tx-airbnb-interior-design-cost/'
 
 for jackson_buyer_path in ('/blog/jackson-ms-airbnb-interior-design-cost/', '/blog/jackson-ms-airbnb-furnishing-packages/', '/compare/jackson-ms-airbnb-furnishing-provider-alternatives/', '/markets/jackson-ms.html', '/compare/'):
     reviewed_dates[ORIGIN + jackson_buyer_path] = '2026-12-15'
+
+for pasadena_buyer_path in ('/blog/pasadena-ca-airbnb-interior-design-cost/', '/blog/pasadena-ca-airbnb-furnishing-packages/', '/compare/pasadena-ca-airbnb-furnishing-provider-alternatives/', '/markets/pasadena-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + pasadena_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
