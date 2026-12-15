@@ -4147,6 +4147,7 @@ new_canonical_paths += ('/blog/tuscaloosa-al-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/murrieta-ca-airbnb-interior-design-cost/', '/blog/murrieta-ca-airbnb-furnishing-packages/', '/compare/murrieta-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/lansing-mi-airbnb-interior-design-cost/', '/blog/lansing-mi-airbnb-furnishing-packages/', '/compare/lansing-mi-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/tyler-tx-airbnb-interior-design-cost/', '/blog/tyler-tx-airbnb-furnishing-packages/', '/compare/tyler-tx-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/miami-gardens-fl-airbnb-interior-design-cost/', '/blog/miami-gardens-fl-airbnb-furnishing-packages/', '/compare/miami-gardens-fl-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5163,6 +5164,9 @@ for city_buyer_path in ('/blog/lansing-mi-airbnb-interior-design-cost/', '/blog/
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/tyler-tx-airbnb-interior-design-cost/', '/blog/tyler-tx-airbnb-furnishing-packages/', '/compare/tyler-tx-airbnb-furnishing-provider-alternatives/', '/markets/tyler-tx.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/miami-gardens-fl-airbnb-interior-design-cost/', '/blog/miami-gardens-fl-airbnb-furnishing-packages/', '/compare/miami-gardens-fl-airbnb-furnishing-provider-alternatives/', '/markets/miami-gardens-fl.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
