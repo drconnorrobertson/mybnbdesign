@@ -3907,6 +3907,9 @@ for newport_news_path in ('/blog/newport-news-airbnb-interior-design-cost/', '/b
 new_canonical_paths += ('/blog/salem-oregon-airbnb-interior-design-cost/', '/blog/salem-oregon-airbnb-furnishing-packages/', '/compare/salem-oregon-airbnb-furnishing-provider-alternatives/')
 for salem_path in ('/blog/salem-oregon-airbnb-interior-design-cost/', '/blog/salem-oregon-airbnb-furnishing-packages/', '/compare/salem-oregon-airbnb-furnishing-provider-alternatives/', '/markets/salem-or.html'):
     reviewed_dates[ORIGIN + salem_path] = '2026-12-14'
+new_canonical_paths += ('/blog/santa-rosa-airbnb-interior-design-cost/', '/blog/santa-rosa-airbnb-furnishing-packages/', '/compare/santa-rosa-airbnb-furnishing-provider-alternatives/')
+for santa_rosa_path in ('/blog/santa-rosa-airbnb-interior-design-cost/', '/blog/santa-rosa-airbnb-furnishing-packages/', '/compare/santa-rosa-airbnb-furnishing-provider-alternatives/', '/markets/santa-rosa-ca.html'):
+    reviewed_dates[ORIGIN + santa_rosa_path] = '2026-12-14'
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
