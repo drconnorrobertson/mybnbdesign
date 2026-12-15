@@ -4131,6 +4131,7 @@ new_canonical_paths += ('/blog/lowell-ma-furnished-rental-interior-design-cost/'
 new_canonical_paths += ('/blog/conroe-tx-airbnb-interior-design-cost/', '/blog/conroe-tx-airbnb-furnishing-packages/', '/compare/conroe-tx-airbnb-furnishing-provider-alternatives/', '/blog/antioch-ca-furnished-rental-interior-design-cost/', '/blog/antioch-ca-furnished-rental-furnishing-packages/', '/compare/antioch-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/menifee-ca-furnished-rental-interior-design-cost/', '/blog/menifee-ca-furnished-rental-furnishing-packages/', '/compare/menifee-ca-furnished-rental-provider-alternatives/', '/blog/richardson-tx-airbnb-interior-design-cost/', '/blog/richardson-tx-airbnb-furnishing-packages/', '/compare/richardson-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/las-cruces-nm-airbnb-interior-design-cost/', '/blog/las-cruces-nm-airbnb-furnishing-packages/', '/compare/las-cruces-nm-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/manchester-nh-airbnb-interior-design-cost/', '/blog/manchester-nh-airbnb-furnishing-packages/', '/compare/manchester-nh-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5099,6 +5100,9 @@ for city_buyer_path in ('/blog/menifee-ca-furnished-rental-interior-design-cost/
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/las-cruces-nm-airbnb-interior-design-cost/', '/blog/las-cruces-nm-airbnb-furnishing-packages/', '/compare/las-cruces-nm-airbnb-furnishing-provider-alternatives/', '/markets/las-cruces-nm.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/manchester-nh-airbnb-interior-design-cost/', '/blog/manchester-nh-airbnb-furnishing-packages/', '/compare/manchester-nh-airbnb-furnishing-provider-alternatives/', '/markets/manchester-nh.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
