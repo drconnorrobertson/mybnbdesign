@@ -4140,6 +4140,7 @@ new_canonical_paths += ('/blog/elgin-il-airbnb-interior-design-cost/', '/blog/el
 new_canonical_paths += ('/blog/greeley-co-airbnb-interior-design-cost/', '/blog/greeley-co-airbnb-furnishing-packages/', '/compare/greeley-co-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/temecula-ca-furnished-rental-interior-design-cost/', '/blog/temecula-ca-furnished-rental-furnishing-packages/', '/compare/temecula-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/concord-nc-airbnb-interior-design-cost/', '/blog/concord-nc-airbnb-furnishing-packages/', '/compare/concord-nc-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/provo-ut-airbnb-interior-design-cost/', '/blog/provo-ut-airbnb-furnishing-packages/', '/compare/provo-ut-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5135,6 +5136,9 @@ for city_buyer_path in ('/blog/temecula-ca-furnished-rental-interior-design-cost
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/concord-nc-airbnb-interior-design-cost/', '/blog/concord-nc-airbnb-furnishing-packages/', '/compare/concord-nc-airbnb-furnishing-provider-alternatives/', '/markets/concord-nc.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/provo-ut-airbnb-interior-design-cost/', '/blog/provo-ut-airbnb-furnishing-packages/', '/compare/provo-ut-airbnb-furnishing-provider-alternatives/', '/markets/provo-ut.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
