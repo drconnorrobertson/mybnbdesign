@@ -4573,7 +4573,7 @@ reviewed_dates[ORIGIN + '/blog/airbnb-guest-bedroom-design.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/airbnb-master-bedroom-design-ideas.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/blog/airbnb-primary-bedroom-design.html'] = '2026-12-14'
 
-reviewed_dates[ORIGIN + '/services.html'] = '2026-12-14'
+reviewed_dates[ORIGIN + '/services.html'] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/tools/design-budget-calculator/'] = '2026-12-14'
 
