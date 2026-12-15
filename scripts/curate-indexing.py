@@ -5285,6 +5285,9 @@ for city_buyer_path in ('/compare/ofallon-mo-furnished-rental-provider-alternati
 reviewed_dates[ORIGIN + '/blog/problem-with-generic-amazon-furnishing-packages.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/blog/when-to-hire-professional-str-designer.html'] = '2026-12-15'
+reviewed_dates[ORIGIN + '/blog/'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
