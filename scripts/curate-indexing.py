@@ -4067,6 +4067,7 @@ new_canonical_paths += ('/compare/honolulu-airbnb-furnishing-provider-alternativ
 new_canonical_paths += ('/compare/newark-airbnb-furnishing-provider-alternatives/', '/compare/riverside-airbnb-furnishing-provider-alternatives/', '/compare/irvine-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/corpus-christi-airbnb-furnishing-provider-alternatives/', '/compare/santa-ana-airbnb-furnishing-provider-alternatives/', '/compare/greensboro-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/compare/st-paul-airbnb-furnishing-provider-alternatives/', '/compare/jersey-city-airbnb-furnishing-provider-alternatives/', '/compare/lincoln-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/north-las-vegas-airbnb-furnishing-provider-alternatives/', '/compare/plano-airbnb-furnishing-provider-alternatives/', '/compare/gilbert-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4840,6 +4841,8 @@ for ninth_priority_provider_path in ('/compare/corpus-christi-airbnb-furnishing-
     reviewed_dates[ORIGIN + ninth_priority_provider_path] = '2026-12-15'
 for tenth_priority_provider_path in ('/compare/st-paul-airbnb-furnishing-provider-alternatives/', '/markets/st-paul-mn.html', '/blog/st-paul-airbnb-interior-design-cost/', '/blog/st-paul-airbnb-furnishing-packages/', '/compare/jersey-city-airbnb-furnishing-provider-alternatives/', '/markets/jersey-city-nj.html', '/blog/jersey-city-airbnb-interior-design-cost/', '/blog/jersey-city-airbnb-furnishing-packages/', '/compare/lincoln-airbnb-furnishing-provider-alternatives/', '/markets/lincoln-ne.html', '/blog/lincoln-airbnb-interior-design-cost/', '/blog/lincoln-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + tenth_priority_provider_path] = '2026-12-15'
+for eleventh_priority_provider_path in ('/compare/north-las-vegas-airbnb-furnishing-provider-alternatives/', '/markets/north-las-vegas-nv.html', '/blog/north-las-vegas-airbnb-interior-design-cost/', '/blog/north-las-vegas-airbnb-furnishing-packages/', '/compare/plano-airbnb-furnishing-provider-alternatives/', '/markets/plano-tx.html', '/blog/plano-airbnb-interior-design-cost/', '/blog/plano-airbnb-furnishing-packages/', '/compare/gilbert-airbnb-furnishing-provider-alternatives/', '/markets/gilbert-az.html', '/blog/gilbert-airbnb-interior-design-cost/', '/blog/gilbert-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + eleventh_priority_provider_path] = '2026-12-15'
 
 reviewed_dates[ORIGIN + '/compare/'] = '2026-12-15'
 
