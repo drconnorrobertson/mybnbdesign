@@ -2,3 +2,187 @@
 [hidden]{display:none!important}input,textarea,button{font:inherit;box-sizing:border-box;max-width:100%}input,textarea{display:block;width:100%;padding:12px;border:1px solid #82917f;border-radius:4px;background:white;color:#282c29}button{padding:12px 18px;background:#355746;color:white;border:0;border-radius:4px;cursor:pointer}label{display:block;margin-top:12px}.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}fieldset{min-width:0;padding:20px;border:1px solid #82917f}legend{font-weight:bold;padding:0 8px}.worksheet{background:#f1f3ee;padding:20px;margin-top:36px}details{margin-top:24px;padding:16px;border:1px solid #ddd}summary{cursor:pointer}main>nav{font-size:14px;margin-bottom:20px}h3{line-height:1.35}input:focus-visible,textarea:focus-visible,button:focus-visible,summary:focus-visible,.table-wrap:focus-visible{outline:3px solid #ad772b;outline-offset:3px}@media(max-width:500px){header,main,footer{padding:18px}.worksheet{padding:12px}fieldset{padding:12px}}@media print{header,footer,#print-comparison,details{display:none}.table-wrap{overflow:visible}table{min-width:0;font-size:12px}body{font-size:12px;background:white}.quote-grid{grid-template-columns:1fr 1fr}a{color:inherit}.cards{display:block}}
 
 dt{font-weight:bold;margin-top:16px}dd{margin-left:0}nav a{display:inline-block;padding:4px 0}main{overflow-wrap:anywhere}
+
+/* Editorial treatment for comparison pages with the interactive quote worksheet. */
+@media screen {
+  body:has(main .quote-grid) {
+    --comparison-ink: #262d24;
+    --comparison-paper: #faf7f0;
+    --comparison-linen: #f0e8da;
+    --comparison-bronze: #795235;
+    --comparison-line: #d7cbbb;
+    --comparison-gutter: clamp(1.125rem, 5vw, 4.75rem);
+    --comparison-display: "Instrument Serif", Georgia, serif;
+    background: var(--comparison-paper);
+    color: var(--comparison-ink);
+    font-family: "DM Sans", Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
+  body:has(main .quote-grid) > :is(header, main, footer) {
+    box-sizing: border-box;
+    width: min(100%, 78rem);
+    max-width: none;
+    padding-inline: var(--comparison-gutter);
+  }
+
+  body:has(main .quote-grid) > header {
+    align-items: center;
+    justify-content: space-between;
+    gap: .5rem 1.5rem;
+    padding-block: clamp(.9rem, 2.2vw, 1.5rem);
+    border-color: var(--comparison-line);
+  }
+
+  body:has(main .quote-grid) > header > a:first-child {
+    color: inherit;
+    font: 2rem/1 var(--comparison-display);
+    text-decoration: none;
+    letter-spacing: -.035em;
+  }
+
+  body:has(main .quote-grid) > header nav {
+    font-size: .875rem;
+  }
+
+  body:has(main .quote-grid) > main {
+    padding-block: clamp(1.75rem, 4.5vw, 4rem) clamp(3rem, 7vw, 6rem);
+  }
+
+  body:has(main .quote-grid) main > nav[aria-label="Breadcrumb"] {
+    margin: 0 0 clamp(1.75rem, 4.5vw, 3.75rem);
+    color: #655b4e;
+    font-size: .8125rem;
+  }
+
+  body:has(main .quote-grid) main > .label {
+    margin: 0;
+    padding-top: 1rem;
+    border-top: 1px solid var(--comparison-line);
+    color: var(--comparison-bronze);
+    font-size: .7rem;
+    font-weight: 650;
+    letter-spacing: .14em;
+    line-height: 1.5;
+  }
+
+  body:has(main .quote-grid) main > h1 {
+    margin: .375em 0 .315em;
+    max-width: 17ch;
+    font: clamp(2.75rem, 7vw, 6.6rem)/.99 var(--comparison-display);
+    letter-spacing: -.025em;
+    text-wrap: balance;
+    overflow-wrap: normal;
+  }
+
+  body:has(main .quote-grid) main > h1 + p {
+    max-width: 58ch;
+    font-size: clamp(1.05rem, 2.3vw, 1.3rem);
+    line-height: 1.57;
+  }
+
+  body:has(main .quote-grid) main :is(p, ul, ol):not(.label, .quote-grid *) {
+    max-width: 72ch;
+  }
+
+  body:has(main .quote-grid) main :is(h2, h3) {
+    font-family: var(--comparison-display);
+    font-weight: 400;
+    letter-spacing: -.015em;
+    line-height: 1.1;
+  }
+
+  body:has(main .quote-grid) main h2 {
+    max-width: 30ch;
+    margin-top: clamp(2.2rem, 5vw, 4rem);
+    font-size: clamp(1.875rem, 3.8vw, 3.25rem);
+  }
+
+  body:has(main .quote-grid) main h3 {
+    font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+  }
+
+  body:has(main .quote-grid) main a {
+    text-underline-offset: .22em;
+    text-decoration-thickness: .065em;
+  }
+
+  body:has(main .quote-grid) main table {
+    min-width: 0;
+    margin: 0;
+    font-size: .9375rem;
+  }
+
+  body:has(main .quote-grid) main .table-wrap {
+    max-width: 100%;
+    overflow: auto;
+    border-block: 1px solid var(--comparison-line);
+    overscroll-behavior-inline: contain;
+  }
+
+  body:has(main .quote-grid) main .table-wrap table {
+    min-width: 36rem;
+  }
+
+  body:has(main .quote-grid) main :is(th, td) {
+    padding: clamp(.65rem, 2.2vw, 1.2rem);
+    border-color: var(--comparison-line);
+  }
+
+  body:has(main .quote-grid) main :is(th, .worksheet) {
+    background: var(--comparison-linen);
+  }
+
+  body:has(main .quote-grid) main caption {
+    padding: .6rem 0;
+    color: #655b4e;
+    text-align: left;
+    font-size: .8125rem;
+  }
+
+  body:has(main .quote-grid) main .worksheet {
+    padding: clamp(1rem, 4vw, 2.75rem);
+    border: 1px solid var(--comparison-line);
+  }
+
+  body:has(main .quote-grid) main fieldset {
+    border-color: var(--comparison-line);
+    background: var(--comparison-paper);
+  }
+
+  body:has(main .quote-grid) main :is(input, textarea) {
+    border-radius: 0;
+    border-color: #8e8476;
+    background: #fffdfa;
+  }
+
+  body:has(main .quote-grid) main :is(button, .cta) {
+    border: 1px solid var(--comparison-ink);
+    border-radius: 2px;
+    background: var(--comparison-ink);
+    color: var(--comparison-paper);
+  }
+
+  body:has(main .quote-grid) > footer {
+    padding-block: 1.5rem 2.5rem;
+    border-color: var(--comparison-line);
+  }
+}
+
+@media screen and (max-width: 35rem) {
+  body:has(main .quote-grid) > header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  body:has(main .quote-grid) main > h1 {
+    max-width: 100%;
+    text-wrap: initial;
+    overflow-wrap: anywhere;
+  }
+
+  body:has(main .quote-grid) main table {
+    font-size: .8125rem;
+  }
+}
