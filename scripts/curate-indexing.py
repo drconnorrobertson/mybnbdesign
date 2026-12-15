@@ -4092,6 +4092,8 @@ new_canonical_paths += ('/blog/coral-springs-fl-airbnb-interior-design-cost/', '
 new_canonical_paths += ('/blog/new-haven-ct-airbnb-interior-design-cost/', '/blog/new-haven-ct-airbnb-furnishing-packages/', '/compare/new-haven-ct-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/fullerton-ca-airbnb-interior-design-cost/', '/blog/fullerton-ca-airbnb-furnishing-packages/', '/compare/fullerton-ca-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/torrance-ca-airbnb-interior-design-cost/', '/blog/torrance-ca-airbnb-furnishing-packages/', '/compare/torrance-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/orange-ca-airbnb-interior-design-cost/', '/blog/orange-ca-airbnb-furnishing-packages/', '/compare/orange-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/cedar-rapids-ia-airbnb-interior-design-cost/', '/blog/cedar-rapids-ia-airbnb-furnishing-packages/', '/compare/cedar-rapids-ia-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4935,6 +4937,12 @@ for fullerton_buyer_path in ('/blog/fullerton-ca-airbnb-interior-design-cost/', 
 
 for torrance_buyer_path in ('/blog/torrance-ca-airbnb-interior-design-cost/', '/blog/torrance-ca-airbnb-furnishing-packages/', '/compare/torrance-ca-airbnb-furnishing-provider-alternatives/', '/markets/torrance-ca.html', '/compare/'):
     reviewed_dates[ORIGIN + torrance_buyer_path] = '2026-12-15'
+
+for orange_buyer_path in ('/blog/orange-ca-airbnb-interior-design-cost/', '/blog/orange-ca-airbnb-furnishing-packages/', '/compare/orange-ca-airbnb-furnishing-provider-alternatives/', '/markets/orange-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + orange_buyer_path] = '2026-12-15'
+
+for cedar_rapids_buyer_path in ('/blog/cedar-rapids-ia-airbnb-interior-design-cost/', '/blog/cedar-rapids-ia-airbnb-furnishing-packages/', '/compare/cedar-rapids-ia-airbnb-furnishing-provider-alternatives/', '/markets/cedar-rapids-ia.html', '/compare/'):
+    reviewed_dates[ORIGIN + cedar_rapids_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
