@@ -4090,6 +4090,8 @@ new_canonical_paths += ('/blog/stamford-ct-airbnb-interior-design-cost/', '/blog
 new_canonical_paths += ('/blog/lewisville-tx-airbnb-interior-design-cost/', '/blog/lewisville-tx-airbnb-furnishing-packages/', '/compare/lewisville-tx-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/coral-springs-fl-airbnb-interior-design-cost/', '/blog/coral-springs-fl-airbnb-furnishing-packages/', '/compare/coral-springs-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/new-haven-ct-airbnb-interior-design-cost/', '/blog/new-haven-ct-airbnb-furnishing-packages/', '/compare/new-haven-ct-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/fullerton-ca-airbnb-interior-design-cost/', '/blog/fullerton-ca-airbnb-furnishing-packages/', '/compare/fullerton-ca-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/torrance-ca-airbnb-interior-design-cost/', '/blog/torrance-ca-airbnb-furnishing-packages/', '/compare/torrance-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4927,6 +4929,12 @@ for coral_springs_buyer_path in ('/blog/coral-springs-fl-airbnb-interior-design-
 
 for new_haven_buyer_path in ('/blog/new-haven-ct-airbnb-interior-design-cost/', '/blog/new-haven-ct-airbnb-furnishing-packages/', '/compare/new-haven-ct-airbnb-furnishing-provider-alternatives/', '/markets/new-haven-ct.html', '/compare/'):
     reviewed_dates[ORIGIN + new_haven_buyer_path] = '2026-12-15'
+
+for fullerton_buyer_path in ('/blog/fullerton-ca-airbnb-interior-design-cost/', '/blog/fullerton-ca-airbnb-furnishing-packages/', '/compare/fullerton-ca-airbnb-furnishing-provider-alternatives/', '/markets/fullerton-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + fullerton_buyer_path] = '2026-12-15'
+
+for torrance_buyer_path in ('/blog/torrance-ca-airbnb-interior-design-cost/', '/blog/torrance-ca-airbnb-furnishing-packages/', '/compare/torrance-ca-airbnb-furnishing-provider-alternatives/', '/markets/torrance-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + torrance_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
