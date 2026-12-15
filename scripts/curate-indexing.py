@@ -4114,6 +4114,8 @@ new_canonical_paths += ('/blog/wilmington-nc-airbnb-interior-design-cost/', '/bl
 new_canonical_paths += ('/blog/allentown-pa-airbnb-interior-design-cost/', '/blog/allentown-pa-airbnb-furnishing-packages/', '/compare/allentown-pa-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/topeka-ks-airbnb-interior-design-cost/', '/blog/topeka-ks-airbnb-furnishing-packages/', '/compare/topeka-ks-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/blog/lakeland-fl-airbnb-furnishing-packages/', '/compare/lakeland-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/buckeye-az-airbnb-interior-design-cost/', '/blog/buckeye-az-airbnb-furnishing-packages/', '/compare/buckeye-az-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/goodyear-az-airbnb-interior-design-cost/', '/blog/goodyear-az-airbnb-furnishing-packages/', '/compare/goodyear-az-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5032,6 +5034,12 @@ for lakeland_buyer_path in ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/
 reviewed_dates[ORIGIN + '/compare/best-airbnb-furniture-packages/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/blog/airbnb-furniture-budget-50k.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/blog/airbnb-furniture-budget-100k.html'] = '2026-12-15'
+
+for buckeye_buyer_path in ('/blog/buckeye-az-airbnb-interior-design-cost/', '/blog/buckeye-az-airbnb-furnishing-packages/', '/compare/buckeye-az-airbnb-furnishing-provider-alternatives/', '/markets/buckeye-az.html', '/compare/'):
+    reviewed_dates[ORIGIN + buckeye_buyer_path] = '2026-12-15'
+
+for goodyear_buyer_path in ('/blog/goodyear-az-airbnb-interior-design-cost/', '/blog/goodyear-az-airbnb-furnishing-packages/', '/compare/goodyear-az-airbnb-furnishing-provider-alternatives/', '/markets/goodyear-az.html', '/compare/'):
+    reviewed_dates[ORIGIN + goodyear_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
