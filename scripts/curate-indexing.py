@@ -4164,6 +4164,7 @@ new_canonical_paths += ('/blog/costa-mesa-ca-furnished-rental-interior-design-co
 new_canonical_paths += ('/blog/centennial-co-airbnb-interior-design-cost/', '/blog/centennial-co-airbnb-furnishing-packages/', '/compare/centennial-co-airbnb-furnishing-provider-alternatives/', '/blog/downey-ca-furnished-rental-interior-design-cost/', '/blog/downey-ca-furnished-rental-furnishing-packages/', '/compare/downey-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/blog/spokane-valley-wa-airbnb-furnishing-packages/', '/blog/sugar-land-tx-airbnb-interior-design-cost/')
 new_canonical_paths += ('/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/', '/blog/spokane-valley-wa-airbnb-interior-design-cost/')
+new_canonical_paths += ('/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-interior-design-cost/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5239,6 +5240,9 @@ reviewed_dates[ORIGIN + '/compare/companies/foundhomeco-vs-colormybnb/'] = '2026
 
 for comparison_path in ('/compare/companies/minoan-vs-navilize/', '/compare/companies/navilize-vs-fulhaus/', '/compare/companies/turnkey-bnb-design-vs-colormybnb/'):
     reviewed_dates[ORIGIN + comparison_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/sugar-land-tx-airbnb-furnishing-packages/', '/blog/lees-summit-mo-airbnb-interior-design-cost/', '/blog/fayetteville-ar-airbnb-interior-design-cost/', '/markets/sugar-land-tx.html', '/markets/lees-summit-mo.html', '/markets/fayetteville-ar.html', '/blog/sugar-land-tx-airbnb-interior-design-cost/', '/compare/lees-summit-mo-airbnb-furnishing-provider-alternatives/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
