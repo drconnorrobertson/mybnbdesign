@@ -4116,6 +4116,8 @@ new_canonical_paths += ('/blog/topeka-ks-airbnb-interior-design-cost/', '/blog/t
 new_canonical_paths += ('/blog/lakeland-fl-airbnb-interior-design-cost/', '/blog/lakeland-fl-airbnb-furnishing-packages/', '/compare/lakeland-fl-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/buckeye-az-airbnb-interior-design-cost/', '/blog/buckeye-az-airbnb-furnishing-packages/', '/compare/buckeye-az-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/goodyear-az-airbnb-interior-design-cost/', '/blog/goodyear-az-airbnb-furnishing-packages/', '/compare/goodyear-az-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/broken-arrow-ok-airbnb-interior-design-cost/', '/blog/broken-arrow-ok-airbnb-furnishing-packages/', '/compare/broken-arrow-ok-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/blog/simi-valley-ca-airbnb-furnishing-packages/', '/compare/simi-valley-ca-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5040,6 +5042,12 @@ for buckeye_buyer_path in ('/blog/buckeye-az-airbnb-interior-design-cost/', '/bl
 
 for goodyear_buyer_path in ('/blog/goodyear-az-airbnb-interior-design-cost/', '/blog/goodyear-az-airbnb-furnishing-packages/', '/compare/goodyear-az-airbnb-furnishing-provider-alternatives/', '/markets/goodyear-az.html', '/compare/'):
     reviewed_dates[ORIGIN + goodyear_buyer_path] = '2026-12-15'
+
+for broken_arrow_buyer_path in ('/blog/broken-arrow-ok-airbnb-interior-design-cost/', '/blog/broken-arrow-ok-airbnb-furnishing-packages/', '/compare/broken-arrow-ok-airbnb-furnishing-provider-alternatives/', '/markets/broken-arrow-ok.html', '/compare/'):
+    reviewed_dates[ORIGIN + broken_arrow_buyer_path] = '2026-12-15'
+
+for simi_valley_buyer_path in ('/blog/simi-valley-ca-airbnb-interior-design-cost/', '/blog/simi-valley-ca-airbnb-furnishing-packages/', '/compare/simi-valley-ca-airbnb-furnishing-provider-alternatives/', '/markets/simi-valley-ca.html', '/compare/'):
+    reviewed_dates[ORIGIN + simi_valley_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
