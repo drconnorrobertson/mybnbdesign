@@ -4170,6 +4170,7 @@ new_canonical_paths += ('/compare/fayetteville-ar-airbnb-furnishing-provider-alt
 new_canonical_paths += ('/blog/vista-ca-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/lakewood-ca-furnished-rental-furnishing-packages/')
 new_canonical_paths += ('/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boynton-beach-fl-airbnb-furnishing-packages/', '/compare/lakewood-ca-furnished-rental-provider-alternatives/')
 new_canonical_paths += ('/compare/vista-ca-airbnb-furnishing-provider-alternatives/', '/compare/boynton-beach-fl-airbnb-furnishing-provider-alternatives/')
+new_canonical_paths += ('/compare/companies/colormybnb-vs-schieck-spaces/',)
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5266,6 +5267,8 @@ for comparison_path in ('/compare/companies/pineapple-coast-vs-colormybnb/', '/c
 
 for city_buyer_path in ('/compare/vista-ca-airbnb-furnishing-provider-alternatives/', '/compare/boynton-beach-fl-airbnb-furnishing-provider-alternatives/', '/markets/vista-ca.html', '/markets/boynton-beach-fl.html', '/blog/vista-ca-airbnb-interior-design-cost/', '/blog/vista-ca-airbnb-furnishing-packages/', '/blog/boynton-beach-fl-airbnb-interior-design-cost/', '/blog/boynton-beach-fl-airbnb-furnishing-packages/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+reviewed_dates[ORIGIN + '/compare/companies/colormybnb-vs-schieck-spaces/'] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
