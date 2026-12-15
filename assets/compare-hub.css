@@ -1,0 +1,194 @@
+.compare-hub {
+  --hub-ink: #262d24;
+  --hub-muted: #5d584c;
+  --hub-paper: #faf7f0;
+  --hub-linen: #f0e8da;
+  --hub-line: #d7cbbb;
+  --hub-bronze: #795235;
+  --hub-gutter: clamp(1.125rem, 5vw, 4.75rem);
+  --hub-display: var(--studio-serif, "Instrument Serif", Georgia, serif);
+  background: var(--hub-paper);
+  color: var(--hub-ink);
+  font: 1rem/1.65 var(--studio-sans, "DM Sans", Arial, sans-serif);
+}
+
+.compare-hub :is(.compare-hub-header, .compare-hub-main) {
+  box-sizing: border-box;
+  width: min(100%, 78rem);
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: var(--hub-gutter);
+}
+
+.compare-hub .compare-hub-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem 1.5rem;
+  border-color: var(--hub-line);
+  padding-block: clamp(.85rem, 2.2vw, 1.5rem);
+}
+
+.compare-hub-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.25rem;
+}
+
+.compare-hub .compare-hub-wordmark {
+  color: var(--hub-ink);
+  font: 1.8rem/1 var(--hub-display);
+  text-decoration: none;
+}
+
+.compare-hub .compare-hub-main {
+  padding-block: 0 clamp(3rem, 9vw, 8rem);
+}
+
+.compare-hub-intro {
+  padding-block: clamp(2.75rem, 9vw, 7rem) clamp(2.5rem, 6vw, 4rem);
+  border-bottom: 1px solid var(--hub-line);
+}
+
+.compare-hub .compare-hub-main :is(h1, h2, h3) {
+  color: var(--hub-ink);
+  font-family: var(--hub-display);
+  font-weight: 400;
+}
+
+.compare-hub .compare-hub-intro h1 {
+  max-width: 19ch;
+  margin: 0 0 1.25rem;
+  font-size: clamp(3rem, 8.3vw, 6.25rem);
+  line-height: .97;
+  letter-spacing: -.03em;
+}
+
+.compare-hub-main :is(p, ul) {
+  max-width: 76ch;
+}
+
+.compare-hub-intro > p {
+  margin: 0;
+  color: var(--hub-muted);
+}
+
+.compare-hub .compare-hub-paths ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+  max-width: none;
+  margin: clamp(1.75rem, 5vw, 3rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compare-hub-paths a {
+  display: grid;
+  height: 100%;
+  align-content: start;
+  gap: .35rem;
+  box-sizing: border-box;
+  padding: clamp(.9rem, 2.5vw, 1.5rem);
+  border: 1px solid var(--hub-line);
+  background: var(--hub-linen);
+  color: var(--hub-ink);
+  text-decoration: none;
+}
+
+.compare-hub-paths a:hover,
+.compare-hub-paths a:focus-visible {
+  border-color: var(--hub-bronze);
+}
+
+.compare-hub-paths strong {
+  font: clamp(1.65rem, 2.8vw, 2.25rem)/1.1 var(--hub-display);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  text-decoration-thickness: 1px;
+}
+
+.compare-hub-paths span {
+  color: var(--hub-muted);
+  line-height: 1.4;
+}
+
+.compare-hub .compare-hub-start,
+.compare-hub .compare-hub-main > section:not(.compare-hub-intro),
+.compare-hub-cities {
+  margin: 0;
+  padding: clamp(1.5rem, 5vw, 3.625rem) 0;
+  border-bottom: 1px solid var(--hub-line);
+}
+
+.compare-hub .compare-hub-main h2 {
+  margin: 0 0 .6em;
+  font-size: clamp(2rem, 4.3vw, 3.5rem);
+  line-height: 1.06;
+}
+
+.compare-hub .compare-hub-main h3 {
+  font-size: clamp(1.55rem, 3.1vw, 2.35rem);
+  line-height: 1.15;
+}
+
+.compare-hub-approaches {
+  margin-top: 1.75rem;
+  columns: 2 18rem;
+  column-gap: clamp(1rem, 4vw, 3.5rem);
+}
+
+.compare-hub-approaches article {
+  break-inside: avoid;
+  padding: 1rem 0;
+  border-top: 1px solid var(--hub-line);
+}
+
+.compare-hub .compare-hub-approaches h2 {
+  font-size: clamp(1.55rem, 3.1vw, 2.35rem);
+}
+
+.compare-hub-approaches p {
+  margin: 0;
+}
+
+.compare-hub-cities {
+  scroll-margin-top: 1rem;
+}
+
+.compare-hub-cities details {
+  padding: .85rem 1rem;
+  border: 1px solid var(--hub-line);
+  background: var(--hub-linen);
+}
+
+.compare-hub-cities summary {
+  display: list-item;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.compare-hub .compare-hub-main :focus-visible {
+  outline: 2px solid var(--hub-bronze);
+  outline-offset: 4px;
+}
+
+.compare-hub .compare-hub-main .cards {
+  gap: .9rem;
+}
+
+.compare-hub .compare-hub-main .cards article {
+  padding: clamp(1rem, 2.8vw, 1.5rem);
+  border-color: var(--hub-line);
+  background: transparent;
+}
+
+.compare-hub .compare-hub-main .cards h3 {
+  margin: 0 0 .5em;
+}
+
+@media (max-width: 43rem) {
+  .compare-hub .compare-hub-paths ul {
+    grid-template-columns: 1fr;
+  }
+}
