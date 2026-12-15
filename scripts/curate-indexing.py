@@ -4054,6 +4054,7 @@ for elizabeth_path in ('/blog/elizabeth-airbnb-interior-design-cost/', '/blog/el
 new_canonical_paths += ('/blog/victorville-airbnb-interior-design-cost/', '/blog/victorville-airbnb-furnishing-packages/', '/compare/victorville-airbnb-furnishing-provider-alternatives/')
 for victorville_path in ('/blog/victorville-airbnb-interior-design-cost/', '/blog/victorville-airbnb-furnishing-packages/', '/compare/victorville-airbnb-furnishing-provider-alternatives/', '/markets/victorville-ca.html'):
     reviewed_dates[ORIGIN + victorville_path] = '2026-12-15'
+new_canonical_paths += ('/compare/norfolk-airbnb-furnishing-provider-alternatives/', '/compare/hialeah-airbnb-furnishing-provider-alternatives/', '/compare/tacoma-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -4272,6 +4273,8 @@ reviewed_dates[ORIGIN + '/markets/meridian-id.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/miramar-fl.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/elizabeth-nj.html'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/victorville-ca.html'] = '2026-12-15'
+for provider_comparison_path in ('/compare/norfolk-airbnb-furnishing-provider-alternatives/', '/markets/norfolk-va.html', '/blog/norfolk-airbnb-interior-design-cost/', '/blog/norfolk-airbnb-furnishing-packages/', '/compare/hialeah-airbnb-furnishing-provider-alternatives/', '/markets/hialeah-fl.html', '/blog/hialeah-airbnb-interior-design-cost/', '/blog/hialeah-airbnb-furnishing-packages/', '/compare/tacoma-airbnb-furnishing-provider-alternatives/', '/markets/tacoma-wa.html', '/blog/tacoma-airbnb-interior-design-cost/', '/blog/tacoma-airbnb-furnishing-packages/'):
+    reviewed_dates[ORIGIN + provider_comparison_path] = '2026-12-15'
 reviewed_dates[ORIGIN + '/markets/alexandria-va.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/corona-ca.html'] = '2026-12-14'
 reviewed_dates[ORIGIN + '/markets/paterson-nj.html'] = '2026-12-14'
