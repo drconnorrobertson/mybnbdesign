@@ -3399,7 +3399,7 @@ reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
 
 new_canonical_paths += ('/blog/chandler-airbnb-workspace-furnishing/', '/blog/gilbert-family-stay-furnishing-quote/')
 reviewed_dates[ORIGIN + '/blog/'] = '2026-12-13'
-reviewed_dates[ORIGIN + '/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/'] = '2026-12-13'
+reviewed_dates[ORIGIN + '/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/'] = '2026-12-15'
 reviewed_dates[ORIGIN + '/resources/guides/vacation-rental-furniture-installation-cost/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/guides/landed-furnishing-cost/'] = '2026-12-13'
 reviewed_dates[ORIGIN + '/resources/guides/quote-scope-comparison/'] = '2026-12-13'
