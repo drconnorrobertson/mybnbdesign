@@ -5237,6 +5237,9 @@ reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-enchanted-home-studio/'] 
 
 reviewed_dates[ORIGIN + '/compare/companies/foundhomeco-vs-colormybnb/'] = '2026-12-15'
 
+for comparison_path in ('/compare/companies/minoan-vs-navilize/', '/compare/companies/navilize-vs-fulhaus/', '/compare/companies/turnkey-bnb-design-vs-colormybnb/'):
+    reviewed_dates[ORIGIN + comparison_path] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
