@@ -5235,6 +5235,8 @@ for city_buyer_path in ('/compare/lees-summit-mo-airbnb-furnishing-provider-alte
 
 reviewed_dates[ORIGIN + '/compare/companies/hostgpo-vs-enchanted-home-studio/'] = '2026-12-15'
 
+reviewed_dates[ORIGIN + '/compare/companies/foundhomeco-vs-colormybnb/'] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
