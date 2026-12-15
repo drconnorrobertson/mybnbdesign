@@ -5298,6 +5298,9 @@ reviewed_dates[ORIGIN + '/best-airbnb-design-companies/'] = '2026-12-15'
 for palm_buyer_path in ('/blog/palm-springs-ca-airbnb-furnishing-packages/', '/compare/palm-springs-ca-airbnb-furnishing-provider-alternatives/', '/markets/palm-springs-ca.html', '/blog/palm-springs-ca-airbnb-interior-design-cost/', '/blog/', '/compare/'):
     reviewed_dates[ORIGIN + palm_buyer_path] = '2026-12-15'
 
+for outdoor_purchase_path in ('/blog/best-outdoor-furniture-for-airbnb/', '/blog/'):
+    reviewed_dates[ORIGIN + outdoor_purchase_path] = '2026-12-15'
+
 for file in OUT.glob('sitemap*.xml'):
     tree = ET.parse(file)
     changed = False
