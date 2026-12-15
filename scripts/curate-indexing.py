@@ -4143,6 +4143,7 @@ new_canonical_paths += ('/blog/concord-nc-airbnb-interior-design-cost/', '/blog/
 new_canonical_paths += ('/blog/provo-ut-airbnb-interior-design-cost/', '/blog/provo-ut-airbnb-furnishing-packages/', '/compare/provo-ut-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/rio-rancho-nm-airbnb-interior-design-cost/', '/blog/rio-rancho-nm-airbnb-furnishing-packages/', '/compare/rio-rancho-nm-airbnb-furnishing-provider-alternatives/')
 new_canonical_paths += ('/blog/clearwater-fl-furnished-rental-interior-design-cost/', '/blog/clearwater-fl-furnished-rental-furnishing-packages/', '/compare/clearwater-fl-furnished-rental-provider-alternatives/')
+new_canonical_paths += ('/blog/tuscaloosa-al-airbnb-interior-design-cost/', '/blog/tuscaloosa-al-airbnb-furnishing-packages/', '/compare/tuscaloosa-al-airbnb-furnishing-provider-alternatives/')
 primary_sitemap = OUT / 'sitemap.xml'
 tree = ET.parse(primary_sitemap)
 existing_urls = {row.findtext('{*}loc') for row in tree.getroot()}
@@ -5147,6 +5148,9 @@ for city_buyer_path in ('/blog/rio-rancho-nm-airbnb-interior-design-cost/', '/bl
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for city_buyer_path in ('/blog/clearwater-fl-furnished-rental-interior-design-cost/', '/blog/clearwater-fl-furnished-rental-furnishing-packages/', '/compare/clearwater-fl-furnished-rental-provider-alternatives/', '/markets/clearwater-fl.html', '/compare/'):
+    reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
+
+for city_buyer_path in ('/blog/tuscaloosa-al-airbnb-interior-design-cost/', '/blog/tuscaloosa-al-airbnb-furnishing-packages/', '/compare/tuscaloosa-al-airbnb-furnishing-provider-alternatives/', '/markets/tuscaloosa-al.html', '/compare/'):
     reviewed_dates[ORIGIN + city_buyer_path] = '2026-12-15'
 
 for file in OUT.glob('sitemap*.xml'):
