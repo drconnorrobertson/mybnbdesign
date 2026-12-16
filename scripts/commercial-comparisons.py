@@ -175,3 +175,20 @@ for sitemap in ROOT.glob("sitemap*.xml"):
     revised = re.sub(r"<url>.*?</url>", update_alternative_date, xml, flags=re.S)
     if revised != xml:
         sitemap.write_text(revised, encoding="utf-8")
+
+# Register the Sedona provider comparison and date the quote guide that links to it.
+sedona_route = "/compare/sedona-az-airbnb-furnishing-provider-alternatives/"
+sedona_comparison = ROOT / sedona_route.strip("/") / "index.html"
+if not sedona_comparison.is_file():
+    raise RuntimeError(f"Missing Sedona comparison: {sedona_route}")
+
+sedona_date = "2026-12-15"
+sedona_sitemap = ROOT / "sitemap.xml"
+sedona_xml = sedona_sitemap.read_text(encoding="utf-8")
+sedona_location = f"<loc>{DATA['origin']}{sedona_route}</loc>"
+if sedona_location not in sedona_xml:
+    sedona_row = f"  <url>{sedona_location}<lastmod>{sedona_date}</lastmod></url>\n"
+    if sedona_xml.count("</urlset>") != 1:
+        raise RuntimeError("Expected a single primary sitemap URL set")
+    sedona_xml = sedona_xml.replace("</urlset>", sedona_row + "</urlset>")
+sedona_sitemap.write_text(sedona_xml, encoding="utf-8")
