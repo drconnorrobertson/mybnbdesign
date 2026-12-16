@@ -184,6 +184,10 @@ def build(root, entries):
                     "/compare/furniture-package-vs-custom-plan/",
                     "Compare a furniture package and a custom plan on the same installed scope",
                 ),
+                "Understand which installed work belongs to the proposal": (
+                    "/compare/best-airbnb-furniture-packages/",
+                    "Compare which furnishing packages include receiving and installation",
+                ),
             }
         if entry["slug"] == "cost-to-furnish-airbnb-estimate-from-itemized-quotes":
             entry["modified"] = "2026-12-15"
