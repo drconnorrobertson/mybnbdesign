@@ -5347,14 +5347,20 @@ reviewed_dates[ORIGIN + '/blog/modern-design-for-short-term-rentals.html'] = '20
 
 reviewed_dates[ORIGIN + '/blog/airbnb-design-for-studio-properties/'] = '2026-12-15'
 
-retired_lighting_url = ORIGIN + '/blog/best-lighting-for-airbnb-2026.html'
+retired_blog_urls = {
+    ORIGIN + '/blog/best-lighting-for-airbnb-2026.html',
+    ORIGIN + '/blog/best-outdoor-furniture-for-airbnb-2026.html',
+}
+reviewed_dates[ORIGIN + '/blog/best-patio-furniture-for-vacation-rental/'] = '2026-12-15'
 blog_directory = OUT / 'blog/index.html'
 blog_markup = blog_directory.read_text(encoding='utf-8')
-lighting_card = re.compile(
-    r'<article class="card">(?:(?!</article>).)*href="' + re.escape(retired_lighting_url)
-    + r'"(?:(?!</article>).)*</article>', re.S
-)
-replacement = lighting_card.sub('', blog_markup)
+replacement = blog_markup
+for retired_url in sorted(retired_blog_urls):
+    retired_card = re.compile(
+        r'<article class="card">(?:(?!</article>).)*href="' + re.escape(retired_url)
+        + r'"(?:(?!</article>).)*</article>', re.S
+    )
+    replacement = retired_card.sub('', replacement)
 if replacement != blog_markup:
     blog_directory.write_text(replacement, encoding='utf-8')
 
@@ -5369,7 +5375,7 @@ for file in OUT.glob('sitemap*.xml'):
                 lastmod = ET.SubElement(row, '{'+NS+'}lastmod')
             lastmod.text = max(lastmod.text or '', reviewed_dates[loc.text])
             changed = True
-        if loc is not None and (loc.text in excluded or loc.text == retired_lighting_url):
+        if loc is not None and (loc.text in excluded or loc.text in retired_blog_urls):
             tree.getroot().remove(row)
             changed = True
     if changed:
@@ -5415,7 +5421,7 @@ if comparison_hub.is_file():
 
 submitted = {loc.text for sitemap in OUT.glob('sitemap*.xml') for loc in ET.parse(sitemap).getroot().findall('.//{*}loc')}
 assert not excluded & submitted, 'Utility workbook leaked into a sitemap'
-assert retired_lighting_url not in submitted, 'Retired lighting URL leaked into a sitemap'
+assert not retired_blog_urls & submitted, 'Retired blog URLs leaked into a sitemap'
 assert all(ORIGIN + '/learn/reference/' + key + '/' in submitted for key in EDITORIAL), 'Guide missing from sitemap'
 assert all((OUT / url[len(ORIGIN):].strip('/') / 'worksheet.csv').is_file() for url in excluded), 'Worksheet download missing'
 print(json.dumps(dict(utility_workbooks_preserved_noindex=len(excluded), category_guides_strengthened=len(EDITORIAL))))
