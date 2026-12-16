@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/blog/best-outdoor-furniture-for-airbnb-2026.html",
+      "destination": "/blog/best-patio-furniture-for-vacation-rental/",
+      "permanent": true
+    },
+    {
       "source": "/blog/best-lighting-for-airbnb-2026.html",
       "destination": "/blog/best-lighting-for-airbnb/",
       "permanent": true
