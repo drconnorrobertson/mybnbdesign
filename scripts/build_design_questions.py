@@ -251,7 +251,7 @@ def build(root, entries):
             authored = render_answer(entry)
             revision = EDITORIAL_UPDATES.get(entry["slug"])
             for target, _ in entry.get("section_links", {}).values():
-                if not ui.target(root, target).is_file() or target == route:
+                if target == route or (target not in routes and not ui.target(root, target).is_file()):
                     raise ValueError(f"Invalid section link: {route} → {target}")
             if revision:
                 _, filename = revision
