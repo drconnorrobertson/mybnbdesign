@@ -195,6 +195,10 @@ def build(root, entries):
                 "/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/",
                 "Compare the designer’s fee and purchasing terms before adding them to your furnishing budget",
             )
+            entry["section_links"]["Check if a fixed proposal includes each outside job"] = (
+                "/compare/best-airbnb-furniture-packages/",
+                "Compare furnishing package suppliers by delivery, installation, and handoff",
+            )
         if entry["slug"] == "when-to-hire-an-interior-designer-for-a-short-term-rental":
             entry["modified"] = "2026-12-13"
             entry.setdefault("section_links", {})["Use design help before an expensive commitment"] = (
