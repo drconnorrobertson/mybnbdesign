@@ -176,11 +176,21 @@ def build(root, entries):
                 "Compare hourly and fixed fees with the same assignments": example.read_text(encoding="utf-8"),
             }
             entry["section_links"] = {
+                "Identify the work you are paying a designer to do": (
+                    "/resources/design-questions/cost-to-furnish-airbnb-estimate-from-itemized-quotes/",
+                    "Build the whole furnishing estimate after you price the designer’s work",
+                ),
                 "Compare a design-only plan with a genuinely managed setup": (
                     "/compare/furniture-package-vs-custom-plan/",
                     "Compare a furniture package and a custom plan on the same installed scope",
                 ),
             }
+        if entry["slug"] == "cost-to-furnish-airbnb-estimate-from-itemized-quotes":
+            entry["modified"] = "2026-12-15"
+            entry.setdefault("section_links", {})["Distinguish a vendor’s invoice from the whole project cost"] = (
+                "/resources/design-questions/how-much-does-an-airbnb-interior-designer-cost/",
+                "Compare the designer’s fee and purchasing terms before adding them to your furnishing budget",
+            )
         if entry["slug"] == "when-to-hire-an-interior-designer-for-a-short-term-rental":
             entry["modified"] = "2026-12-13"
             entry.setdefault("section_links", {})["Use design help before an expensive commitment"] = (
@@ -241,7 +251,7 @@ def build(root, entries):
             authored = render_answer(entry)
             revision = EDITORIAL_UPDATES.get(entry["slug"])
             for target, _ in entry.get("section_links", {}).values():
-                if not ui.target(root, target).is_file() or target == route:
+                if target == route or (target not in routes and not ui.target(root, target).is_file()):
                     raise ValueError(f"Invalid section link: {route} → {target}")
             if revision:
                 _, filename = revision
