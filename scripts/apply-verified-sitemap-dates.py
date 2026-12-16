@@ -1,0 +1,43 @@
+"""Keep sitemap dates aligned with verified editorial revisions."""
+
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
+VERIFIED_REVISIONS = {
+
+}
+
+
+def update_sitemaps(output):
+    ET.register_namespace("", SITEMAP)
+    ET.register_namespace("image", "http://www.google.com/schemas/sitemap-image/1.1")
+    ET.register_namespace("video", "http://www.google.com/schemas/sitemap-video/1.1")
+    seen = set()
+    pending = []
+    for path in sorted(output.glob("sitemap*.xml")):
+        tree = ET.parse(path)
+        changed = False
+        for row in tree.getroot().findall(f"{{{SITEMAP}}}url"):
+            url = row.findtext(f"{{{SITEMAP}}}loc")
+            revision = VERIFIED_REVISIONS.get(url)
+            if revision is None:
+                continue
+            seen.add(url)
+            stamp = row.find(f"{{{SITEMAP}}}lastmod")
+            if stamp is None:
+                stamp = ET.SubElement(row, f"{{{SITEMAP}}}lastmod")
+            if (stamp.text or "") < revision:
+                stamp.text = revision
+                changed = True
+        if changed:
+            pending.append((path, tree))
+    if missing := VERIFIED_REVISIONS.keys() - seen:
+        raise ValueError(f"Verified revision URLs missing from generated sitemaps: {sorted(missing)}")
+    for path, tree in pending:
+        tree.write(path, encoding="utf-8", xml_declaration=True)
+
+
+if __name__ == "__main__":
+    update_sitemaps(Path(sys.argv[1]))
