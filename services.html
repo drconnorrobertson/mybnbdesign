@@ -186,6 +186,78 @@
         </tbody>
       </table>
     </div>
+    <section id="design-scope-builder" aria-labelledby="design-scope-builder-title" style="margin:32px 0;padding:24px;border:1px solid #c5c8bf;border-radius:12px">
+      <h3 id="design-scope-builder-title">Find the furnishing service that fits your property</h3>
+      <p>Select the work you need help with. Use the suggested project brief to ask for a written design and furnishing quote, including any work your own team will handle.</p>
+      <form id="furnishing-scope-form">
+        <fieldset style="border:0;padding:0;margin:0 0 20px">
+          <legend>Which tasks do you want help coordinating?</legend>
+          <label style="display:block;margin:10px 0"><input type="checkbox" name="layout" checked> Room layouts and product selection</label>
+          <label style="display:block;margin:10px 0"><input type="checkbox" name="orders"> Purchasing, order tracking and substitutions</label>
+          <label style="display:block;margin:10px 0"><input type="checkbox" name="install"> Receiving, assembly and installation</label>
+          <label style="display:block;margin:10px 0"><input type="checkbox" name="style"> Final styling or photography staging</label>
+        </fieldset>
+        <label for="project-stage">Property stage</label>
+        <select id="project-stage" name="stage" style="display:block;width:100%;max-width:440px;padding:10px;margin:8px 0 20px">
+          <option value="before">Planning before closing</option><option value="empty">Empty or newly acquired rental</option><option value="refresh">Operating rental refresh</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Build my quote brief</button>
+      </form>
+      <div id="furnishing-scope-result" role="status" aria-live="polite" style="margin-top:20px"></div>
+      <p><a href="/faq/pricing/">Review pricing factors and worked budgets</a> · <a href="/book/">Book a design consultation</a></p>
+      <script>
+      (() => {
+        const form = document.getElementById('furnishing-scope-form');
+        const result = document.getElementById('furnishing-scope-result');
+        const stageNotes = {
+          before: 'Bring the proposed property address, listing photos, closing timeline and any furniture expected to stay. Confirm measurements and access before approving purchases.',
+          empty: 'Bring measured floor plans, guest capacity, key handoff date, opening target and delivery access. Identify every room required for the first usable stay.',
+          refresh: 'Bring a keep, repair and replace inventory, dated photos, booking gaps and the condition issues the operator wants to solve. Confirm whether a phased installation is feasible.'
+        };
+        form.addEventListener('submit', event => {
+          event.preventDefault();
+          const fields = form.elements;
+          const tasks = [
+            [fields.layout.checked, 'Room-by-room layouts and purchase selections'],
+            [fields.orders.checked, 'Procurement, order tracking, substitutions and invoice ownership'],
+            [fields.install.checked, 'Receiving, assembly, room placement and handling unresolved delivery items'],
+            [fields.style.checked, 'Final styling and photography-staging responsibilities']
+          ];
+          const requested = tasks.filter(task => task[0]);
+          const remaining = tasks.filter(task => !task[0]);
+          let scope = 'Preliminary design consultation';
+          if (fields.install.checked) scope = 'Installed furnishing proposal';
+          else if (fields.orders.checked) scope = 'Design and purchasing coordination proposal';
+          else if (fields.layout.checked) scope = 'Design and selection proposal';
+          else if (fields.style.checked) scope = 'Styling and photography-staging proposal';
+          result.replaceChildren();
+          const title = document.createElement('h4');
+          title.textContent = 'Suggested conversation: ' + scope;
+          result.appendChild(title);
+          const note = document.createElement('p');
+          note.textContent = stageNotes[fields.stage.value];
+          result.appendChild(note);
+          function addList(label, lines) {
+            const heading = document.createElement('p');
+            heading.textContent = label;
+            result.appendChild(heading);
+            const list = document.createElement('ul');
+            lines.forEach(line => {
+              const item = document.createElement('li');
+              item.textContent = line;
+              list.appendChild(item);
+            });
+            result.appendChild(list);
+          }
+          if (requested.length) addList('Ask the provider to price or confirm:', requested.map(task => task[1]));
+          if (remaining.length) addList('Confirm who will handle these remaining tasks if needed:', remaining.map(task => task[1]));
+          const finish = document.createElement('p');
+          finish.textContent = 'Request separate design, merchandise, freight, receiving, installation and optional-services lines. The written proposal determines availability, scope, timing and total price.';
+          result.appendChild(finish);
+        });
+      })();
+      </script>
+    </section>
     <h3 id="reuse-existing-furnishing-plan">Can a new team install from an existing furnishing plan?</h3>
     <p>If you already paid for a room plan, ask whether a provider can verify and execute that plan before asking for a new concept. Share the dated layout, approved product list, room measurements, and a separate record of items already ordered. Confirm you can share the documents with the incoming team. Ask it to distinguish items it can install as specified, items that need field verification, and items that need a fresh specification. Agree on who owns each correction before authorizing work or new orders.</p>
     <p>For example, a hypothetical owner receives a $650 quote to recheck the existing plan and a $1,700 quote to install its approved pieces. That is $2,350 before changing any specifications. A new plan and installation for the same rooms would cost $3,100 in this example. If review finds two unresolved dimensions and the incoming team quotes $420 to revise those specifications, the reuse option totals $2,770. It remains $330 lower if both bids include the same site visit, installation and final walkthrough. Ask how much of the $650 is payable if the review shows a new plan is needed, and whether the revised schedule still fits your opening date. Exclude goods already purchased from both comparisons and track any return fees separately.</p>
