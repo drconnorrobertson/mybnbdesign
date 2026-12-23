@@ -1,0 +1,38 @@
+name: Daily internal link verification
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/auto-internal-links.py'
+      - 'scripts/test-auto-internal-links.py'
+      - 'scripts/build-release.cjs'
+      - '.github/workflows/daily-internal-links.yml'
+permissions:
+  contents: read
+concurrency:
+  group: daily-internal-links
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify new-page discovery and exclusions
+        run: python3 scripts/test-auto-internal-links.py
+      - name: Rebuild production pages and internal links
+        run: node scripts/build-release.cjs
+      - name: Verify generated links are stable and crawlable
+        run: python3 scripts/auto-internal-links.py dist www.mybnbdesign.com --check
+      - name: Check deployed links against the daily build
+        if: github.event_name == 'schedule'
+        run: python3 scripts/auto-internal-links.py dist www.mybnbdesign.com --check --live-check

@@ -20,6 +20,7 @@ const stages = [
   ['python3',['scripts/sync-company-comparison-directory.py','dist']],
   ['python3',['scripts/link-city-buying-guides.py','dist']],
   ['python3', ['scripts/apply-verified-sitemap-dates.py', 'dist']],
+  ['python3',['scripts/auto-internal-links.py','dist','www.mybnbdesign.com']],
   [process.execPath,['scripts/check-indexability.mjs','dist']],
   ['python3',['scripts/complete-pricing-schema.py','dist']],
   [process.execPath,['scripts/check-structured-data.mjs','dist']],
