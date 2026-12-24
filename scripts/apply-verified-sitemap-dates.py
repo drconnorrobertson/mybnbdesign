@@ -6,7 +6,8 @@ from pathlib import Path
 
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 VERIFIED_REVISIONS = {
-    "https://www.mybnbdesign.com/blog/airbnb-furniture-installation-walkthrough-checklist/": "2026-12-23",
+    "https://www.mybnbdesign.com/blog/airbnb-furniture-installation-walkthrough-checklist/": "2026-12-24",
+    "https://www.mybnbdesign.com/compare/assembly-only-vs-room-setup-airbnb/": "2026-12-24",
     "https://www.mybnbdesign.com/services/vacation-rental-furniture-procurement-installation/": "2026-12-23",
     "https://www.mybnbdesign.com/blog/best-airbnb-design-sedona.html": "2026-12-15",
     "https://www.mybnbdesign.com/compare/mybnbdesign-vs-hostgpo.html": "2026-12-15",
