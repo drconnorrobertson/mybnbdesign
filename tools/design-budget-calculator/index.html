@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Airbnb Design Budget Calculator | MyBnBDesign</title>
-    <meta name="description" content="Estimate an Airbnb design and furnishing budget by property size, market type, and design style. See a category breakdown and compare it with written quotes.">
+    <title>Airbnb Furnishing &amp; Installation Budget Calculator | MyBnBDesign</title>
+    <meta name="description" content="Estimate Airbnb furniture by size and style, add your quoted design, delivery and installation costs, and plan a separate contingency.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.mybnbdesign.com/tools/design-budget-calculator/">
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -896,15 +896,15 @@
             outline-offset: 2px;
         }
     </style>
-  <meta property="og:title" content="Design Budget Calculator | MyBnBDesign">
-  <meta property="og:description" content="Estimate your short-term rental interior design budget. Get a detailed breakdown by category with our free STR design budget calculator.">
+  <meta property="og:title" content="Airbnb Furnishing &amp; Installation Budget Calculator | MyBnBDesign">
+  <meta property="og:description" content="Estimate Airbnb furniture by size and style, add your quoted design, delivery and installation costs, and plan a separate contingency.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.mybnbdesign.com/tools/design-budget-calculator/">
   <meta property="og:image" content="https://www.mybnbdesign.com/images/mybnbdesign-og-default.jpg">
   <meta property="og:site_name" content="MyBnBDesign">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Design Budget Calculator | MyBnBDesign">
-  <meta name="twitter:description" content="Estimate your short-term rental interior design budget. Get a detailed breakdown by category with our free STR design budget calculator.">
+  <meta name="twitter:title" content="Airbnb Furnishing &amp; Installation Budget Calculator | MyBnBDesign">
+  <meta name="twitter:description" content="Estimate Airbnb furniture by size and style, add your quoted design, delivery and installation costs, and plan a separate contingency.">
   <meta name="twitter:image" content="https://www.mybnbdesign.com/images/mybnbdesign-og-default.jpg">
 
   <script type="application/ld+json">
@@ -956,7 +956,7 @@
         <div class="calculator-card">
             <div class="calc-header">
                 <h2>Property Details</h2>
-                <p>Tell us about your rental property and we will estimate your design budget.</p>
+                <p>Choose your property assumptions to estimate merchandise, then add separate supplier-quoted costs and contingency to plan your funding.</p>
             </div>
             <div class="calc-form">
                 <div class="form-grid">
@@ -974,7 +974,7 @@
                         <label for="market">
                             Market Type
                             <span class="info-icon">?
-                                <span class="tooltip">Your property's location affects pricing. Urban markets tend to have higher material and labor costs, while rural areas are typically more affordable.</span>
+                                <span class="tooltip">This selection changes the preset merchandise allowance, not an observed market price or labor estimate.</span>
                             </span>
                         </label>
                         <select id="market">
@@ -990,7 +990,7 @@
                         <label for="style">
                             Design Style
                             <span class="info-icon">?
-                                <span class="tooltip">Each style has different cost characteristics. Luxury and Mid-Century pieces cost more, while Bohemian and Farmhouse styles tend to be budget-friendly.</span>
+                                <span class="tooltip">This selection applies an illustrative style multiplier, not a retailer price or a verified market rate.</span>
                             </span>
                         </label>
                         <select id="style">
@@ -1005,7 +1005,16 @@
                         </select>
                     </div>
                 </div>
-                <button class="btn-calculate" onclick="calculateBudget()">
+                <h3>Optional installed-budget inputs</h3>
+                <p style="margin:8px 0 20px">Enter additional amounts from your own quotes. Do not repeat amounts already included in merchandise or another line.</p>
+                <div class="form-grid">
+                    <div class="form-group"><label for="design-fees">Design and procurement fees ($)</label><input type="number" id="design-fees" min="0" max="10000000" step="0.01" value="0"></div>
+                    <div class="form-group"><label for="delivery-fees">Freight, receiving and installation ($)</label><input type="number" id="delivery-fees" min="0" max="10000000" step="0.01" value="0"></div>
+                    <div class="form-group"><label for="tax-fees">Separate taxes and other quoted charges ($)</label><input type="number" id="tax-fees" min="0" max="10000000" step="0.01" value="0"></div>
+                    <div class="form-group"><label for="design-contingency">Furnishing contingency to retain ($)</label><input type="number" id="design-contingency" min="0" max="10000000" step="0.01" value="0"></div>
+                </div>
+                <p class="input-hint" style="margin-bottom:16px">Zero means no amount entered, not free service. Keep property operating reserves and repairs outside this furnishing plan. Inputs are calculated in this page without sending a quote request.</p>
+                <button class="btn-calculate" type="button" onclick="calculateBudget()">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="10" y2="14"/><line x1="14" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="10" y2="18"/><line x1="14" y1="18" x2="16" y2="18"/></svg>
                     Calculate My Budget
                 </button>
@@ -1018,11 +1027,12 @@
                     <div>
                         <h3>Your estimated furnishings cost</h3>
                         <p id="resultsSummary"></p>
-                        <p>Design fees, sales tax, freight, receiving, assembly and installation are separate.</p>
+                        <p>The merchandise range excludes design fees, sales tax, freight, receiving, assembly and installation. Your entered allowances are shown separately below.</p>
                         <p>Category amounts and percentages are rounded individually.</p>
                     </div>
                     <div class="estimate-summary" id="estimatePills"></div>
                 </div>
+                <div id="installed-budget-result" role="status" aria-live="polite" style="margin:0 0 24px;overflow-wrap:anywhere"></div>
                 <div class="results-layout">
                     <div class="category-list" id="categoryList"></div>
                     <div class="chart-container">
@@ -1074,11 +1084,11 @@
 <p>The pie chart divides the mid estimate across furnishings categories using normalized shares. Use the shares to identify categories for detailed estimates, then override each one with actual quantities and prices in your own budget. A hypothetical quote might put more of your total into beds and window treatments because the old pieces cannot be reused. Another might retain both and need all new outdoor pieces. The pie chart has no input for retained items and does not capture that split. Keep one measured room inventory next to the figures you use for decisions.</p>
 <p>Compare purchased items with the displayed category amount only after the scope is aligned. The tool’s furniture row is merchandise. A bid for furniture plus curbside freight is a different number. Remove freight from the bid for the category comparison, and add it back once in the full delivered budget. If your budget sheet already prices the cookware and guest towels by room, make sure those same items do not also appear inside a bundled housewares line. Use an “included in” note whenever you cannot break an invoice into its component amounts.</p>
 <h3>Price the whole route from the store to the guest-ready room</h3>
-<p>A guest-ready plan includes costs the calculator does not estimate. Ask who orders the furniture, pays taxes, handles freight, receives cartons, checks condition and arranges installation. Record the address, floor, stairs, elevator rules and earliest date someone can accept a shipment. A delivery that stops at an exterior door still leaves a moving job. A quote that includes putting the item in a room can leave assembly, attachment and packaging removal open. Give the receiver and installer the same access information so you can compare the right services.</p>
+<p>A guest-ready plan includes costs the merchandise model does not estimate. Enter separately quoted amounts in the installed-budget inputs above. Ask who orders the furniture, pays taxes, handles freight, receives cartons, checks condition and arranges installation. Use the <a href="/compare/assembly-only-vs-room-setup-airbnb/">assembly vs. finished-room installation comparison</a> if the bids cover different handoff points. Record the address, floor, stairs, elevator rules and earliest date someone can accept a shipment. A delivery that stops at an exterior door still leaves a moving job. A quote that includes putting the item in a room can leave assembly, attachment and packaging removal open. Give the receiver and installer the same access information so you can compare the right services.</p>
 <p>Before choosing an estimate, add a separate line for on-site work. Assembly prices can change when items arrive in waves and the crew must return. Ask whether they can inspect and set aside damaged pieces, who reports damage to the seller and who pays to return an oversize item. Some proposals give a flat price for a planned visit and quote the cost of a second visit separately. Keep the second-visit figure visible if a shipment date is uncertain. Check any temporary building deposit separately from the cost of paid labor.</p>
 <p>Treat professional fees and discretionary styling as distinct from those operating constraints. Record what a design fee includes, how revisions are authorized and whether shopping and receiving services are included elsewhere. Check if a quote prices only the visual plan or also gives a measured and orderable list. If the same coordinator will also supervise delivery, ask which service line covers that task. Align the payment schedule with the work it supports. A deposit due today changes opening liquidity even when the final total remains within budget.</p>
 <h3>Build a separate cash schedule before ordering</h3>
-<p>Suppose the 1,000-square-foot example uses its $32,550 mid estimate to begin the inventory. Add hypothetical written bids of $3,000 for design and procurement administration, $1,900 for freight and receiving, $2,400 for assembly and installation, and $2,050 for taxes shown separately. The working installed total becomes $41,900. Set aside another $2,100 of contingency for known open scope, and the estimated furnishing authorization becomes $44,000. Each extra input is a fictional allowance for illustration. Use the actual tax and included costs from your property’s quotes.</p>
+<p>Suppose the 1,000-square-foot example uses its $32,550 mid estimate to begin the inventory. Add hypothetical written bids of $3,000 for design and procurement administration, $1,900 for freight and receiving, $2,400 for assembly and installation, and $2,050 for taxes shown separately. Enter $3,000, $4,300 and $2,050 in the three cost fields above. The working installed total becomes $41,900. Set aside another $2,100 of contingency for known open scope, and the estimated furnishing authorization becomes $44,000. Enter the contingency separately to display the authorization without treating it as spent. Each extra input is a fictional allowance for illustration. Use the actual tax and included costs from your property’s quotes.</p>
 <p>The contingency does not mean you have spent $2,100. Give it a use and an approver. If you later approve a $600 additional installer visit, the committed work rises to $42,500, and $1,500 stays available within the same $44,000 furnishing budget. If a quote already included return visits, approving another separate line without asking why could reserve money for the same task twice. Reconcile the approved scope and actual invoice before either reducing or increasing the remaining allowance.</p>
 <p>Keep a property operating reserve outside the furnishing authorization. In the example, if you have $50,000 of accessible launch cash and need to maintain $8,000 for obligations unrelated to furnishings, the furnishing limit is $42,000. The $44,000 package plan is therefore $2,000 over that limit even if some of the package is not due until delivery. Choose which noncritical purchases to phase, collect new quotes, or allocate separately documented funds before committing. Removing a contingency from the sheet while leaving the same risks open only makes the budget appear to fit.</p>
 <p>Record due dates beside each quote. Furniture may be billed on order, a building may collect a temporary deposit before delivery, and the last installation payment may be due after the punch list. Compare the highest balance your team must fund before any deposit is returned. An early cash requirement can exceed the final expense when money is tied up temporarily. Document separate paid and refundable amounts so neither is counted as a saving before it is received.</p>
@@ -1178,6 +1188,16 @@
             return '$' + val.toFixed(0);
         }
 
+        function installedBudget(low, mid, high, services, contingency) {
+            const cents = value => Math.round((value + Number.EPSILON) * 100);
+            const additions = services.reduce((sum, value) => sum + cents(value), 0);
+            const held = cents(contingency);
+            return { additional: additions / 100, plannedMid: (cents(mid) + additions) / 100,
+                fundingLow: (cents(low) + additions + held) / 100,
+                fundingMid: (cents(mid) + additions + held) / 100,
+                fundingHigh: (cents(high) + additions + held) / 100 };
+        }
+
         function calculateBudget() {
             const wrapper = document.getElementById('resultsWrapper');
             wrapper.classList.remove('visible');
@@ -1205,6 +1225,15 @@
             const totalLow = sqft * rates.low * multiplier;
             const totalMid = sqft * rates.mid * multiplier;
             const totalHigh = sqft * rates.high * multiplier;
+
+            const allowanceIds = ["design-fees", "delivery-fees", "tax-fees", "design-contingency"];
+            const amounts = allowanceIds.map(id => document.getElementById(id));
+            if (amounts.some(input => input.value.trim() === "" || !input.validity.valid || !Number.isFinite(Number(input.value)))) {
+                alert("Enter a valid nonnegative amount for each allowance, or enter zero for an unpriced line.");
+                return;
+            }
+            const [designFees, deliveryFees, taxFees, contingency] = amounts.map(input => Number(input.value));
+            const installed = installedBudget(totalLow, totalMid, totalHigh, [designFees, deliveryFees, taxFees], contingency);
 
             // Use mid estimate for breakdown
             const totalBudget = totalMid;
@@ -1238,6 +1267,25 @@
                 '<div class="estimate-pill low">Low: ' + formatCurrency(totalLow) + '</div>' +
                 '<div class="estimate-pill mid">Mid: ' + formatCurrency(totalMid) + '</div>' +
                 '<div class="estimate-pill high">High: ' + formatCurrency(totalHigh) + '</div>';
+
+            const result = document.getElementById('installed-budget-result');
+            const preciseMoney = value => value.toLocaleString('en-US', {style: 'currency', currency: 'USD'});
+            result.replaceChildren();
+            const heading = document.createElement('h3');
+            heading.textContent = 'Installed-cost funding scenarios';
+            result.appendChild(heading);
+            [
+                'Additional quoted costs entered: ' + preciseMoney(installed.additional),
+                'Mid merchandise estimate plus entered costs: ' + preciseMoney(installed.plannedMid),
+                'Contingency retained, not a committed expense: ' + preciseMoney(contingency),
+                'Total funding including contingency (low / mid / high): ' + [installed.fundingLow, installed.fundingMid, installed.fundingHigh].map(preciseMoney).join(' / '),
+                ...(amounts.some(input => Number(input.value) === 0) ? ['One or more allowances are zero. Confirm unpriced scope before committing.'] : []),
+                'These are planning amounts, not a MyBnBDesign quote. The category breakdown below still covers merchandise only.'
+            ].forEach(line => {
+                const paragraph = document.createElement('p');
+                paragraph.textContent = line;
+                result.appendChild(paragraph);
+            });
 
             // Pie center
             document.getElementById('pieCenterAmount').textContent = formatCurrency(totalMid);
