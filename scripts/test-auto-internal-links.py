@@ -39,9 +39,17 @@ class InternalLinkTest(unittest.TestCase):
             sitemap()
             link()
             new = page('/rental-finance-loan/', 'Rental finance loan')
+            order = page('/furniture-order/', 'Furniture order checklist')
+            for topic in ['receiving', 'delivery', 'installation', 'assembly', 'packaging']:
+                page('/furniture-' + topic + '/', 'Furniture ' + topic)
+            page('/photo-order/', 'Photo order checklist')
+            home.write_text(home.read_text().replace('</main>', '<a href="/photo-order/">Photo order</a>'
+                                                     '<a href="/furniture-order/">Furniture order</a></main>'))
             sitemap()
             link()
             link('--check')
+            self.assertIn('href="/furniture-delivery/"', order.read_text())
+            self.assertNotIn('href="/photo-order/"', order.read_text())
             self.assertIn('/rental-finance-loan/', home.read_text() + old.read_text())
             self.assertIn('Original body', new.read_text())
             self.assertNotIn('auto-related:start', excluded.read_text())

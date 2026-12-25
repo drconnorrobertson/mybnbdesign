@@ -112,7 +112,13 @@ def group(url):
 
 def words(page):
     path = urlsplit(page.url).path
-    return set(WORDS.findall((path.replace('/', ' ') + ' ' + page.label).lower())) - STOP
+    terms = set(WORDS.findall((path.replace('/', ' ') + ' ' + page.label).lower())) - STOP
+    # Distinguish receiving and installation from unrelated uses of "order" and "checklist".
+    if terms & {'furniture', 'furnishing', 'furnishings', 'cartons'} and terms & {
+            'procurement', 'receiving', 'delivery', 'order', 'installation', 'assembly',
+            'cartons', 'packaging', 'substitution', 'backorder', 'freight'}:
+        terms.add('furniture-handoff')
+    return terms
 
 def generate(pages):
     postings = defaultdict(list)
@@ -134,6 +140,10 @@ def generate(pages):
             if len(postings[word]) <= 500:
                 pool.update(postings[word])
         pool.discard(url)
+        if 'furniture-handoff' in tokens[url]:
+            peers = set(postings['furniture-handoff']) - {url}
+            if len(peers - existing[url]) >= 5:
+                pool = peers
         return sorted(pool, key=lambda other: (
             -round(sum(weights[w] for w in sorted(tokens[url] & tokens[other])), 10)
             - (0.25 if group(url) == group(other) else 0), other))
@@ -144,6 +154,8 @@ def generate(pages):
             if incoming[target] >= 2:
                 continue
             for source in candidates(target):
+                if 'furniture-handoff' in tokens[source] and 'furniture-handoff' not in tokens[target]:
+                    continue
                 if len(added[source]) < LIMIT and target not in existing[source] | added[source]:
                     added[source].add(target)
                     incoming[target] += 1
