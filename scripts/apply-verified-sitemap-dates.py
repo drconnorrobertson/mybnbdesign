@@ -6,6 +6,8 @@ from pathlib import Path
 
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 VERIFIED_REVISIONS = {
+    "https://www.mybnbdesign.com/resources/guides/receiving-damage-log/": "2026-12-28",
+    "https://www.mybnbdesign.com/blog/airbnb-furniture-delivery-damage-checklist/": "2026-12-28",
     "https://www.mybnbdesign.com/resources/guides/quote-scope-comparison/": "2026-12-27",
     # Dec 14 contextual setup-options link added in 1cdf40db6dda; do not imply a new provider review.
     "https://www.mybnbdesign.com/reviews/showplace-reviews/": "2026-12-14",
