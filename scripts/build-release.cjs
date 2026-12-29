@@ -14,6 +14,7 @@ const stages = [
   ['python3',['scripts/link-provider-pricing.py','dist']],
   [process.execPath,['scripts/instrument-conversions.mjs','dist']],
   ['python3',['scripts/curate-indexing.py','dist']],
+  ['python3',['scripts/test-repair-breadcrumb-schema.py']],
   ['python3',['scripts/repair_breadcrumb_schema.py','dist']],
   [process.execPath,['scripts/studio-redesign.cjs']],
   ['python3',['scripts/build-decision-worksheets.py','dist']],
