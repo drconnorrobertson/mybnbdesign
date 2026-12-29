@@ -6,6 +6,7 @@ from pathlib import Path
 
 SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9"
 VERIFIED_REVISIONS = {
+    "https://www.mybnbdesign.com/compare/somerled-pricing/": "2026-12-29",
     "https://www.mybnbdesign.com/blog/airbnb-bed-backorder-opening-plan/": "2026-12-29",
     # Existing primary sitemap date; align the overlapping design-guides sitemap.
     "https://www.mybnbdesign.com/blog/best-wifi-setup-for-str.html": "2026-11-29",
@@ -16,7 +17,7 @@ VERIFIED_REVISIONS = {
     "https://www.mybnbdesign.com/resources/guides/quote-scope-comparison/": "2026-12-27",
     # Dec 14 contextual setup-options link added in 1cdf40db6dda; do not imply a new provider review.
     "https://www.mybnbdesign.com/reviews/showplace-reviews/": "2026-12-14",
-    "https://www.mybnbdesign.com/compare/furnishing-provider-pricing/": "2026-12-27",
+    "https://www.mybnbdesign.com/compare/furnishing-provider-pricing/": "2026-12-29",
     "https://www.mybnbdesign.com/blog/how-to-measure-and-plan-your-rental-layout.html": "2026-12-27",
     "https://www.mybnbdesign.com/services.html": "2026-12-25",
     "https://www.mybnbdesign.com/portfolio.html": "2026-12-25",
