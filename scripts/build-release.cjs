@@ -25,6 +25,7 @@ const stages = [
   [process.execPath,['scripts/check-indexability.mjs','dist']],
   ['python3',['scripts/complete-pricing-schema.py','dist']],
   [process.execPath,['scripts/check-structured-data.mjs','dist']],
+  [process.execPath,['scripts/test-design-roi.cjs','dist']],
   [process.execPath,['scripts/brand-check.mjs','dist']],
   [process.execPath,['scripts/optimize-media.mjs','dist']],
 ];

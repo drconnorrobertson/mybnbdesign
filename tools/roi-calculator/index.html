@@ -966,7 +966,7 @@
                 <div class="form-group">
                     <label class="form-label" for="bookings">
                         Current Monthly Bookings
-                        <span class="form-label-hint">Average number of bookings per month</span>
+                        <span class="form-label-hint">Context only; not used in gross revenue calculation</span>
                     </label>
                     <div class="input-row">
                         <div style="flex:1">
@@ -977,7 +977,7 @@
                     <input type="range" id="bookingsSlider" class="range-slider" min="1" max="31" value="12" step="1">
                 </div>
 
-                <div class="form-group"><label class="form-label" for="assumedUplift">Assumed ADR increase (%)</label><input type="number" id="assumedUplift" class="form-input" min="0" max="100" value="0" step="1"><p>Hypothetical, not a forecast. Occupancy stays constant. Try 0% first.</p></div><button class="calculate-btn" id="calculateBtn" onclick="calculateROI()">Calculate Scenario</button>
+                <div class="form-group"><label class="form-label" for="assumedUplift">Assumed ADR increase (%)</label><input type="number" id="assumedUplift" class="form-input" min="0" max="100" value="0" step="1"><p>Hypothetical, not a forecast. Occupancy stays constant. Try 0% first.</p></div><button class="calculate-btn" id="calculateBtn" onclick="calculateROI()">Calculate Scenario</button><p id="scenario-status" role="status" aria-live="polite"></p>
             </div>
 
             <!-- Results Card -->
@@ -1056,16 +1056,17 @@
 
                     <!-- ROI Progress Bar -->
                     <div class="roi-timeline animate-in animate-delay-3">
-                        <div class="roi-timeline-title">Gross Scenario Over 24 Months</div>
-                        <div class="roi-bar-wrap">
+                        <div class="roi-timeline-title">Share of design cost covered by added gross revenue over 24 months</div>
+                        <p id="roiBarLabel">0% of design cost covered before expenses</p>
+                        <div class="roi-bar-wrap" aria-hidden="true">
                             <div class="roi-bar" id="roiBar" style="width:0%">
-                                <span class="roi-bar-label" id="roiBarLabel">0%</span>
+                                
                             </div>
                         </div>
                         <div class="roi-bar-markers">
-                            <span>Month 0</span>
+                            <span>0%</span>
                             <span class="payback-marker" id="paybackMarker">Payback: Month 0</span>
-                            <span>Month 24</span>
+                            <span>100%</span>
                         </div>
                     </div>
 
@@ -1207,104 +1208,86 @@
         syncInputs('occupancy', 'occupancySlider', 'occupancyDisplay', '', '%');
         syncInputs('bookings', 'bookingsSlider', 'bookingsDisplay', '', '');
 
-        function animateCount(el, target, prefix, suffix, duration) {
-            prefix = prefix || '';
-            suffix = suffix || '';
-            duration = duration || 800;
-            var start = 0;
-            var startTime = null;
+        // Keep all results synchronized with the current scenario. CSS already transitions bar widths.
+        function animateCount(el, target, prefix, suffix) {
+            el.textContent = (prefix || '') + Math.round(target).toLocaleString('en-US') + (suffix || '');
+        }
 
-            function step(ts) {
-                if (!startTime) startTime = ts;
-                var progress = Math.min((ts - startTime) / duration, 1);
-                var eased = 1 - Math.pow(1 - progress, 3);
-                var current = Math.round(start + (target - start) * eased);
-                if (prefix === '$') {
-                    el.textContent = '$' + current.toLocaleString('en-US');
-                } else {
-                    el.textContent = prefix + current.toLocaleString('en-US') + suffix;
-                }
-                if (progress < 1) {
-                    requestAnimationFrame(step);
-                }
-            }
-            requestAnimationFrame(step);
+        function invalidateScenario(message) {
+            document.getElementById('results').style.display = 'none';
+            document.getElementById('placeholder').style.display = 'block';
+            document.getElementById('scenario-status').textContent = message;
+        }
+
+        const scenarioFields = ['investment', 'adr', 'occupancy', 'assumedUplift'];
+        for (const id of scenarioFields.concat(['investmentSlider', 'adrSlider', 'occupancySlider'])) {
+            document.getElementById(id).addEventListener('input', function() {
+                invalidateScenario('Inputs changed. Calculate again to see the current scenario.');
+            });
         }
 
         function calculateROI() {
-            var investment = parseFloat(document.getElementById('investment').value) || 0;
-            var currentADR = parseFloat(document.getElementById('adr').value) || 0;
-            var occupancy = parseFloat(document.getElementById('occupancy').value) || 0;
-            var bookings = parseFloat(document.getElementById('bookings').value) || 0;
-
-            if (!Number.isFinite(investment + currentADR + occupancy + bookings) || investment < 1000 || currentADR < 50 || occupancy <= 0 || occupancy > 100 || bookings < 1) {
+            var fields = scenarioFields.map(id => document.getElementById(id));
+            var values = fields.map(input => Number(input.value));
+            if (fields.some((input, i) => input.value.trim() === '' ||
+                !Number.isFinite(values[i]) || values[i] < Number(input.min) || values[i] > Number(input.max))) {
+                invalidateScenario('Enter values within the displayed ranges for design cost, nightly rate, occupancy and assumed uplift.');
                 return;
             }
-
-            // Calculate nights booked per month (based on occupancy)
+            var [investment, currentADR, occupancy, adrIncreasePercent] = values;
             var nightsPerMonth = 30 * (occupancy / 100);
-
-            // Current monthly revenue
             var currentMonthlyRev = currentADR * nightsPerMonth;
-
-            var upliftInput = document.getElementById('assumedUplift');
-            if (!upliftInput.reportValidity() || !Number.isFinite(Number(upliftInput.value)) || upliftInput.value === '') return;
-            var adrIncreasePercent = Number(upliftInput.value);
 
             var newADR = currentADR * (1 + adrIncreasePercent / 100);
             var newMonthlyRev = newADR * nightsPerMonth;
             var monthlyGain = newMonthlyRev - currentMonthlyRev;
-            var paybackMonths = monthlyGain > 0 ? Math.ceil(investment / monthlyGain) : 999;
+            var paybackMonths = monthlyGain > 0 ? Math.ceil(investment / monthlyGain) : null;
             var roi12 = Math.round(((monthlyGain * 12 - investment) / investment) * 100);
             var additional24 = monthlyGain * 24;
 
             // Show results
+            document.getElementById('scenario-status').textContent = 'Scenario calculated from current assumptions. Gross revenue only, before expenses.';
             document.getElementById('placeholder').style.display = 'none';
             document.getElementById('results').style.display = 'block';
 
             // Animate key metrics
             animateCount(document.getElementById('metricNewADR'), newADR, '$', '', 900);
             animateCount(document.getElementById('metricROI'), roi12, '', '%', 900);
+            document.getElementById('metricROI').classList.toggle('green', roi12 >= 0);
             if (monthlyGain > 0) animateCount(document.getElementById('metricPayback'), paybackMonths, '', '', 600);
             else document.getElementById('metricPayback').textContent = 'None';
 
             // Before / After bars
             var maxADR = Math.max(currentADR, newADR);
-            setTimeout(function() {
-                var barBefore = document.getElementById('barADRBefore');
-                var barAfter = document.getElementById('barADRAfter');
-                barBefore.style.width = (currentADR / maxADR * 100) + '%';
-                barBefore.textContent = '$' + currentADR.toLocaleString('en-US');
-                barAfter.style.width = (newADR / maxADR * 100) + '%';
-                barAfter.textContent = '$' + newADR.toLocaleString('en-US');
-            }, 200);
+            var barBefore = document.getElementById('barADRBefore');
+            var barAfter = document.getElementById('barADRAfter');
+            barBefore.style.width = (currentADR / maxADR * 100) + '%';
+            barBefore.textContent = '$' + currentADR.toLocaleString('en-US');
+            barAfter.style.width = (newADR / maxADR * 100) + '%';
+            barAfter.textContent = '$' + newADR.toLocaleString('en-US');
+
 
             document.getElementById('adrIncrease').textContent = '+' + adrIncreasePercent + '%';
 
             var maxRev = Math.max(currentMonthlyRev, newMonthlyRev);
-            setTimeout(function() {
-                var barRevB = document.getElementById('barRevBefore');
-                var barRevA = document.getElementById('barRevAfter');
-                barRevB.style.width = (currentMonthlyRev / maxRev * 100) + '%';
-                barRevB.textContent = '$' + Math.round(currentMonthlyRev).toLocaleString('en-US');
-                barRevA.style.width = (newMonthlyRev / maxRev * 100) + '%';
-                barRevA.textContent = '$' + Math.round(newMonthlyRev).toLocaleString('en-US');
-            }, 400);
+            var barRevB = document.getElementById('barRevBefore');
+            var barRevA = document.getElementById('barRevAfter');
+            barRevB.style.width = (currentMonthlyRev / maxRev * 100) + '%';
+            barRevB.textContent = '$' + Math.round(currentMonthlyRev).toLocaleString('en-US');
+            barRevA.style.width = (newMonthlyRev / maxRev * 100) + '%';
+            barRevA.textContent = '$' + Math.round(newMonthlyRev).toLocaleString('en-US');
+
 
             var revIncPct = currentMonthlyRev > 0 ? Math.round(((newMonthlyRev - currentMonthlyRev) / currentMonthlyRev) * 100) : 0;
             document.getElementById('revIncrease').textContent = '+' + revIncPct + '%';
 
-            // ROI progress bar (show 24 month ROI as percentage, capped at 100% visual width)
-            var roi24 = Math.round(((monthlyGain * 24 - investment) / investment) * 100);
-            var barWidth = Math.min(roi24 / (roi24 > 500 ? roi24 : 500) * 100, 95);
-            if (barWidth < 10) barWidth = 10;
-            setTimeout(function() {
-                var roiBar = document.getElementById('roiBar');
-                roiBar.style.width = barWidth + '%';
-                document.getElementById('roiBarLabel').textContent = roi24 + '% before expenses';
-            }, 600);
-
-            document.getElementById('paybackMarker').textContent = (monthlyGain > 0 ? 'Gross-revenue payback: Month ' + paybackMonths : 'No gross-revenue payback at 0% uplift');
+            // Progress means gross cost coverage, not return on investment. At zero uplift it is zero.
+            var recoveryPercent = additional24 / investment * 100;
+            document.getElementById('roiBar').style.width = Math.min(100, Math.max(0, recoveryPercent)) + '%';
+            document.getElementById('roiBarLabel').textContent = recoveryPercent.toLocaleString('en-US', {maximumFractionDigits: 1}) + '% of design cost covered before expenses';
+            document.getElementById('paybackMarker').textContent = paybackMonths === null ?
+                'No gross-revenue payback at 0% uplift' :
+                'Gross-revenue payback: Month ' + paybackMonths + (paybackMonths > 24 ? ' (outside this 24-month comparison)' : '');
 
             // Projection table
             var tbody = document.getElementById('projectionBody');
