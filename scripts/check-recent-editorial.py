@@ -176,6 +176,28 @@ PAIRS += [
     "/field-guides/furniture-replacement-component-map/#example"
   ]
 ]
+PAIRS += [
+  [
+    "/services/vacation-rental-furniture-procurement-installation/",
+    "/resources/guides/quote-scope-comparison/"
+  ],
+  [
+    "/services/vacation-rental-furniture-procurement-installation/",
+    "/blog/airbnb-furniture-order-confirmation-checklist/"
+  ],
+  [
+    "/services/vacation-rental-furniture-procurement-installation/",
+    "/blog/vacation-rental-furniture-warranty-claims-handoff/"
+  ],
+  [
+    "/services/vacation-rental-furniture-procurement-installation/",
+    "/book/"
+  ],
+  [
+    "/services.html",
+    "/services/vacation-rental-furniture-procurement-installation/#furnishing-invoice-closeout"
+  ]
+]
 for source, target in PAIRS:
     check_link(source, target)
 
@@ -188,4 +210,4 @@ for route in ["/book/","/contact.html","/blog/airbnb-before-after-design.html"]:
     assert page.main_ids == [("main", "-1")], (route, page.main_ids)
     assert page.ids.count("main") == 1 and page.first_link == "#main", (route, "skip link")
 
-print("Recent editorial release checks passed: 15 contextual links, 28 FAQ answers and 3 main landmarks.")
+print("Recent editorial release checks passed: 20 contextual links, 28 FAQ answers and 3 main landmarks.")
