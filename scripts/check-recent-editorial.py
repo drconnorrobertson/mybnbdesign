@@ -154,6 +154,28 @@ PAIRS = [
     "/blog/airbnb-before-after-design.html"
   ]
 ]
+PAIRS += [
+  [
+    "/field-guides/furniture-replacement-component-map/",
+    "/blog/airbnb-furniture-durability-guide.html"
+  ],
+  [
+    "/field-guides/furniture-replacement-component-map/",
+    "/resources/guides/replacement-reserve-worksheet/"
+  ],
+  [
+    "/field-guides/furniture-replacement-component-map/",
+    "/resources/guides/keep-repair-replace-audit/"
+  ],
+  [
+    "/field-guides/furniture-replacement-component-map/",
+    "/services/vacation-rental-furniture-procurement-installation/"
+  ],
+  [
+    "/blog/airbnb-furniture-durability-guide.html",
+    "/field-guides/furniture-replacement-component-map/#example"
+  ]
+]
 for source, target in PAIRS:
     check_link(source, target)
 
@@ -166,4 +188,4 @@ for route in ["/book/","/contact.html","/blog/airbnb-before-after-design.html"]:
     assert page.main_ids == [("main", "-1")], (route, page.main_ids)
     assert page.ids.count("main") == 1 and page.first_link == "#main", (route, "skip link")
 
-print("Recent editorial release checks passed: 10 contextual links, 28 FAQ answers and 3 main landmarks.")
+print("Recent editorial release checks passed: 15 contextual links, 28 FAQ answers and 3 main landmarks.")
