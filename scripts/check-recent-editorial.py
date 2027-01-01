@@ -198,6 +198,7 @@ PAIRS += [
     "/services/vacation-rental-furniture-procurement-installation/#furnishing-invoice-closeout"
   ]
 ]
+PAIRS.append(["/resources/guides/quote-scope-comparison/","/services/vacation-rental-furniture-procurement-installation/#furnishing-invoice-closeout"])
 for source, target in PAIRS:
     check_link(source, target)
 
@@ -210,4 +211,11 @@ for route in ["/book/","/contact.html","/blog/airbnb-before-after-design.html"]:
     assert page.main_ids == [("main", "-1")], (route, page.main_ids)
     assert page.ids.count("main") == 1 and page.first_link == "#main", (route, "skip link")
 
-print("Recent editorial release checks passed: 20 contextual links, 28 FAQ answers and 3 main landmarks.")
+
+# Confirm the primary reader journeys still have a focusable skip destination.
+for route, main_id in [["/services.html","main-content"],["/services/vacation-rental-furniture-procurement-installation/","main-content"],["/compare/full-service-vs-design-only/","main"],["/faq/budget/","main"],["/resources/guides/quote-scope-comparison/","main"]]:
+    _, page = read(route)
+    assert page.main_count == 1 and page.main == 0, (route, "main landmark")
+    assert page.main_ids == [(main_id, "-1")], (route, page.main_ids)
+    assert page.ids.count(main_id) == 1 and page.first_link == "#" + main_id, (route, "skip link")
+print("Recent editorial release checks passed: 21 contextual links, 28 FAQ answers and 8 main landmarks.")
