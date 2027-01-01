@@ -200,6 +200,7 @@ PAIRS += [
 ]
 PAIRS.append(["/resources/guides/quote-scope-comparison/","/services/vacation-rental-furniture-procurement-installation/#furnishing-invoice-closeout"])
 PAIRS += [["/airbnb-full-redesign-vs-targeted-refresh.html","/resources/guides/keep-repair-replace-audit/"],["/airbnb-full-redesign-vs-targeted-refresh.html","/resources/rental-room-photo-readiness-checklist/"],["/airbnb-full-redesign-vs-targeted-refresh.html","/decision-worksheets/refresh-plan-luxury-rental/"],["/airbnb-full-redesign-vs-targeted-refresh.html","/services/vacation-rental-furniture-procurement-installation/"],["/resources/rental-room-photo-readiness-checklist/","/airbnb-full-redesign-vs-targeted-refresh.html#luxury-refresh-acceptance"]]
+PAIRS += [["/resources/guides/quote-scope-comparison/","/blog/airbnb-furniture-order-confirmation-checklist/"],["/resources/guides/quote-scope-comparison/","/resources/guides/landed-furnishing-cost/"],["/resources/guides/quote-scope-comparison/","/services/vacation-rental-furniture-procurement-installation/"],["/resources/guides/quote-scope-comparison/","/book/"],["/faq/pricing/","/resources/guides/quote-scope-comparison/#quote-expiry-room-reprice"]]
 for source, target in PAIRS:
     check_link(source, target)
 
@@ -219,4 +220,4 @@ for route, main_id in [["/services.html","main-content"],["/services/vacation-re
     assert page.main_count == 1 and page.main == 0, (route, "main landmark")
     assert page.main_ids == [(main_id, "-1")], (route, page.main_ids)
     assert page.ids.count(main_id) == 1 and page.first_link == "#" + main_id, (route, "skip link")
-print("Recent editorial release checks passed: 26 contextual links, 28 FAQ answers and 8 main landmarks.")
+print("Recent editorial release checks passed: 31 contextual links, 28 FAQ answers and 8 main landmarks.")
