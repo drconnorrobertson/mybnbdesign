@@ -5,6 +5,7 @@ const root = path.resolve('dist');
 const styles = [
   ['/assets/studio.css', '20261121'],
   ['/assets/premium.css', '20261129'],
+  ['/assets/editorial-consistency.css', '20270101'],
 ];
 const categories = {
   blog: 'Design journal',
@@ -37,6 +38,16 @@ function addStudioStyles(html) {
   return html;
 }
 
+// Older comparison pages use a plain header. Preserve their navigation and
+// make the existing consultation route visible without introducing menu JS.
+function normalizeComparisonHeader(html) {
+  if (!html.includes('/assets/comparison-guides.css')) return html;
+  return html.replace(/<header><a href="\/">MyBnBDesign<\/a><nav aria-label="Main">([\s\S]*?)<\/nav><\/header>/,
+    (_, links) => '<header class="editorial-comparison-header"><a class="editorial-wordmark" href="/">MyBnB<em>Design</em></a><nav aria-label="Main">' +
+      links.replace(/<\/a>\s*·\s*<a/g, '</a><a') +
+      (links.includes('href="/book/"') ? '' : '<a class="editorial-booking" href="/book/">Book a design consultation</a>') + '</nav></header>');
+}
+
 function clean(text) {
   return text.replace(/<[^>]*>/g, ' ')
     .replace(/&amp;/g, '&')
@@ -57,7 +68,7 @@ function walk(dir) {
     if (!entry.name.endsWith('.html')) continue;
 
     const source = fs.readFileSync(file, 'utf8');
-    const html = addStudioStyles(source);
+    const html = normalizeComparisonHeader(addStudioStyles(source));
     if (html !== source) fs.writeFileSync(file, html);
     pages++;
 
